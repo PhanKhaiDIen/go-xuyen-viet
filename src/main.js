@@ -2,7 +2,7 @@
 // Quyền riêng tư: ứng dụng CHỈ ĐẾM số lần nhấn phím. Không đọc mã phím,
 // không ghi lại nội dung bạn gõ, không gửi dữ liệu đi đâu cả.
 
-const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage } = require('electron');
+const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
@@ -137,6 +137,15 @@ ipcMain.on('set-mouse', (_e, interactive) => {
   if (!win) return;
   if (interactive) win.setIgnoreMouseEvents(false);
   else win.setIgnoreMouseEvents(true, { forward: true });
+});
+
+// Bấm công trình đã xây → mở trình duyệt mặc định ở tab Hình ảnh của Google.
+// Chỉ nhận chuỗi tên (không nhận URL) để renderer không mở được địa chỉ tuỳ ý.
+ipcMain.on('search-images', (_e, query) => {
+  if (typeof query !== 'string') return;
+  const q = query.replace(/\s+/g, ' ').trim().slice(0, 120);
+  if (!q) return;
+  shell.openExternal('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q));
 });
 
 // Kéo làng sang trái/phải bằng tay cầm

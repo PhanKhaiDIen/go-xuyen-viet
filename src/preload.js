@@ -10,4 +10,5 @@ contextBridge.exposeInMainWorld('langgo', {
   hookStatus: () => ipcRenderer.invoke('hook-status'),
   setMouse: (interactive) => ipcRenderer.send('set-mouse', interactive),
   dragBy: (dx, dy) => ipcRenderer.send('drag-by', dx, dy),
+  searchImages: (q) => ipcRenderer.send('search-images', q),
 });

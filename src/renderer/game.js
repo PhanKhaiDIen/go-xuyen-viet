@@ -73,6 +73,7 @@
     onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
+    searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
   };
 
   // ---------------- TIỆN ÍCH ----------------
@@ -991,10 +992,11 @@
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
-    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager') ? 'pointer' : 'default';
+    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || searchQuery(hit)) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
-      showTooltip((viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
+      const label = (viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`;
+      showTooltip(searchQuery(hit) ? `${label} · bấm xem ảnh` : label, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
@@ -1008,10 +1010,21 @@
     $('tooltip').hidden = true;
   });
 
+  // Bấm công trình đã xây của tỉnh → tìm "<tên> <tỉnh>" ở tab Hình ảnh của Google (trình duyệt mặc định).
+  // Nhà chung (không có "/" trong key) không có tên riêng nên bỏ qua.
+  function searchQuery(hit) {
+    if (!hit || hit.type !== 'building' || !hit.b.type.includes('/')) return null;
+    const prov = provName(hit.b.type.split('/')[0]);
+    const name = BUILDINGS[hit.b.type].name;
+    return name.includes(prov) ? name : `${name} ${prov}`;
+  }
+
   canvas.addEventListener('click', (e) => {
     const hit = hitTest(e.clientX, e.clientY);
     if (!hit) return;
     if (hit.type === 'chest') { openChest(hit.i); $('tooltip').hidden = true; }
+    const q = searchQuery(hit);
+    if (q) { api.searchImages(q); $('tooltip').hidden = true; }
     if (hit.type === 'villager') {
       const v = hit.v;
       if (v.state === 'sleep') say(v, 'Zzz... để mình ngủ chút...', 2500);
