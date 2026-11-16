@@ -69,6 +69,17 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 - Sinh ảnh: skill `generate2dsprite` / `generate2dmedia` (`route_media.py --route codex-cli`). Hỏi trước khi chạy.
 - Còn vẽ bằng code: cờ cấp, giàn giáo, mặt đất, hạt hiệu ứng. Ban đêm cửa sổ chưa sáng (chỉ phủ lớp tối).
 
+## Giao diện: bảng hiệu gỗ + giấy kem pixel (11/2026)
+
+- Người dùng chê UI "kiểu AI" (bo tròn, gradient, blur, emoji). Hướng đã chọn, giống dự án dong-nghiep-ao-pixel:
+  khung GỖ nổi khối (`--bevel-wood`) + GIẤY KEM (`--bevel-paper`), viền đen 1 gạch `--out`, góc vuông,
+  hoạt ảnh `steps()`. KHÔNG gradient / blur / emoji / bo góc.
+- Phông Tiny5 (OFL, `src/renderer/fonts/`) có dấu tiếng Việt; cỡ chữ PHẢI dùng `var(--f1)` / `var(--f2)` do `pxui.js`
+  tính theo devicePixelRatio (không vượt 16px CSS để HUD 26px vẫn vừa) — không đặt px cứng cho chữ.
+- Icon: `<i data-ic="house">` hoặc `pxIcon('house')`; thêm icon = 8 chuỗi 8 ký tự trong `ICONS` (pxui.js).
+- Khối: `.key` (phím gỗ), `.key.gold`, `.key.danger`, `.sign` (biển giấy), `.stat`; toast / ô sưu tập / vé chọn ga
+  là thẻ giấy có dải màu trái (`--tc`, `--rc`).
+
 ## Soát giao diện
 
 - `.claude/launch.json` cấu hình "renderer" (python http.server cổng 8765, thư mục src/renderer) → mở
