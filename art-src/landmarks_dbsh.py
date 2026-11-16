@@ -74,6 +74,7 @@ LANDMARKS = {
     ],
 }
 
+# ĐÃ THAY (swap_dbsh.py, người dùng: "Thay địa danh khác") — danh sách dưới chỉ để ghi lại.
 # Soát ảnh 16/11/2026: KHÔNG có ảnh tự do đúng công trình trên Wikimedia Commons (kết quả tìm toàn ảnh sai:
 # chùa Campuchia, ca sĩ, logo, văn bản...). Những công trình này giữ bản vẽ cũ (CHƯA kiểm chứng theo ảnh thật)
 # cho tới khi có ảnh do người dùng cung cấp: bỏ ảnh vào art-src/provinces/<tỉnh>/ref/<id>.jpg rồi thêm lại vào LANDMARKS.

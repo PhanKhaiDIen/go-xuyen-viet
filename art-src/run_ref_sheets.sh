@@ -6,7 +6,7 @@ S="C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py"
 CR=$(printf '\r')
 cd "$(dirname "$0")/provinces" || exit 1
 for p in "$@"; do
-  for refs in "$p"/r*.refs; do
+  for refs in "$p"/[rs]*.refs; do
     [ -f "$refs" ] || continue
     k=$(basename "$refs" .refs)
     [ -f "$p/gen-$k/generated.png" ] && continue

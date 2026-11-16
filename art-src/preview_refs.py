@@ -16,8 +16,12 @@ from PIL import Image, ImageDraw  # noqa: E402
 
 
 def small(query, n=4):
-    params = {"generator": "search", "gsrnamespace": 6, "gsrsearch": query, "gsrlimit": 15, "action": "query",
-              "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 330}
+    if query.startswith("File:"):  # nhiều tên file ngăn bằng "|"
+        params = {"titles": query}
+    else:
+        params = {"generator": "search", "gsrnamespace": 6, "gsrsearch": query, "gsrlimit": 15}
+    params.update({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
+                   "iiurlwidth": 330})
     d = json.loads(f.get(f.API + "?" + urllib.parse.urlencode(params)))
     pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     out = []
