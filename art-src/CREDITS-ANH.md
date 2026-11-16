@@ -1,0 +1,78 @@
+# Nguồn ảnh mẫu địa danh
+
+Các công trình dưới đây được vẽ lại (pixel art) dựa trên ảnh từ Wikimedia Commons. Ảnh gốc không nằm trong repo;
+bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy phép của ảnh gốc.
+
+## bac-ninh
+
+- `dinh-bang`: [Đình Bảng communal house.JPG](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_B%E1%BA%A3ng_communal_house.JPG) — Bình Giang — Public domain
+- `cong-thanh`: [Citadelle de Bac-Ninh 12 III 1884 (2).jpg](https://commons.wikimedia.org/wiki/File:Citadelle_de_Bac-Ninh_12_III_1884_(2).jpg) — Garitan — Public domain
+- `den-do`: [Đền Đô Đình Bảng.jpeg](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_%C4%90%C3%B4_%C4%90%C3%ACnh_B%E1%BA%A3ng.jpeg) — Truongson78 — CC BY-SA 4.0
+- `hoa-phong`: [Dau pagoda.jpg](https://commons.wikimedia.org/wiki/File:Dau_pagoda.jpg) — Chitto — CC BY-SA 3.0
+- `but-thap`: [Chùa Bút Tháp.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%BAt_Th%C3%A1p.jpg) — Jean-Pierre Dalbéra — CC BY 2.0
+
+## ha-noi
+
+- `thap-rua`: [Lascar Tortoise Tower (Thap Rua) - Hoan Kiem Lake (4551046826).jpg](https://commons.wikimedia.org/wiki/File:Lascar_Tortoise_Tower_(Thap_Rua)_-_Hoan_Kiem_Lake_(4551046826).jpg) — Jorge Láscar from Australia — CC BY 2.0
+- `the-huc`: [Thê Húc Bridge to Ngọc Sơn Temple 10-03-2025.jpg](https://commons.wikimedia.org/wiki/File:Th%C3%AA_H%C3%BAc_Bridge_to_Ng%E1%BB%8Dc_S%C6%A1n_Temple_10-03-2025.jpg) — JakobHosp — CC BY 4.0
+- `khue-van-cac`: [Constellation of Literature pavilion, Temple of Literature, Hanoi, Vietnam, 20240123 0939 3103.jpg](https://commons.wikimedia.org/wiki/File:Constellation_of_Literature_pavilion,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0939_3103.jpg) — Jakub Hałun — CC BY 4.0
+- `mot-cot`: [One Pillar Pagoda, Hanoi, Vietnam, 20240123 1122 3219.jpg](https://commons.wikimedia.org/wiki/File:One_Pillar_Pagoda,_Hanoi,_Vietnam,_20240123_1122_3219.jpg) — Jakub Hałun — CC BY 4.0
+- `nha-hat-lon`: [Hanoi Opera House 1.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Opera_House_1.jpg) — Dennis G. Jarvis — CC BY-SA 2.0
+- `nha-tho-lon`: [Hanoi sjc.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_sjc.jpg) — Bonjin/凡人[ラナ] — CC BY-SA 2.0
+- `cot-co`: [Flag tower, Hanoi.jpg](https://commons.wikimedia.org/wiki/File:Flag_tower,_Hanoi.jpg) — Chinasaur — CC BY-SA 2.0
+- `doan-mon`: [Thang Long Citadel.jpg](https://commons.wikimedia.org/wiki/File:Thang_Long_Citadel.jpg) — Minhle817 — CC BY-SA 4.0
+- `keangnam`: [Tòa nhà Keangnam Hanoi Landmark Tower, Cầu Giấy, Hà Nội 001.jpg](https://commons.wikimedia.org/wiki/File:T%C3%B2a_nh%C3%A0_Keangnam_Hanoi_Landmark_Tower,_C%E1%BA%A7u_Gi%E1%BA%A5y,_H%C3%A0_N%E1%BB%99i_001.jpg) — Phan Minh Tuấn — CC BY-SA 4.0
+- `buu-dien`: [Tòa nhà bưu điện trung tâm nhìn từ bên kia hồ Hoàn Kiếm.jpg](https://commons.wikimedia.org/wiki/File:T%C3%B2a_nh%C3%A0_b%C6%B0u_%C4%91i%E1%BB%87n_trung_t%C3%A2m_nh%C3%ACn_t%E1%BB%AB_b%C3%AAn_kia_h%E1%BB%93_Ho%C3%A0n_Ki%E1%BA%BFm.jpg) — Nguyenmy2302 — CC BY-SA 4.0
+- `mua-roi`: [Hanoi Vietnam Thang-Long-Water-Puppet-Theatre-01.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Thang-Long-Water-Puppet-Theatre-01.jpg) — CEphoto, Uwe Aranas — CC BY-SA 3.0
+- `ga-ha-noi`: [Hanoi Railway Station 20130725.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Railway_Station_20130725.jpg) — Alancrh — CC BY-SA 4.0
+- `tran-quoc`: [Chùa Trấn Quốc, Hà Nội.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c,_H%C3%A0_N%E1%BB%99i.jpg) — Thang Nguyen — CC BY-SA 2.0
+
+## hai-duong
+
+- `kiep-bac`: [Kiếp Bạc temple in 1904.jpg](https://commons.wikimedia.org/wiki/File:Ki%E1%BA%BFp_B%E1%BA%A1c_temple_in_1904.jpg) — André Salles — Public domain
+- `con-son`: [Cong Chua Con Son.JPG](https://commons.wikimedia.org/wiki/File:Cong_Chua_Con_Son.JPG) — Hoangkid — CC BY-SA 4.0
+- `ga`: [Hai Duong Railway Station (May 2, 2017).jpg](https://commons.wikimedia.org/wiki/File:Hai_Duong_Railway_Station_(May_2,_2017).jpg) — Yhxc57082 — CC BY-SA 4.0
+- `cau-phu-luong`: [Thai Binh river viewed from new Phu Luong Bridge.jpg](https://commons.wikimedia.org/wiki/File:Thai_Binh_river_viewed_from_new_Phu_Luong_Bridge.jpg) — Bình Giang — Public domain
+- `pha-lai`: [Nhiệt điện Phả Lại.JPG](https://commons.wikimedia.org/wiki/File:Nhi%E1%BB%87t_%C4%91i%E1%BB%87n_Ph%E1%BA%A3_L%E1%BA%A1i.JPG) — ASM~viwiki — CC BY-SA 3.0
+
+## hai-phong
+
+- `nha-hat`: [03-OPERA HOUSE.jpg](https://commons.wikimedia.org/wiki/File:03-OPERA_HOUSE.jpg) — HoangTuanAnh — CC BY-SA 3.0
+- `nha-tho`: [Hai Phong Cathedral (2007).jpg](https://commons.wikimedia.org/wiki/File:Hai_Phong_Cathedral_(2007).jpg) — Qjafcc — CC BY-SA 3.0
+- `le-chan`: [Statue of Madam Lê-Chân in Haiphong City (1).jpg](https://commons.wikimedia.org/wiki/File:Statue_of_Madam_L%C3%AA-Ch%C3%A2n_in_Haiphong_City_(1).jpg) — 06-MADAM_LE_CHAN_STATUE.jpg: HoangTuanAnh
+derivative work: Phó Nháy (talk) — CC BY-SA 3.0
+- `cau-binh`: [Kien Bridge.jpg](https://commons.wikimedia.org/wiki/File:Kien_Bridge.jpg) — Phó Nháy — Public domain
+- `bao-dai`: [Do Son - Villa d'été de Bao Daï en 2007.jpg](https://commons.wikimedia.org/wiki/File:Do_Son_-_Villa_d%27%C3%A9t%C3%A9_de_Bao_Da%C3%AF_en_2007.jpg) — Qjafcc — CC BY-SA 3.0
+- `ga`: [Ga Hai Phong.JPG](https://commons.wikimedia.org/wiki/File:Ga_Hai_Phong.JPG) — My work. — CC BY-SA 3.0
+
+## hung-yen
+
+- `van-mieu`: [Văn miếu Xích Đằng 02.JPG](https://commons.wikimedia.org/wiki/File:V%C4%83n_mi%E1%BA%BFu_X%C3%ADch_%C4%90%E1%BA%B1ng_02.JPG) — Nguyễn Thanh Quang — CC BY-SA 3.0
+- `chua-chuong`: [Chùa Chuông Hưng Yên.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Chu%C3%B4ng_H%C6%B0ng_Y%C3%AAn.jpg) — Thu Mơ — CC BY 3.0
+
+## nam-dinh
+
+- `cot-co`: [Cột cờ Nam Định (Flag Tower of Nam Dinh) (01).jpg](https://commons.wikimedia.org/wiki/File:C%E1%BB%99t_c%E1%BB%9D_Nam_%C4%90%E1%BB%8Bnh_(Flag_Tower_of_Nam_Dinh)_(01).jpg) — TaiwaneseWaveVN — CC BY-SA 4.0
+- `tuong-thd`: [Tran Hung Dao Statue in Nam Dinh City of Vietnam.JPG](https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_Statue_in_Nam_Dinh_City_of_Vietnam.JPG) — VNP - An Apple of Newton — CC BY-SA 3.0
+- `phu-nhai`: [Nhà thờ Vương cung thánh đường Phú Nhai.JPG](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_V%C6%B0%C6%A1ng_cung_th%C3%A1nh_%C4%91%C6%B0%E1%BB%9Dng_Ph%C3%BA_Nhai.JPG) — vi:User:HikariTenshi — CC BY-SA 3.0
+- `pho-minh`: [Pho Minh Pagoda during festival - Tháp Phổ Minh mùa lễ hội 001.jpg](https://commons.wikimedia.org/wiki/File:Pho_Minh_Pagoda_during_festival_-_Th%C3%A1p_Ph%E1%BB%95_Minh_m%C3%B9a_l%E1%BB%85_h%E1%BB%99i_001.jpg) — I Love Triệu Đà — CC BY-SA 4.0
+- `hai-ly`: [Nhà thờ đổ Hải Lý, 01.JPG](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_%C4%91%E1%BB%95_H%E1%BA%A3i_L%C3%BD,_01.JPG) — Greenknight dv — CC BY-SA 4.0
+
+## ninh-binh
+
+- `phat-diem`: [Phát Diệm Cathedral, 1920s.jpg](https://commons.wikimedia.org/wiki/File:Ph%C3%A1t_Di%E1%BB%87m_Cathedral,_1920s.jpg) — Unknown — Public domain
+- `cong-hoa-lu`: [Ninh Binh - NinhBinh1659.jpg](https://commons.wikimedia.org/wiki/File:Ninh_Binh_-_NinhBinh1659.jpg) — lumoplank — CC0
+- `hang-mua`: [Hang Mua.jpg](https://commons.wikimedia.org/wiki/File:Hang_Mua.jpg) — Shyamal — CC BY-SA 4.0
+- `den-dinh`: [Đền Đinh Tiên Hoàng, sạp rồng.JPG](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_%C4%90inh_Ti%C3%AAn_Ho%C3%A0ng,_s%E1%BA%A1p_r%E1%BB%93ng.JPG) — Nguyễn Thanh Quang — CC BY-SA 3.0
+- `bich-dong`: [Bich Dong Pagoda, Ninh Binh, Vietnam, 20240203 1132 5634.jpg](https://commons.wikimedia.org/wiki/File:Bich_Dong_Pagoda,_Ninh_Binh,_Vietnam,_20240203_1132_5634.jpg) — Jakub Hałun — CC BY 4.0
+
+## thai-binh
+
+- `nha-tho`: [Nha tho chinh toa Thai Binh.jpg](https://commons.wikimedia.org/wiki/File:Nha_tho_chinh_toa_Thai_Binh.jpg) — Daaé — Public domain
+
+## vinh-phuc
+
+- `binh-son`: [Binh Son tower.jpg](https://commons.wikimedia.org/wiki/File:Binh_Son_tower.jpg) — Viethavvh at Vietnamese Wikipedia — Public domain
+- `tay-thien`: [Zen Monastery Truc Lam Tay Thien.JPG](https://commons.wikimedia.org/wiki/File:Zen_Monastery_Truc_Lam_Tay_Thien.JPG) — Phó Nháy — Public domain
+- `thac-bac`: [Thac bac-tam dao.jpg](https://commons.wikimedia.org/wiki/File:Thac_bac-tam_dao.jpg) — vi:User:Nhcuong81 — CC BY 3.0
+- `cap-treo`: [Cáp treo Tây Thiên - panoramio.jpg](https://commons.wikimedia.org/wiki/File:C%C3%A1p_treo_T%C3%A2y_Thi%C3%AAn_-_panoramio.jpg) — Nguyen Tam — CC BY-SA 3.0

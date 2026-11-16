@@ -24,6 +24,10 @@
   "d": [
    3,
    3
+  ],
+  "r1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -60,8 +64,8 @@
   {
    "id": "tay-thien",
    "name": "Thiền viện Tây Thiên",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 7,
    "h": 32,
@@ -80,8 +84,8 @@
   {
    "id": "thac-bac",
    "name": "Thác Bạc",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 4,
    "h": 34,
@@ -120,7 +124,7 @@
   {
    "id": "cap-treo",
    "name": "Cáp treo Tây Thiên",
-   "sheet": "a",
+   "sheet": "r1",
    "cell": 3,
    "row": "back",
    "pos": 3,
@@ -270,8 +274,8 @@
   {
    "id": "binh-son",
    "name": "Tháp Bình Sơn",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 44,

@@ -1,207 +1,207 @@
 {
  "img": "art/bac-ninh.png",
  "frames": {
-  "bac-ninh/hoa-phong": [
-   0,
-   0,
-   44,
-   72
-  ],
   "bac-ninh/do-thi": [
-   46,
+   0,
    0,
    44,
    60
   ],
   "bac-ninh/du-hoi-lim": [
-   92,
+   46,
    0,
    48,
    50
   ],
-  "bac-ninh/but-thap": [
-   142,
-   0,
-   52,
-   42
-  ],
   "bac-ninh/cong-thanh": [
-   196,
+   96,
    0,
    60,
+   50
+  ],
+  "bac-ninh/dinh-bang": [
+   158,
+   0,
+   64,
    42
   ],
   "bac-ninh/den-do": [
-   258,
+   224,
    0,
    64,
    40
   ],
   "bac-ninh/lo-bac-thang": [
-   324,
+   290,
    0,
    64,
    38
   ],
   "bac-ninh/nha-hat-quan-ho": [
-   390,
+   356,
    0,
    64,
    38
   ],
   "bac-ninh/nha-co-diem": [
+   422,
    0,
-   74,
    60,
    38
   ],
   "bac-ninh/nha-may": [
+   0,
    62,
-   74,
    64,
    38
   ],
+  "bac-ninh/but-thap": [
+   66,
+   62,
+   52,
+   36
+  ],
   "bac-ninh/xuong-dong-ho": [
-   128,
-   74,
+   120,
+   62,
    60,
    36
   ],
   "bac-ninh/sap-tranh": [
-   190,
-   74,
+   182,
+   62,
    52,
    36
   ],
   "bac-ninh/giay-do": [
-   244,
-   74,
+   236,
+   62,
    60,
    36
   ],
-  "bac-ninh/dinh-bang": [
-   306,
-   74,
-   64,
-   34
-  ],
   "bac-ninh/non-quai-thao": [
-   372,
-   74,
+   298,
+   62,
    44,
    32
   ],
   "bac-ninh/lo-ren": [
-   418,
-   74,
+   344,
+   62,
    48,
    32
   ],
   "bac-ninh/go-dong-ky": [
-   0,
-   114,
+   394,
+   62,
    52,
    30
   ],
   "bac-ninh/nem-bui": [
-   54,
-   114,
+   448,
+   62,
    44,
    30
   ],
   "bac-ninh/bg-doi-lim": [
-   100,
-   114,
+   0,
+   102,
    88,
    30
   ],
   "bac-ninh/xe-tranh": [
-   190,
-   114,
+   90,
+   102,
+   44,
+   28
+  ],
+  "bac-ninh/hoa-phong": [
+   136,
+   102,
    44,
    28
   ],
   "bac-ninh/banh-phu-the": [
-   236,
-   114,
+   182,
+   102,
    44,
    28
   ],
   "bac-ninh/xe-thep": [
-   282,
-   114,
+   228,
+   102,
    48,
    28
   ],
   "bac-ninh/dong-dai-bai": [
-   332,
-   114,
+   278,
+   102,
    46,
    28
   ],
   "bac-ninh/gom-phu-lang": [
-   380,
-   114,
+   326,
+   102,
    44,
    26
   ],
   "bac-ninh/thuyen-quan-ho": [
-   426,
-   114,
+   372,
+   102,
    52,
    26
   ],
   "bac-ninh/bg-kcn": [
    0,
-   146,
+   134,
    88,
    26
   ],
   "bac-ninh/bg-khoi-gom": [
    90,
-   146,
+   134,
    80,
    26
   ],
   "bac-ninh/bg-ao-lang": [
    172,
-   146,
+   134,
    74,
    24
   ],
   "bac-ninh/bg-luy-tre": [
    248,
-   146,
+   134,
    88,
    22
   ],
   "bac-ninh/bg-phat-tich": [
    338,
-   146,
+   134,
    88,
    22
   ],
   "bac-ninh/bg-mai-diem": [
    0,
-   174,
+   162,
    88,
    22
   ],
   "bac-ninh/trau-cau": [
    90,
-   174,
+   162,
    36,
    20
   ],
   "bac-ninh/bg-cau-duong": [
    128,
-   174,
+   162,
    100,
    20
   ],
   "bac-ninh/bg-song-cau": [
    230,
-   174,
+   162,
    100,
    18
   ]

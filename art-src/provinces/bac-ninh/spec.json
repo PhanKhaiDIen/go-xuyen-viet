@@ -24,6 +24,14 @@
   "d": [
    3,
    3
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "r2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -60,8 +68,8 @@
   {
    "id": "but-thap",
    "name": "Chùa Bút Tháp",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r1",
+   "cell": 3,
    "row": "back",
    "pos": 7,
    "h": 32,
@@ -80,8 +88,8 @@
   {
    "id": "hoa-phong",
    "name": "Tháp Hòa Phong – chùa Dâu",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 4,
    "h": 36,
@@ -120,8 +128,8 @@
   {
    "id": "dinh-bang",
    "name": "Đình Đình Bảng",
-   "sheet": "a",
-   "cell": 3,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 3,
    "h": 30,
@@ -200,8 +208,8 @@
   {
    "id": "cong-thanh",
    "name": "Cổng thành cổ Bắc Ninh",
-   "sheet": "a",
-   "cell": 1,
+   "sheet": "r2",
+   "cell": 0,
    "row": "back",
    "pos": 1,
    "h": 28,
@@ -270,8 +278,8 @@
   {
    "id": "den-do",
    "name": "Đền Đô – Lý Bát Đế",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 34,

@@ -24,6 +24,14 @@
   "d": [
    3,
    3
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "r2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -40,8 +48,8 @@
   {
    "id": "pho-minh",
    "name": "Tháp Phổ Minh",
-   "sheet": "a",
-   "cell": 5,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 5,
    "h": 40,
@@ -60,8 +68,8 @@
   {
    "id": "tuong-thd",
    "name": "Tượng đài Trần Hưng Đạo",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r2",
+   "cell": 0,
    "row": "back",
    "pos": 7,
    "h": 36,
@@ -80,8 +88,8 @@
   {
    "id": "phu-nhai",
    "name": "Nhà thờ Phú Nhai",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 4,
    "h": 42,
@@ -100,8 +108,8 @@
   {
    "id": "hai-ly",
    "name": "Nhà thờ đổ Hải Lý",
-   "sheet": "a",
-   "cell": 8,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 8,
    "h": 32,
@@ -120,7 +128,7 @@
   {
    "id": "cot-co",
    "name": "Cột cờ Nam Định",
-   "sheet": "a",
+   "sheet": "r1",
    "cell": 3,
    "row": "back",
    "pos": 3,

@@ -1,104 +1,104 @@
 {
  "img": "art/vinh-phuc.png",
  "frames": {
-  "vinh-phuc/vong-canh": [
+  "vinh-phuc/cap-treo": [
    0,
+   0,
+   46,
+   68
+  ],
+  "vinh-phuc/vong-canh": [
+   48,
    0,
    34,
    68
   ],
-  "vinh-phuc/nha-tho-da": [
+  "vinh-phuc/binh-son": [
+   84,
+   0,
    36,
+   68
+  ],
+  "vinh-phuc/thac-bac": [
+   122,
+   0,
+   52,
+   66
+  ],
+  "vinh-phuc/nha-tho-da": [
+   176,
    0,
    52,
    62
   ],
-  "vinh-phuc/thac-bac": [
-   90,
-   0,
-   52,
-   50
-  ],
-  "vinh-phuc/nha-nghi": [
-   144,
-   0,
-   36,
-   48
-  ],
-  "vinh-phuc/binh-son": [
-   182,
-   0,
-   36,
-   48
-  ],
   "vinh-phuc/tay-thien": [
-   220,
+   230,
    0,
    64,
-   46
+   48
+  ],
+  "vinh-phuc/nha-nghi": [
+   296,
+   0,
+   36,
+   48
   ],
   "vinh-phuc/thong": [
-   286,
+   334,
    0,
    40,
    44
   ],
   "vinh-phuc/den-mau": [
-   328,
+   376,
    0,
    56,
    44
   ],
   "vinh-phuc/lo-gom": [
-   386,
+   434,
    0,
    60,
    44
   ],
   "vinh-phuc/biet-thu": [
-   448,
    0,
+   70,
    60,
    44
   ],
   "vinh-phuc/bg-cap-treo-xa": [
-   0,
+   62,
    70,
    88,
    44
   ],
   "vinh-phuc/truyen-hinh": [
-   90,
+   152,
    70,
    32,
    42
   ],
-  "vinh-phuc/cap-treo": [
-   124,
-   70,
-   56,
-   40
-  ],
   "vinh-phuc/bg-rung-thong": [
-   182,
+   186,
    70,
    80,
    40
   ],
   "vinh-phuc/kiem-lam": [
-   264,
+   268,
    70,
    56,
    38
   ],
   "vinh-phuc/bg-nui-tam-dao": [
-   322,
+   326,
    70,
    100,
    38
   ],
   "vinh-phuc/bg-duong-xi": [
-   424,
+   428,
    70,
    72,
    38

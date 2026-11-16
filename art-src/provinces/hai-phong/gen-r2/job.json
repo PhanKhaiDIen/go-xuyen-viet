@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "codex-cli",
+  "requestedModel": "codex-image_gen",
+  "options": {
+    "tool": "image_gen"
+  },
+  "promptSha256": "9dbef0121d1b030b4c43551cf0cceb3b17c873fe6948200c9423ff6e1958ccfa",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "15c24f966c66d0d06b0cb86522c5c7561e8d6561bdece28b42d3c5e3987b0a45",
+      "bytes": 221350
+    },
+    {
+      "sha256": "71ae9bb71de6006d05724899cb83326b7abf47c3395b61c21570b649fd8d19d1",
+      "bytes": 185587
+    }
+  ],
+  "fingerprint": "54bb262e7aa61b4e9fc0f9653c04a7178ab7337c3cd5fc30c5c19f516652e907",
+  "estimate": {
+    "usd": 0.0,
+    "currency": "USD",
+    "pricesVersion": "2026-10-06",
+    "items": [],
+    "basis": "subscription quota call: no per-call USD price; counted by call caps"
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "codex-image_gen",
+    "calls": 1,
+    "estimateUsd": 0.0,
+    "route": "codex-cli",
+    "quota": true,
+    "account": "the user's own Codex sign-in (ChatGPT)",
+    "note": "uses the subscription quota of that sign-in, never API credit"
+  },
+  "artSource": "host_image",
+  "execution": "execute",
+  "status": "done",
+  "receipt": {
+    "startedAt": "2026-11-16T07:53:51.756Z",
+    "submittedAt": "2026-11-16T07:53:51.792Z",
+    "completedAt": "2026-11-16T07:54:59.709Z",
+    "wallMs": 67953,
+    "providerMs": 67875,
+    "attempt": 1,
+    "purpose": "Lang Go hai-phong r2 (anh that)",
+    "toolVersion": "cli_media/0.5.0",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "..",
+    "reservationId": "4a2fa6eff7704f93aa39fc361ce37413",
+    "status": "done"
+  },
+  "cliRun": {
+    "tool": "codex",
+    "runId": "1dc1c04094bd4313b8b8437db8fc0f79",
+    "cwd": "<tmp>/forge-cli-1dc1c04094bd-1072aea2",
+    "startedAt": "2026-11-16T07:53:51.756Z",
+    "version": "0.167.1",
+    "versionText": "codex-cli 0.167.1",
+    "recipe": "codex-exec-imagegen/1",
+    "home": "CODEX_HOME",
+    "verifiedBefore": true,
+    "threadId": "01a1e359-221b-7b31-8902-90a6fa9e51fa"
+  },
+  "adoption": {
+    "method": "native-run-folder",
+    "source": "CODEX_HOME/generated_images/01a1e359-221b-7b31-8902-90a6fa9e51fa/exec-9cb53354-0e22-48e2-9c39-4e4eddacf1cc.png",
+    "sourceSha256": "1bd90d5d3b24c9be072aecf921f8413737999658d9f6ee4e845aaf017c45a288",
+    "sourceMtime": "2026-11-16T07:54:55Z",
+    "freshAfter": "2026-11-16T07:53:51.797Z",
+    "checks": [
+      "inside the CLI's own folder for this run",
+      "no symlink or junction",
+      "regular file of a sane size",
+      "newer than the run",
+      "magic bytes",
+      "decodes",
+      "exactly one output",
+      "exclusive copy with matching sha256"
+    ],
+    "finalAnswerNamesFile": true
+  },
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "1bd90d5d3b24c9be072aecf921f8413737999658d9f6ee4e845aaf017c45a288",
+    "bytes": 1406139,
+    "format": "PNG",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

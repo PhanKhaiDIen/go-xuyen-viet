@@ -1,141 +1,141 @@
 {
  "img": "art/ninh-binh.png",
  "frames": {
-  "ninh-binh/bg-karst-1": [
+  "ninh-binh/hang-mua": [
    0,
+   0,
+   60,
+   62
+  ],
+  "ninh-binh/bg-karst-1": [
+   62,
    0,
    76,
    60
   ],
   "ninh-binh/bai-dinh-thap": [
-   78,
+   140,
    0,
    36,
    56
   ],
-  "ninh-binh/hang-mua": [
-   116,
-   0,
-   60,
-   48
-  ],
-  "ninh-binh/bich-dong": [
+  "ninh-binh/cong-hoa-lu": [
    178,
    0,
-   56,
-   46
+   64,
+   54
   ],
   "ninh-binh/bg-karst-hang": [
-   236,
+   244,
    0,
    80,
    46
   ],
   "ninh-binh/hang-thuyen": [
-   318,
+   326,
    0,
    64,
    44
   ],
   "ninh-binh/bg-karst-3": [
-   384,
+   392,
    0,
    88,
    44
   ],
-  "ninh-binh/phat-diem": [
-   0,
-   62,
-   64,
-   42
-  ],
   "ninh-binh/cay-gao": [
-   66,
-   62,
+   0,
+   64,
    48,
    42
   ],
   "ninh-binh/lang-kong": [
-   116,
-   62,
+   50,
+   64,
    60,
    40
   ],
-  "ninh-binh/den-dinh": [
-   178,
-   62,
-   64,
-   40
-  ],
-  "ninh-binh/cong-hoa-lu": [
-   244,
-   62,
-   64,
-   40
-  ],
   "ninh-binh/bg-karst-2": [
-   310,
-   62,
+   112,
+   64,
    88,
    40
   ],
   "ninh-binh/bg-nui-ma-yen": [
-   400,
-   62,
+   202,
+   64,
    88,
    40
   ],
+  "ninh-binh/bich-dong": [
+   292,
+   64,
+   56,
+   38
+  ],
   "ninh-binh/thung-nham": [
-   0,
-   106,
+   350,
+   64,
    56,
    38
   ],
   "ninh-binh/dong-thien-ha": [
-   58,
-   106,
+   408,
+   64,
    60,
    38
   ],
+  "ninh-binh/den-dinh": [
+   0,
+   108,
+   64,
+   36
+  ],
   "ninh-binh/xi-mang": [
-   120,
-   106,
+   66,
+   108,
    52,
    36
   ],
   "ninh-binh/bg-tre": [
-   174,
-   106,
+   120,
+   108,
    54,
    36
   ],
   "ninh-binh/nha-da": [
-   230,
-   106,
+   176,
+   108,
    52,
    34
   ],
+  "ninh-binh/phat-diem": [
+   230,
+   108,
+   64,
+   34
+  ],
   "ninh-binh/ga": [
-   284,
-   106,
+   296,
+   108,
    64,
    32
   ],
   "ninh-binh/da-ninh-van": [
-   350,
-   106,
+   362,
+   108,
    52,
    30
   ],
   "ninh-binh/de-tren-da": [
-   404,
-   106,
+   416,
+   108,
    40,
    30
   ],
   "ninh-binh/xe-dien": [
-   446,
-   106,
+   458,
+   108,
    52,
    28
   ],

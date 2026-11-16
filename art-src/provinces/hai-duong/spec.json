@@ -24,6 +24,14 @@
   "d": [
    3,
    3
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "r2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -40,8 +48,8 @@
   {
    "id": "con-son",
    "name": "Chùa Côn Sơn",
-   "sheet": "a",
-   "cell": 5,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 5,
    "h": 30,
@@ -60,8 +68,8 @@
   {
    "id": "cau-phu-luong",
    "name": "Cầu Phú Lương",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r2",
+   "cell": 0,
    "row": "back",
    "pos": 7,
    "h": 22,
@@ -120,8 +128,8 @@
   {
    "id": "pha-lai",
    "name": "Nhà máy nhiệt điện Phả Lại",
-   "sheet": "a",
-   "cell": 3,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 3,
    "h": 38,
@@ -240,8 +248,8 @@
   {
    "id": "ga",
    "name": "Ga Hải Dương",
-   "sheet": "a",
-   "cell": 0,
+   "sheet": "r1",
+   "cell": 3,
    "row": "back",
    "pos": 0,
    "h": 26,
@@ -270,8 +278,8 @@
   {
    "id": "kiep-bac",
    "name": "Đền Kiếp Bạc",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 34,

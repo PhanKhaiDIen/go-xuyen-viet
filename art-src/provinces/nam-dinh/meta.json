@@ -1,207 +1,207 @@
 {
  "img": "art/nam-dinh.png",
  "frames": {
-  "nam-dinh/tuong-thd": [
-   0,
-   0,
-   44,
-   72
-  ],
   "nam-dinh/pho-minh": [
-   46,
+   0,
    0,
    36,
-   70
-  ],
-  "nam-dinh/phu-nhai": [
-   84,
-   0,
-   56,
-   68
+   80
   ],
   "nam-dinh/cot-co": [
-   142,
+   38,
    0,
-   44,
+   26,
+   80
+  ],
+  "nam-dinh/tuong-thd": [
+   66,
+   0,
+   24,
+   72
+  ],
+  "nam-dinh/hai-ly": [
+   92,
+   0,
+   42,
    64
   ],
+  "nam-dinh/phu-nhai": [
+   136,
+   0,
+   56,
+   62
+  ],
   "nam-dinh/biet-thu": [
-   188,
+   194,
    0,
    56,
    52
   ],
   "nam-dinh/den-tran": [
-   246,
+   252,
    0,
    64,
    46
   ],
-  "nam-dinh/hai-ly": [
-   312,
-   0,
-   48,
-   40
-  ],
   "nam-dinh/thap-chim": [
-   362,
+   318,
    0,
    44,
    38
   ],
   "nam-dinh/cho-rong": [
-   408,
+   364,
    0,
    64,
    38
   ],
   "nam-dinh/choi-thinh-long": [
+   430,
    0,
-   74,
    48,
    36
   ],
   "nam-dinh/ga": [
-   50,
-   74,
+   0,
+   82,
    64,
    36
   ],
   "nam-dinh/nha-may-det": [
-   116,
-   74,
+   66,
+   82,
    60,
    36
   ],
   "nam-dinh/bg-nha-may-xa": [
-   178,
-   74,
+   128,
+   82,
    80,
    36
   ],
   "nam-dinh/xe-do": [
-   260,
-   74,
+   210,
+   82,
    60,
    34
   ],
   "nam-dinh/kho-muoi": [
-   322,
-   74,
+   272,
+   82,
    60,
    34
   ],
   "nam-dinh/cay-canh": [
-   384,
-   74,
+   334,
+   82,
    52,
    32
   ],
   "nam-dinh/may-det": [
-   438,
-   74,
+   388,
+   82,
    48,
    32
   ],
   "nam-dinh/cang-hai-thinh": [
-   0,
-   112,
+   438,
+   82,
    64,
    32
   ],
   "nam-dinh/pho-bo": [
-   66,
-   112,
+   0,
+   120,
    48,
    32
   ],
   "nam-dinh/bg-rung-ngap-man": [
-   116,
-   112,
+   50,
+   120,
    82,
    32
   ],
   "nam-dinh/bg-thap-chuong": [
-   200,
-   112,
+   134,
+   120,
    44,
    30
   ],
   "nam-dinh/thuyen-ca": [
-   246,
-   112,
+   180,
+   120,
    42,
    28
   ],
   "nam-dinh/siu-chau": [
-   290,
-   112,
+   224,
+   120,
    44,
    28
   ],
   "nam-dinh/banh-nha-chung": [
-   336,
-   112,
+   270,
+   120,
    44,
    28
   ],
   "nam-dinh/sap-vai": [
-   382,
-   112,
+   316,
+   120,
    48,
    28
   ],
   "nam-dinh/xe-pho": [
-   432,
-   112,
+   366,
+   120,
    44,
    28
   ],
   "nam-dinh/nem-nam": [
-   0,
-   146,
+   412,
+   120,
    44,
    24
   ],
   "nam-dinh/bg-bien-thuyen": [
-   46,
-   146,
+   0,
+   154,
    88,
    24
   ],
   "nam-dinh/bg-song-dao": [
-   136,
-   146,
+   90,
+   154,
    76,
    24
   ],
   "nam-dinh/bg-con-lu": [
-   214,
-   146,
+   168,
+   154,
    70,
    24
   ],
   "nam-dinh/bg-nha-tho-lang": [
-   286,
-   146,
+   240,
+   154,
    68,
    24
   ],
   "nam-dinh/ruong-muoi": [
-   356,
-   146,
+   310,
+   154,
    44,
    20
   ],
   "nam-dinh/bg-de-bien": [
-   402,
-   146,
+   356,
+   154,
    50,
    20
   ],
   "nam-dinh/bg-muoi-xa": [
-   0,
-   172,
+   408,
+   154,
    78,
    20
   ]

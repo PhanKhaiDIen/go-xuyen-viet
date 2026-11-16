@@ -13,195 +13,195 @@
    52,
    60
   ],
-  "hung-yen/chua-chuong": [
+  "hung-yen/van-mieu": [
    96,
    0,
    64,
-   54
+   50
+  ],
+  "hung-yen/chua-chuong": [
+   162,
+   0,
+   64,
+   50
   ],
   "hung-yen/thuyen-buon": [
-   162,
+   228,
    0,
    60,
    46
   ],
   "hung-yen/den-mau": [
-   224,
+   290,
    0,
    60,
    44
   ],
   "hung-yen/lau-bat-giac": [
-   286,
+   352,
    0,
    52,
    42
   ],
   "hung-yen/thien-hau": [
-   340,
+   406,
    0,
    60,
    40
   ],
   "hung-yen/cay-nhan": [
-   402,
    0,
+   82,
    52,
    40
   ],
   "hung-yen/nha-co-nom": [
-   456,
-   0,
+   54,
+   82,
    52,
    40
   ],
-  "hung-yen/van-mieu": [
-   0,
-   82,
-   64,
-   36
-  ],
   "hung-yen/kieu-ruoc": [
-   66,
+   108,
    82,
    48,
    36
   ],
   "hung-yen/quat-van-giang": [
-   116,
+   158,
    82,
    40,
    36
   ],
   "hung-yen/dao-van-giang": [
-   158,
+   200,
    82,
    44,
    36
   ],
   "hung-yen/ba-gac": [
-   204,
+   246,
    82,
    52,
    34
   ],
   "hung-yen/xuong-tuong": [
-   258,
+   300,
    82,
    64,
    34
   ],
   "hung-yen/cho-pho-hien": [
-   324,
+   366,
    82,
    60,
    32
   ],
   "hung-yen/che-sen": [
-   386,
+   428,
    82,
    44,
    32
   ],
   "hung-yen/bg-ecopark-xa": [
-   432,
-   82,
+   0,
+   124,
    80,
    32
   ],
   "hung-yen/cau-nom": [
-   0,
-   120,
+   82,
+   124,
    60,
    28
   ],
   "hung-yen/ga-dong-tao": [
-   62,
-   120,
+   144,
+   124,
    28,
    28
   ],
   "hung-yen/bg-de-song-hong": [
-   92,
-   120,
+   174,
+   124,
    86,
    28
   ],
   "hung-yen/bg-lang-hoa": [
-   180,
-   120,
+   262,
+   124,
    84,
    28
   ],
   "hung-yen/huong-tram": [
-   266,
-   120,
+   348,
+   124,
    52,
    26
   ],
   "hung-yen/sap-nhan": [
-   320,
-   120,
+   402,
+   124,
    48,
    26
   ],
   "hung-yen/bg-vuon-nhan": [
-   370,
-   120,
+   0,
+   158,
    88,
    26
   ],
   "hung-yen/bg-bai-chuoi": [
-   0,
-   150,
+   90,
+   158,
    80,
    26
   ],
   "hung-yen/bg-mai-pho-hien": [
-   82,
-   150,
+   172,
+   158,
    88,
    26
   ],
   "hung-yen/chum-tuong": [
-   172,
-   150,
+   262,
+   158,
    44,
    24
   ],
   "hung-yen/bg-cau-xa": [
-   218,
-   150,
+   308,
+   158,
    100,
    24
   ],
   "hung-yen/bg-ho-ban-nguyet": [
-   320,
-   150,
+   410,
+   158,
    66,
    24
   ],
   "hung-yen/bg-song-luoc": [
-   388,
-   150,
+   0,
+   186,
    88,
    24
   ],
   "hung-yen/long-nhan": [
-   0,
-   178,
+   90,
+   186,
    40,
    20
   ],
   "hung-yen/cau-yen-lenh": [
-   42,
-   178,
+   132,
+   186,
    64,
    20
   ],
   "hung-yen/thuyen-nhan": [
-   108,
-   178,
+   198,
+   186,
    50,
    20
   ]

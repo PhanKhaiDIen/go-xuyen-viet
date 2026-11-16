@@ -24,6 +24,10 @@
   "d": [
    3,
    3
+  ],
+  "r1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -80,8 +84,8 @@
   {
    "id": "van-mieu",
    "name": "Văn miếu Xích Đằng",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 4,
    "h": 30,
@@ -270,8 +274,8 @@
   {
    "id": "chua-chuong",
    "name": "Chùa Chuông",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 34,

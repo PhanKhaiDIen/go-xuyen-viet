@@ -1,0 +1,56 @@
+{
+ "binh-son": {
+  "file": "File:Binh Son tower.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Binh_Son_tower.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Binh_Son_tower.jpg/960px-Binh_Son_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Viethavvh at Vietnamese Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "query": "Binh Son tower Vinh Phuc",
+  "alternatives": [
+   "File:Binh Son tower.jpg",
+   "File:Binh Son tower 2.jpg"
+  ]
+ },
+ "tay-thien": {
+  "file": "File:Zen Monastery Truc Lam Tay Thien.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Zen_Monastery_Truc_Lam_Tay_Thien.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Zen_Monastery_Truc_Lam_Tay_Thien.JPG/960px-Zen_Monastery_Truc_Lam_Tay_Thien.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Phó Nháy",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "query": "Tay Thien Truc Lam Zen monastery",
+  "alternatives": [
+   "File:Zen Monastery Truc Lam Tay Thien.JPG"
+  ]
+ },
+ "thac-bac": {
+  "file": "File:Thac bac-tam dao.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thac_bac-tam_dao.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Thac_bac-tam_dao.jpg/960px-Thac_bac-tam_dao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "vi:User:Nhcuong81",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "query": "Thac Bac Tam Dao waterfall",
+  "alternatives": [
+   "File:Thac bac-tam dao.jpg"
+  ]
+ },
+ "cap-treo": {
+  "file": "File:Cáp treo Tây Thiên - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1p_treo_T%C3%A2y_Thi%C3%AAn_-_panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/C%C3%A1p_treo_T%C3%A2y_Thi%C3%AAn_-_panoramio.jpg/960px-C%C3%A1p_treo_T%C3%A2y_Thi%C3%AAn_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Nguyen Tam",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "query": "Tay Thien cable car",
+  "alternatives": [
+   "File:Cáp treo Tây Thiên - panoramio.jpg",
+   "File:Cáp treo Tây Thiên - panoramio (1).jpg",
+   "File:Cáp treo Tây Thiên - panoramio (3).jpg",
+   "File:Cáp treo Tây Thiên - panoramio (2).jpg",
+   "File:Nhà ga đi cáp treo Tây Thiên - panoramio.jpg",
+   "File:Nhà ga đến Cáp treo Tây Thiên - panoramio.jpg"
+  ]
+ }
+}

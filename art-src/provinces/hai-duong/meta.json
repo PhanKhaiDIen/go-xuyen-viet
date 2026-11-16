@@ -19,28 +19,28 @@
    60,
    48
   ],
-  "hai-duong/pha-lai": [
-   150,
-   0,
-   60,
-   44
-  ],
-  "hai-duong/ga": [
-   212,
-   0,
-   64,
-   44
-  ],
   "hai-duong/con-son": [
-   278,
+   150,
    0,
    64,
    42
   ],
-  "hai-duong/dao-co": [
-   344,
+  "hai-duong/pha-lai": [
+   216,
    0,
    60,
+   42
+  ],
+  "hai-duong/dao-co": [
+   278,
+   0,
+   60,
+   40
+  ],
+  "hai-duong/kiep-bac": [
+   340,
+   0,
+   64,
    40
   ],
   "hai-duong/gom-chu-dau": [
@@ -55,155 +55,155 @@
    88,
    38
   ],
-  "hai-duong/kiep-bac": [
-   90,
-   76,
-   64,
-   36
-  ],
   "hai-duong/bg-nui-con-son": [
-   156,
+   90,
    76,
    100,
    36
   ],
   "hai-duong/chu-van-an": [
-   258,
+   192,
    76,
    52,
    34
   ],
   "hai-duong/cong-mo-trach": [
-   312,
+   246,
    76,
    52,
    34
   ],
   "hai-duong/banh-da-ke-sat": [
-   366,
+   300,
    76,
    48,
    34
   ],
   "hai-duong/cay-vai": [
-   416,
+   350,
    76,
    52,
    34
   ],
   "hai-duong/banh-dau-xanh": [
-   0,
-   116,
+   404,
+   76,
    48,
    34
   ],
   "hai-duong/can-vai": [
-   50,
-   116,
+   454,
+   76,
    44,
    32
   ],
   "hai-duong/ben-kinh-thay": [
-   96,
+   0,
    116,
    64,
    32
   ],
   "hai-duong/bg-vuon-vai": [
-   162,
+   66,
    116,
    88,
    32
   ],
+  "hai-duong/ga": [
+   156,
+   116,
+   64,
+   30
+  ],
   "hai-duong/bg-pha-lai-xa": [
-   252,
+   222,
    116,
    60,
    30
   ],
   "hai-duong/tuong-go": [
-   314,
+   284,
    116,
    44,
    28
   ],
   "hai-duong/bg-dao-co-xa": [
-   360,
+   330,
    116,
    80,
    28
   ],
   "hai-duong/bg-bai-ngo": [
-   0,
-   152,
+   412,
+   116,
    88,
    28
   ],
   "hai-duong/gieng": [
-   90,
-   152,
+   0,
+   150,
    26,
    26
   ],
   "hai-duong/gom-lam": [
-   118,
-   152,
+   28,
+   150,
    44,
    26
   ],
   "hai-duong/banh-gai": [
-   164,
-   152,
+   74,
+   150,
    44,
    26
   ],
   "hai-duong/sap-vai": [
-   210,
-   152,
+   120,
+   150,
    48,
    26
   ],
   "hai-duong/cha-ruoi": [
-   260,
-   152,
+   170,
+   150,
    44,
    26
   ],
   "hai-duong/bg-cau-xa": [
-   306,
-   152,
+   216,
+   150,
    100,
    26
   ],
-  "hai-duong/cau-phu-luong": [
-   408,
-   152,
-   64,
-   24
-  ],
   "hai-duong/ruou-phu-loc": [
-   0,
-   182,
+   318,
+   150,
    44,
    24
   ],
   "hai-duong/bg-song-thai-binh": [
-   46,
-   182,
+   364,
+   150,
    88,
    24
   ],
   "hai-duong/ban-co-tien": [
-   136,
-   182,
+   454,
+   150,
    48,
    22
   ],
   "hai-duong/bg-choi-vai": [
-   186,
-   182,
+   0,
+   178,
    60,
    22
+  ],
+  "hai-duong/cau-phu-luong": [
+   62,
+   178,
+   64,
+   8
   ]
  },
  "buildings": [

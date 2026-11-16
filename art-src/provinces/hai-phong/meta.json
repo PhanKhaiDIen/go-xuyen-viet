@@ -10,198 +10,198 @@
   "hai-phong/le-chan": [
    26,
    0,
-   40,
-   72
-  ],
-  "hai-phong/nha-tho": [
-   68,
-   0,
-   48,
+   32,
    72
   ],
   "hai-phong/can-cau": [
-   118,
+   60,
    0,
    60,
    64
   ],
-  "hai-phong/nha-hat": [
-   180,
-   0,
-   64,
-   50
-  ],
   "hai-phong/pho-phap": [
-   246,
+   122,
    0,
    40,
    48
   ],
+  "hai-phong/ga": [
+   164,
+   0,
+   64,
+   48
+  ],
   "hai-phong/bao-tang": [
-   288,
+   230,
    0,
    60,
    46
   ],
   "hai-phong/choi-cuu-ho": [
-   350,
+   292,
    0,
    30,
    44
   ],
   "hai-phong/phao-dai": [
-   382,
+   324,
    0,
    60,
    44
   ],
-  "hai-phong/xi-mang": [
-   444,
+  "hai-phong/bao-dai": [
+   386,
    0,
+   60,
+   42
+  ],
+  "hai-phong/cau-binh": [
+   448,
+   0,
+   60,
+   42
+  ],
+  "hai-phong/xi-mang": [
+   0,
+   82,
    52,
    42
   ],
   "hai-phong/bg-lan-ha": [
-   0,
+   54,
    82,
    100,
    42
   ],
+  "hai-phong/nha-hat": [
+   156,
+   82,
+   64,
+   40
+  ],
   "hai-phong/tau-container": [
-   102,
+   222,
    82,
    64,
    38
   ],
-  "hai-phong/bao-dai": [
-   168,
+  "hai-phong/nha-tho": [
+   288,
    82,
-   60,
-   38
-  ],
-  "hai-phong/cau-binh": [
-   230,
-   82,
-   60,
-   38
+   48,
+   36
   ],
   "hai-phong/phuong": [
-   292,
+   338,
    82,
    56,
    36
   ],
   "hai-phong/banh-da-cua": [
-   350,
+   396,
    82,
    48,
    36
   ],
   "hai-phong/o-bien": [
-   400,
+   446,
    82,
    48,
    34
   ],
-  "hai-phong/ga": [
-   0,
-   126,
-   64,
-   34
-  ],
   "hai-phong/bg-hang-phuong": [
-   66,
+   0,
    126,
    88,
    34
   ],
   "hai-phong/bg-doi-do-son": [
-   156,
+   90,
    126,
    88,
    34
   ],
   "hai-phong/bg-cau-bach-dang": [
-   246,
+   180,
    126,
    100,
    34
   ],
   "hai-phong/bg-can-cau-xa": [
-   348,
+   282,
    126,
    80,
    32
   ],
   "hai-phong/bg-tau-xa": [
-   0,
-   162,
+   364,
+   126,
    90,
    32
   ],
   "hai-phong/dinh-hang-kenh": [
-   92,
+   0,
    162,
    64,
    30
   ],
   "hai-phong/banh-mi-que": [
-   158,
+   66,
    162,
    42,
    30
   ],
   "hai-phong/hai-san-kho": [
-   202,
+   110,
    162,
    42,
    30
   ],
   "hai-phong/bg-rung-cat-ba": [
-   246,
+   154,
    162,
    88,
    30
   ],
   "hai-phong/xich-lo": [
-   336,
+   244,
    162,
    42,
    28
   ],
   "hai-phong/quan-oc": [
-   380,
+   288,
    162,
    48,
    28
   ],
   "hai-phong/xe-container": [
-   430,
+   338,
    162,
    60,
    28
   ],
   "hai-phong/bg-do-thi": [
-   0,
-   196,
+   400,
+   162,
    80,
    28
   ],
   "hai-phong/long-be": [
-   82,
-   196,
+   0,
+   194,
    46,
    24
   ],
   "hai-phong/thuyen-thung": [
-   130,
-   196,
+   48,
+   194,
    38,
    20
   ],
   "hai-phong/bg-bien": [
-   170,
-   196,
+   88,
+   194,
    60,
    20
   ]
