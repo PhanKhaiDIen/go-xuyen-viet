@@ -1,6 +1,26 @@
-# Bàn giao: vẽ 63 tỉnh theo vùng (nhánh `art/vung-bac-trung-bo`)
+# Bàn giao: vẽ 63 tỉnh theo vùng (nhánh `art/vung-bac-trung-bo` → `art/vung-nam-trung-bo`)
 
-Cập nhật 16/11/2026, 18h. Đọc file này trước, rồi các mục "Làng 25 công trình", "QUY TẮC ĐA DẠNG", "VẼ ĐỊA DANH THEO
+Cập nhật 17/11/2026, 01h (máy nhà). Đọc file này trước, rồi mục "Nam Trung Bộ — đang dở" ngay dưới.
+
+## Nam Trung Bộ — đang dở (nhánh `art/vung-nam-trung-bo`, tách từ `art/vung-bac-trung-bo`)
+
+- Đã commit: `content_ntb.py` (8 tỉnh), `landmarks_ntb.py` (21 địa danh, ảnh đã soát), prompt + spec 8 tỉnh; nền mới
+  `beach` (game.js, dùng cho Khánh Hòa, Bình Thuận); hình xong + đã xem thử: **Ninh Thuận, Bình Thuận**; CREDITS 123 ảnh.
+- 29/39 tấm đã vẽ. Tấm của 6 tỉnh kia nằm trong `art-src/provinces/<tỉnh>/gen-*` (CHƯA commit, chỉ có ở worktree
+  `vung-bac-trung-bo-continue-2c2d34` máy nhà).
+- **Còn thiếu 10 tấm** (hết hạn mức ảnh gói ChatGPT Plus lúc 00h36 17/11, mở lại khoảng 10h35 17/11):
+  da-nang r1 · quang-nam r1 · quang-ngai c, d · binh-dinh r1 · phu-yen r1 · khanh-hoa b, c, d, r1.
+- Chạy tiếp (TAB TERMINAL, không qua công cụ của Claude; tự bỏ qua tấm đã có):
+  `& 'C:\Program Files\Git\bin\bash.exe' art-src/run_sheets.sh da-nang quang-nam quang-ngai binh-dinh phu-yen khanh-hoa`
+  (chia 2-3 tab cho nhanh). Rồi soát r1 với ảnh gốc → `build_province.py` 6 tỉnh → `make_credits.py` → `?xem` →
+  commit `art(ntb): ...` → push.
+- Đã soát: lò gốm Bàu Trúc (Ninh Thuận) vẽ thành lò nung mái vòm thay vì đốt lộ thiên — chấp nhận được.
+- Không có ảnh dùng được → đổi: Mỹ Sơn → Hội quán Phúc Kiến; Quảng Ngãi không có địa danh thật (xây cuối = guồng xe
+  nước sông Trà, không mang tên công trình); Mũi Điện → cánh đồng Tuy Hòa.
+
+---
+
+Phần dưới: bàn giao cũ (16/11/2026, 18h). Đọc file này trước, rồi các mục "Làng 25 công trình", "QUY TẮC ĐA DẠNG", "VẼ ĐỊA DANH THEO
 ẢNH THẬT" trong `CLAUDE.md`.
 
 ## Người dùng muốn gì + đã chọn
@@ -27,7 +47,7 @@ Cập nhật 16/11/2026, 18h. Đọc file này trước, rồi các mục "Làng
 |---|---|---|
 | ĐBSH, Đông Bắc, Tây Bắc | 25 | xong, đã merge |
 | Bắc Trung Bộ | 6 | xong, nhánh này |
-| Nam Trung Bộ | 8 | chưa làm; đã có danh sách ảnh ứng viên (cuối file) |
+| Nam Trung Bộ | 8 | đang dở: 2/8 tỉnh xong, 10 tấm chờ hạn mức (xem đầu file) |
 | Tây Nguyên | 5 | chưa làm |
 | Đông Nam Bộ | 6 | chưa làm |
 | ĐBSCL | 13 | chưa làm |
