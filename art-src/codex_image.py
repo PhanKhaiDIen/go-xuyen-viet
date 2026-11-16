@@ -103,6 +103,9 @@ def main():
     tdir = gen_root / thread
     pngs = [p for p in tdir.glob("*.png") if p.stat().st_mtime >= started - 1] if tdir.is_dir() else []
     if not pngs:
+        if "usage_limit_reached" in proc.stdout or "usage limit" in proc.stdout.lower():
+            # gói ChatGPT giới hạn số ảnh theo cửa sổ 24 giờ: chạy tiếp chỉ tốn lượt, chờ hạn mức mở lại
+            sys.exit(f"FAIL HET HAN MUC ve anh cua goi ChatGPT (thread {thread}) - cho han muc mo lai roi chay lai")
         tail = (proc.stderr or proc.stdout or "").strip().splitlines()[-3:]
         sys.exit(f"FAIL khong co anh (exit {proc.returncode}, thread {thread}): {' | '.join(tail)[:300]}")
     src = max(pngs, key=lambda p: p.stat().st_mtime)
@@ -122,7 +125,7 @@ def main():
         "promptSha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
         "references": [{"sha256": sha(r), "bytes": Path(r).stat().st_size} for r in refs],
         "startedAt": t0, "wallMs": int((time.time() - started) * 1000), "threadId": thread,
-        "source": str(src), "artifact": {"path": "generated.png", "sha256": sha(dst), "size": size},
+        "source": "CODEX_HOME/" + src.relative_to(home).as_posix(), "artifact": {"path": "generated.png", "sha256": sha(dst), "size": size},
     }
     (out / "job.json").write_text(json.dumps(job, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"OK {dst} {size}")
