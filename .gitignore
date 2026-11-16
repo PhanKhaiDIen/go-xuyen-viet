@@ -11,3 +11,7 @@ art-src/provinces/*/.forge/
 __pycache__/
 art-src/provinces/*/ref/
 art-src/provinces/*/[rs]*.refs
+art-src/npc/ref/
+art-src/npc/*.refs
+art-src/npc/review.png
+art-src/npc/.forge/
