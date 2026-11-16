@@ -1,6 +1,7 @@
 // Làng Gõ - logic game
 (function () {
   const { R, BUILDINGS, PETS, DECOR, drawVillager, drawLevelMarks, drawChest } = ART;
+  const PV = PROVINCES;
 
   // ---------------- HẰNG SỐ ----------------
   const W = 340, H = 66, GY = 56;
@@ -86,10 +87,16 @@
     const a = newVillager([]);
     const b = newVillager([a.name]);
     return {
-      v: 1, totalKeys: 0, keysToday: 0, day: today(), streak: 0, lastGoalDay: null, bestDay: 0,
+      v: 2, totalKeys: 0, keysToday: 0, day: today(), streak: 0, lastGoalDay: null, bestDay: 0,
       completed: 0, progress: 0, buildings: [], nextBlueprint: null,
       villagers: [a, b], inventory: {}, decor: [], pets: [], chests: [], chestMeter: 0,
+      journey: freshJourney(),
     };
+  }
+  // hành trình: home = quê, cur = tỉnh đang xây, visited = các tỉnh đã đặt chân (gồm cur),
+  // stamps = dấu hộ chiếu của tỉnh đã xây xong, pending = xây xong, chờ lên tàu
+  function freshJourney() {
+    return { home: null, cur: null, visited: [], stamps: {}, keysHere: 0, pending: false, done: false };
   }
 
   // ---------------- TRẠNG THÁI ----------------
@@ -122,10 +129,12 @@
   const cost = () => Math.min(1500, 250 + 60 * S.completed);
 
   function currentSite() {
+    if (rt.train) return { kind: 'train', slot: null };
     if (S.buildings.length < SLOTS) {
       const type = S.nextBlueprint || BUILD_SEQ[S.buildings.length % BUILD_SEQ.length];
       return { kind: 'new', slot: SLOT_ORDER[S.buildings.length], type, lvl: 1 };
     }
+    if (!S.journey.done) return { kind: 'station', slot: null };
     let low = null;
     for (const b of S.buildings) if (!BUILDINGS[b.type].special && (!low || b.lvl < low.lvl)) low = b;
     if (S.nextBlueprint && low) return { kind: 'replace', slot: low.slot, type: S.nextBlueprint, lvl: 1, ref: low };
@@ -164,6 +173,111 @@
     toast({ title: msg, sub: 'Một chiếc rương vừa rơi xuống làng', color: '#ffd57a', icon: (c) => iconBuilding(c, site.type || 'nhatranh', site.ref ? site.ref.lvl : 1) });
     checkVillagers();
     flashHud();
+    if (site.kind === 'new' && S.buildings.length >= SLOTS && !S.journey.done) finishProvince();
+  }
+
+  // ---------------- HÀNH TRÌNH 63 TỈNH ----------------
+  const provName = (id) => (PV.BY_ID[id] ? PV.BY_ID[id].name : '?');
+  const canBuild = () => { const k = currentSite().kind; return k !== 'station' && k !== 'train'; };
+
+  function finishProvince() {
+    const J = S.journey;
+    J.stamps[J.cur] = { day: today(), keys: J.keysHere };
+    const n = Object.keys(J.stamps).length;
+    if (J.visited.length >= PV.LIST.length) {
+      J.done = true;
+      toast({ title: 'Hoàn thành hành trình 63 tỉnh!', sub: 'Làng tiếp tục nâng cấp và mở lễ hội', color: '#ffc93c', icon: iconStamp });
+    } else {
+      J.pending = true;
+      toast({ title: `Đóng dấu ${provName(J.cur)}!`, sub: `Hộ chiếu ${n}/${PV.LIST.length} tỉnh · bấm "Lên tàu" để đi tiếp`, color: '#ff8f6b', icon: iconStamp });
+    }
+    dirty = true;
+  }
+
+  function startJourney(id) {
+    const J = S.journey;
+    J.home = id; J.cur = id; J.visited = [id]; J.keysHere = 0;
+    // save cũ đã đủ công trình thì đóng dấu quê luôn
+    if (S.buildings.length >= SLOTS && !J.stamps[id]) finishProvince();
+    dirty = true;
+    save();
+    updateHud();
+    if (rt.vill[0]) say(rt.vill[0], `Quê mình ở ${provName(id)}!`, 4000);
+  }
+
+  const TRAIN_MS = 7000;
+  function boardTrain(toId) {
+    const J = S.journey;
+    if (!J.pending || rt.train) return;
+    const km = PV.distKm(PV.BY_ID[J.cur], PV.BY_ID[toId]);
+    rt.train = { t0: performance.now(), from: J.cur, to: toId, swapped: false };
+    toast({ title: `Tàu Thống Nhất: ${provName(J.cur)} → ${provName(toId)}`, sub: `${fmt(km)} km · cả làng cùng lên tàu`, color: '#4aa3ff', icon: iconTrain });
+    rt.bubbles.forEach((b) => b.el.remove());
+    rt.bubbles = [];
+    $('tooltip').hidden = true;
+    updateHud();
+  }
+
+  // giữa chuyến tàu: dọn làng cũ, sang tỉnh mới (cư dân, thú, đồ sưu tập đi theo)
+  function arrive(toId) {
+    const J = S.journey;
+    J.cur = toId;
+    if (!J.visited.includes(toId)) J.visited.push(toId);
+    J.keysHere = 0;
+    J.pending = false;
+    S.buildings = [];
+    S.progress = Math.min(S.progress, cost() - 1);
+    for (const v of rt.vill) { v.x = v.target = rand(30, W - 30); v.state = 'idle'; }
+    for (const p of rt.pets) p.x = p.target = rand(20, W - 20);
+    dirty = true;
+    save();
+  }
+
+  function updateTrain(now) {
+    const tr = rt.train;
+    if (!tr) return;
+    const k = (now - tr.t0) / TRAIN_MS;
+    if (k >= 0.5 && !tr.swapped) { tr.swapped = true; arrive(tr.to); }
+    if (k >= 1) {
+      rt.train = null;
+      rt.cheerUntil = now + 2200;
+      burst(W / 2, GY - 18, 30, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
+      const p = PV.BY_ID[tr.to];
+      if (rt.vill[0]) say(rt.vill[0], `Xin chào ${p.name}!`, 4000);
+      toast({ title: `Đã tới ${p.name}`, sub: `${PV.REGIONS[p.region]} · nổi tiếng với ${p.mark}`, color: '#7ee081', icon: iconTrain });
+      updateHud();
+    }
+  }
+
+  // tàu chạy qua làng: đường ray + đầu máy + 4 toa khách (vẽ bằng code)
+  function drawTrain(ctx, now) {
+    const tr = rt.train;
+    for (let x = 2; x < W; x += 5) R(ctx, x, GY - 1, 3, 1, '#6b4a2f');
+    R(ctx, 0, GY - 2, W, 1, '#9aa3ad');
+    const k = Math.min(1, (now - tr.t0) / TRAIN_MS);
+    const ease = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+    const CAR = 40, N = 4, len = 36 + CAR * N;
+    const lx = Math.round(W + 10 - ease * (W + len + 20));
+    const puff = Math.floor(now / 160) % 2;
+    // đầu máy
+    R(ctx, lx + 2, GY - 13, 4, 10, '#a93226');
+    R(ctx, lx + 4, GY - 17, 30, 14, '#c0392b');
+    R(ctx, lx + 4, GY - 17, 30, 2, '#e74c3c');
+    R(ctx, lx + 7, GY - 14, 7, 5, '#cfeaff');
+    R(ctx, lx + 4, GY - 8, 30, 2, '#f1c40f');
+    R(ctx, lx + 1, GY - 7, 2, 2, '#ffe08a');
+    R(ctx, lx + 24, GY - 21, 4, 4, '#555');
+    R(ctx, lx + 23 + puff * 3, GY - 25 - puff, 5, 3, 'rgba(220,220,220,0.65)');
+    // toa khách xanh sọc kem
+    for (let i = 0; i < N; i++) {
+      const cx = lx + 36 + i * CAR;
+      R(ctx, cx - 3, GY - 9, 3, 1, '#333');
+      R(ctx, cx, GY - 16, CAR - 3, 13, '#2e5fa8');
+      R(ctx, cx, GY - 16, CAR - 3, 1, '#4a7fd0');
+      R(ctx, cx, GY - 8, CAR - 3, 2, '#f4f1ea');
+      for (let w = 0; w < 5; w++) R(ctx, cx + 3 + w * 7, GY - 14, 5, 4, '#cfeaff');
+    }
+    for (let x = lx + 6; x < lx + len; x += 9) R(ctx, x, GY - 3, 4, 2, '#222');
   }
 
   function checkVillagers() {
@@ -220,7 +334,8 @@
     const col = RARITY[item.r].color;
     burst(c.x, GY - 6, 14 + item.r * 8, [col, '#ffffff', '#ffd84a'], 'spark');
     toast({ title: item.name, rarity: item.r, sub, color: col, icon: (cv) => iconItem(cv, item, false) });
-    while (S.progress >= cost()) completeBuild();
+    while (canBuild() && S.progress >= cost()) completeBuild();
+    if (!canBuild()) S.progress = Math.min(S.progress, cost());
     dirty = true;
     updateHud();
   }
@@ -259,6 +374,7 @@
     S.totalKeys += n;
     S.keysToday += n;
     S.progress += n;
+    S.journey.keysHere += n;
     S.chestMeter += n;
     if (S.keysToday > S.bestDay) S.bestDay = S.keysToday;
     if (S.keysToday >= DAILY_GOAL && S.lastGoalDay !== S.day) {
@@ -280,7 +396,8 @@
       if (Math.random() < CHEST_CHANCE) spawnChest(false);
     }
     let guard = 0;
-    while (S.progress >= cost() && guard++ < 5) completeBuild();
+    while (canBuild() && S.progress >= cost() && guard++ < 5) completeBuild();
+    if (!canBuild()) S.progress = Math.min(S.progress, cost());
     dirty = true;
     updateHud();
   }
@@ -367,6 +484,19 @@
     const ctx = prepIcon(c, 20, 20);
     drawVillager(ctx, { x: 10, dir: 1, shirt: v.shirt, hair: v.hair, skin: v.skin, hat: v.hat, state: 'idle', phase: 0 }, 19, 0);
   }
+  function iconStamp(c) {
+    const ctx = prepIcon(c, 16, 16);
+    ART.ring(ctx, 8, 8, 6, '#d63031');
+    ART.ring(ctx, 8, 8, 5, '#d63031');
+    R(ctx, 5, 6, 6, 1, '#d63031'); R(ctx, 4, 8, 8, 1, '#d63031'); R(ctx, 5, 10, 6, 1, '#d63031');
+  }
+  function iconTrain(c) {
+    const ctx = prepIcon(c, 16, 16);
+    R(ctx, 2, 4, 12, 8, '#2e5fa8'); R(ctx, 2, 4, 12, 1, '#4a7fd0');
+    R(ctx, 4, 6, 3, 2, '#cfeaff'); R(ctx, 9, 6, 3, 2, '#cfeaff');
+    R(ctx, 2, 9, 12, 1, '#f4f1ea');
+    R(ctx, 3, 12, 3, 2, '#222'); R(ctx, 10, 12, 3, 2, '#222');
+  }
   function iconFlame(c) {
     const ctx = prepIcon(c, 12, 12);
     [[5, 1, 2, 2], [4, 3, 4, 2], [3, 5, 6, 3], [3, 8, 6, 3]].forEach(([x, y, w, h]) => R(ctx, x, y, w, h, '#ff7a1a'));
@@ -379,7 +509,19 @@
     $('streak').textContent = streakNow();
     const owned = ITEMS.filter((i) => S.inventory[i.id]).length;
     $('colCount').textContent = `${owned}/${ITEMS.length}`;
+    const J = S.journey;
+    $('provName').textContent = J.cur ? provName(J.cur) : 'Chọn quê';
+    $('provCount').textContent = `${Object.keys(J.stamps).length}/${PV.LIST.length}`;
+    $('provChip').title = J.cur ? `${provName(J.cur)} · ${PV.BY_ID[J.cur].mark} · đã đóng dấu ${Object.keys(J.stamps).length}/${PV.LIST.length} tỉnh` : '';
+    $('btnTrain').hidden = !(J.pending && !rt.train);
     const site = currentSite();
+    if (site.kind === 'station' || site.kind === 'train') {
+      $('buildLabel').textContent = site.kind === 'train' ? 'Tàu Thống Nhất đang chạy...' : 'Làng đã xây xong · lên tàu đi tiếp';
+      $('buildPct').textContent = '';
+      $('build').title = $('buildLabel').textContent;
+      $('barFill').style.width = '100%';
+      return;
+    }
     const c = cost();
     const pct = Math.min(100, Math.floor((S.progress / c) * 100));
     const left = Math.max(0, c - S.progress);
@@ -433,8 +575,10 @@
     const site = currentSite();
     const siteX = site.slot != null ? slotX(site.slot) : null;
     const cheering = rt.cheerUntil > now;
+    updateTrain(now);
 
     for (const v of rt.vill) {
+      if (rt.train) continue;
       if (cheering) { v.state = 'cheer'; continue; }
       if (idle < 2.5 && rt.lastKey && siteX != null) {
         const spot = workSpot(siteX, v.idx);
@@ -468,6 +612,7 @@
     }
 
     for (const p of rt.pets) {
+      if (rt.train) continue;
       if (Math.abs(p.x - p.target) < 1) {
         if (!p.pauseUntil) p.pauseUntil = now + rand(1500, 6000);
         if (now > p.pauseUntil) { p.target = rand(10, W - 10); p.pauseUntil = 0; }
@@ -556,7 +701,19 @@
     const env = { night: hr >= 18 || hr < 6, date: d, seed: 1, blink: Math.floor(t) % 2 === 0 };
     ctx.clearRect(0, 0, W, H);
     drawGround();
+    if (rt.train) drawTrain(ctx, now);
+    else drawVillage(ctx, now, t, env);
 
+    if (env.night) {
+      ctx.globalCompositeOperation = 'source-atop';
+      ctx.fillStyle = 'rgba(25, 35, 90, 0.22)';
+      ctx.fillRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'source-over';
+    }
+    drawParticles();
+  }
+
+  function drawVillage(ctx, now, t, env) {
     const site = currentSite();
     const frac = Math.min(1, S.progress / cost());
 
@@ -593,14 +750,9 @@
     for (const p of rt.pets) PETS[p.id](ctx, Math.round(p.x), GY, p.dir, t);
     for (const v of rt.vill)
       drawVillager(ctx, { x: v.x, dir: v.dir, shirt: v.ref.shirt, hair: v.ref.hair, skin: v.ref.skin, hat: v.ref.hat, state: v.state, phase: v.phase, swing: v.swing }, GY, t);
+  }
 
-    if (env.night) {
-      ctx.globalCompositeOperation = 'source-atop';
-      ctx.fillStyle = 'rgba(25, 35, 90, 0.22)';
-      ctx.fillRect(0, 0, W, H);
-      ctx.globalCompositeOperation = 'source-over';
-    }
-
+  function drawParticles() {
     for (const p of rt.particles) {
       ctx.globalAlpha = Math.max(0, Math.min(1, p.life / (p.max * 0.5)));
       if (p.type === 'z') {
@@ -629,6 +781,7 @@
   }
 
   function hitTest(clientX, clientY) {
+    if (rt.train) return null;
     const r = canvas.getBoundingClientRect();
     const lx = (clientX - r.left) / 2, ly = (clientY - r.top) / 2;
     if (lx < 0 || ly < 0 || lx > W || ly > H) return null;
@@ -660,7 +813,7 @@
   document.addEventListener('mousemove', (e) => {
     if (rt.dragging) return;
     const overUi = !!(e.target.closest && e.target.closest('.hit'));
-    const panelOpen = !$('panel').hidden || !$('confirm').hidden;
+    const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager') ? 'pointer' : 'default';
@@ -676,7 +829,7 @@
     } else $('tooltip').hidden = true;
   });
   document.addEventListener('mouseleave', () => {
-    if (!rt.dragging && $('panel').hidden && $('confirm').hidden) setInteractive(false);
+    if (!rt.dragging && $('panel').hidden && $('confirm').hidden && $('travel').hidden) setInteractive(false);
     $('tooltip').hidden = true;
   });
 
@@ -719,7 +872,65 @@
     updateHud();
     $('confirm').hidden = true;
     say(rt.vill[0], 'Bắt đầu lại nào!', 3000);
+    openHomePick();
   });
+
+  // ---------------- BẢNG HÀNH TRÌNH (chọn quê / chọn ga) ----------------
+  function travelPanel(title, sub, closable) {
+    $('travelTitle').textContent = title;
+    $('travelSub').textContent = sub;
+    $('travelClose').hidden = !closable;
+    const body = $('travelBody');
+    body.innerHTML = '';
+    $('travel').hidden = false;
+    setInteractive(true);
+    return body;
+  }
+  function closeTravel() { $('travel').hidden = true; }
+
+  function openHomePick() {
+    const body = travelPanel('Quê bạn ở đâu?', 'Làng đầu tiên sẽ dựng ở quê, rồi lên tàu Thống Nhất đi khắp 63 tỉnh', false);
+    body.className = 'homePick';
+    for (const [rid, rname] of Object.entries(PV.REGIONS)) {
+      const head = document.createElement('div');
+      head.className = 'region';
+      head.textContent = rname;
+      body.appendChild(head);
+      const row = document.createElement('div');
+      row.className = 'chips';
+      for (const p of PV.LIST.filter((x) => x.region === rid)) {
+        const b = document.createElement('button');
+        b.className = 'btn pv';
+        b.textContent = p.name;
+        b.title = p.mark;
+        b.addEventListener('click', () => { closeTravel(); startJourney(p.id); });
+        row.appendChild(b);
+      }
+      body.appendChild(row);
+    }
+  }
+
+  function openStations() {
+    const J = S.journey;
+    if (!J.pending || rt.train) return;
+    const opts = PV.nextStations(J.cur, J.visited, 3);
+    const body = travelPanel(`Rời ga ${provName(J.cur)}`, `Chọn ga tiếp theo · còn ${PV.LIST.length - J.visited.length} tỉnh chưa đến`, true);
+    body.className = 'stations';
+    for (const { p, km } of opts) {
+      const b = document.createElement('button');
+      b.className = 'station';
+      b.innerHTML = '<div class="snm"></div><div class="srg"></div><div class="smk"></div><div class="skm"></div>';
+      b.querySelector('.snm').textContent = p.name;
+      b.querySelector('.srg').textContent = PV.REGIONS[p.region];
+      b.querySelector('.smk').textContent = p.mark;
+      b.querySelector('.skm').textContent = `${fmt(km)} km`;
+      b.addEventListener('click', () => { closeTravel(); boardTrain(p.id); });
+      body.appendChild(b);
+    }
+  }
+  $('btnTrain').addEventListener('click', openStations);
+  $('provChip').addEventListener('click', () => { if (S.journey.pending) openStations(); });
+  $('travelClose').addEventListener('click', closeTravel);
 
   // ---------------- LƯU ----------------
   function save() {
@@ -733,7 +944,11 @@
   // ---------------- KHỞI ĐỘNG ----------------
   async function init() {
     const loaded = await api.loadState();
-    if (loaded && loaded.v === 1) S = Object.assign(freshState(), loaded);
+    if (loaded && (loaded.v === 1 || loaded.v === 2)) {
+      S = Object.assign(freshState(), loaded);
+      S.v = 2;
+      S.journey = Object.assign(freshJourney(), loaded.journey || {});
+    }
     rollDay();
     buildRuntime();
     checkVillagers();
@@ -753,11 +968,12 @@
     const demo = Number(params.get('demo')) || 0;
     if (demo) setInterval(() => keyIn(Math.max(1, Math.round(demo / 10))), 100);
 
-    if (!loaded) setTimeout(() => say(rt.vill[0], 'Gõ phím để xây làng nhé!', 6000), 800);
+    if (!S.journey.cur) openHomePick();
+    else if (!loaded) setTimeout(() => say(rt.vill[0], 'Gõ phím để xây làng nhé!', 6000), 800);
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, openHomePick };
   }
   init();
 })();
