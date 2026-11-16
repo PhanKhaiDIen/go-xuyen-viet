@@ -1,0 +1,359 @@
+{
+ "id": "ha-giang",
+ "ground": {
+  "type": "village",
+  "path": "#9d9a93",
+  "pathDk": "#7c7973",
+  "grass": "#78a85a"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "rao-da",
+   "name": "Hàng rào đá",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 10,
+   "w": 26
+  },
+  {
+   "id": "deo-ma-pi-leng",
+   "name": "Đèo Mã Pí Lèng",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 32,
+   "w": 30
+  },
+  {
+   "id": "bo-vang",
+   "name": "Bò vàng H'Mông",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "kho-ngo",
+   "name": "Kho ngô trên sàn",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 24,
+   "w": 22
+  },
+  {
+   "id": "banh-tam-giac",
+   "name": "Bánh tam giác mạch",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "det-lanh",
+   "name": "Xưởng dệt lanh",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "gui-ngo",
+   "name": "Gùi ngô",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 14,
+   "w": 16
+  },
+  {
+   "id": "truong-vung-cao",
+   "name": "Trường vùng cao",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "xe-may-co",
+   "name": "Xe máy chở cỏ",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 16,
+   "w": 24
+  },
+  {
+   "id": "vuong",
+   "name": "Dinh thự họ Vương",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 3,
+   "h": 28,
+   "w": 32
+  },
+  {
+   "id": "khen",
+   "name": "Khèn H'Mông",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 18,
+   "w": 14
+  },
+  {
+   "id": "doi-tam-giac-mach",
+   "name": "Đồi hoa tam giác mạch",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "thang-co",
+   "name": "Chảo thắng cố",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 15,
+   "w": 22
+  },
+  {
+   "id": "ruou-ngo",
+   "name": "Lò rượu ngô",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 24,
+   "w": 28
+  },
+  {
+   "id": "de-nui",
+   "name": "Đàn dê núi",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 12,
+   "w": 22
+  },
+  {
+   "id": "cho-ngua",
+   "name": "Chòi ngắm cảnh đèo",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 30,
+   "w": 22
+  },
+  {
+   "id": "ngua-tho",
+   "name": "Ngựa thồ",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "pho-co-dong-van",
+   "name": "Phố cổ Đồng Văn",
+   "sheet": "r1",
+   "cell": 2,
+   "row": "back",
+   "pos": 1,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "vay-xoe",
+   "name": "Váy xòe phơi",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "homestay",
+   "name": "Homestay đá",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 24,
+   "w": 28
+  },
+  {
+   "id": "cho-phien",
+   "name": "Sạp chợ phiên",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 16,
+   "w": 26
+  },
+  {
+   "id": "nha-trinh-tuong",
+   "name": "Nhà trình tường H'Mông",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "cu-ngo",
+   "name": "Cối xay ngô đá",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "man-trang",
+   "name": "Cây mận trắng",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 30,
+   "w": 24
+  },
+  {
+   "id": "lung-cu",
+   "name": "Cột cờ Lũng Cú",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 46,
+   "w": 18
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "nui-tai-meo",
+   "sheet": "d",
+   "cell": 0,
+   "h": 30,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "nui-doi",
+   "sheet": "d",
+   "cell": 1,
+   "h": 22,
+   "w": 40,
+   "x": 58
+  },
+  {
+   "id": "nho-que",
+   "sheet": "d",
+   "cell": 2,
+   "h": 18,
+   "w": 46,
+   "x": 95
+  },
+  {
+   "id": "ruong-ngo",
+   "sheet": "d",
+   "cell": 3,
+   "h": 16,
+   "w": 40,
+   "x": 132
+  },
+  {
+   "id": "may-nui",
+   "sheet": "d",
+   "cell": 4,
+   "h": 14,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "ban-xa",
+   "sheet": "d",
+   "cell": 5,
+   "h": 18,
+   "w": 36,
+   "x": 208
+  },
+  {
+   "id": "deo-xa",
+   "sheet": "d",
+   "cell": 6,
+   "h": 20,
+   "w": 44,
+   "x": 245
+  },
+  {
+   "id": "cot-co-xa",
+   "sheet": "d",
+   "cell": 7,
+   "h": 26,
+   "w": 22,
+   "x": 282
+  },
+  {
+   "id": "hoa-xa",
+   "sheet": "d",
+   "cell": 8,
+   "h": 12,
+   "w": 44,
+   "x": 320
+  }
+ ]
+}

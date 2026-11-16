@@ -1,0 +1,426 @@
+{
+ "img": "art/lang-son.png",
+ "frames": {
+  "lang-son/khach-san-bien-gioi": [
+   0,
+   0,
+   44,
+   80
+  ],
+  "lang-son/cot-co-ls": [
+   46,
+   0,
+   60,
+   70
+  ],
+  "lang-son/nha-pho": [
+   108,
+   0,
+   30,
+   68
+  ],
+  "lang-son/thong-mau-son": [
+   140,
+   0,
+   48,
+   54
+  ],
+  "lang-son/lo-tinh-dau-hoi": [
+   190,
+   0,
+   56,
+   48
+  ],
+  "lang-son/cay-hoi": [
+   248,
+   0,
+   52,
+   44
+  ],
+  "lang-son/cho-trung-tam": [
+   302,
+   0,
+   64,
+   42
+  ],
+  "lang-son/bg-mau-son": [
+   368,
+   0,
+   100,
+   42
+  ],
+  "lang-son/dao-phai": [
+   0,
+   82,
+   52,
+   38
+  ],
+  "lang-son/kho-hang": [
+   54,
+   82,
+   64,
+   36
+  ],
+  "lang-son/biet-thu-mau-son": [
+   120,
+   82,
+   56,
+   36
+  ],
+  "lang-son/bg-deo-chi-lang": [
+   178,
+   82,
+   82,
+   36
+  ],
+  "lang-son/xe-ba-gac": [
+   262,
+   82,
+   52,
+   32
+  ],
+  "lang-son/bg-karst-ls": [
+   316,
+   82,
+   88,
+   32
+  ],
+  "lang-son/bg-thanh-pho-ls": [
+   406,
+   82,
+   88,
+   32
+  ],
+  "lang-son/bg-rung-hoi-xa": [
+   0,
+   122,
+   72,
+   32
+  ],
+  "lang-son/cho-dem": [
+   74,
+   122,
+   64,
+   30
+  ],
+  "lang-son/can-hang": [
+   140,
+   122,
+   32,
+   28
+  ],
+  "lang-son/ben-xe": [
+   174,
+   122,
+   64,
+   28
+  ],
+  "lang-son/xe-container": [
+   240,
+   122,
+   52,
+   28
+  ],
+  "lang-son/lon-quay": [
+   294,
+   122,
+   44,
+   28
+  ],
+  "lang-son/thung-hang": [
+   340,
+   122,
+   40,
+   26
+  ],
+  "lang-son/tram-kiem-soat": [
+   382,
+   122,
+   64,
+   26
+  ],
+  "lang-son/pho-chua": [
+   448,
+   122,
+   40,
+   26
+  ],
+  "lang-son/bg-may-ls": [
+   0,
+   156,
+   92,
+   26
+  ],
+  "lang-son/na-chi-lang": [
+   94,
+   156,
+   44,
+   24
+  ],
+  "lang-son/ruou-mau-son": [
+   140,
+   156,
+   36,
+   24
+  ],
+  "lang-son/ao-cham": [
+   178,
+   156,
+   44,
+   24
+  ],
+  "lang-son/khau-nhuc": [
+   224,
+   156,
+   34,
+   24
+  ],
+  "lang-son/bg-song-ky-cung": [
+   260,
+   156,
+   88,
+   24
+  ],
+  "lang-son/bg-doi-bien-gioi": [
+   350,
+   156,
+   88,
+   24
+  ],
+  "lang-son/bao-hoi": [
+   440,
+   156,
+   44,
+   22
+  ],
+  "lang-son/hat-de-ls": [
+   0,
+   184,
+   40,
+   20
+  ],
+  "lang-son/bg-da-vong-phu": [
+   42,
+   184,
+   48,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "lang-son/na-chi-lang",
+   "name": "Sạp na Chi Lăng",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "lang-son/lo-tinh-dau-hoi",
+   "name": "Lò cất tinh dầu hồi",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "lang-son/ruou-mau-son",
+   "name": "Rượu Mẫu Sơn",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "lang-son/nha-pho",
+   "name": "Nhà phố ống",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "lang-son/thung-hang",
+   "name": "Chồng thùng hàng",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "lang-son/khach-san-bien-gioi",
+   "name": "Khách sạn biên giới",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "lang-son/can-hang",
+   "name": "Cân hàng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "lang-son/thong-mau-son",
+   "name": "Rừng thông Mẫu Sơn",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "lang-son/xe-ba-gac",
+   "name": "Xe ba gác chở hàng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "lang-son/tram-kiem-soat",
+   "name": "Trạm kiểm soát biên giới",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "lang-son/bao-hoi",
+   "name": "Bao hồi khô",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "lang-son/cho-dem",
+   "name": "Chợ đêm",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "lang-son/pho-chua",
+   "name": "Phở chua",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "lang-son/cay-hoi",
+   "name": "Rừng hồi",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "lang-son/ao-cham",
+   "name": "Áo chàm Nùng",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "lang-son/ben-xe",
+   "name": "Bến xe khách",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "lang-son/khau-nhuc",
+   "name": "Khâu nhục",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "lang-son/cho-trung-tam",
+   "name": "Chợ trung tâm",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "lang-son/xe-container",
+   "name": "Đầu kéo container",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "lang-son/dao-phai",
+   "name": "Cây đào phai",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "lang-son/lon-quay",
+   "name": "Lợn quay mắc mật",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "lang-son/kho-hang",
+   "name": "Kho hàng cửa khẩu",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "lang-son/hat-de-ls",
+   "name": "Lò bánh khảo",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "lang-son/biet-thu-mau-son",
+   "name": "Biệt thự đá trên núi",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "lang-son/cot-co-ls",
+   "name": "Cột cờ Lạng Sơn",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "lang-son/bg-mau-son",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-karst-ls",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-song-ky-cung",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-thanh-pho-ls",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-deo-chi-lang",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-doi-bien-gioi",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-rung-hoi-xa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-may-ls",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lang-son/bg-da-vong-phu",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "pavement",
+  "plaza": "#cbc3b4",
+  "plazaLt": "#ddd6c9",
+  "plazaDk": "#b0a796",
+  "brick": "#8e877c",
+  "brickDk": "#6d675e",
+  "road": "#45464a"
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "img": "art/ha-giang.png",
+ "frames": {
+  "ha-giang/lung-cu": [
+   0,
+   0,
+   36,
+   74
+  ],
+  "ha-giang/cho-ngua": [
+   38,
+   0,
+   44,
+   60
+  ],
+  "ha-giang/man-trang": [
+   84,
+   0,
+   48,
+   44
+  ],
+  "ha-giang/bg-nui-tai-meo": [
+   134,
+   0,
+   100,
+   42
+  ],
+  "ha-giang/deo-ma-pi-leng": [
+   236,
+   0,
+   60,
+   40
+  ],
+  "ha-giang/truong-vung-cao": [
+   298,
+   0,
+   60,
+   40
+  ],
+  "ha-giang/ruou-ngo": [
+   360,
+   0,
+   56,
+   38
+  ],
+  "ha-giang/homestay": [
+   418,
+   0,
+   56,
+   38
+  ],
+  "ha-giang/kho-ngo": [
+   0,
+   76,
+   44,
+   36
+  ],
+  "ha-giang/bg-nho-que": [
+   46,
+   76,
+   92,
+   36
+  ],
+  "ha-giang/bg-deo-xa": [
+   140,
+   76,
+   88,
+   36
+  ],
+  "ha-giang/det-lanh": [
+   230,
+   76,
+   60,
+   34
+  ],
+  "ha-giang/vuong": [
+   292,
+   76,
+   64,
+   34
+  ],
+  "ha-giang/nha-trinh-tuong": [
+   358,
+   76,
+   60,
+   34
+  ],
+  "ha-giang/xe-may-co": [
+   420,
+   76,
+   48,
+   32
+  ],
+  "ha-giang/khen": [
+   470,
+   76,
+   28,
+   32
+  ],
+  "ha-giang/ngua-tho": [
+   0,
+   114,
+   42,
+   32
+  ],
+  "ha-giang/bg-ruong-ngo": [
+   44,
+   114,
+   70,
+   32
+  ],
+  "ha-giang/bo-vang": [
+   116,
+   114,
+   44,
+   28
+  ],
+  "ha-giang/banh-tam-giac": [
+   162,
+   114,
+   44,
+   28
+  ],
+  "ha-giang/gui-ngo": [
+   208,
+   114,
+   26,
+   28
+  ],
+  "ha-giang/vay-xoe": [
+   236,
+   114,
+   44,
+   28
+  ],
+  "ha-giang/cho-phien": [
+   282,
+   114,
+   52,
+   28
+  ],
+  "ha-giang/bg-may-nui": [
+   336,
+   114,
+   84,
+   28
+  ],
+  "ha-giang/bg-ban-xa": [
+   422,
+   114,
+   72,
+   28
+  ],
+  "ha-giang/doi-tam-giac-mach": [
+   0,
+   148,
+   64,
+   26
+  ],
+  "ha-giang/thang-co": [
+   66,
+   148,
+   44,
+   26
+  ],
+  "ha-giang/de-nui": [
+   112,
+   148,
+   44,
+   24
+  ],
+  "ha-giang/cu-ngo": [
+   158,
+   148,
+   30,
+   24
+  ],
+  "ha-giang/bg-hoa-xa": [
+   190,
+   148,
+   74,
+   24
+  ],
+  "ha-giang/bg-nui-doi": [
+   266,
+   148,
+   80,
+   22
+  ],
+  "ha-giang/rao-da": [
+   348,
+   148,
+   52,
+   20
+  ],
+  "ha-giang/bg-cot-co-xa": [
+   402,
+   148,
+   44,
+   20
+  ],
+  "ha-giang/pho-co-dong-van": [
+   448,
+   148,
+   64,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "ha-giang/rao-da",
+   "name": "Hàng rào đá",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "ha-giang/deo-ma-pi-leng",
+   "name": "Đèo Mã Pí Lèng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "ha-giang/bo-vang",
+   "name": "Bò vàng H'Mông",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "ha-giang/kho-ngo",
+   "name": "Kho ngô trên sàn",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "ha-giang/banh-tam-giac",
+   "name": "Bánh tam giác mạch",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "ha-giang/det-lanh",
+   "name": "Xưởng dệt lanh",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "ha-giang/gui-ngo",
+   "name": "Gùi ngô",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "ha-giang/truong-vung-cao",
+   "name": "Trường vùng cao",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "ha-giang/xe-may-co",
+   "name": "Xe máy chở cỏ",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "ha-giang/vuong",
+   "name": "Dinh thự họ Vương",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "ha-giang/khen",
+   "name": "Khèn H'Mông",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "ha-giang/doi-tam-giac-mach",
+   "name": "Đồi hoa tam giác mạch",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "ha-giang/thang-co",
+   "name": "Chảo thắng cố",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "ha-giang/ruou-ngo",
+   "name": "Lò rượu ngô",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "ha-giang/de-nui",
+   "name": "Đàn dê núi",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "ha-giang/cho-ngua",
+   "name": "Chòi ngắm cảnh đèo",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "ha-giang/ngua-tho",
+   "name": "Ngựa thồ",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "ha-giang/pho-co-dong-van",
+   "name": "Phố cổ Đồng Văn",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "ha-giang/vay-xoe",
+   "name": "Váy xòe phơi",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "ha-giang/homestay",
+   "name": "Homestay đá",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "ha-giang/cho-phien",
+   "name": "Sạp chợ phiên",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "ha-giang/nha-trinh-tuong",
+   "name": "Nhà trình tường H'Mông",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "ha-giang/cu-ngo",
+   "name": "Cối xay ngô đá",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "ha-giang/man-trang",
+   "name": "Cây mận trắng",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "ha-giang/lung-cu",
+   "name": "Cột cờ Lũng Cú",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "ha-giang/bg-nui-tai-meo",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-nui-doi",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-nho-que",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-ruong-ngo",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-may-nui",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-ban-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-deo-xa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-cot-co-xa",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-giang/bg-hoa-xa",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#9d9a93",
+  "pathDk": "#7c7973",
+  "grass": "#78a85a"
+ }
+}
