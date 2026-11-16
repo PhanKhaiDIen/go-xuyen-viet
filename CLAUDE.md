@@ -79,6 +79,13 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   content_<vùng>` sinh a/b/c/d.txt + spec.json → chạy Codex (3 luồng song song, mỗi tỉnh 4 lượt, bỏ qua sheet đã có)
   → `build_province.py <tỉnh…>`. Nền: `pavement` (phố/cảng, đổi màu bằng plaza/brick/road), `village` (đường gạch
   nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), mặc định cỏ.
+- QUY TẮC ĐA DẠNG (người dùng chê bản ĐBSH đầu "các hình vẽ rất giống nhau": 5-10/25 công trình là đền/chùa/đình
+  mái ngói cam, cây đa / giếng / cổng làng lặp nhiều tỉnh, chung tông màu → vẽ lại cả 9 tỉnh):
+  - TỐI ĐA 4 công trình tâm linh mỗi tỉnh, chỉ chọn cái có HÌNH DÁNG RIÊNG (tháp gạch, gác chuông, nhà thờ, vách đá…).
+    Codex không biết di tích ít nổi tiếng → vẽ ra cùng khuôn "đền mái ngói cam".
+  - Món chung (cây đa, giếng, cổng làng, lũy tre, ao sen, xe đạp/xe máy chở hàng, thuyền nan…) chỉ MỘT tỉnh trong vùng.
+  - Lấp chỗ bằng nghề truyền thống, món ăn, thiên nhiên, công nghiệp / hiện đại, giao thông, đời sống riêng.
+  - Mỗi tỉnh một `palette` (màu chủ đạo) → make_prompts ghi "Color direction" vào prompt.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
