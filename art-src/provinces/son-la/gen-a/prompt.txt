@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of SON LA province (Moc Chau plateau dairy and tea, Thai people capital, Son La hydropower dam on the Da river, plum blossoms, coffee), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: fresh spring pastels: milk white, plum-blossom white and pale pink, tender tea green, with clear lake blue.
+
+Row 1, left to right:
+1. A dairy farm: a long open cowshed with a pale green roof and two tall white feed silos.
+2. A Moc Chau tea hill. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+3. A plum orchard of small trees covered in white blossoms.
+
+Row 2, left to right:
+4. A big grey concrete hydropower dam wall with spillway gates and white water rushing out.
+5. A coffee drying yard with red and brown coffee cherries spread out and a small open shed.
+6. The Pa Uon bridge. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+
+Row 3, left to right:
+7. The Son La prison ruins. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+8. A narrow knife-edge grassy mountain ridge with a thin path along its top, white clouds below (low: wider than tall).
+9. A tall steel high-voltage transmission pylon with three cross arms and hanging insulators (TALL: clearly taller than wide).
