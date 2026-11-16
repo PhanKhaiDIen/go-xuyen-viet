@@ -1,0 +1,34 @@
+{
+  "name": "lang-go",
+  "productName": "Lang Go",
+  "version": "0.1.0",
+  "description": "Làng Gõ - ngôi làng pixel nhỏ trên taskbar, lớn lên theo từng phím bạn gõ",
+  "main": "src/main.js",
+  "author": "Le & Tran Law Corporation",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win zip --x64"
+  },
+  "dependencies": {
+    "uiohook-napi": "^1.5.5"
+  },
+  "devDependencies": {
+    "electron": "^45.3.2",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.letranlaw.langgo",
+    "productName": "Lang Go",
+    "npmRebuild": false,
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/icon.png",
+      "signAndEditExecutable": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+out/
+*.log
+.claude/settings.local.json
+art-src/doctor.json
+art-src/review*.png
+art-src/.forge/

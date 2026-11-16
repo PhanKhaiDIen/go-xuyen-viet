@@ -1,0 +1,12 @@
+Create one image, 1024x1024 pixels, square.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 256x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters anywhere.
+
+Each cell holds exactly one small object of a cozy Vietnamese village, seen from the side (flat 2D side-scrolling game view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow. Animals and vehicles face RIGHT.
+
+Style: charming, polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, strong readable silhouette that still reads when shrunk to 16 pixels. Warm cheerful palette. All objects share exactly the same style, outline weight and lighting (light from the upper left).
+
+Row 1: 1. a red Vietnamese paper lantern hanging from a tall wooden post with an arm (post taller than lantern). 2. a terracotta flower pot with green leaves and pink and yellow flowers. 3. a low gray stone garden bench. 4. a tall clump of green bamboo stalks with leaves.
+Row 2: 5. a short wooden picket fence section, wider than tall. 6. a small yellow apricot blossom tree (hoa mai), brown branches covered with yellow flowers. 7. a small pink peach blossom tree (hoa dao), brown branches covered with pink flowers. 8. a blue bicycle with a basket.
+Row 3: 9. a red motorbike scooter. 10. a white rooster with a red comb. 11. an orange tabby cat walking. 12. a gray water buffalo with big curved horns.
+Row 4: 13. a lion dance costume (mua lan) head and body, red and gold with a white fluffy mane, walking. 14. a wooden treasure chest with gold metal bands and a gold lock, closed. 15. the same treasure chest but made of purple wood with gold bands and a small gem, closed. 16. leave this cell completely empty magenta.

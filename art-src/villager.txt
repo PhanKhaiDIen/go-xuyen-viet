@@ -1,0 +1,25 @@
+Create one image, 1536x1152 pixels, landscape.
+
+A character sprite sheet laid out as an exact grid of 4 columns x 3 rows (each cell 384x384 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no "Zzz" symbols anywhere.
+
+Rows 1 and 2 show the SAME small Vietnamese villager in different poses, seen from the side (flat 2D side-scrolling game view), always FACING RIGHT. The character is identical in every pose: same size, same proportions, same colors. Cute chibi proportions (big round head about 40% of the body height), short black hair, light skin, a plain T-shirt that is pure bright green (#00E000, shaded only with darker greens, no other color on the shirt), dark navy blue trousers, small dark brown shoes. Bareheaded (no hat). The character is about 230 px tall when standing, feet on a common line near the bottom of the cell, horizontally centered, at least 30 px of magenta margin on all sides.
+
+Row 1, left to right:
+1. idle: standing still, arms relaxed at the sides.
+2. walk A: walking step, front (right) leg forward, back leg behind, arms swinging.
+3. walk B: the opposite walking step, legs crossing under the body, arms swinging the other way.
+4. cheer: jumping for joy, both arms raised straight up above the head, happy face.
+
+Row 2, left to right:
+5. work up: holding a small wooden hammer with a gray metal head, hammer raised high above the head, ready to strike.
+6. work down: the same hammer swung down in front of the body to waist height, striking.
+7. sleep: sitting on the ground with legs stretched forward, head tilted down, eyes closed, dozing.
+8. leave this cell completely empty magenta.
+
+Row 3 shows four hats ALONE (no character), each drawn at exactly the size it would have on that character's head, sitting on the bottom area of its cell, centered:
+9. a Vietnamese conical straw hat (non la), pale straw yellow, wide.
+10. a red scooter helmet (half-shell motorbike helmet).
+11. an olive green pith helmet (non coi).
+12. a small golden royal crown with a red gem.
+
+Style: charming, polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, strong readable silhouette that still reads when shrunk to 24 pixels tall. Light from the upper left.

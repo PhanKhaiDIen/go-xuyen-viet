@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:" />
+<title>Làng Gõ</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="hud" class="hit">
+      <div id="grip" title="Kéo để di chuyển làng"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="title"><span class="logo"></span>Làng Gõ</div>
+      <div class="sep"></div>
+      <div class="chip" title="Số phím đã gõ hôm nay"><span class="ic">⌨</span><span id="today">0</span><small>phím</small></div>
+      <div class="chip fire" id="streakBox" title="Chuỗi ngày gõ đủ 200 phím"><span class="ic">🔥</span><span id="streak">0</span></div>
+      <div id="build" title="Tiến độ công trình đang xây">
+        <div class="buildRow"><span id="buildLabel">Đang xây...</span><span id="buildPct"></span></div>
+        <div id="bar"><div id="barFill"></div></div>
+      </div>
+      <button id="btnCollection" class="btn gold"><span class="ic">◆</span>Bộ sưu tập <span id="colCount"></span></button>
+      <div id="hookWarn" title="Chưa bật được bộ đếm phím toàn hệ thống. Làng chỉ lớn khi cửa sổ này đang được chọn." hidden>!</div>
+    </div>
+
+    <div id="stage">
+      <canvas id="village" width="680" height="132"></canvas>
+      <div id="bubbles"></div>
+      <div id="tooltip" hidden></div>
+    </div>
+
+    <div id="toast" hidden></div>
+
+    <div id="panel" class="hit" hidden>
+      <div class="panelHead">
+        <div><b>Bộ sưu tập</b> <span id="panelCount"></span></div>
+        <div id="panelStats"></div>
+        <button class="btn close" data-close="panel">✕</button>
+      </div>
+      <div id="grid"></div>
+    </div>
+
+    <div id="confirm" class="hit" hidden>
+      <div class="confirmBox">
+        <div>Xây lại làng từ đầu? Toàn bộ nhà cửa, cư dân và bộ sưu tập sẽ mất.</div>
+        <div class="row">
+          <button class="btn" data-close="confirm">Huỷ</button>
+          <button class="btn danger" id="btnReset">Xây lại</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="sprites.js"></script>
+  <script src="art.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
