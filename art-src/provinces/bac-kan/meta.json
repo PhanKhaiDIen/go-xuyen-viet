@@ -1,0 +1,422 @@
+{
+ "img": "art/bac-kan.png",
+ "frames": {
+  "bac-kan/choi-lua-rung": [
+   0,
+   0,
+   34,
+   68
+  ],
+  "bac-kan/ba-be": [
+   36,
+   0,
+   64,
+   50
+  ],
+  "bac-kan/cay-nghien": [
+   102,
+   0,
+   52,
+   46
+  ],
+  "bac-kan/dong-puong": [
+   156,
+   0,
+   64,
+   44
+  ],
+  "bac-kan/mieu-dao": [
+   222,
+   0,
+   52,
+   42
+  ],
+  "bac-kan/nha-san-tay": [
+   276,
+   0,
+   60,
+   40
+  ],
+  "bac-kan/thuy-dien-nho": [
+   338,
+   0,
+   56,
+   38
+  ],
+  "bac-kan/mo-chi-kem": [
+   396,
+   0,
+   52,
+   36
+  ],
+  "bac-kan/bg-ho-dao": [
+   0,
+   70,
+   100,
+   36
+  ],
+  "bac-kan/khung-cui": [
+   102,
+   70,
+   44,
+   34
+  ],
+  "bac-kan/tram-kiem-lam": [
+   148,
+   70,
+   56,
+   34
+  ],
+  "bac-kan/doi-hong": [
+   206,
+   70,
+   60,
+   34
+  ],
+  "bac-kan/bg-nui-dong": [
+   268,
+   70,
+   80,
+   34
+  ],
+  "bac-kan/lo-say-hong": [
+   350,
+   70,
+   56,
+   32
+  ],
+  "bac-kan/bg-deo-gio": [
+   408,
+   70,
+   88,
+   32
+  ],
+  "bac-kan/chuoi-rung": [
+   0,
+   108,
+   40,
+   30
+  ],
+  "bac-kan/banh-coong-phu": [
+   42,
+   108,
+   38,
+   28
+  ],
+  "bac-kan/ca-nuong": [
+   82,
+   108,
+   40,
+   28
+  ],
+  "bac-kan/mang-rung": [
+   124,
+   108,
+   44,
+   28
+  ],
+  "bac-kan/xuong-mien": [
+   170,
+   108,
+   60,
+   28
+  ],
+  "bac-kan/bg-rung-bk": [
+   232,
+   108,
+   88,
+   28
+  ],
+  "bac-kan/bg-doi-hong-xa": [
+   322,
+   108,
+   80,
+   28
+  ],
+  "bac-kan/cau-treo": [
+   404,
+   108,
+   64,
+   26
+  ],
+  "bac-kan/sap-hong": [
+   0,
+   140,
+   44,
+   26
+  ],
+  "bac-kan/bg-ban-pac-ngoi": [
+   46,
+   140,
+   72,
+   26
+  ],
+  "bac-kan/ong-buong": [
+   120,
+   140,
+   40,
+   24
+  ],
+  "bac-kan/me-mien": [
+   162,
+   140,
+   42,
+   24
+  ],
+  "bac-kan/bg-may-bk": [
+   206,
+   140,
+   92,
+   24
+  ],
+  "bac-kan/bg-thac-xa-bk": [
+   300,
+   140,
+   72,
+   22
+  ],
+  "bac-kan/vit-bau": [
+   374,
+   140,
+   36,
+   20
+  ],
+  "bac-kan/be-ca": [
+   412,
+   140,
+   46,
+   20
+  ],
+  "bac-kan/bg-mat-ho": [
+   0,
+   168,
+   84,
+   20
+  ],
+  "bac-kan/bo-cui": [
+   86,
+   168,
+   40,
+   14
+  ],
+  "bac-kan/thuyen-doc-moc": [
+   128,
+   168,
+   52,
+   12
+  ]
+ },
+ "buildings": [
+  {
+   "key": "bac-kan/vit-bau",
+   "name": "Vịt bầu",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "bac-kan/lo-say-hong",
+   "name": "Lò sấy hồng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "bac-kan/bo-cui",
+   "name": "Bó củi",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "bac-kan/mo-chi-kem",
+   "name": "Mỏ chì kẽm",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "bac-kan/khung-cui",
+   "name": "Khung cửi Tày",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "bac-kan/tram-kiem-lam",
+   "name": "Trạm kiểm lâm",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "bac-kan/chuoi-rung",
+   "name": "Cây chuối rừng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "bac-kan/cau-treo",
+   "name": "Cầu treo bản",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "bac-kan/banh-coong-phu",
+   "name": "Bánh coóng phù",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "bac-kan/thuy-dien-nho",
+   "name": "Thủy điện nhỏ",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "bac-kan/ong-buong",
+   "name": "Ống bương lấy nước",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "bac-kan/cay-nghien",
+   "name": "Cây nghiến cổ thụ",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "bac-kan/ca-nuong",
+   "name": "Cá nướng hồ",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "bac-kan/dong-puong",
+   "name": "Động Puông",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "bac-kan/mang-rung",
+   "name": "Sạp măng rừng",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "bac-kan/xuong-mien",
+   "name": "Xưởng miến dong",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "bac-kan/sap-hong",
+   "name": "Sạp hồng",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "bac-kan/mieu-dao",
+   "name": "Miếu trên đảo nhỏ",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "bac-kan/be-ca",
+   "name": "Lồng cá trên hồ",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "bac-kan/doi-hong",
+   "name": "Đồi hồng không hạt",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "bac-kan/thuyen-doc-moc",
+   "name": "Thuyền độc mộc",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "bac-kan/nha-san-tay",
+   "name": "Nhà sàn Tày",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "bac-kan/me-mien",
+   "name": "Mẻ miến phơi",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "bac-kan/choi-lua-rung",
+   "name": "Chòi canh lửa rừng",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "bac-kan/ba-be",
+   "name": "Hồ Ba Bể",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "bac-kan/bg-ho-dao",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-rung-bk",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-mat-ho",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-may-bk",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-deo-gio",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-nui-dong",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-ban-pac-ngoi",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-thac-xa-bk",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-kan/bg-doi-hong-xa",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river",
+  "water": "#3f8f7a",
+  "ripple": "#6cb7a0"
+ }
+}

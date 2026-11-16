@@ -1,0 +1,423 @@
+{
+ "img": "art/phu-tho.png",
+ "frames": {
+  "phu-tho/thanh-pho-ngai-ba-song": [
+   0,
+   0,
+   42,
+   80
+  ],
+  "phu-tho/nha-may-giay": [
+   44,
+   0,
+   64,
+   50
+  ],
+  "phu-tho/hoa-chat": [
+   110,
+   0,
+   64,
+   46
+  ],
+  "phu-tho/den-thuong": [
+   176,
+   0,
+   64,
+   46
+  ],
+  "phu-tho/lo-banh-chung": [
+   242,
+   0,
+   48,
+   44
+  ],
+  "phu-tho/trong-dong": [
+   292,
+   0,
+   52,
+   44
+  ],
+  "phu-tho/doi-co": [
+   346,
+   0,
+   52,
+   44
+  ],
+  "phu-tho/cay-thi": [
+   400,
+   0,
+   56,
+   40
+  ],
+  "phu-tho/vuon-buoi": [
+   0,
+   82,
+   60,
+   38
+  ],
+  "phu-tho/bg-nghia-linh": [
+   62,
+   82,
+   92,
+   38
+  ],
+  "phu-tho/mieu-hat-xoan": [
+   156,
+   82,
+   60,
+   36
+  ],
+  "phu-tho/nha-la-co": [
+   218,
+   82,
+   60,
+   36
+  ],
+  "phu-tho/kieu-ruoc": [
+   280,
+   82,
+   48,
+   32
+  ],
+  "phu-tho/ong-co": [
+   330,
+   82,
+   34,
+   32
+  ],
+  "phu-tho/tram-bom": [
+   366,
+   82,
+   56,
+   30
+  ],
+  "phu-tho/bg-doi-co-xa": [
+   424,
+   82,
+   88,
+   30
+  ],
+  "phu-tho/quat-co": [
+   0,
+   122,
+   28,
+   28
+  ],
+  "phu-tho/trong-xoan": [
+   30,
+   122,
+   40,
+   28
+  ],
+  "phu-tho/cho-muong": [
+   72,
+   122,
+   60,
+   28
+  ],
+  "phu-tho/bg-vuon-buoi-xa": [
+   134,
+   122,
+   80,
+   28
+  ],
+  "phu-tho/sap-buoi": [
+   216,
+   122,
+   44,
+   24
+  ],
+  "phu-tho/bg-rung-xuan-son": [
+   262,
+   122,
+   88,
+   24
+  ],
+  "phu-tho/ganh-buoi": [
+   352,
+   122,
+   40,
+   22
+  ],
+  "phu-tho/bg-ngai-ba-song": [
+   394,
+   122,
+   100,
+   22
+  ],
+  "phu-tho/trau-cau": [
+   0,
+   152,
+   32,
+   20
+  ],
+  "phu-tho/bg-viet-tri": [
+   34,
+   152,
+   88,
+   20
+  ],
+  "phu-tho/bg-ong-khoi-xa": [
+   124,
+   152,
+   60,
+   20
+  ],
+  "phu-tho/bg-ruong-pt": [
+   186,
+   152,
+   80,
+   20
+  ],
+  "phu-tho/non-co": [
+   268,
+   152,
+   32,
+   18
+  ],
+  "phu-tho/ca-anh-vu": [
+   302,
+   152,
+   40,
+   18
+  ],
+  "phu-tho/banh-chung": [
+   344,
+   152,
+   36,
+   18
+  ],
+  "phu-tho/bg-may-pt": [
+   382,
+   152,
+   92,
+   18
+  ],
+  "phu-tho/thit-chua": [
+   476,
+   152,
+   36,
+   16
+  ],
+  "phu-tho/banh-giay": [
+   0,
+   174,
+   36,
+   14
+  ]
+ },
+ "buildings": [
+  {
+   "key": "phu-tho/quat-co",
+   "name": "Quạt lá cọ",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "phu-tho/lo-banh-chung",
+   "name": "Lò bánh chưng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "phu-tho/trong-xoan",
+   "name": "Trống phách hát Xoan",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "phu-tho/hoa-chat",
+   "name": "Nhà máy hóa chất",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "phu-tho/thit-chua",
+   "name": "Thịt chua",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "phu-tho/mieu-hat-xoan",
+   "name": "Miếu hát Xoan",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "phu-tho/ganh-buoi",
+   "name": "Gánh bưởi",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "phu-tho/trong-dong",
+   "name": "Trống đồng lớn",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "phu-tho/non-co",
+   "name": "Nón lá cọ",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "phu-tho/vuon-buoi",
+   "name": "Vườn bưởi Đoan Hùng",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "phu-tho/ca-anh-vu",
+   "name": "Cá anh vũ",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "phu-tho/tram-bom",
+   "name": "Trạm bơm",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "phu-tho/sap-buoi",
+   "name": "Sạp bưởi",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "phu-tho/doi-co",
+   "name": "Đồi cọ",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "phu-tho/trau-cau",
+   "name": "Trầu cau",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "phu-tho/cho-muong",
+   "name": "Chợ phiên Mường",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "phu-tho/banh-giay",
+   "name": "Bánh giầy",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "phu-tho/nha-la-co",
+   "name": "Nhà lợp lá cọ",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "phu-tho/kieu-ruoc",
+   "name": "Kiệu rước",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "phu-tho/thanh-pho-ngai-ba-song",
+   "name": "Tòa nhà thành phố",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "phu-tho/banh-chung",
+   "name": "Bánh chưng",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "phu-tho/nha-may-giay",
+   "name": "Nhà máy giấy",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "phu-tho/ong-co",
+   "name": "Cây cọ non",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "phu-tho/cay-thi",
+   "name": "Cây thị cổ",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "phu-tho/den-thuong",
+   "name": "Đền Thượng – Đền Hùng",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "phu-tho/bg-nghia-linh",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-doi-co-xa",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-ngai-ba-song",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-viet-tri",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-ong-khoi-xa",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-rung-xuan-son",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-may-pt",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-vuon-buoi-xa",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-tho/bg-ruong-pt",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#a69a86",
+  "pathDk": "#857a68",
+  "grass": "#63b052"
+ }
+}
