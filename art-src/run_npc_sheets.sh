@@ -2,7 +2,10 @@
 # Vẽ các tấm NPC (art-src/npc/n*.txt) chưa có bằng Codex. Hỏi người dùng trước khi chạy.
 # bash art-src/run_npc_sheets.sh [n1 n2 ...]
 set -u
-S="C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py"
+ART="$(cd "$(dirname "$0")" && pwd)"
+# route_media.py của skill generate2dmedia (máy văn phòng); máy khác tự lùi về codex_image.py (codex CLI)
+S="${ROUTE_MEDIA:-C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py}"
+[ -f "$S" ] || S="$ART/codex_image.py"
 CR=$(printf '\r')
 cd "$(dirname "$0")/npc" || exit 1
 if [ $# -eq 0 ]; then set -- $(ls n*.refs | sed 's/\.refs$//'); fi

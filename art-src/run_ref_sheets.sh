@@ -2,7 +2,10 @@
 # Vẽ các tấm địa danh thật (r1, r2…) của những tỉnh truyền vào, bỏ qua tấm đã có.
 # bash art-src/run_ref_sheets.sh ha-noi vinh-phuc ...
 set -u
-S="C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py"
+ART="$(cd "$(dirname "$0")" && pwd)"
+# route_media.py của skill generate2dmedia (máy văn phòng); máy khác tự lùi về codex_image.py (codex CLI)
+S="${ROUTE_MEDIA:-C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py}"
+[ -f "$S" ] || S="$ART/codex_image.py"
 CR=$(printf '\r')
 cd "$(dirname "$0")/provinces" || exit 1
 for p in "$@"; do
