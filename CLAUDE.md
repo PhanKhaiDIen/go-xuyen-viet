@@ -54,7 +54,23 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   Khi chờ tàu không xây (`canBuild`), phím vẫn dồn tiến độ tối đa 1 công trình. Đi hết 63 tỉnh → `done`, quay lại
   nâng cấp + lễ hội như cũ.
 - Thử: `__langgo.startJourney('hue')`, `openStations()`, `boardTrain(id)`, `openHomePick()`.
-- Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ), hình riêng từng tỉnh (Codex, hỏi trước từng đợt).
+- Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
+
+## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
+
+- Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~15.000 phím/tỉnh (`cost` = 300 + 25 × số nhà),
+  thử Hà Nội trước rồi mới chạy loạt. Save v3 (`migrateRows` xếp save v2 vào 2 hàng).
+- Ô 0-11 hàng TRƯỚC (`x = 17 + 28i`, đáy GY, nhà thấp ≤ 26), ô 12-24 hàng SAU (`x = 14 + 26j`, đáy GY − `BACK_DY` 5,
+  công trình cao ≤ 46). Vẽ: cảnh xa → hàng sau → hàng trước; hitTest hàng trước trước.
+- Mỗi tỉnh: `art-src/provinces/<id>/` gồm 4 prompt (a, b, c = công trình; d = cảnh xa), `gen-*/generated.png`
+  (Codex, 3×3 ô, ảnh tham chiếu style = `art-src/gen-buildings/generated.png`) và `spec.json`:
+  `buildings[]` theo THỨ TỰ XÂY {id, name, sheet, cell, row, pos (vị trí trong hàng tính từ trái), h, w} — công trình
+  biểu tượng nhất xây CUỐI và đặt GIỮA; `backdrop[]` {id, sheet, cell, h, w, x}; `ground` {type: grass|pavement…}; `haze`.
+- Dựng: `python -I -X utf8 art-src/build_province.py <id>` → `src/renderer/art/<id>.png` (nạp lười) + `meta.json`,
+  rồi gộp mọi meta vào `src/renderer/art/index.js` (`PROVINCE_ART`). Xem `art-src/provinces/<id>/review.png`.
+- art.js đăng ký công trình tỉnh vào `BUILDINGS["<id>/<công trình>"]`; `ART.drawBackdrop`; tỉnh chưa có hình
+  dùng `GENERIC_PLAN` (nhà chung xen kẽ 2 hàng). Nền đất theo `ground.type` (`drawPavement` cho phố).
+- Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
 
