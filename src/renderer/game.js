@@ -806,6 +806,7 @@
     if (g && g.type === 'village') return drawVillageRoad(g);
     if (g && g.type === 'paddy') return drawPaddy(g);
     if (g && g.type === 'river') return drawRiver(g);
+    if (g && g.type === 'beach') return drawBeach(g);
     // dải đất hàng sau
     R(ctx, 2, GY - BACK_DY, W - 4, BACK_DY, '#7cc75e');
     R(ctx, 2, GY - BACK_DY, W - 4, 1, '#94d870');
@@ -882,6 +883,20 @@
     const sh = Math.floor(performance.now() / 400) % 8;
     for (let r = 0; r < 3; r++)
       for (let x = (r * 13 + sh) % 24; x < W; x += 24) R(ctx, x, GY + 5 + r * 2, 5, 1, g.ripple || '#7cc3cf');
+  }
+
+  // bãi biển (Nha Trang, Mũi Né...): cát cả hai hàng, mép sóng bọt trắng, biển gợn ở dưới cùng
+  function drawBeach(g) {
+    const sand = g.sand || '#ecdcae', lt = g.sandLt || '#f6ead0', dk = g.sandDk || '#d6c08d';
+    const top = GY - BACK_DY;
+    R(ctx, 0, top, W, GY + 5 - top, sand);
+    R(ctx, 0, top, W, 1, lt);
+    for (const x of TUFTS) { R(ctx, x + 5, top + 2, 2, 1, dk); R(ctx, x + 1, GY + 2, 1, 1, dk); R(ctx, x + 9, GY + 3, 2, 1, lt); }
+    const sh = Math.floor(performance.now() / 500) % 6;
+    R(ctx, 0, GY + 5, W, H - GY - 5, g.water || '#36b3c4');
+    for (let x = -sh; x < W; x += 6) R(ctx, x, GY + 5 + ((x + sh) % 12 ? 0 : 1), 4, 1, g.foam || '#d9f4f4');
+    for (let r = 0; r < 2; r++)
+      for (let x = (r * 11 + sh * 2) % 22; x < W; x += 22) R(ctx, x, GY + 8 + r * 2, 5, 1, g.foam || '#d9f4f4');
   }
 
   function drawScaffold(cx, h, base) {
