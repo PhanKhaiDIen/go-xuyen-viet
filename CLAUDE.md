@@ -59,7 +59,8 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
   công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
 - Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
-- XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): menu khay "Xem thử các tỉnh" (IPC `open-preview`)
+- XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): nút trong bảng Hành trình (bấm biển tên tỉnh),
+  menu khay "Xem thử các tỉnh" (IPC `open-preview`)
   hoặc `?xem` trên trình duyệt → `openPreviewList` (63 tỉnh, xanh = đã có hình riêng) → `startPreview(id)`.
   `rt.preview {id, step, auto}` (runtime) đè `viewProv()` / `viewBuildings()` = `fullVillage(id).slice(0, step)`;
   HUD thêm lớp `.preview` (ẩn tiến độ, hiện `#pvBar`: ◀ ▶, "Xây từng bước" 0,35 s/công trình, Danh sách, Thoát).

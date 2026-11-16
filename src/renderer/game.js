@@ -1119,6 +1119,13 @@
       go.addEventListener('click', openStations);
       body.appendChild(go);
     }
+    const pv = document.createElement('button');
+    pv.className = 'key';
+    pv.innerHTML = pxIcon('house') + '<span>Xem thử các tỉnh</span>';
+    pv.title = 'Xem làng đủ 25 công trình của bất kỳ tỉnh nào (không đổi tiến độ)';
+    pv.style.margin = '2px 8px 8px 0';
+    pv.addEventListener('click', openPreviewList);
+    body.appendChild(pv);
     const head = document.createElement('div');
     head.className = 'region';
     head.textContent = done.length ? 'Ghé thăm làng đã xây xong' : 'Chưa có tỉnh nào xây xong — xây đủ 25 công trình để đóng dấu';
