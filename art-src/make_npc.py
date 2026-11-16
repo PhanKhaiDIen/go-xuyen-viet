@@ -1,6 +1,6 @@
-"""Tải ảnh mẫu trang phục và sinh prompt vẽ NPC bản địa (tấm n1, n2… lưới 2×2, mỗi ô một NPC).
+"""Tải ảnh mẫu trang phục và sinh prompt vẽ NPC bản địa (tấm <vùng>-1, <vùng>-2… lưới 2×2 — tấm n1-n5 cũ là ĐBSH đợt 1, mỗi ô một NPC).
 
-python -I -X utf8 art-src/make_npc.py npc_dbsh          # tải ảnh vào art-src/npc/ref/, ghi credits.json + n*.txt/.refs
+python -I -X utf8 art-src/make_npc.py npc_<vùng> ...    # tải ảnh vào art-src/npc/ref/, ghi credits.json + <vùng>-<k>.txt/.refs
 bash art-src/run_npc_sheets.sh                           # Codex vẽ các tấm chưa có (HỎI người dùng trước)
 python -I -X utf8 art-src/build_npc.py npc_dbsh         # cắt → src/renderer/npc.png + npc.js
 """
@@ -18,6 +18,7 @@ from PIL import Image  # noqa: E402
 
 OUT = HERE / "npc"
 STYLE = HERE / "gen-villager" / "generated.png"  # cùng nét với cư dân
+NL = chr(10)
 PER_SHEET = 4  # Codex nhận tối đa 5 ảnh: 1 style + 4 ảnh thật
 
 HEAD = """Create one image, 1536x1024 pixels, landscape.
@@ -34,19 +35,28 @@ Attached images 2 to {last} are real PHOTOGRAPHS used as costume and object refe
 
 
 def main():
-    mod = importlib.import_module(sys.argv[1])
+    """Chỉ xếp tấm cho NPC CHƯA có trong sheets.json (tấm cũ giữ nguyên); tấm mới tên <vùng>-<k>."""
+    for mod_name in sys.argv[1:]:
+        make(mod_name)
+
+
+def make(mod_name):
+    mod = importlib.import_module(mod_name)
+    region = mod_name.removeprefix("npc_")
     (OUT / "ref").mkdir(parents=True, exist_ok=True)
-    cred_p = OUT / "credits.json"
+    cred_p, sheets_p = OUT / "credits.json", OUT / "sheets.json"
     credits = json.loads(cred_p.read_text(encoding="utf-8")) if cred_p.exists() else {}
-    flat = [(pid, *n) for pid, items in mod.NPCS.items() for n in items]
-    sheets = {}
+    sheets = json.loads(sheets_p.read_text(encoding="utf-8")) if sheets_p.exists() else {}
+    done = {k for keys in sheets.values() for k in keys}
+    flat = [(pid, *n) for pid, items in mod.NPCS.items() for n in items if f"{pid}/{n[0]}" not in done]
+    k0 = sum(1 for s in sheets if s.startswith(region + "-"))
     for gi in range(0, len(flat), PER_SHEET):
-        sheet = f"n{gi // PER_SHEET + 1}"
+        sheet = f"{region}-{k0 + gi // PER_SHEET + 1}"
         refs, lines = [str(STYLE)], []
         for ci, (pid, nid, _name, file, desc, _h, _w, _lines) in enumerate(flat[gi:gi + PER_SHEET]):
             key = f"{pid}/{nid}"
             if ci % 2 == 0:
-                lines.append(f"\nRow {ci // 2 + 1}, left to right:")
+                lines.append(f"{NL}Row {ci // 2 + 1}, left to right:")
             if file:
                 ref = OUT / "ref" / f"{pid}-{nid}.jpg"
                 if not ref.exists():
@@ -62,14 +72,14 @@ def main():
             sheets.setdefault(sheet, []).append(key)
         for ci in range(len(flat[gi:gi + PER_SHEET]), 4):
             if ci % 2 == 0:
-                lines.append(f"\nRow {ci // 2 + 1}, left to right:")
+                lines.append(f"{NL}Row {ci // 2 + 1}, left to right:")
             lines.append(f"{ci + 1}. Leave this cell completely empty magenta.")
         photos = PHOTOS.format(last=len(refs)) if len(refs) > 1 else ""
-        (OUT / f"{sheet}.txt").write_text(HEAD.format(photos=photos) + "\n".join(lines) + "\n", encoding="utf-8")
-        (OUT / f"{sheet}.refs").write_text("\n".join(refs) + "\n", encoding="utf-8", newline=chr(10))
+        (OUT / f"{sheet}.txt").write_text(HEAD.format(photos=photos) + NL.join(lines) + NL, encoding="utf-8")
+        (OUT / f"{sheet}.refs").write_text(NL.join(refs) + NL, encoding="utf-8", newline=NL)
         print(sheet, sheets[sheet], f"{len(refs) - 1} ảnh")
-    cred_p.write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "sheets.json").write_text(json.dumps(sheets, ensure_ascii=False, indent=1), encoding="utf-8")
+        cred_p.write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
+        sheets_p.write_text(json.dumps(sheets, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

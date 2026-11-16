@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Vẽ các tấm NPC (art-src/npc/n*.txt) chưa có bằng Codex. Hỏi người dùng trước khi chạy.
-# bash art-src/run_npc_sheets.sh [n1 n2 ...]
+# Vẽ các tấm NPC (art-src/npc/*.txt) chưa có bằng Codex. Hỏi người dùng trước khi chạy.
+# bash art-src/run_npc_sheets.sh [tấm ...]
 set -u
 S="C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py"
 CR=$(printf '\r')
 cd "$(dirname "$0")/npc" || exit 1
-if [ $# -eq 0 ]; then set -- $(ls n*.refs | sed 's/\.refs$//'); fi
+if [ $# -eq 0 ]; then set -- $(ls *.refs | sed 's/\.refs$//'); fi
 for k in "$@"; do
   [ -f "gen-$k/generated.png" ] && continue
   args=()
