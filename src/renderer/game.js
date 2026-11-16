@@ -236,6 +236,7 @@
   function startJourney(id) {
     const J = S.journey;
     J.home = id; J.cur = id; J.visited = [id]; J.keysHere = 0;
+    ART.provAtlas(id);
     // save cũ đã đủ công trình thì đóng dấu quê luôn
     if (S.buildings.length >= SLOTS && !J.stamps[id]) finishProvince();
     dirty = true;
@@ -254,6 +255,7 @@
     const from = viewProv();
     const km = PV.distKm(PV.BY_ID[from], PV.BY_ID[toId]);
     rt.train = { t0: performance.now(), from, to: toId, swapped: false, mode };
+    ART.provAtlas(toId); // nạp sẵn ảnh tỉnh tới trong lúc tàu chạy, tới nơi là có hình ngay
     const sub = mode === 'visit' ? `${fmt(km)} km · ghé thăm làng cũ, phím gõ vẫn xây ${provName(J.cur)}`
       : mode === 'return' ? `${fmt(km)} km · về lại công trường` : `${fmt(km)} km · cả làng cùng lên tàu`;
     toast({ title: `Tàu Thống Nhất: ${provName(from)} → ${provName(toId)}`, sub, color: '#4aa3ff', icon: iconTrain });
@@ -1146,6 +1148,7 @@
       S.v = 3;
     }
     rollDay();
+    if (S.journey.cur) ART.provAtlas(S.journey.cur);
     buildRuntime();
     checkVillagers();
     updateHud();
