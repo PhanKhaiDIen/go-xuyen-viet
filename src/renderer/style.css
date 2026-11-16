@@ -98,6 +98,14 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 #btnTrain { animation: trainBlink 1.2s steps(1) infinite; }
 @keyframes trainBlink { 50% { background: var(--gold-lt); } }
 #btnCollection .ic { color: var(--gold-lt); --ic2: var(--wood); }
+/* chế độ xem thử: ẩn tiến độ thật, hiện thanh điều khiển */
+#pvBar { display: none; align-items: center; gap: 6px; flex: 1; justify-content: flex-end; min-width: 0; }
+#pvInfo { flex: 1; min-width: 0; color: var(--gold-lt); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#hud.preview #pvBar { display: flex; }
+#hud.preview #build, #hud.preview .stat, #hud.preview #btnTrain, #hud.preview #btnBack, #hud.preview #btnCollection { display: none; }
+#hud.preview .sign { background: var(--sky); }
+#pvStep.on { background: var(--leaf); color: var(--ink); }
+.key.pv.has { background: var(--leaf-dk); }
 #hookWarn {
   width: 16px; height: 16px; background: var(--stamp); color: var(--paper-lt); flex: none;
   display: flex; align-items: center; justify-content: center; box-shadow: var(--out);

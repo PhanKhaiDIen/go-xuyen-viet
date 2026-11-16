@@ -4,6 +4,7 @@ contextBridge.exposeInMainWorld('langgo', {
   onKeys: (cb) => ipcRenderer.on('keys', (_e, n) => cb(n)),
   onOpenCollection: (cb) => ipcRenderer.on('open-collection', () => cb()),
   onResetRequest: (cb) => ipcRenderer.on('reset-request', () => cb()),
+  onOpenPreview: (cb) => ipcRenderer.on('open-preview', () => cb()),
   loadState: () => ipcRenderer.invoke('load-state'),
   saveState: (s) => ipcRenderer.invoke('save-state', s),
   hookStatus: () => ipcRenderer.invoke('hook-status'),

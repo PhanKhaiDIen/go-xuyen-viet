@@ -93,6 +93,7 @@ function createTray() {
     Menu.buildFromTemplate([
       { label: 'Hiện / Ẩn làng', click: () => (win.isVisible() ? win.hide() : win.show()) },
       { label: 'Bộ sưu tập', click: send('open-collection') },
+      { label: 'Xem thử các tỉnh', click: () => { win.show(); send('open-preview')(); } },
       { label: 'Đưa làng về góc phải', click: placeWindow },
       { type: 'separator' },
       {
