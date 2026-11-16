@@ -22,14 +22,61 @@ API = "https://vi.wikipedia.org/w/api.php"
 UA = "LangGoArtTool/0.1 (pixel game wiki links)"
 
 # "tỉnh/id": "Tên bài" — chọn tay sau khi soát gợi ý
-TITLE = {}
+TITLE = {
+    # Hà Nội + ĐBSH
+    "ha-noi/nha-tho-lon": "Nhà thờ Lớn Hà Nội", "ha-noi/thap-rua": "Tháp Rùa", "ha-noi/doan-mon": "Đoan Môn",
+    "ha-noi/the-huc": "Đền Ngọc Sơn", "ha-noi/keangnam": "Landmark 72", "ha-noi/pho": "Phở",
+    "ha-noi/bun-cha": "Bún chả", "ha-noi/bia-hoi": "Bia tươi",
+    "bac-ninh/hoa-phong": "Chùa Dâu", "bac-ninh/den-do": "Đền Đô", "bac-ninh/banh-phu-the": "Bánh phu thê",
+    "ha-nam/banh-cuon-cha": "Bánh cuốn", "ha-nam/ben-tam-chuc": "Khu du lịch Tam Chúc",
+    "hai-duong/gom-chu-dau": "Gốm Chu Đậu – Mỹ Xá", "hai-duong/banh-dau-xanh": "Bánh đậu xanh",
+    "hai-duong/xuong-banh": "Bánh đậu xanh", "hai-duong/cha-ruoi": "Chả rươi",
+    "hai-phong/banh-da-cua": "Bánh đa cua", "hai-phong/banh-mi-que": "Bánh mì que",
+    "hai-phong/nha-tho": "Nhà thờ chính tòa Hải Phòng",
+    "hung-yen/cho-pho-hien": "Quần thể di tích Phố Hiến",
+    "hung-yen/thuong-diem": "Quần thể di tích Phố Hiến", "hung-yen/chum-tuong": "Tương Bần",
+    "hung-yen/xuong-tuong": "Tương Bần",
+    "nam-dinh/pho-bo": "Phở", "nam-dinh/xe-pho": "Phở", "nam-dinh/thap-chim": "Vườn quốc gia Xuân Thủy",
+    "ninh-binh/bai-dinh-thap": "Chùa Bái Đính", "ninh-binh/hang-thuyen": "Quần thể danh thắng Tràng An",
+    "ninh-binh/ben-thuyen": "Khu du lịch sinh thái Tràng An",
+    "ninh-binh/cong-hoa-lu": "Cố đô Hoa Lư", "ninh-binh/com-chay": "Cơm cháy", "ninh-binh/dong-thien-ha": "Động Thiên Hà",
+    "ninh-binh/thung-nham": "Khu du lịch sinh thái Thung Nham",
+    "thai-binh/chua-keo": "Chùa Keo Thái Bình", "thai-binh/banh-cay": "Bánh cáy",
+    "vinh-phuc/tay-thien": "Thiền viện Trúc Lâm Tây Thiên", "vinh-phuc/ben-dai-lai": "Hồ Đại Lải", "vinh-phuc/su-su": "Su su",
+    # Đông Bắc (tên trong game khác tên bài; đã đọc phần mở đầu bài, đúng nghĩa)
+    "bac-giang/vinh-nghiem": "Chùa Vĩnh Nghiêm (Bắc Ninh)",  # Bắc Giang nhập Bắc Ninh 7/2025, bài đổi tên theo
+    "bac-giang/lo-gom-tho-ha": "Thổ Hà", "bac-giang/cong-tho-ha": "Thổ Hà",
+    "bac-giang/doi-vai": "Vải thiều",
+    "bac-kan/xuong-mien": "Miến", "bac-kan/me-mien": "Miến", "bac-kan/nha-san-tay": "Nhà sàn",
+    "cao-bang/banh-cuon-trung": "Bánh cuốn", "cao-bang/mat-than": "Núi Thủng",
+    "ha-giang/thang-co": "Thắng cố",
+    "lang-son/lon-quay": "Lợn quay", "lang-son/hat-de-ls": "Bánh khảo", "lang-son/bao-hoi": "Đại hồi",
+    "lao-cai/chop-fansipan": "Fansipan", "lao-cai/bai-da-co": "Bãi đá cổ Sa Pa", "lao-cai/rau-cai-meo": "Cải mèo",
+    "phu-tho/den-thuong": "Đền Hùng", "phu-tho/vuon-buoi": "Bưởi Đoan Hùng", "phu-tho/sap-buoi": "Bưởi Đoan Hùng",
+    "phu-tho/trau-cau": "Ăn trầu", "phu-tho/lo-banh-chung": "Bánh chưng",
+    "quang-ninh/yen-tu": "Yên Tử", "quang-ninh/sa-sung": "Sá sùng", "quang-ninh/hai-dang": "Hải đăng",
+    "thai-nguyen/banh-chung-bo-dau": "Bánh chưng", "thai-nguyen/doi-che": "Trà Tân Cương",
+    "thai-nguyen/sap-che": "Trà Tân Cương", "thai-nguyen/lo-cao": "Lò cao", "thai-nguyen/thap-nuoc": "Tháp nước",
+    "tuyen-quang/vuon-cam": "Cam sành", "tuyen-quang/sap-cam": "Cam sành",
+    "yen-bai/dap-thac-ba": "Thủy điện Thác Bà", "yen-bai/ben-thac-ba": "Hồ Thác Bà", "yen-bai/tao-meo": "Táo mèo",
+    "yen-bai/mat-ong": "Mật ong", "yen-bai/lo-say-que": "Quế", "yen-bai/nha-san-thai": "Nhà sàn",
+    # Tây Bắc
+    "hoa-binh/lo-ruou-can": "Rượu cần", "hoa-binh/binh-ruou-can": "Rượu cần", "hoa-binh/nha-san-muong": "Nhà sàn",
+    "hoa-binh/deo-thung-khe": "Đèo Thung Khe", "lai-chau/am-tra": "Chè Shan tuyết",
+    "son-la/xoi-nep-cam": "Gạo nếp cẩm", "son-la/dap-thuy-dien": "Nhà máy thủy điện Sơn La",
+}
 # "tỉnh/id" — tên khớp một bài nhưng sai nghĩa
 SKIP = {
     # không phải công trình / món ăn (người dùng chỉ muốn kiến trúc + đồ ăn)
     "hai-phong/xich-lo", "hai-phong/thuyen-thung", "hai-phong/tau-container", "nam-dinh/thuyen-ca",
     "thai-binh/may-cay", "thai-binh/may-gat", "ninh-binh/cay-gao", "vinh-phuc/cap-treo",
+    "bac-giang/coi-xay-thoc", "bac-kan/thuyen-doc-moc", "cao-bang/dan-tinh", "cao-bang/cay-gao",
+    "ha-giang/ngua-tho", "hoa-binh/dieu-cay", "lao-cai/ngua-bac-ha", "quang-ninh/thuyen-thung", "son-la/nem-con",
+    "son-la/con-nuoc", "yen-bai/con-nuoc", "son-la/bo-sua", "thai-nguyen/phoi-thep",
     # khớp tên nhưng sai nghĩa
     "ha-noi/mau-dich",
+    "dien-bien/ga-den",      # gà đen H'Mông, không phải gà ác
+    "quang-ninh/mo-than",    # "Mỏ than" chuyển sang bài Than mỏ (khoáng vật)
 }
 
 
@@ -44,7 +91,9 @@ def api(params):
             if e.code != 429:
                 raise
             time.sleep(int(e.headers.get("Retry-After", "10")))
-    raise RuntimeError("Wikipedia 429")
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            time.sleep(5)  # mạng chập chờn (DNS, kết nối bị ngắt) → thử lại
+    raise RuntimeError("Wikipedia không trả lời sau 5 lần thử")
 
 
 def lookup(titles):
