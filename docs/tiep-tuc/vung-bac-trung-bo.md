@@ -64,8 +64,14 @@ Không có tấm nào đã xếp mà chưa vẽ (mọi `.refs` của Bắc Trung
 
 ## Điểm yếu / cảnh báo
 
-- `run_sheets.sh` / `run_ref_sheets.sh` có đường dẫn `route_media.py` của máy văn phòng (biến `S`) — sửa trên máy khác.
-  Máy khác cần skill `generate2dmedia` và Codex CLI đã đăng nhập.
+- `run_*.sh` dùng `route_media.py` của skill `generate2dmedia` nếu có (máy văn phòng, hoặc biến `ROUTE_MEDIA`), không
+  thì tự lùi về `art-src/codex_image.py` (gọi thẳng `codex exec`, đã vẽ thử đúng tấm `hue/a` ngày 17/11/2026).
+- MÁY NHÀ (không có skill): Codex CLI 0.169 cài ở `C:\Users\phank\.codex-cli\codex.cmd` (chép ra ngoài AppData: app
+  Claude dạng MSIX chuyển hướng `AppData\Roaming`, nên `npm i -g` từ trong app thì terminal thường không thấy).
+  ⚠️ Chạy Codex từ TERMINAL THƯỜNG (tab Terminal của app, file `.cmd`, Git Bash `"C:\Program Files\Git\bin\bash.exe"`),
+  KHÔNG qua công cụ Bash/PowerShell của Claude: trong app, code-mode host của Codex lỗi "cannot find the path
+  specified" → không vẽ được. PowerShell chặn file `.ps1` (execution policy) → dùng `.cmd`.
+  Hết hạn đăng nhập ("refresh token was already used") → `codex.cmd logout` rồi `codex.cmd login`.
 - ⚠️ KHÔNG chạy lại `make_prompts.py` cho tỉnh đã có tấm r*/s*: ghi đè spec.json, mất phần trỏ sang tấm vẽ theo ảnh.
 - Codex vẽ ảnh phong cảnh thành khung chữ nhật có nền (Hồ Ba Bể lần đầu) → mô tả phải ghi "free-standing object,
   NO background, NO rectangular frame".
