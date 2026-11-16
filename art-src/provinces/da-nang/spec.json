@@ -1,0 +1,362 @@
+{
+ "id": "da-nang",
+ "ground": {
+  "type": "pavement",
+  "plaza": "#c7cdd1",
+  "plazaLt": "#dde2e5",
+  "plazaDk": "#aab2b8",
+  "brick": "#9a6b55",
+  "brickDk": "#76503f",
+  "road": "#3f4247"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "ca-chep-hoa-rong",
+   "name": "Tượng cá chép hóa rồng",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 22,
+   "w": 16
+  },
+  {
+   "id": "vong-quay",
+   "name": "Vòng quay mặt trời",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 44,
+   "w": 30
+  },
+  {
+   "id": "xe-buyt-2-tang",
+   "name": "Xe buýt hai tầng",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 18,
+   "w": 26
+  },
+  {
+   "id": "linh-ung",
+   "name": "Tượng Phật Bà Sơn Trà",
+   "sheet": "r1",
+   "cell": 2,
+   "row": "back",
+   "pos": 7,
+   "h": 46,
+   "w": 18
+  },
+  {
+   "id": "gian-phao-hoa",
+   "name": "Giàn pháo hoa",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 20,
+   "w": 16
+  },
+  {
+   "id": "cau-day-vang",
+   "name": "Cầu dây văng",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "van-luot-song",
+   "name": "Ván lướt sóng",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 16,
+   "w": 12
+  },
+  {
+   "id": "cap-treo-ba-na",
+   "name": "Cáp treo Bà Nà",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 40,
+   "w": 22
+  },
+  {
+   "id": "che-xoa-xoa",
+   "name": "Chè xoa xoa",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "thap-kinh",
+   "name": "Tòa tháp kính",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 46,
+   "w": 18
+  },
+  {
+   "id": "su-tu-da",
+   "name": "Sư tử đá",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 12,
+   "w": 14
+  },
+  {
+   "id": "bai-tam-my-khe",
+   "name": "Bãi tắm Mỹ Khê",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 18,
+   "w": 30
+  },
+  {
+   "id": "bun-cha-ca",
+   "name": "Bún chả cá",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 14,
+   "w": 20
+  },
+  {
+   "id": "cau-vang",
+   "name": "Cầu Vàng",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 2,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "muc-mot-nang",
+   "name": "Mực một nắng",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "ngu-hanh-son",
+   "name": "Ngũ Hành Sơn",
+   "sheet": "r1",
+   "cell": 3,
+   "row": "back",
+   "pos": 10,
+   "h": 32,
+   "w": 30
+  },
+  {
+   "id": "nuoc-mia",
+   "name": "Xe nước mía",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "da-non-nuoc",
+   "name": "Làng đá Non Nước",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "phao-cuu-sinh",
+   "name": "Phao cứu sinh",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 12,
+   "w": 14
+  },
+  {
+   "id": "cang-tau-khach",
+   "name": "Cảng tàu khách",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "banh-trang-cuon",
+   "name": "Bánh tráng cuốn thịt heo",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "ba-na",
+   "name": "Làng Pháp Bà Nà",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 32,
+   "w": 26
+  },
+  {
+   "id": "tau-hoa",
+   "name": "Tàu qua đèo",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 16,
+   "w": 26
+  },
+  {
+   "id": "nha-hang-hai-san",
+   "name": "Nhà hàng hải sản",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "cau-rong",
+   "name": "Cầu Rồng",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 30,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "deo-hai-van",
+   "sheet": "d",
+   "cell": 0,
+   "h": 26,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "son-tra",
+   "sheet": "d",
+   "cell": 1,
+   "h": 22,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "bien-my-khe",
+   "sheet": "d",
+   "cell": 2,
+   "h": 10,
+   "w": 50,
+   "x": 95
+  },
+  {
+   "id": "song-han",
+   "sheet": "d",
+   "cell": 3,
+   "h": 12,
+   "w": 50,
+   "x": 132
+  },
+  {
+   "id": "skyline-dn",
+   "sheet": "d",
+   "cell": 4,
+   "h": 26,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "nui-ba-na",
+   "sheet": "d",
+   "cell": 5,
+   "h": 28,
+   "w": 46,
+   "x": 208
+  },
+  {
+   "id": "ngu-hanh-son-xa",
+   "sheet": "d",
+   "cell": 6,
+   "h": 20,
+   "w": 40,
+   "x": 245
+  },
+  {
+   "id": "may-dn",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "dao-xa-dn",
+   "sheet": "d",
+   "cell": 8,
+   "h": 16,
+   "w": 40,
+   "x": 320
+  }
+ ]
+}

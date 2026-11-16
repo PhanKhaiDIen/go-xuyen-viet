@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of NINH THUAN province (Po Klong Garai Cham towers, Bau Truc Cham pottery, Cham weaving, grape vineyards, sheep and goats on dry steppe, cactus, Ca Na salt fields, solar farms), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: sun-baked ochre and dry grass beige, Cham brick red, with grape purple and cactus green accents.
+
+Row 1, left to right:
+1. A grape vineyard with an overhead trellis full of hanging purple grapes (low: wider than tall).
+2. A Cham pottery yard with hand-shaped red-brown pots being fired in an open straw fire.
+3. A flock of white sheep grazing on dry grass beside a wooden pen (low: wider than tall).
+
+Row 2, left to right:
+4. Rows of tilted blue solar panels on dry land (low: wider than tall).
+5. Flat salt fields with white salt cones and a wooden rake (low: wider than tall).
+6. A Cham village house with a low tile roof, earthen walls and a woven mat at the door.
+
+Row 3, left to right:
+7. The Po Klong Garai Cham towers. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+8. A cluster of tall columnar cacti and a prickly pear on sand.
+9. Low jujube-apple trees full of small green apples.
