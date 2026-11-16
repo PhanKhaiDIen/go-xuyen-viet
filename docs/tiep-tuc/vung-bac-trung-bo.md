@@ -1,24 +1,77 @@
-# Đang làm dở (bàn giao 16/11/2026 18:00)
+# Bàn giao: vẽ 63 tỉnh theo vùng (nhánh `art/vung-bac-trung-bo`)
 
-Vẽ 63 tỉnh theo vùng, mỗi vùng một nhánh nối tiếp. Đã xong: ĐBSH, Đông Bắc, Tây Bắc (đã merge vào main),
-Bắc Trung Bộ (nhánh `art/vung-bac-trung-bo`, đã soát ảnh thật + review, CHƯA xem thử trên trình duyệt, chưa mở PR).
+Cập nhật 16/11/2026, 18h. Đọc file này trước, rồi các mục "Làng 25 công trình", "QUY TẮC ĐA DẠNG", "VẼ ĐỊA DANH THEO
+ẢNH THẬT" trong `CLAUDE.md`.
 
-## Còn lại
-Nam Trung Bộ (8), Tây Nguyên (5), Đông Nam Bộ (6), ĐBSCL (13) — mỗi vùng một nhánh `art/vung-<ten>` từ nhánh
-vùng trước (hoặc từ main sau khi merge). Quy trình "ảnh trước" (CLAUDE.md, mục VẼ ĐỊA DANH THEO ẢNH THẬT):
-1. `preview_refs.py <ảnh.png> "tỉnh/id=từ khoá" ...` → soát bằng mắt (Commons hay ra ảnh sai).
-2. Viết `landmarks_<vùng>.py` (chỉ địa danh có ảnh đúng, ghi đích danh "File:...") và `content_<vùng>.py`
-   (mẫu: content_btb.py; index 6 hàng sau = công trình xây cuối; mục có ảnh đánh dấu "real").
-3. Thêm `content_<vùng>` vào vòng EN trong make_ref_prompts.py.
-4. `make_prompts.py content_<vùng>` → `fetch_refs.py landmarks_<vùng>` → `make_ref_prompts.py landmarks_<vùng>`.
-5. HỎI người dùng trước khi chạy Codex → `bash art-src/run_sheets.sh <tỉnh…>` (3 luồng song song).
-   `run_sheets.sh` / `run_ref_sheets.sh` có đường dẫn route_media.py của máy văn phòng (biến `S`) — sửa nếu máy khác.
-6. Soát `gen-r*` so với ảnh (lệch → sửa mô tả, `make_ref_prompts.py landmarks_<vùng> <tỉnh>`, xoá gen-r1, chạy lại),
-   `build_province.py`, xem review.png, `make_credits.py`, xem thử trình duyệt, commit `art(<vùng>): ...`, push.
+## Người dùng muốn gì + đã chọn
 
-Ứng viên ảnh Nam Trung Bộ đã tìm (chưa soát): Cầu Rồng, Cầu Vàng, Nhà thờ Con Gà, Chùa Cầu Hội An, Mỹ Sơn,
-Tháp Đôi, Bánh Ít, Gành Đá Đĩa, Nhà thờ Mằng Lăng, Tháp Bà Ponagar, Nhà thờ Núi, Po Klong Garai, Po Sah Inư,
-Hải đăng Kê Gà, Tháp nước Phan Thiết.
+- Hành trình 63 tỉnh CŨ; MỖI tỉnh 25 công trình riêng (2 hàng: 13 sau + 12 trước) + 9 cảnh xa, mỗi tỉnh một vibe.
+- Địa danh nổi tiếng PHẢI giống ngoài đời, "không muốn bịa ra hình": chỉ địa danh có ảnh Wikimedia (giấy phép tự do)
+  đã soát bằng mắt mới mang tên thật và được vẽ lại theo ảnh; còn lại là nghề, món ăn, thiên nhiên, đời sống
+  KHÔNG mang tên công trình cụ thể. Chê bản cũ "các hình vẽ rất giống nhau" → quy tắc đa dạng (tối đa 4 công trình tâm
+  linh / tỉnh, món chung chỉ 1 tỉnh / vùng, mỗi tỉnh 1 palette).
+- Làm TỪNG VÙNG MỘT, mỗi vùng một nhánh + PR; người dùng tự mở PR trên web (không dùng `gh`).
+- Người dùng đã đồng ý chạy Codex cho các vùng (lần gần nhất: "xay tiep cac vung khac"). Vẫn nên báo trước mỗi vùng.
+
+## Đã xong (đã push)
+
+- `main`: ĐBSH (10 tỉnh), Đông Bắc (11), Tây Bắc (4).
+- Nhánh này (chưa merge, ghép thử với `feat/npc-63-tinh` + `feat/link-wiki-cong-trinh` không xung đột):
+  Bắc Trung Bộ 6 tỉnh (Thanh Hóa, Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị, Huế): `content_btb.py`, `landmarks_btb.py`
+  (13 địa danh), 30 tấm Codex, `src/renderer/art/<tỉnh>.png` + `index.js`, `CREDITS-ANH.md` 102 ảnh.
+  Đã so từng tấm ảnh thật với ảnh gốc, xem review.png.
+
+## Tiến độ
+
+| Vùng | Tỉnh | Trạng thái |
+|---|---|---|
+| ĐBSH, Đông Bắc, Tây Bắc | 25 | xong, đã merge |
+| Bắc Trung Bộ | 6 | xong, nhánh này |
+| Nam Trung Bộ | 8 | chưa làm; đã có danh sách ảnh ứng viên (cuối file) |
+| Tây Nguyên | 5 | chưa làm |
+| Đông Nam Bộ | 6 | chưa làm |
+| ĐBSCL | 13 | chưa làm |
+
+Không có tấm nào đã xếp mà chưa vẽ (mọi `.refs` của Bắc Trung Bộ đã vẽ xong).
+
+## Chưa kiểm chứng
+
+- Bắc Trung Bộ CHƯA xem thử trong trình duyệt riêng (chỉ thấy Huế hiện đúng trong bản ghép thử 3 nhánh) và chưa chạy
+  app Electron thật.
+- Ngọ Môn: 3 cửa vòm vẽ thành lỗ trong suốt (nhìn xuyên qua) — chấp nhận được, vẽ lại nếu người dùng chê.
+- Biển Thiên Cầm (Hà Tĩnh) vẽ thấp, dẹt so với ô 30×32 — có thể trông nhỏ.
+
+## Làm tiếp
+
+1. Lấy nhánh (máy khác cần tải lại ảnh thật vì `ref/` và `*.refs` không vào git):
+   ```
+   git fetch origin && git checkout art/vung-bac-trung-bo
+   npm install && node node_modules/electron/install.js
+   ```
+2. Vùng mới: tạo nhánh `art/vung-nam-trung-bo` từ nhánh này (hoặc từ main sau khi merge).
+3. Quy trình "ảnh trước" cho mỗi vùng:
+   1. `python -I -X utf8 art-src/preview_refs.py <ảnh.png> "tỉnh/id=từ khoá" ...` → xem ảnh, loại ảnh sai
+      (Commons hay trả ảnh sai: nhà thờ Ba Lan thay Sa Pa, cổng Hữu Nghị phía Trung Quốc...).
+   2. Viết `art-src/landmarks_<vùng>.py` (ghi đích danh `"File:..."`) và `art-src/content_<vùng>.py`
+      (mẫu `content_btb.py`; index 6 hàng sau = công trình xây cuối; mục có ảnh thêm trường `"real"`).
+   3. Thêm `content_<vùng>` vào vòng `EN` trong `art-src/make_ref_prompts.py`.
+   4. `python -I -X utf8 art-src/make_prompts.py content_<vùng>` → `fetch_refs.py landmarks_<vùng>` →
+      `make_ref_prompts.py landmarks_<vùng>`. Commit nội dung.
+   5. Codex (3 luồng song song): `bash art-src/run_sheets.sh <tỉnh> <tỉnh>` — bỏ qua tấm đã có.
+   6. Soát `gen-r*` với ảnh gốc (lệch → sửa mô tả trong landmarks, `make_ref_prompts.py landmarks_<vùng> <tỉnh>`,
+      xoá `gen-r1`, chạy lại) → `build_province.py <tỉnh…>` → xem `provinces/<tỉnh>/review.png` →
+      `make_credits.py` → xem thử `?xem` trên trình duyệt → commit `art(<vùng>): ...` → push.
+
+## Điểm yếu / cảnh báo
+
+- `run_sheets.sh` / `run_ref_sheets.sh` có đường dẫn `route_media.py` của máy văn phòng (biến `S`) — sửa trên máy khác.
+  Máy khác cần skill `generate2dmedia` và Codex CLI đã đăng nhập.
+- ⚠️ KHÔNG chạy lại `make_prompts.py` cho tỉnh đã có tấm r*/s*: ghi đè spec.json, mất phần trỏ sang tấm vẽ theo ảnh.
+- Codex vẽ ảnh phong cảnh thành khung chữ nhật có nền (Hồ Ba Bể lần đầu) → mô tả phải ghi "free-standing object,
+  NO background, NO rectangular frame".
+- Wikimedia hay trả 429 khi tìm nhiều: `preview_refs.py` chậm (có thể > 10 phút) — chạy nền.
+- Nhánh `art/ve-cac-vung` ở thư mục chính văn phòng (3 commit chưa push: 2ef4e15, b9a7f10, merge 0b06d20) là bản cũ
+  của Đông Bắc, đã thay bằng `art/vung-dong-bac` (đã merge). ĐÃ BỎ — không push, không merge.
 
 ### Danh sách ảnh ứng viên Nam Trung Bộ (preview_refs, CHƯA soát bằng mắt — chạy lại preview_refs với "File:a|File:b" để xem)
 ```
