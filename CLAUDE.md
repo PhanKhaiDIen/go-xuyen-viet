@@ -74,6 +74,11 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   rồi gộp mọi meta vào `src/renderer/art/index.js` (`PROVINCE_ART`). Xem `art-src/provinces/<id>/review.png`.
 - art.js đăng ký công trình tỉnh vào `BUILDINGS["<id>/<công trình>"]`; `ART.drawBackdrop`; tỉnh chưa có hình
   dùng `GENERIC_PLAN` (nhà chung xen kẽ 2 hàng). Nền đất theo `ground.type` (`drawPavement` cho phố).
+- LÀM THEO VÙNG (từ ĐBSH): viết `art-src/content_<vùng>.py` (mỗi tỉnh: `back` 13 công trình TRÁI→PHẢI, phần tử
+  index 6 = biểu tượng xây cuối ở giữa; `front` 12; `backdrop` 9; `ground`) → `python -I -X utf8 art-src/make_prompts.py
+  content_<vùng>` sinh a/b/c/d.txt + spec.json → chạy Codex (3 luồng song song, mỗi tỉnh 4 lượt, bỏ qua sheet đã có)
+  → `build_province.py <tỉnh…>`. Nền: `pavement` (phố/cảng, đổi màu bằng plaza/brick/road), `village` (đường gạch
+  nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), mặc định cỏ.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
