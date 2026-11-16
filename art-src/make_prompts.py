@@ -20,10 +20,12 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 """
 BODY = """
-Each cell holds exactly one {what} of {en}, Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one {what} of {en}, Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: {palette}.
 """
 BODY_D = """
 These are FAR BACKGROUND scenery pieces of {en}, Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: {palette}.
 """
 
 FRONT_ORDER = [5, 6, 4, 7, 3, 8, 2, 9, 1, 10, 0, 11]
@@ -70,9 +72,9 @@ def make(p):
     sheets = {"a": back[0:9], "b": back[9:13] + front[0:5], "c": front[5:12]}
     for k, items in sheets.items():
         what = "landmark or building" if k != "c" else "street-life building or object"
-        (d / f"{k}.txt").write_text(HEAD + BODY.format(what=what, en=p["en"]) + cells_text(items), encoding="utf-8")
+        (d / f"{k}.txt").write_text(HEAD + BODY.format(what=what, en=p["en"], palette=p.get("palette", "warm cheerful colors")) + cells_text(items), encoding="utf-8")
     (d / "d.txt").write_text(HEAD.replace("Do not copy its buildings.", "Do not copy its objects.")
-                             + BODY_D.format(en=p["en"]) + backdrop_text(p["backdrop"]), encoding="utf-8")
+                             + BODY_D.format(en=p["en"], palette=p.get("palette", "warm cheerful colors")) + backdrop_text(p["backdrop"]), encoding="utf-8")
 
     def where(row, idx):
         if row == "back":
