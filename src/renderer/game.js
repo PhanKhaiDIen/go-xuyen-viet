@@ -116,7 +116,35 @@
     vill: [], pets: [], particles: [], bubbles: [], recent: [],
     lastKey: 0, cheerUntil: 0, minuteKeys: 0, activeMin: 0, idleMin: 0, lastRest: 0,
     nextChat: performance.now() + 20000, hover: null, interactive: false, dragging: false, visit: null,
+    npcs: [], npcFor: null,
   };
+
+  // NPC bản địa của tỉnh đang xem (art-src/npc_<vùng>.py → npc.js); chỉ runtime, không lưu
+  function syncNpcs() {
+    const id = rt.train ? null : viewProv();
+    if (rt.npcFor === id) return;
+    rt.npcFor = id;
+    rt.bubbles = rt.bubbles.filter((b) => { if (rt.npcs.includes(b.v)) { b.el.remove(); return false; } return true; });
+    const list = id ? ART.npcList(id) : [];
+    rt.npcs = list.map((n, i) => {
+      const [w, h] = ART.npcSize(n.key);
+      const home = Math.round(W * (list.length === 1 ? 0.5 : 0.22 + 0.56 * i / (list.length - 1)));
+      return { ...n, w, h, x: home, home, target: home, dir: i % 2 ? -1 : 1, state: 'idle', phase: rand(0, 10), pauseUntil: 0 };
+    });
+  }
+  function updateNpcs(dt, now) {
+    syncNpcs();
+    for (const n of rt.npcs) {
+      if (!n.walk) { if (now > n.pauseUntil) { n.pauseUntil = now + rand(5000, 12000); if (Math.random() < 0.3) n.dir *= -1; } continue; }
+      if (Math.abs(n.x - n.target) < 0.5) {
+        if (!n.pauseUntil) n.pauseUntil = now + rand(3000, 9000);
+        if (now > n.pauseUntil) { n.target = n.home + rand(-18, 18); n.pauseUntil = 0; }
+      } else {
+        n.dir = n.target > n.x ? 1 : -1;
+        n.x += n.dir * 5 * dt;
+      }
+    }
+  }
 
   function buildRuntime() {
     rt.vill = S.villagers.map((ref, i) => makeVillEntity(ref, i));
@@ -716,6 +744,8 @@
       }
     }
 
+    updateNpcs(dt, now);
+
     for (const p of rt.particles) {
       p.life -= dt;
       p.x += p.vx * dt;
@@ -903,6 +933,11 @@
     for (const dcr of S.decor) DECOR[dcr.id](ctx, dcr.x, GY, t, env);
     S.chests.forEach((c) => drawChest(ctx, c.x, GY, t + c.x, c.rare));
     for (const p of rt.pets) PETS[p.id](ctx, Math.round(p.x), GY, p.dir, t);
+    for (const n of rt.npcs) {
+      const moving = n.walk && Math.abs(n.x - n.target) >= 0.5;
+      const lift = moving ? Math.floor(t * 6 + n.phase) % 2 : (Math.floor(t * 1.5 + n.phase) % 4 === 0 ? 1 : 0);
+      ART.drawNpc(ctx, n.key, Math.round(n.x), GY, n.dir, lift);
+    }
     for (const v of rt.vill)
       drawVillager(ctx, { x: v.x, dir: v.dir, shirt: v.ref.shirt, hair: v.ref.hair, skin: v.ref.skin, hat: v.ref.hat, state: v.state, phase: v.phase, swing: v.swing }, GY, t);
   }
@@ -962,6 +997,7 @@
       if (Math.abs(lx - c.x) <= 6 && ly >= GY - 11 && ly <= GY + 1) return { type: 'chest', i, x: c.x };
     }
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
+    for (const n of rt.npcs) if (Math.abs(lx - n.x) <= n.w / 2 && ly >= GY - n.h - 1 && ly <= GY) return { type: 'npc', n };
     const site = currentSite();
     for (const row of ['front', 'back']) {
       if (!viewing() && site.slot != null && SLOT_POS[site.slot].row === row) {
@@ -991,7 +1027,7 @@
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
-    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager') ? 'pointer' : 'default';
+    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc') ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
       showTooltip((viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
@@ -999,6 +1035,8 @@
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
       showTooltip(`${site.kind === 'upgrade' ? 'Nâng cấp' : 'Đang xây'} ${BUILDINGS[site.type].name} · còn ${fmt(left)} phím`, hit.x, hit.base - hit.h - 8);
+    } else if (hit && hit.type === 'npc') {
+      showTooltip(`${hit.n.name} · người ${provName(rt.npcFor)}`, hit.n.x, GY - hit.n.h - 2);
     } else if (hit && hit.type === 'chest') {
       showTooltip(S.chests[hit.i].rare ? 'Rương quý · bấm để mở' : 'Rương · bấm để mở', hit.x, GY - 12);
     } else $('tooltip').hidden = true;
@@ -1012,6 +1050,12 @@
     const hit = hitTest(e.clientX, e.clientY);
     if (!hit) return;
     if (hit.type === 'chest') { openChest(hit.i); $('tooltip').hidden = true; }
+    if (hit.type === 'npc') {
+      const n = hit.n;
+      n.line = ((n.line == null ? -1 : n.line) + 1) % n.lines.length;
+      say(n, n.lines[n.line], 3500);
+      $('tooltip').hidden = true;
+    }
     if (hit.type === 'villager') {
       const v = hit.v;
       if (v.state === 'sleep') say(v, 'Zzz... để mình ngủ chút...', 2500);

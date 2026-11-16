@@ -108,6 +108,15 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   Địa danh KHÔNG có ảnh → THAY bằng địa danh khác có ảnh, hoặc cảnh đời thường tiêu biểu không mang tên công trình cụ thể
   (`swap_dbsh.py`, tấm `s1`). ⚠️ KHÔNG chạy lại make_prompts.py cho tỉnh đã có tấm r*/s*: nó ghi đè spec.json và mất
   phần trỏ sang tấm vẽ theo ảnh.
+- NPC BẢN ĐỊA (người dùng 16/11/2026: "mỗi tỉnh có npc mặc đồ theo vibe tỉnh đó" → chọn người bản địa, vẽ theo
+  ảnh thật, thử ĐBSH trước): mỗi tỉnh 2 người mặc trang phục / làm nghề đặc trưng (liền anh liền chị quan họ, ông đồ,
+  cô lái đò Tam Cốc…), cư dân của người chơi giữ nguyên. `art-src/npc_<vùng>.py` (id, tên, ảnh Wikimedia đã soát hoặc
+  None cho đồ thường ngày, mô tả, cao, rộng, câu nói = sự thật về tỉnh) → `make_npc.py npc_<vùng>` (ảnh vào
+  `art-src/npc/ref/`, không vào git; tấm n1… lưới 2×2, style = gen-villager) → `bash art-src/run_npc_sheets.sh` (hỏi
+  trước) → `build_npc.py npc_dbsh [npc_<vùng>…]` → `src/renderer/npc.png` + `npc.js` (`NPC_ART`), soát
+  `art-src/npc/review.png`. Game: `syncNpcs()` dựng `rt.npcs` theo `viewProv()` (cả ghé thăm / xem thử; trên tàu thì
+  không), chỉ runtime; NPC cao ≥ 15 (`walk`) đi dạo ±18 px quanh chỗ đứng, NPC ngồi chỉ nhấp nhô / quay mặt;
+  bấm vào → nói lần lượt từng câu.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
