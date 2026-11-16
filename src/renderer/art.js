@@ -550,5 +550,28 @@
     for (const p of A.backdrop) sprProv(ctx, id, p.key, p.x, base + (p.dy || 0), p.flip ? -1 : 1);
   }
 
-  window.ART = { R, spr, provinceArt, drawBackdrop, provAtlas, blob, ring, BUILDINGS, HATS, PETS, DECOR, drawVillager, drawLevelMarks, drawChest };
+  // ---------------- NPC BẢN ĐỊA ----------------
+  // npc.js (sinh từ art-src/build_npc.py): window.NPC_ART = { img, frames: {"<tỉnh>/<id>": [x,y,w,h]}, list: {<tỉnh>: [...]} }
+  const NPCA = window.NPC_ART || null;
+  let npcImg = null;
+  const npcList = (id) => (NPCA && NPCA.list[id]) || [];
+  const npcSize = (key) => { const f = NPCA && NPCA.frames[key]; return f ? [f[2] / 2, f[3] / 2] : [8, 14]; };
+  // tâm đáy (cx, gy); dir < 0 lật ngang; lift = nhấp nhô (px logic)
+  function drawNpc(ctx, key, cx, gy, dir, lift) {
+    const f = NPCA && NPCA.frames[key];
+    if (!f) return;
+    if (!npcImg) { npcImg = new Image(); npcImg.src = NPCA.img; }
+    if (!npcImg.complete || !npcImg.naturalWidth) return;
+    const [sx, sy, sw, sh] = f;
+    const w = sw / 2, h = sh / 2;
+    const x0 = Math.round(cx - w / 2), y0 = Math.round(gy - h - (lift || 0));
+    R(ctx, Math.round(cx - w / 2 + 2), gy, Math.round(w - 4), 1, 'rgba(0,0,0,0.18)');
+    if (dir < 0) {
+      ctx.save(); ctx.translate(x0 + w, y0); ctx.scale(-1, 1);
+      ctx.drawImage(npcImg, sx, sy, sw, sh, 0, 0, w, h);
+      ctx.restore();
+    } else ctx.drawImage(npcImg, sx, sy, sw, sh, x0, y0, w, h);
+  }
+
+  window.ART = { R, spr, provinceArt, drawBackdrop, provAtlas, npcList, npcSize, drawNpc, blob, ring, BUILDINGS, HATS, PETS, DECOR, drawVillager, drawLevelMarks, drawChest };
 })();
