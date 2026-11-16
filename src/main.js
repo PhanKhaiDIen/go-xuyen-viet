@@ -2,7 +2,7 @@
 // Quyền riêng tư: ứng dụng CHỈ ĐẾM số lần nhấn phím. Không đọc mã phím,
 // không ghi lại nội dung bạn gõ, không gửi dữ liệu đi đâu cả.
 
-const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage } = require('electron');
+const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
@@ -137,6 +137,13 @@ ipcMain.on('set-mouse', (_e, interactive) => {
   if (!win) return;
   if (interactive) win.setIgnoreMouseEvents(false);
   else win.setIgnoreMouseEvents(true, { forward: true });
+});
+
+// Bấm công trình / món ăn → mở bài Wikipedia tiếng Việt trong trình duyệt mặc định.
+// Chỉ nhận TÊN BÀI rồi tự dựng URL vi.wikipedia.org, không mở link tuỳ ý từ renderer.
+ipcMain.on('open-wiki', (_e, title) => {
+  if (typeof title !== 'string' || !title || title.length > 200) return;
+  shell.openExternal('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')));
 });
 
 // Kéo làng sang trái/phải bằng tay cầm

@@ -73,7 +73,10 @@
     onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
+    openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
   };
+  // công trình / món ăn có bài Wikipedia tiếng Việt (art-src/make_wiki.py) → bấm để mở
+  const wikiOf = (b) => (window.WIKI || {})[b.type] || null;
 
   // ---------------- TIỆN ÍCH ----------------
   const $ = (id) => document.getElementById(id);
@@ -1027,10 +1030,11 @@
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
-    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc') ? 'pointer' : 'default';
+    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc' || (hit.type === 'building' && wikiOf(hit.b))) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
-      showTooltip((viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
+      const label = (viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`;
+      showTooltip(wikiOf(hit.b) ? `${label} · bấm xem Wikipedia` : label, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
@@ -1050,6 +1054,7 @@
     const hit = hitTest(e.clientX, e.clientY);
     if (!hit) return;
     if (hit.type === 'chest') { openChest(hit.i); $('tooltip').hidden = true; }
+    if (hit.type === 'building' && wikiOf(hit.b)) { api.openWiki(wikiOf(hit.b)); $('tooltip').hidden = true; }
     if (hit.type === 'npc') {
       const n = hit.n;
       n.line = ((n.line == null ? -1 : n.line) + 1) % n.lines.length;
