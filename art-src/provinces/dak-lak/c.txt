@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one street-life building or object of DAK LAK province (Buon Ma Thuot coffee capital, Ede longhouses, Buon Don elephants, Lak lake, Serepok river, avocado, rice wine jars), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: rich coffee brown and red basalt, longhouse thatch gold, with jungle green and Ede red-black brocade accents.
+
+Row 1, left to right:
+1. A whole chicken grilled on a bamboo spit over coals (low: wider than tall).
+2. A long narrow dugout canoe carved from a single log (low: wider than tall).
+3. A tiny wooden table with two low stools and a glass of coffee (low: wider than tall).
+
+Row 2, left to right:
+4. A colorful hammock hung between two posts (low: wider than tall).
+5. A long wooden Ede drum on a stand (low: wider than tall).
+6. A bowl of red noodles with crab cakes and herbs (low: wider than tall).
+
+Row 3, left to right:
+7. A single coffee bush with green leaves and red cherries.
+8. Leave this cell completely empty magenta.
+9. Leave this cell completely empty magenta.
