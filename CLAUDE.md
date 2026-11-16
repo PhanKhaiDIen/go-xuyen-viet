@@ -122,10 +122,15 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `npc_db` (Đông Bắc), `npc_tb`, `npc_btb`, `npc_ntb`, `npc_tn`, `npc_dnb`, `npc_tnb` — mỗi file 4/tỉnh, nội dung do
   agent tìm ảnh Commons và soát bằng mắt (ô ảnh "None" = đồ thường ngày). `make_npc.py` chỉ xếp tấm cho NPC CHƯA có
   trong `art-src/npc/sheets.json` (tấm mới `<vùng>-<k>`), nên chạy lại an toàn; `.refs` không vào git → tấm chưa vẽ
-  thì xoá khỏi sheets.json rồi chạy lại make_npc trên máy mới. LÀM TIẾP: `python -I -X utf8 art-src/make_npc.py
-  npc_ntb npc_tn npc_tnb npc_dnb npc_dbsh2 npc_db` → `bash art-src/run_npc_sheets.sh` (3 luồng: chia danh sách tấm) →
-  soát ảnh từng tấm → `python -I -X utf8 art-src/build_npc.py npc_dbsh npc_dbsh2 npc_db npc_tb npc_btb npc_ntb npc_tn
-  npc_dnb npc_tnb` → xem thử từng vùng. Không chạy make_npc song song (cùng ghi sheets.json).
+  thì xoá khỏi sheets.json rồi chạy lại make_npc trên máy mới. ĐÃ VẼ ĐỦ 252 NPC / 63 tỉnh (63 tấm, 17/11/2026).
+  Dựng atlas: `python -I -X utf8 art-src/build_npc.py npc_dbsh npc_dbsh2 npc_db npc_tb npc_btb npc_ntb npc_tn npc_dnb
+  npc_tnb`. Không chạy make_npc song song (cùng ghi sheets.json). Mô tả đừng nhắc người thứ hai (vd "nắm tay bé gái")
+  — Codex sẽ vẽ thêm người vào ô.
+- CODEX TRÊN MÁY KHÔNG CÓ SKILL generate2dmedia: `run_npc_sheets.sh` tự dùng `art-src/codex_imagegen.py` (`codex exec`
+  chỉ đọc + image_gen, chép ảnh từ `~/.codex/generated_images/<thread>`). Codex cài bằng npm trong terminal của app
+  Claude (MSIX) nằm ở vùng ảo hoá `E:\WpSystem\…` → lỗi "failed to spawn code-mode host … cannot find the path": chép
+  `…/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/{bin,codex-path,codex-resources/*.exe}` ra thư mục thường
+  rồi đặt `CODEX_BIN=<đó>/bin/codex.exe`. Lỗi "refresh token was already used" → người dùng tự `codex logout` + `codex login`.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
