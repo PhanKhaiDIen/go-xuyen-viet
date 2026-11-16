@@ -427,12 +427,12 @@
     if (!t) { el.hidden = true; toastBusy = false; return; }
     toastBusy = true;
     el.innerHTML = '';
-    el.style.borderColor = t.color || '#b8c4b0';
+    el.style.setProperty('--tc', t.color || '#b8c4b0');
     if (t.icon) { const c = document.createElement('canvas'); t.icon(c); el.appendChild(c); }
     const box = document.createElement('div');
     if (t.rarity != null) {
       const r = document.createElement('div');
-      r.className = 'rar'; r.style.color = RARITY[t.rarity].color; r.textContent = RARITY[t.rarity].name;
+      r.className = 'rar'; r.style.background = RARITY[t.rarity].color; r.textContent = RARITY[t.rarity].name;
       box.appendChild(r);
     }
     const nm = document.createElement('div'); nm.className = 'nm'; nm.textContent = t.title; box.appendChild(nm);
@@ -516,7 +516,7 @@
     $('btnTrain').hidden = !(J.pending && !rt.train);
     const site = currentSite();
     if (site.kind === 'station' || site.kind === 'train') {
-      $('buildLabel').textContent = site.kind === 'train' ? 'Tàu Thống Nhất đang chạy...' : 'Làng đã xây xong · lên tàu đi tiếp';
+      $('buildLabel').textContent = site.kind === 'train' ? 'Tàu đang chạy' : 'Xong làng';
       $('buildPct').textContent = '';
       $('build').title = $('buildLabel').textContent;
       $('barFill').style.width = '100%';
@@ -526,12 +526,12 @@
     const pct = Math.min(100, Math.floor((S.progress / c) * 100));
     const left = Math.max(0, c - S.progress);
     let label, tag;
-    if (site.kind === 'done') { label = 'Làng đã hoàn thiện · rương lễ hội'; tag = `còn ${fmt(left)}`; }
-    else if (site.kind === 'upgrade') { label = `Nâng ${BUILDINGS[site.type].name} lên cấp ${site.lvl}`; tag = `${pct}% · còn ${fmt(left)}`; }
-    else { label = `Đang xây ${BUILDINGS[site.type].name}`; tag = `${pct}% · còn ${fmt(left)}`; }
+    if (site.kind === 'done') { label = 'Lễ hội làng'; tag = `${pct}%`; }
+    else if (site.kind === 'upgrade') { label = `${BUILDINGS[site.type].name} → cấp ${site.lvl}`; tag = `${pct}%`; }
+    else { label = BUILDINGS[site.type].name; tag = `${pct}%`; }
     $('buildLabel').textContent = label;
     $('buildPct').textContent = tag;
-    $('build').title = `${label} · ${pct}% · còn ${fmt(left)} phím`;
+    $('build').title = `Đang xây ${label} · ${pct}% · còn ${fmt(left)} phím`;
     $('barFill').style.width = pct + '%';
   }
 
@@ -900,7 +900,7 @@
       row.className = 'chips';
       for (const p of PV.LIST.filter((x) => x.region === rid)) {
         const b = document.createElement('button');
-        b.className = 'btn pv';
+        b.className = 'key pv';
         b.textContent = p.name;
         b.title = p.mark;
         b.addEventListener('click', () => { closeTravel(); startJourney(p.id); });
