@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of THANH HOA province (Ho dynasty stone citadel, Ham Rong bridge, Sam Son beach, Nga Son sedge mats, nem chua), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: ancient grey-green stone and moss, sandy beach beige and sea blue, with pinkish-red nem chua and natural sedge-straw accents.
+
+Row 1, left to right:
+1. An oil refinery: tall silver distillation towers, round storage tanks and pipes, a small flare flame.
+2. A sedge mat weaving shed with a wooden loom and rolled colorful patterned mats.
+3. Ham Rong bridge (low: wider than tall). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+
+Row 2, left to right:
+4. A tall white beach hotel tower with blue balconies (TALL: clearly taller than wide).
+5. A river landing with a long wooden boat moored and bamboo poles (low: wider than tall).
+6. A small shop with strings of nem chua packets wrapped in green guava leaves and pink plastic.
+
+Row 3, left to right:
+7. The Ho dynasty citadel gate. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+8. A field of tall green sedge grass with bundles drying (low: wider than tall).
+9. A tall white-and-red lifeguard tower on stilts with a ladder (TALL: clearly taller than wide).

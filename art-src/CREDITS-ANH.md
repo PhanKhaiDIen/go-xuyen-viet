@@ -59,6 +59,10 @@ bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy
 - `ga-ha-noi`: [Hanoi Railway Station 20130725.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Railway_Station_20130725.jpg) — Alancrh — CC BY-SA 4.0
 - `tran-quoc`: [Chùa Trấn Quốc, Hà Nội.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c,_H%C3%A0_N%E1%BB%99i.jpg) — Thang Nguyen — CC BY-SA 2.0
 
+## ha-tinh
+
+- `thien-cam`: [Thiencam4.jpg](https://commons.wikimedia.org/wiki/File:Thiencam4.jpg) — vi:User:P~viwiki — CC BY-SA 3.0
+
 ## hai-duong
 
 - `kiep-bac`: [Kiếp Bạc temple in 1904.jpg](https://commons.wikimedia.org/wiki/File:Ki%E1%BA%BFp_B%E1%BA%A1c_temple_in_1904.jpg) — André Salles — Public domain
@@ -85,6 +89,15 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `nha-may-thuy-dien`: [Hoa Binh Dam Power Plant.JPG](https://commons.wikimedia.org/wiki/File:Hoa_Binh_Dam_Power_Plant.JPG) — Fargo888 — CC BY-SA 3.0
 - `tuong-bac-ho`: [Hoa Binh Dam - Ho Chi Minh statue.jpg](https://commons.wikimedia.org/wiki/File:Hoa_Binh_Dam_-_Ho_Chi_Minh_statue.jpg) — Solinor Melcent — CC BY-SA 4.0
 - `thac-bo`: [DongThacBo.jpg](https://commons.wikimedia.org/wiki/File:DongThacBo.jpg) — Hoangvantoanajc — CC0
+
+## hue
+
+- `ngo-mon`: [Meridian Gate, Hue (I).jpg](https://commons.wikimedia.org/wiki/File:Meridian_Gate,_Hue_(I).jpg) — This Photo was taken by Supanut Arunoprayote.
+
+Feel free to use any of my images, but please mention me as the author an — CC BY 4.0
+- `thien-mu`: [Phước Duyên Tower, Thiên Mụ Pagoda, Huế.jpg](https://commons.wikimedia.org/wiki/File:Ph%C6%B0%E1%BB%9Bc_Duy%C3%AAn_Tower,_Thi%C3%AAn_M%E1%BB%A5_Pagoda,_Hu%E1%BA%BF.jpg) — Jean-Etienne Minh-Duy Poirrier from Bruxelles, Belgium — CC BY-SA 2.0
+- `truong-tien`: [2024-07 Cầu Trường Tiền - Truong Tien Bridge - Huế - img 06.jpg](https://commons.wikimedia.org/wiki/File:2024-07_C%E1%BA%A7u_Tr%C6%B0%E1%BB%9Dng_Ti%E1%BB%81n_-_Truong_Tien_Bridge_-_Hu%E1%BA%BF_-_img_06.jpg) — Chainwit. — CC BY 4.0
+- `khai-dinh`: [Huế (2024) - Mausoleum of Emperor Khải Định - exterior - img 01.jpg](https://commons.wikimedia.org/wiki/File:Hu%E1%BA%BF_(2024)_-_Mausoleum_of_Emperor_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_exterior_-_img_01.jpg) — Chainwit. — CC BY 4.0
 
 ## hung-yen
 
@@ -114,6 +127,10 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `hai-ly`: [Nhà thờ đổ Hải Lý, 01.JPG](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_%C4%91%E1%BB%95_H%E1%BA%A3i_L%C3%BD,_01.JPG) — Greenknight dv — CC BY-SA 4.0
 - `bui-chu`: [Cathedrale Bui Chu, Nam Dinh.jpg](https://commons.wikimedia.org/wiki/File:Cathedrale_Bui_Chu,_Nam_Dinh.jpg) — Hoangvantoanajc — CC BY-SA 3.0
 
+## nghe-an
+
+- `kim-lien`: [Kim Lien Monuments Park.JPG](https://commons.wikimedia.org/wiki/File:Kim_Lien_Monuments_Park.JPG) — Liftold at Vietnamese Wikipedia — CC BY-SA 3.0
+
 ## ninh-binh
 
 - `phat-diem`: [Phát Diệm Cathedral, 1920s.jpg](https://commons.wikimedia.org/wiki/File:Ph%C3%A1t_Di%E1%BB%87m_Cathedral,_1920s.jpg) — Unknown — Public domain
@@ -127,6 +144,12 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 
 - `den-thuong`: [Thuong temple.JPG](https://commons.wikimedia.org/wiki/File:Thuong_temple.JPG) — Viethavvh at vi.wikipedia — Public domain
 
+## quang-binh
+
+- `tam-toa`: [Tam Toa Church, Dong Hoi.jpg](https://commons.wikimedia.org/wiki/File:Tam_Toa_Church,_Dong_Hoi.jpg) — Michael Anranter — CC BY-SA 2.0
+- `cong-dong-hoi`: [Dong Hoi Citadel Gate.JPG](https://commons.wikimedia.org/wiki/File:Dong_Hoi_Citadel_Gate.JPG) — User: (WT-shared) Baklavabaklava at  wts wikivoyage — CC BY-SA 3.0
+- `phong-nha`: [Phong Nha cave entrance.jpg](https://commons.wikimedia.org/wiki/File:Phong_Nha_cave_entrance.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+
 ## quang-ninh
 
 - `cua-van`: [Cua Van Floating Village.jpg](https://commons.wikimedia.org/wiki/File:Cua_Van_Floating_Village.jpg) — David Stanley — CC BY 4.0
@@ -134,6 +157,11 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `bao-tang-qn`: [Quang Ninh Museum facade 1.jpg](https://commons.wikimedia.org/wiki/File:Quang_Ninh_Museum_facade_1.jpg) — Hoangkid — CC BY-SA 4.0
 - `sun-wheel`: [Sun Wheel-Halong Vietnam-Andres Larin.jpg](https://commons.wikimedia.org/wiki/File:Sun_Wheel-Halong_Vietnam-Andres_Larin.jpg) — Saaremees — CC BY-SA 4.0
 - `yen-tu`: [Vườn tháp Huệ Quang, chùa Đồng, Yên Tử.jpg](https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_th%C3%A1p_Hu%E1%BB%87_Quang,_ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD.jpg) — Thang Nguyen from Nottingham, United Kingdom — CC BY-SA 2.0
+
+## quang-tri
+
+- `thanh-co-qt`: [Thành cổ Quảng Trị 4.jpg](https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B_4.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
+- `hien-luong`: [Cầu Hiền Lương (nhìn từ bờ Nam).JPG](https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Hi%E1%BB%81n_L%C6%B0%C6%A1ng_(nh%C3%ACn_t%E1%BB%AB_b%E1%BB%9D_Nam).JPG) — Bút Chiến at Vietnamese Wikipedia — CC BY-SA 3.0
 
 ## son-la
 
@@ -148,6 +176,11 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `bao-tang`: [ThaiBinh Museum.jpg](https://commons.wikimedia.org/wiki/File:ThaiBinh_Museum.jpg) — Quan Nguyen — CC BY-SA 4.0
 - `den-mau`: [Mother Goddess temple in Thai Binh, 2018.jpg](https://commons.wikimedia.org/wiki/File:Mother_Goddess_temple_in_Thai_Binh,_2018.jpg) — Kien1980v at Vietnamese Wikipedia — Public domain
 - `nha-van-hoa`: [Nha Van Hoa Lao Dong Thai Binh.jpg](https://commons.wikimedia.org/wiki/File:Nha_Van_Hoa_Lao_Dong_Thai_Binh.jpg) — Daaé — Public domain
+
+## thanh-hoa
+
+- `thanh-nha-ho`: [Tay Do castle North gate.JPG](https://commons.wikimedia.org/wiki/File:Tay_Do_castle_North_gate.JPG) — vi:Thành viên:Silviculture — Public domain
+- `ham-rong`: [Ham Rong Bridge.jpg](https://commons.wikimedia.org/wiki/File:Ham_Rong_Bridge.jpg) — Rolers.FTU — CC BY-SA 3.0
 
 ## tuyen-quang
 

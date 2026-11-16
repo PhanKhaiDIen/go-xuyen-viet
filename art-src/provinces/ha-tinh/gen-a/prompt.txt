@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of HA TINH province (Hong Linh mountains, Thien Cam beach, Vung Ang deep-sea port and steel, cu do candy, Huong Son deer farms), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: warm sandy gold and sea turquoise, rusty steel orange, with candy-brown and lime green accents.
+
+Row 1, left to right:
+1. A deep-sea port with big gantry cranes and stacked containers.
+2. A steel plant with a tall blast furnace, conveyors and red-hot glow (TALL: clearly taller than wide).
+3. A candy kitchen with a big pot of molasses and stacks of round rice-paper candy.
+
+Row 2, left to right:
+4. A deer farm with a wooden fence, a shed and spotted deer.
+5. An old wooden house with a heavy dark tile roof and carved panels.
+6. An orchard of pomelo trees with big green-yellow fruit.
+
+Row 3, left to right:
+7. Thien Cam mountain and beach. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+8. A tall white wind turbine with three blades (TALL: clearly taller than wide).
+9. A fishing hamlet of small houses with nets hanging (low: wider than tall).

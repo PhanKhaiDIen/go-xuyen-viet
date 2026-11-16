@@ -1,0 +1,423 @@
+{
+ "img": "art/nghe-an.png",
+ "frames": {
+  "nghe-an/thap-truyen-hinh": [
+   0,
+   0,
+   44,
+   78
+  ],
+  "nghe-an/rung-pu-mat": [
+   46,
+   0,
+   52,
+   46
+  ],
+  "nghe-an/kim-lien": [
+   100,
+   0,
+   64,
+   42
+  ],
+  "nghe-an/cot-den-lang": [
+   166,
+   0,
+   20,
+   40
+  ],
+  "nghe-an/nha-san-thai-na": [
+   188,
+   0,
+   60,
+   38
+  ],
+  "nghe-an/nha-may-bia": [
+   250,
+   0,
+   60,
+   36
+  ],
+  "nghe-an/cot-co-cua-lo": [
+   312,
+   0,
+   32,
+   34
+  ],
+  "nghe-an/san-khau-vi-giam": [
+   346,
+   0,
+   60,
+   32
+  ],
+  "nghe-an/xuong-dong": [
+   408,
+   0,
+   56,
+   32
+  ],
+  "nghe-an/cho-vinh": [
+   0,
+   80,
+   64,
+   30
+  ],
+  "nghe-an/nha-tranh": [
+   66,
+   80,
+   60,
+   30
+  ],
+  "nghe-an/cam-vinh": [
+   128,
+   80,
+   40,
+   28
+  ],
+  "nghe-an/doi-che-thanh-chuong": [
+   170,
+   80,
+   64,
+   28
+  ],
+  "nghe-an/bep-rom": [
+   236,
+   80,
+   40,
+   24
+  ],
+  "nghe-an/tuong-nam-dan": [
+   278,
+   80,
+   36,
+   24
+  ],
+  "nghe-an/chao-luon": [
+   316,
+   80,
+   40,
+   24
+  ],
+  "nghe-an/bg-rung-na": [
+   358,
+   80,
+   88,
+   24
+  ],
+  "nghe-an/ganh-nuoc": [
+   448,
+   80,
+   36,
+   22
+  ],
+  "nghe-an/trau-cay": [
+   0,
+   112,
+   48,
+   22
+  ],
+  "nghe-an/bg-lang-sen": [
+   50,
+   112,
+   80,
+   22
+  ],
+  "nghe-an/ao-sen": [
+   132,
+   112,
+   64,
+   20
+  ],
+  "nghe-an/me-xung": [
+   198,
+   112,
+   40,
+   20
+  ],
+  "nghe-an/ruong-lac": [
+   240,
+   112,
+   60,
+   20
+  ],
+  "nghe-an/bg-thanh-pho-vinh": [
+   302,
+   112,
+   80,
+   20
+  ],
+  "nghe-an/ga-chuc": [
+   384,
+   112,
+   36,
+   18
+  ],
+  "nghe-an/non-la": [
+   422,
+   112,
+   32,
+   18
+  ],
+  "nghe-an/keo-lac": [
+   456,
+   112,
+   40,
+   18
+  ],
+  "nghe-an/bg-nui-dai-hue": [
+   0,
+   136,
+   92,
+   18
+  ],
+  "nghe-an/bg-doi-che-xa-na": [
+   94,
+   136,
+   88,
+   18
+  ],
+  "nghe-an/bg-ruong-na": [
+   184,
+   136,
+   92,
+   18
+  ],
+  "nghe-an/bg-bien-cua-lo": [
+   278,
+   136,
+   100,
+   16
+  ],
+  "nghe-an/bg-may-na": [
+   380,
+   136,
+   92,
+   16
+  ],
+  "nghe-an/guot-moc": [
+   474,
+   136,
+   32,
+   12
+  ],
+  "nghe-an/bg-song-lam": [
+   0,
+   156,
+   100,
+   12
+  ]
+ },
+ "buildings": [
+  {
+   "key": "nghe-an/ga-chuc",
+   "name": "Gà đồi",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "nghe-an/rung-pu-mat",
+   "name": "Rừng nguyên sinh",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "nghe-an/guot-moc",
+   "name": "Guốc mộc",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "nghe-an/san-khau-vi-giam",
+   "name": "Sân hát ví giặm",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "nghe-an/cam-vinh",
+   "name": "Cam Vinh",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "nghe-an/xuong-dong",
+   "name": "Lò đúc đồng",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "nghe-an/bep-rom",
+   "name": "Bếp rơm",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "nghe-an/nha-may-bia",
+   "name": "Nhà máy bia",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "nghe-an/non-la",
+   "name": "Nón lá",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "nghe-an/doi-che-thanh-chuong",
+   "name": "Đồi chè Thanh Chương",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "nghe-an/ganh-nuoc",
+   "name": "Gánh nước",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "nghe-an/cho-vinh",
+   "name": "Chợ phố",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "nghe-an/keo-lac",
+   "name": "Kẹo lạc",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "nghe-an/thap-truyen-hinh",
+   "name": "Tòa nhà Vinh",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "nghe-an/trau-cay",
+   "name": "Trâu kéo cày",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "nghe-an/cot-co-cua-lo",
+   "name": "Hải đăng Cửa Lò",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "nghe-an/tuong-nam-dan",
+   "name": "Tương Nam Đàn",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "nghe-an/ao-sen",
+   "name": "Ao sen",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "nghe-an/me-xung",
+   "name": "Kẹo cu đơ Nghệ",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "nghe-an/ruong-lac",
+   "name": "Ruộng lạc",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "nghe-an/chao-luon",
+   "name": "Cháo lươn",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "nghe-an/nha-tranh",
+   "name": "Nhà tranh xứ Nghệ",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "nghe-an/cot-den-lang",
+   "name": "Cột đèn làng",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "nghe-an/nha-san-thai-na",
+   "name": "Nhà sàn miền tây",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "nghe-an/kim-lien",
+   "name": "Khu di tích Kim Liên",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "nghe-an/bg-nui-dai-hue",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-song-lam",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-bien-cua-lo",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-rung-na",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-doi-che-xa-na",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-ruong-na",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-lang-sen",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-thanh-pho-vinh",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "nghe-an/bg-may-na",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b49e7c",
+  "pathDk": "#937e5e",
+  "grass": "#67b156"
+ }
+}
