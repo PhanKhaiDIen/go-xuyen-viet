@@ -105,6 +105,9 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `make_ref_prompts.py` → tấm r1, r2… lưới 2×2: CODEX CHỈ NHẬN TỐI ĐA 5 ẢNH (1 style + 4 ảnh thật), sửa spec.json trỏ
   công trình sang tấm r* → `bash art-src/run_ref_sheets.sh <tỉnh…>` → build_province. Ảnh có vật khác che (vd Tháp Rùa
   trước Bưu điện) → ghi rõ trong mô tả vẽ cái nào. Ghi công: `art-src/CREDITS-ANH.md` (sinh từ credits.json).
+  Địa danh KHÔNG có ảnh → THAY bằng địa danh khác có ảnh, hoặc cảnh đời thường tiêu biểu không mang tên công trình cụ thể
+  (`swap_dbsh.py`, tấm `s1`). ⚠️ KHÔNG chạy lại make_prompts.py cho tỉnh đã có tấm r*/s*: nó ghi đè spec.json và mất
+  phần trỏ sang tấm vẽ theo ảnh.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
