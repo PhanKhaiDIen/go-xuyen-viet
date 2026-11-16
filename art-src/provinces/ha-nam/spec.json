@@ -1,0 +1,355 @@
+{
+ "id": "ha-nam",
+ "ground": {
+  "type": "village",
+  "path": "#b0a089",
+  "pathDk": "#8f7f69",
+  "grass": "#6cbc58"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ]
+ },
+ "buildings": [
+  {
+   "id": "xe-chum",
+   "name": "Xe đạp chở chum",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "thap-chuong",
+   "name": "Tháp chuông Tam Chúc",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 36,
+   "w": 26
+  },
+  {
+   "id": "chuoi-ngu",
+   "name": "Chuối ngự Đại Hoàng",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 14,
+   "w": 20
+  },
+  {
+   "id": "tam-quan",
+   "name": "Tam quan Tam Chúc",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 32,
+   "w": 32
+  },
+  {
+   "id": "nha-chi-pheo",
+   "name": "Lều Chí Phèo",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 18,
+   "w": 24
+  },
+  {
+   "id": "den-truc",
+   "name": "Đền Trúc",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "thuyen-tam-chuc",
+   "name": "Thuyền hồ Tam Chúc",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 10,
+   "w": 26
+  },
+  {
+   "id": "ba-danh",
+   "name": "Chùa Bà Đanh",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "lua-nha-xa",
+   "name": "Khung dệt lụa Nha Xá",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 18,
+   "w": 24
+  },
+  {
+   "id": "long-doi",
+   "name": "Chùa Long Đọi Sơn",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 32,
+   "w": 28
+  },
+  {
+   "id": "che-chen",
+   "name": "Quán chè chén",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 15,
+   "w": 22
+  },
+  {
+   "id": "nha-ba-kien",
+   "name": "Nhà Bá Kiến",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "ca-kho",
+   "name": "Cá kho làng Vũ Đại",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 13,
+   "w": 22
+  },
+  {
+   "id": "chua-tien",
+   "name": "Chùa Tiên trong hang",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "may-tre",
+   "name": "Mây tre đan Ngọc Động",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 13,
+   "w": 24
+  },
+  {
+   "id": "dinh-vu-dai",
+   "name": "Đình Vũ Đại",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "banh-cuon-cha",
+   "name": "Bánh cuốn chả Phủ Lý",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "cau-hong-phu",
+   "name": "Cầu Hồng Phú",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "gieng",
+   "name": "Giếng làng",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 13,
+   "w": 18
+  },
+  {
+   "id": "lanh-giang",
+   "name": "Đền Lảnh Giang",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "trong-doi-tam",
+   "name": "Xưởng trống Đọi Tam",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 16,
+   "w": 26
+  },
+  {
+   "id": "xi-mang",
+   "name": "Nhà máy xi măng Bút Sơn",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 36,
+   "w": 26
+  },
+  {
+   "id": "cay-da",
+   "name": "Cây đa đầu làng",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 28,
+   "w": 26
+  },
+  {
+   "id": "van-chi",
+   "name": "Văn chỉ làng Vũ Đại",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 24,
+   "w": 26
+  },
+  {
+   "id": "tam-chuc",
+   "name": "Chùa Tam Chúc",
+   "sheet": "a",
+   "cell": 6,
+   "row": "back",
+   "pos": 6,
+   "h": 40,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "nui-tam-chuc",
+   "sheet": "d",
+   "cell": 0,
+   "h": 30,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "ho-tam-chuc",
+   "sheet": "d",
+   "cell": 1,
+   "h": 10,
+   "w": 50,
+   "x": 58
+  },
+  {
+   "id": "ngu-dong-son",
+   "sheet": "d",
+   "cell": 2,
+   "h": 26,
+   "w": 44,
+   "x": 95
+  },
+  {
+   "id": "song-day",
+   "sheet": "d",
+   "cell": 3,
+   "h": 12,
+   "w": 50,
+   "x": 132
+  },
+  {
+   "id": "luy-tre",
+   "sheet": "d",
+   "cell": 4,
+   "h": 20,
+   "w": 40,
+   "x": 170
+  },
+  {
+   "id": "lua",
+   "sheet": "d",
+   "cell": 5,
+   "h": 10,
+   "w": 50,
+   "x": 208
+  },
+  {
+   "id": "mai-lang",
+   "sheet": "d",
+   "cell": 6,
+   "h": 16,
+   "w": 40,
+   "x": 245
+  },
+  {
+   "id": "nui-xa",
+   "sheet": "d",
+   "cell": 7,
+   "h": 22,
+   "w": 50,
+   "x": 282
+  },
+  {
+   "id": "cau-xa",
+   "sheet": "d",
+   "cell": 8,
+   "h": 14,
+   "w": 50,
+   "x": 320
+  }
+ ]
+}

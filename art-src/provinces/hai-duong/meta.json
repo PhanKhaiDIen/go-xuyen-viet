@@ -1,0 +1,423 @@
+{
+ "img": "art/hai-duong.png",
+ "frames": {
+  "hai-duong/thap-nuoc": [
+   0,
+   0,
+   36,
+   68
+  ],
+  "hai-duong/nha-tho": [
+   38,
+   0,
+   52,
+   66
+  ],
+  "hai-duong/chua-giam": [
+   92,
+   0,
+   60,
+   54
+  ],
+  "hai-duong/cong-mo-trach": [
+   154,
+   0,
+   52,
+   48
+  ],
+  "hai-duong/ga": [
+   208,
+   0,
+   64,
+   46
+  ],
+  "hai-duong/van-mieu": [
+   274,
+   0,
+   64,
+   42
+  ],
+  "hai-duong/gom-chu-dau": [
+   340,
+   0,
+   60,
+   40
+  ],
+  "hai-duong/kiep-bac": [
+   402,
+   0,
+   64,
+   40
+  ],
+  "hai-duong/con-son": [
+   0,
+   70,
+   64,
+   38
+  ],
+  "hai-duong/cay-vai": [
+   66,
+   70,
+   52,
+   38
+  ],
+  "hai-duong/cay-da": [
+   120,
+   70,
+   52,
+   38
+  ],
+  "hai-duong/thanh-mai": [
+   174,
+   70,
+   56,
+   36
+  ],
+  "hai-duong/chu-van-an": [
+   232,
+   70,
+   60,
+   36
+  ],
+  "hai-duong/mo-trach": [
+   294,
+   70,
+   60,
+   36
+  ],
+  "hai-duong/banh-dau-xanh": [
+   356,
+   70,
+   48,
+   34
+  ],
+  "hai-duong/bg-dao-co": [
+   406,
+   70,
+   80,
+   34
+  ],
+  "hai-duong/nha-co": [
+   0,
+   110,
+   52,
+   32
+  ],
+  "hai-duong/bg-nui-con-son": [
+   54,
+   110,
+   100,
+   32
+  ],
+  "hai-duong/go-dong-giao": [
+   156,
+   110,
+   52,
+   30
+  ],
+  "hai-duong/xe-vai": [
+   210,
+   110,
+   46,
+   30
+  ],
+  "hai-duong/bg-vuon-vai": [
+   258,
+   110,
+   88,
+   30
+  ],
+  "hai-duong/bg-luy-tre": [
+   348,
+   110,
+   80,
+   30
+  ],
+  "hai-duong/cau-phu-luong": [
+   430,
+   110,
+   64,
+   28
+  ],
+  "hai-duong/gieng": [
+   0,
+   144,
+   28,
+   26
+  ],
+  "hai-duong/sap-vai": [
+   30,
+   144,
+   48,
+   26
+  ],
+  "hai-duong/gom-lam": [
+   80,
+   144,
+   44,
+   24
+  ],
+  "hai-duong/banh-gai": [
+   126,
+   144,
+   44,
+   24
+  ],
+  "hai-duong/ruou-phu-loc": [
+   172,
+   144,
+   44,
+   24
+  ],
+  "hai-duong/bg-nha-may": [
+   218,
+   144,
+   72,
+   24
+  ],
+  "hai-duong/bg-mai-lang": [
+   292,
+   144,
+   80,
+   22
+  ],
+  "hai-duong/thuyen-nan": [
+   374,
+   144,
+   38,
+   20
+  ],
+  "hai-duong/bg-song-thai-binh": [
+   0,
+   172,
+   100,
+   20
+  ],
+  "hai-duong/bg-lua": [
+   102,
+   172,
+   84,
+   20
+  ],
+  "hai-duong/bg-cau-xa": [
+   188,
+   172,
+   100,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "hai-duong/go-dong-giao",
+   "name": "Đồ gỗ Đông Giao",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "hai-duong/con-son",
+   "name": "Chùa Côn Sơn",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "hai-duong/nha-co",
+   "name": "Nhà cổ Mộ Trạch",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "hai-duong/thanh-mai",
+   "name": "Chùa Thanh Mai",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "hai-duong/gom-lam",
+   "name": "Gốm men lam Chu Đậu",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "hai-duong/chu-van-an",
+   "name": "Đền Chu Văn An",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "hai-duong/gieng",
+   "name": "Giếng làng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "hai-duong/chua-giam",
+   "name": "Chùa Giám",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "hai-duong/banh-gai",
+   "name": "Bánh gai Ninh Giang",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "hai-duong/cau-phu-luong",
+   "name": "Cầu Phú Lương",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "hai-duong/xe-vai",
+   "name": "Xe máy chở vải",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "hai-duong/mo-trach",
+   "name": "Đình Mộ Trạch",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "hai-duong/sap-vai",
+   "name": "Sạp vải thiều",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "hai-duong/nha-tho",
+   "name": "Nhà thờ chính tòa Hải Dương",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "hai-duong/ruou-phu-loc",
+   "name": "Rượu làng Phú Lộc",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "hai-duong/gom-chu-dau",
+   "name": "Xưởng gốm Chu Đậu",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "hai-duong/cay-vai",
+   "name": "Cây vải thiều Thanh Hà",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "hai-duong/thap-nuoc",
+   "name": "Tháp nước Hải Dương",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "hai-duong/thuyen-nan",
+   "name": "Thuyền nan",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "hai-duong/cong-mo-trach",
+   "name": "Cổng làng Mộ Trạch",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "hai-duong/banh-dau-xanh",
+   "name": "Tiệm bánh đậu xanh",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "hai-duong/ga",
+   "name": "Ga Hải Dương",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "hai-duong/cay-da",
+   "name": "Cây đa sân đình",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "hai-duong/van-mieu",
+   "name": "Văn miếu Mao Điền",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "hai-duong/kiep-bac",
+   "name": "Đền Kiếp Bạc",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "hai-duong/bg-nui-con-son",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-dao-co",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-song-thai-binh",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-vuon-vai",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-luy-tre",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-lua",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-mai-lang",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-cau-xa",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hai-duong/bg-nha-may",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b9a68a",
+  "pathDk": "#988669",
+  "grass": "#6fc05a"
+ }
+}

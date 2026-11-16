@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of NAM DINH province (Tran dynasty homeland, Pho Minh tower, churches, Nam Dinh pho), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+
+Row 1, left to right:
+1. A bronze statue of general Tran Hung Dao holding a sword, on a tall stone base (TALL: clearly taller than wide).
+2. Bui Chu cathedral: an old yellow and white baroque church with a bell tower (TALL: clearly taller than wide).
+3. Bao Loc temple: a temple with curved roofs among trees.
+
+Row 2, left to right:
+4. Keo Hanh Thien pagoda: a wooden bell tower with layered curved roofs.
+5. A pho shop with a big pot of beef broth, hanging beef and bowls of pho, plastic stools.
+6. A small bakery stall with trays of cross-shaped and round church cookies (low: wider than tall).
+
+Row 3, left to right:
+7. A stall with stacked blocks of peanut and sesame sìu châu candy (low: wider than tall).
+8. A tray of fermented pork rolls wrapped in leaves with figs leaves (low: wider than tall).
+9. A bonsai garden: shaped trees in ceramic pots (low: wider than tall).

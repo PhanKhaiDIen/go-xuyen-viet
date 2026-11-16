@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of VINH PHUC province (Tam Dao hill station, Tay Thien, Binh Son tower), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+
+Row 1, left to right:
+1. Huong Canh ancient communal house: dark wooden pillars, carved beams, heavy curved tile roof.
+2. A traditional Huong Canh pottery kiln: brick dome kiln with a short chimney, stacks of brown clay jars beside it.
+3. A lakeside resort building at Dai Lai lake: white two-storey villa with terraces and blue roof.
+
+Row 2, left to right:
+4. A rustic village gate of the San Diu people: stone pillars and a small curved tile roof, bamboo around.
+5. A Tam Dao night grill stall: charcoal grill with skewers, corn and sweet potatoes, little plastic stools (low: wider than tall).
+6. A roadside stall piled with green chayote (su su) and chayote shoots in bamboo baskets (low: wider than tall).
+
+Row 3, left to right:
+7. A narrow three-storey hillside guesthouse with balconies and flower pots, pastel walls.
+8. A small wooden cafe terrace on stilts at the mountain edge, with a railing and string lights.
+9. A San Diu ethnic earthen house: rammed earth walls, small door, dark tile roof.

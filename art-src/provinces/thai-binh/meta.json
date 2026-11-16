@@ -1,0 +1,420 @@
+{
+ "img": "art/thai-binh.png",
+ "frames": {
+  "thai-binh/gac-chuong-keo": [
+   0,
+   0,
+   52,
+   70
+  ],
+  "thai-binh/nha-may-dien": [
+   54,
+   0,
+   52,
+   54
+  ],
+  "thai-binh/nha-tho": [
+   108,
+   0,
+   52,
+   52
+  ],
+  "thai-binh/tam-quan-keo": [
+   162,
+   0,
+   64,
+   40
+  ],
+  "thai-binh/den-tien-la": [
+   228,
+   0,
+   60,
+   40
+  ],
+  "thai-binh/cay-da": [
+   290,
+   0,
+   52,
+   40
+  ],
+  "thai-binh/bu-nhin": [
+   344,
+   0,
+   32,
+   38
+  ],
+  "thai-binh/den-tran": [
+   378,
+   0,
+   64,
+   38
+  ],
+  "thai-binh/bg-phi-lao": [
+   0,
+   72,
+   88,
+   38
+  ],
+  "thai-binh/den-dong-bang": [
+   90,
+   72,
+   60,
+   36
+  ],
+  "thai-binh/le-quy-don": [
+   152,
+   72,
+   60,
+   36
+  ],
+  "thai-binh/choi-vit": [
+   214,
+   72,
+   40,
+   36
+  ],
+  "thai-binh/tram-bom": [
+   256,
+   72,
+   56,
+   36
+  ],
+  "thai-binh/dinh-lang": [
+   314,
+   72,
+   60,
+   34
+  ],
+  "thai-binh/dong-rom": [
+   376,
+   72,
+   44,
+   34
+  ],
+  "thai-binh/lau-bach-thuan": [
+   422,
+   72,
+   56,
+   34
+  ],
+  "thai-binh/canh-ca": [
+   0,
+   112,
+   42,
+   32
+  ],
+  "thai-binh/nha-ngoi": [
+   44,
+   112,
+   52,
+   30
+  ],
+  "thai-binh/bg-luy-tre": [
+   98,
+   112,
+   80,
+   28
+  ],
+  "thai-binh/xe-lua": [
+   180,
+   112,
+   48,
+   26
+  ],
+  "thai-binh/kho-thoc": [
+   230,
+   112,
+   64,
+   26
+  ],
+  "thai-binh/det-chieu": [
+   296,
+   112,
+   52,
+   26
+  ],
+  "thai-binh/bg-dong-rom": [
+   350,
+   112,
+   80,
+   26
+  ],
+  "thai-binh/bg-nha-tho-xa": [
+   432,
+   112,
+   48,
+   26
+  ],
+  "thai-binh/banh-cay": [
+   0,
+   146,
+   44,
+   24
+  ],
+  "thai-binh/bg-mai-lang": [
+   46,
+   146,
+   80,
+   24
+  ],
+  "thai-binh/bg-de": [
+   128,
+   146,
+   100,
+   24
+  ],
+  "thai-binh/may-cay": [
+   230,
+   146,
+   44,
+   22
+  ],
+  "thai-binh/bg-lua-chin": [
+   276,
+   146,
+   100,
+   22
+  ],
+  "thai-binh/phoi-thoc": [
+   378,
+   146,
+   46,
+   20
+  ],
+  "thai-binh/cau-tan-de": [
+   426,
+   146,
+   64,
+   20
+  ],
+  "thai-binh/bg-kenh": [
+   0,
+   172,
+   72,
+   20
+  ],
+  "thai-binh/bg-lua-xanh": [
+   74,
+   172,
+   70,
+   20
+  ],
+  "thai-binh/trau": [
+   146,
+   172,
+   44,
+   18
+  ]
+ },
+ "buildings": [
+  {
+   "key": "thai-binh/xe-lua",
+   "name": "Xe đạp chở lúa",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "thai-binh/tam-quan-keo",
+   "name": "Tam quan chùa Keo",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "thai-binh/bu-nhin",
+   "name": "Bù nhìn rơm",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "thai-binh/den-tien-la",
+   "name": "Đền Tiên La",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "thai-binh/phoi-thoc",
+   "name": "Sân phơi thóc",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "thai-binh/den-dong-bang",
+   "name": "Đền Đồng Bằng",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "thai-binh/nha-ngoi",
+   "name": "Nhà ngói ba gian",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "thai-binh/le-quy-don",
+   "name": "Đền Lê Quý Đôn",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "thai-binh/may-cay",
+   "name": "Máy cày",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "thai-binh/den-tran",
+   "name": "Đền Trần Thái Bình",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "thai-binh/choi-vit",
+   "name": "Chòi canh vịt",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "thai-binh/dinh-lang",
+   "name": "Đình làng",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "thai-binh/dong-rom",
+   "name": "Đống rơm",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "thai-binh/nha-tho",
+   "name": "Nhà thờ chính tòa Thái Bình",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "thai-binh/canh-ca",
+   "name": "Quán canh cá Quỳnh Côi",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "thai-binh/kho-thoc",
+   "name": "Kho thóc hợp tác xã",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "thai-binh/det-chieu",
+   "name": "Khung dệt chiếu cói",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "thai-binh/cau-tan-de",
+   "name": "Cầu Tân Đệ",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "thai-binh/cay-da",
+   "name": "Cây đa giếng nước",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "thai-binh/tram-bom",
+   "name": "Trạm bơm thủy lợi",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "thai-binh/banh-cay",
+   "name": "Bánh cáy làng Nguyễn",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "thai-binh/nha-may-dien",
+   "name": "Nhà máy điện Thái Bình",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "thai-binh/trau",
+   "name": "Trâu cày",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "thai-binh/lau-bach-thuan",
+   "name": "Làng vườn Bách Thuận",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "thai-binh/gac-chuong-keo",
+   "name": "Gác chuông chùa Keo",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "thai-binh/bg-lua-chin",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-dong-rom",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-luy-tre",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-mai-lang",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-phi-lao",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-de",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-kenh",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-nha-tho-xa",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "thai-binh/bg-lua-xanh",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "paddy"
+ }
+}

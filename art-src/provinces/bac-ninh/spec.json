@@ -1,0 +1,355 @@
+{
+ "id": "bac-ninh",
+ "ground": {
+  "type": "village",
+  "path": "#b5523b",
+  "pathDk": "#8e3d2c",
+  "grass": "#72c45c"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ]
+ },
+ "buildings": [
+  {
+   "id": "thuyen-quan-ho",
+   "name": "Thuyền hát quan họ",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 13,
+   "w": 26
+  },
+  {
+   "id": "but-thap",
+   "name": "Chùa Bút Tháp",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 32,
+   "w": 30
+  },
+  {
+   "id": "cay-da",
+   "name": "Cây đa đầu làng",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 30,
+   "w": 26
+  },
+  {
+   "id": "dinh-bang",
+   "name": "Đình Đình Bảng",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "banh-phu-the",
+   "name": "Bánh phu thê Đình Bảng",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "hoa-phong",
+   "name": "Tháp Hòa Phong – chùa Dâu",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 36,
+   "w": 22
+  },
+  {
+   "id": "go-dong-ky",
+   "name": "Đồ gỗ Đồng Kỵ",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 18,
+   "w": 26
+  },
+  {
+   "id": "ba-chua-kho",
+   "name": "Đền Bà Chúa Kho",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 30,
+   "w": 28
+  },
+  {
+   "id": "chum-phu-lang",
+   "name": "Gốm Phù Lãng",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 13,
+   "w": 22
+  },
+  {
+   "id": "chua-phat-tich",
+   "name": "Chùa Phật Tích",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "nem-bui",
+   "name": "Quán nem Bùi",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "lang-kdv",
+   "name": "Lăng Kinh Dương Vương",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "lo-phu-lang",
+   "name": "Lò gốm Phù Lãng",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 16,
+   "w": 24
+  },
+  {
+   "id": "van-mieu",
+   "name": "Văn miếu Bắc Ninh",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "trau-cau",
+   "name": "Mâm trầu cau",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "dinh-diem",
+   "name": "Đình làng Diềm",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "tranh-dong-ho",
+   "name": "Làng tranh Đông Hồ",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 18,
+   "w": 26
+  },
+  {
+   "id": "cong-thanh",
+   "name": "Cổng thành cổ Bắc Ninh",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "xe-tranh",
+   "name": "Xe đạp chở tranh",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "gieng-ngoc",
+   "name": "Giếng Ngọc làng Diềm",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 22,
+   "w": 26
+  },
+  {
+   "id": "nha-chua",
+   "name": "Nhà chứa quan họ",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 20,
+   "w": 26
+  },
+  {
+   "id": "nha-may",
+   "name": "Khu công nghiệp điện tử",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "gieng-lang",
+   "name": "Giếng làng",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 13,
+   "w": 18
+  },
+  {
+   "id": "cong-lang",
+   "name": "Cổng làng Đình Bảng",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 26,
+   "w": 26
+  },
+  {
+   "id": "den-do",
+   "name": "Đền Đô – Lý Bát Đế",
+   "sheet": "a",
+   "cell": 6,
+   "row": "back",
+   "pos": 6,
+   "h": 34,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "luy-tre",
+   "sheet": "d",
+   "cell": 0,
+   "h": 20,
+   "w": 44,
+   "x": 20
+  },
+  {
+   "id": "ao-sen",
+   "sheet": "d",
+   "cell": 1,
+   "h": 12,
+   "w": 44,
+   "x": 58
+  },
+  {
+   "id": "mai-lang",
+   "sheet": "d",
+   "cell": 2,
+   "h": 16,
+   "w": 44,
+   "x": 95
+  },
+  {
+   "id": "song-cau",
+   "sheet": "d",
+   "cell": 3,
+   "h": 12,
+   "w": 50,
+   "x": 132
+  },
+  {
+   "id": "doi-phat-tich",
+   "sheet": "d",
+   "cell": 4,
+   "h": 24,
+   "w": 44,
+   "x": 170
+  },
+  {
+   "id": "cay-gao",
+   "sheet": "d",
+   "cell": 5,
+   "h": 26,
+   "w": 26,
+   "x": 208
+  },
+  {
+   "id": "nha-may-xa",
+   "sheet": "d",
+   "cell": 6,
+   "h": 18,
+   "w": 40,
+   "x": 245
+  },
+  {
+   "id": "lua",
+   "sheet": "d",
+   "cell": 7,
+   "h": 10,
+   "w": 50,
+   "x": 282
+  },
+  {
+   "id": "dinh-xa",
+   "sheet": "d",
+   "cell": 8,
+   "h": 18,
+   "w": 34,
+   "x": 320
+  }
+ ]
+}

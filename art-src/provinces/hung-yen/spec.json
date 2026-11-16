@@ -1,0 +1,355 @@
+{
+ "id": "hung-yen",
+ "ground": {
+  "type": "village",
+  "path": "#b4a184",
+  "pathDk": "#958265",
+  "grass": "#70c25b"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ]
+ },
+ "buildings": [
+  {
+   "id": "ao-sen",
+   "name": "Ao sen Bán Nguyệt",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 11,
+   "w": 26
+  },
+  {
+   "id": "den-da-hoa",
+   "name": "Đền Đa Hòa",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "xe-nhan",
+   "name": "Xe đạp chở nhãn",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "da-trach",
+   "name": "Đền Dạ Trạch",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "gieng-co",
+   "name": "Giếng cổ",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 13,
+   "w": 18
+  },
+  {
+   "id": "thien-hau",
+   "name": "Đền Thiên Hậu",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "che-sen",
+   "name": "Quán chè sen long nhãn",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "thai-lac",
+   "name": "Chùa Thái Lạc",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "nha-co",
+   "name": "Nhà cổ Phố Hiến",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 20,
+   "w": 26
+  },
+  {
+   "id": "den-tran",
+   "name": "Đền Trần Hưng Yên",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "ga-dong-tao",
+   "name": "Gà Đông Tảo",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 14,
+   "w": 18
+  },
+  {
+   "id": "cau-nom",
+   "name": "Cầu đá làng Nôm",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 18,
+   "w": 30
+  },
+  {
+   "id": "tuong-ban",
+   "name": "Tương Bần",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 13,
+   "w": 22
+  },
+  {
+   "id": "den-mau",
+   "name": "Đền Mẫu",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "long-nhan",
+   "name": "Nong phơi long nhãn",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 10,
+   "w": 26
+  },
+  {
+   "id": "dinh-nom",
+   "name": "Đình làng Nôm",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "sap-nhan",
+   "name": "Sạp nhãn lồng",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "van-mieu",
+   "name": "Văn miếu Xích Đằng",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "huong-tram",
+   "name": "Làng hương",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 16,
+   "w": 26
+  },
+  {
+   "id": "cong-nom",
+   "name": "Cổng làng Nôm",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 26,
+   "w": 26
+  },
+  {
+   "id": "cay-nhan",
+   "name": "Cây nhãn lồng",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 28,
+   "w": 26
+  },
+  {
+   "id": "ecopark",
+   "name": "Tòa nhà Ecopark",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 40,
+   "w": 24
+  },
+  {
+   "id": "cay-da",
+   "name": "Cây đa bến nước",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 28,
+   "w": 26
+  },
+  {
+   "id": "cho-pho-hien",
+   "name": "Chợ Phố Hiến xưa",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "chua-chuong",
+   "name": "Chùa Chuông",
+   "sheet": "a",
+   "cell": 6,
+   "row": "back",
+   "pos": 6,
+   "h": 34,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "vuon-nhan",
+   "sheet": "d",
+   "cell": 0,
+   "h": 20,
+   "w": 44,
+   "x": 20
+  },
+  {
+   "id": "de-song-hong",
+   "sheet": "d",
+   "cell": 1,
+   "h": 14,
+   "w": 50,
+   "x": 58
+  },
+  {
+   "id": "luy-tre",
+   "sheet": "d",
+   "cell": 2,
+   "h": 20,
+   "w": 40,
+   "x": 95
+  },
+  {
+   "id": "mai-lang",
+   "sheet": "d",
+   "cell": 3,
+   "h": 16,
+   "w": 40,
+   "x": 132
+  },
+  {
+   "id": "ho-ban-nguyet",
+   "sheet": "d",
+   "cell": 4,
+   "h": 12,
+   "w": 44,
+   "x": 170
+  },
+  {
+   "id": "lua",
+   "sheet": "d",
+   "cell": 5,
+   "h": 10,
+   "w": 50,
+   "x": 208
+  },
+  {
+   "id": "ecopark-xa",
+   "sheet": "d",
+   "cell": 6,
+   "h": 26,
+   "w": 40,
+   "x": 245
+  },
+  {
+   "id": "cau-yen-lenh",
+   "sheet": "d",
+   "cell": 7,
+   "h": 14,
+   "w": 50,
+   "x": 282
+  },
+  {
+   "id": "bai-chuoi",
+   "sheet": "d",
+   "cell": 8,
+   "h": 18,
+   "w": 40,
+   "x": 320
+  }
+ ]
+}

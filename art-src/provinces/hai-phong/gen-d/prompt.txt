@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of HAI PHONG city (port city of red flamboyant flowers, Cat Ba, Do Son), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+
+Row 1, left to right:
+1. Limestone karst islands of Lan Ha bay rising from the sea (low: wider than tall).
+2. Far container cranes at the port (low: wider than tall).
+3. A big container ship on the sea (low: wider than tall).
+
+Row 2, left to right:
+4. A row of red flamboyant trees (low: wider than tall).
+5. Green hills of Do Son peninsula by the sea (low: wider than tall).
+6. Far modern high-rise buildings (low: wider than tall).
+
+Row 3, left to right:
+7. A far long cable-stayed bridge over the sea (low: wider than tall).
+8. Forested green mountains of Cat Ba island (low: wider than tall).
+9. Calm sea with small fishing boats (low: wider than tall).

@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of BAC NINH province (Kinh Bac, quan ho folk songs, Dong Ho paintings), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+
+Row 1, left to right:
+1. Kinh Duong Vuong mausoleum: a stone tomb with a small curved-roof pavilion and stone pillars.
+2. Diem village communal house, the cradle of quan ho: old wooden hall with curved tile roof, beside a round well.
+3. Ngoc well of Diem village: a round stone well with a little tiled roof on four pillars.
+
+Row 2, left to right:
+4. An old Kinh Bac village gate: brick gateway with a small curved tile roof, moss, banyan roots.
+5. A traditional three-room quan ho house with dark wooden doors, tile roof, a pair of conical hats and a tray of betel on the porch.
+6. A Dong Ho folk painting stall with colorful woodblock prints of pigs, roosters and children hung on strings (pictures only, no writing) (low: wider than tall).
+
+Row 3, left to right:
+7. A small Phu Lang pottery workshop with a wheel and rows of eel-skin brown glazed pots (low: wider than tall).
+8. A display of Phu Lang brown and green glazed vases and jars (low: wider than tall).
+9. A stall of square husband-and-wife cakes wrapped in green leaves tied with red strings, stacked high (low: wider than tall).

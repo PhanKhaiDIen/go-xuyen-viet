@@ -1,0 +1,423 @@
+{
+ "img": "art/vinh-phuc.png",
+ "frames": {
+  "vinh-phuc/binh-son": [
+   0,
+   0,
+   34,
+   88
+  ],
+  "vinh-phuc/truyen-hinh": [
+   36,
+   0,
+   32,
+   80
+  ],
+  "vinh-phuc/nha-tho-da": [
+   70,
+   0,
+   52,
+   64
+  ],
+  "vinh-phuc/thac-bac": [
+   124,
+   0,
+   52,
+   54
+  ],
+  "vinh-phuc/nha-nghi": [
+   178,
+   0,
+   40,
+   48
+  ],
+  "vinh-phuc/ha-tien": [
+   220,
+   0,
+   60,
+   46
+  ],
+  "vinh-phuc/den-thuong": [
+   282,
+   0,
+   56,
+   44
+  ],
+  "vinh-phuc/thong": [
+   340,
+   0,
+   40,
+   44
+  ],
+  "vinh-phuc/biet-thu": [
+   382,
+   0,
+   60,
+   44
+  ],
+  "vinh-phuc/dai-lai": [
+   444,
+   0,
+   60,
+   44
+  ],
+  "vinh-phuc/tay-thien": [
+   0,
+   90,
+   64,
+   42
+  ],
+  "vinh-phuc/dinh-huong-canh": [
+   66,
+   90,
+   60,
+   40
+  ],
+  "vinh-phuc/lo-gom": [
+   128,
+   90,
+   60,
+   36
+  ],
+  "vinh-phuc/bg-deo": [
+   190,
+   90,
+   80,
+   36
+  ],
+  "vinh-phuc/ca-phe-may": [
+   272,
+   90,
+   48,
+   34
+  ],
+  "vinh-phuc/bg-doi-xanh": [
+   322,
+   90,
+   88,
+   34
+  ],
+  "vinh-phuc/ong-nhom": [
+   412,
+   90,
+   20,
+   32
+  ],
+  "vinh-phuc/cong-lang": [
+   434,
+   90,
+   52,
+   32
+  ],
+  "vinh-phuc/bg-nui-tam-dao": [
+   0,
+   134,
+   100,
+   32
+  ],
+  "vinh-phuc/bg-tre": [
+   102,
+   134,
+   60,
+   32
+  ],
+  "vinh-phuc/bg-cot-ang-ten": [
+   164,
+   134,
+   40,
+   32
+  ],
+  "vinh-phuc/dinh-tho-tang": [
+   206,
+   134,
+   64,
+   30
+  ],
+  "vinh-phuc/com-lam": [
+   272,
+   134,
+   40,
+   30
+  ],
+  "vinh-phuc/bg-rung-thong": [
+   314,
+   134,
+   80,
+   30
+  ],
+  "vinh-phuc/xe-su-su": [
+   396,
+   134,
+   46,
+   28
+  ],
+  "vinh-phuc/nha-san-diu": [
+   444,
+   134,
+   48,
+   28
+  ],
+  "vinh-phuc/nuong-dem": [
+   0,
+   168,
+   48,
+   28
+  ],
+  "vinh-phuc/bg-dai-lai": [
+   50,
+   168,
+   92,
+   28
+  ],
+  "vinh-phuc/cam-tu-cau": [
+   144,
+   168,
+   52,
+   26
+  ],
+  "vinh-phuc/su-su": [
+   198,
+   168,
+   48,
+   26
+  ],
+  "vinh-phuc/bg-biet-thu-xa": [
+   248,
+   168,
+   60,
+   26
+  ],
+  "vinh-phuc/chum-gom": [
+   310,
+   168,
+   44,
+   22
+  ],
+  "vinh-phuc/cot-km": [
+   356,
+   168,
+   24,
+   22
+  ],
+  "vinh-phuc/bg-may": [
+   382,
+   168,
+   92,
+   22
+  ]
+ },
+ "buildings": [
+  {
+   "key": "vinh-phuc/chum-gom",
+   "name": "Chum vại Hương Canh",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "vinh-phuc/thac-bac",
+   "name": "Thác Bạc",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "vinh-phuc/xe-su-su",
+   "name": "Xe máy chở su su",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "vinh-phuc/ha-tien",
+   "name": "Chùa Hà Tiên",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "vinh-phuc/nha-san-diu",
+   "name": "Nhà người Sán Dìu",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "vinh-phuc/den-thuong",
+   "name": "Đền Thượng Tây Thiên",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "vinh-phuc/thong",
+   "name": "Cây thông Tam Đảo",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "vinh-phuc/dinh-tho-tang",
+   "name": "Đình Thổ Tang",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "vinh-phuc/ca-phe-may",
+   "name": "Cà phê ngắm mây",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "vinh-phuc/tay-thien",
+   "name": "Thiền viện Tây Thiên",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "vinh-phuc/cot-km",
+   "name": "Cột cây số Tam Đảo",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "vinh-phuc/dinh-huong-canh",
+   "name": "Đình Hương Canh",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "vinh-phuc/nha-nghi",
+   "name": "Nhà nghỉ phố núi",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "vinh-phuc/nha-tho-da",
+   "name": "Nhà thờ đá Tam Đảo",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "vinh-phuc/cam-tu-cau",
+   "name": "Vườn cẩm tú cầu",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "vinh-phuc/lo-gom",
+   "name": "Lò gốm Hương Canh",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "vinh-phuc/su-su",
+   "name": "Sạp su su Tam Đảo",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "vinh-phuc/biet-thu",
+   "name": "Biệt thự Pháp Tam Đảo",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "vinh-phuc/com-lam",
+   "name": "Bếp cơm lam",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "vinh-phuc/dai-lai",
+   "name": "Khu nghỉ Đại Lải",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "vinh-phuc/nuong-dem",
+   "name": "Quầy nướng đêm Tam Đảo",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "vinh-phuc/truyen-hinh",
+   "name": "Tháp truyền hình Tam Đảo",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "vinh-phuc/ong-nhom",
+   "name": "Ống nhòm ngắm cảnh",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "vinh-phuc/cong-lang",
+   "name": "Cổng làng Sán Dìu",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "vinh-phuc/binh-son",
+   "name": "Tháp Bình Sơn",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "vinh-phuc/bg-nui-tam-dao",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-rung-thong",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-may",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-dai-lai",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-doi-xanh",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-biet-thu-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-tre",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-deo",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-phuc/bg-cot-ang-ten",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b9a78a",
+  "pathDk": "#9c8a6c",
+  "grass": "#6fbf5a"
+ }
+}

@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of BAC NINH province (Kinh Bac, quan ho folk songs, Dong Ho paintings), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+
+Row 1, left to right:
+1. A modern electronics factory building, white and blue glass walls, flat roof (no logos, no writing).
+2. Bac Ninh ancient citadel gate: thick stone wall with an arched gate and a small watch pavilion on top.
+3. Bac Ninh Temple of Literature on a hill: grand wooden hall with double curved tile roof and red pillars.
+
+Row 2, left to right:
+4. Phat Tich pagoda: wooden main hall with curved tile roof and a big white stone Buddha statue on a pedestal in front.
+5. Hoa Phong tower of Dau pagoda: a three-storey square red-brick tower with arched openings and small curved roofs on each tier (TALL: clearly taller than wide).
+6. But Thap pagoda: dark wooden halls with curved roofs beside a slim five-tier carved grey stone stupa.
+
+Row 3, left to right:
+7. Do Temple of the eight Ly kings: a grand red-and-gold gate (Ngu Long mon) with three arches and layered curved tile roofs with dragons on the ridge.
+8. Dinh Bang communal house: a massive ancient ironwood hall with an enormous sweeping dark tile roof that almost reaches the ground, dragon-tipped corners.
+9. Ba Chua Kho temple on a hillside: red and gold temple hall with curved tile roof, stone steps, lanterns.
