@@ -42,6 +42,20 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 - Biểu tượng (toast, bộ sưu tập) dùng `prepIcon()` cũng 2x.
 - `?demo=200` giả lập 200 phím/giây; `window.__langgo` (keyIn, openChest, openCollection, state, rt, spawnChest) để thử.
 
+## Hành trình 63 tỉnh
+
+- `src/renderer/provinces.js`: `PROVINCES` = 63 tỉnh CŨ (người dùng chọn, trước sáp nhập 7/2025) — id, tên, vùng
+  (`REGIONS` 8 vùng), toạ độ tỉnh lỵ gần đúng, địa danh nổi bật; `distKm`, `nextStations(cur, visited, 3)` = 3 ga gần
+  nhất chưa đi (người chơi tự chọn ga).
+- Save v2: `S.journey {home, cur, visited, stamps {id: {day, keys}}, keysHere, pending, done}`; save v1 tự nâng cấp,
+  chưa có `cur` thì hiện bảng chọn quê (bắt buộc). Làng cũ thành làng quê.
+- Xây đủ 10 công trình = xong tỉnh → `finishProvince` đóng dấu, `pending` → nút "Lên tàu" → `openStations` →
+  `boardTrain` (7 giây, `drawTrain` vẽ bằng code) → giữa chuyến `arrive` xoá nhà, giữ cư dân/thú/đồ/rương.
+  Khi chờ tàu không xây (`canBuild`), phím vẫn dồn tiến độ tối đa 1 công trình. Đi hết 63 tỉnh → `done`, quay lại
+  nâng cấp + lễ hội như cũ.
+- Thử: `__langgo.startJourney('hue')`, `openStations()`, `boardTrain(id)`, `openHomePick()`.
+- Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ), hình riêng từng tỉnh (Codex, hỏi trước từng đợt).
+
 ## Art (sprite do Codex vẽ)
 
 - 3 sheet nền magenta: `gen-buildings` (11 công trình, 4×3), `gen-props` (9 trang trí + 4 thú + 2 rương, 4×4),
