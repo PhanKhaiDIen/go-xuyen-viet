@@ -1,7 +1,7 @@
 """Nội dung vùng Tây Nguyên (5 tỉnh) cho make_prompts.py.
 
 Quy tắc như content_btb.py: tối đa 4 công trình tâm linh / tỉnh; món chung của vùng chỉ MỘT tỉnh: cà phê, voi, nhà dài,
-rượu cần (Đắk Lắk); nhà rông, gùi, gỏi lá (Kon Tum); cao su, nhà mồ, cồng chiêng, dã quỳ (Gia Lai); tiêu, mắc-ca,
+rượu cần (Đắk Lắk); nhà rông, gùi, gỏi lá (Kon Tum); cao su, nhà mồ, cồng chiêng, khèn bầu, dã quỳ (Gia Lai); tiêu, mắc-ca,
 sầu riêng, bô-xít, hang núi lửa, thác (Đắk Nông); trà, dâu, nhà kính hoa, thông (Lâm Đồng). Mỗi tỉnh một palette.
 Làm "ẢNH TRƯỚC": địa danh mang tên thật đều có ảnh Wikimedia đã soát (landmarks_tn.py, trường thứ 6 "real");
 mọi mục khác là nghề, món ăn, thiên nhiên, đời sống, không mang tên công trình.
@@ -86,8 +86,8 @@ PROVINCES = [
             ("bap-nuong", "Ngô nướng", 10, 16, "grilled corn cobs on a small charcoal stove"),
             ("bo-mot-nang", "Bò một nắng", 10, 18, "strips of sun-dried beef hanging on a bamboo rack with a dish of ant salt"),
             ("cay-cao-su", "Chén cao su", 12, 16, "a tapped rubber tree trunk with a spiral cut and a cup of white latex"),
-            ("hoa-da-quy", "Hoa dã quỳ", 12, 18, "a bush of bright yellow wild sunflowers"),
-            ("che-ruou", "Ché rượu", 12, 14, "a tall brown glazed clay wine jar"),
+            ("khen-bau", "Khèn bầu", 14, 14, "a Jarai gourd mouth-organ: a round dried brown gourd with six long bamboo pipes sticking up from it"),
+            ("bo-mia", "Bó mía An Khê", 14, 16, "bundles of tall purple-green sugarcane stalks tied with rope"),
             ("xe-cong-nong", "Xe công nông", 14, 24, "a small farm tractor-truck loaded with sacks of pepper, facing right"),
             ("trong-gl", "Trống da", 12, 18, "a big double-headed wooden drum on a stand"),
             ("banh-can", "Bánh căn", 10, 18, "small clay molds of round rice cakes over a charcoal stove"),
@@ -125,8 +125,8 @@ PROVINCES = [
         ],
         "front": [
             ("phin", "Cà phê phin", 12, 14, "a metal phin coffee filter dripping into a glass with ice"),
-            ("voi", "Voi Bản Đôn", 22, 26, "an Asian elephant with a wooden howdah seat on its back, facing right"),
-            ("ruou-can", "Ché rượu cần", 14, 16, "a big clay rice wine jar with three long curved bamboo straws"),
+            ("ca-cao", "Quả ca cao", 12, 16, "a big yellow-orange cacao pod and a second pod cut open showing white beans"),
+            ("coi-xay", "Cối xay cà phê", 12, 14, "an old hand-crank wooden coffee grinder with a brass hopper full of roasted beans"),
             ("bao-ca-phe", "Bao cà phê", 12, 20, "a stack of jute sacks of green coffee beans"),
             ("sinh-to-bo", "Sinh tố bơ", 12, 14, "a tall glass of green avocado smoothie and two halved avocados"),
             ("ga-nuong", "Gà nướng", 10, 18, "a whole chicken grilled on a bamboo spit over coals"),
@@ -162,7 +162,7 @@ PROVINCES = [
             ("nha-mnong", "Nhà M'Nông", 22, 32, "a low M'Nong house with a big thatched roof reaching almost to the ground"),
             ("dray-sap", "Thác Dray Sáp", 30, 34, "the Dray Sap waterfall", R),
             ("vuon-macca", "Vườn mắc-ca", 30, 26, "a macadamia tree with round green nuts"),
-            ("thuy-dien-dn", "Đập thủy điện", 22, 32, "a hydropower dam with a road on top and a lake behind"),
+            ("xuong-hat-dieu", "Xưởng hạt điều", 24, 30, "a small cashew processing shed with a tin roof, round trays of drying cashew nuts and a basket of red and yellow cashew apples"),
             ("lo-say-tieu", "Sân phơi tiêu", 14, 32, "a yard of black peppercorns drying on tarps with a wooden rake"),
             ("tram-dia-chat", "Trạm công viên địa chất", 24, 28, "a small modern visitor center with a big stone-shaped roof and a blank sign panel"),
             ("rung-tre", "Rừng tre nứa", 32, 24, "a dense clump of tall green bamboo"),

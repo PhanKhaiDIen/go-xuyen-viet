@@ -152,14 +152,14 @@
    "w": 32
   },
   {
-   "id": "ruou-can",
-   "name": "Ché rượu cần",
+   "id": "coi-xay",
+   "name": "Cối xay cà phê",
    "sheet": "b",
    "cell": 6,
    "row": "front",
    "pos": 2,
-   "h": 14,
-   "w": 16
+   "h": 12,
+   "w": 14
   },
   {
    "id": "khai-doan",
@@ -192,14 +192,14 @@
    "w": 28
   },
   {
-   "id": "voi",
-   "name": "Voi Bản Đôn",
+   "id": "ca-cao",
+   "name": "Quả ca cao",
    "sheet": "b",
    "cell": 5,
    "row": "front",
    "pos": 1,
-   "h": 22,
-   "w": 26
+   "h": 12,
+   "w": 16
   },
   {
    "id": "san-phoi",

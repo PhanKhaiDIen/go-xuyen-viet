@@ -92,14 +92,14 @@
    "w": 32
   },
   {
-   "id": "hoa-da-quy",
-   "name": "Hoa dã quỳ",
+   "id": "khen-bau",
+   "name": "Khèn bầu",
    "sheet": "c",
    "cell": 2,
    "row": "front",
    "pos": 7,
-   "h": 12,
-   "w": 18
+   "h": 14,
+   "w": 14
   },
   {
    "id": "quan-pho-kho",
@@ -132,14 +132,14 @@
    "w": 26
   },
   {
-   "id": "che-ruou",
-   "name": "Ché rượu",
+   "id": "bo-mia",
+   "name": "Bó mía An Khê",
    "sheet": "c",
    "cell": 3,
    "row": "front",
    "pos": 8,
-   "h": 12,
-   "w": 14
+   "h": 14,
+   "w": 16
   },
   {
    "id": "bui-da-quy",
