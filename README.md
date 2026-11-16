@@ -33,7 +33,8 @@ npm run dist:win    # đóng gói bản Windows (zip)
 ```
 
 - `src/main.js`: cửa sổ trong suốt luôn nằm trên cùng, bộ đếm phím toàn hệ thống (`uiohook-napi`), khay hệ thống, lưu dữ liệu.
-- `src/renderer/art.js`: toàn bộ hình pixel được vẽ bằng code (nhà, cư dân, thú, đồ trang trí).
+- `src/renderer/art.js`: vẽ làng từ sprite trong `sprites.png` (nhà, cư dân, thú, đồ trang trí); thiếu ảnh thì tự vẽ bằng code.
+- `art-src/`: ảnh gốc do Codex vẽ, prompt và `build_atlas.py` để dựng lại `sprites.png` / `sprites.js`.
 - `src/renderer/game.js`: logic game (xây dựng, rương, độ hiếm, chuỗi ngày, cư dân).
 - Có thể mở thẳng `src/renderer/index.html?demo=200` trong trình duyệt để xem thử. Trang sẽ giả lập 200 phím mỗi giây.
 
