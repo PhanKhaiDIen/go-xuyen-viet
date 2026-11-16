@@ -1,207 +1,207 @@
 {
  "img": "art/thai-binh.png",
  "frames": {
-  "thai-binh/gac-chuong-keo": [
-   0,
-   0,
-   52,
-   68
-  ],
   "thai-binh/nha-tho": [
-   54,
+   0,
    0,
    52,
    54
   ],
   "thai-binh/nha-may-dien": [
-   108,
+   54,
    0,
    52,
    46
   ],
+  "thai-binh/bao-tang": [
+   108,
+   0,
+   64,
+   42
+  ],
   "thai-binh/lo-gach": [
-   162,
+   174,
    0,
    52,
    42
   ],
+  "thai-binh/nha-van-hoa": [
+   228,
+   0,
+   64,
+   42
+  ],
   "thai-binh/bu-nhin": [
-   216,
+   294,
    0,
    32,
    40
   ],
-  "thai-binh/den-dong-bang": [
-   250,
-   0,
-   60,
-   40
-  ],
-  "thai-binh/den-tran": [
-   312,
-   0,
-   64,
-   40
-  ],
   "thai-binh/loa-lang": [
-   378,
+   328,
    0,
    24,
    40
   ],
   "thai-binh/bg-phi-lao": [
-   404,
+   354,
    0,
    88,
    40
   ],
+  "thai-binh/chua-keo": [
+   444,
+   0,
+   64,
+   38
+  ],
   "thai-binh/choi-vit": [
    0,
-   70,
+   56,
    44,
    36
   ],
   "thai-binh/dong-rom": [
    46,
-   70,
+   56,
    44,
    36
   ],
   "thai-binh/tram-bom": [
    92,
-   70,
+   56,
    56,
    34
   ],
   "thai-binh/truong-lang": [
    150,
-   70,
+   56,
    64,
    34
   ],
   "thai-binh/canh-ca": [
    216,
-   70,
+   56,
    44,
    32
   ],
   "thai-binh/lau-bach-thuan": [
    262,
-   70,
+   56,
    56,
    32
   ],
   "thai-binh/bg-canh-co": [
    320,
-   70,
+   56,
    70,
    32
   ],
   "thai-binh/xe-lua": [
    392,
-   70,
+   56,
    48,
    30
   ],
-  "thai-binh/may-gat": [
+  "thai-binh/den-mau": [
    442,
-   70,
+   56,
+   60,
+   30
+  ],
+  "thai-binh/may-gat": [
+   0,
+   94,
    56,
    30
   ],
   "thai-binh/bg-dien-cao-the": [
-   0,
-   108,
+   58,
+   94,
    60,
    30
   ],
   "thai-binh/cho-que": [
-   62,
-   108,
+   120,
+   94,
    64,
    28
   ],
   "thai-binh/bg-dong-rom-xa": [
-   128,
-   108,
+   186,
+   94,
    80,
    28
   ],
   "thai-binh/kho-thoc": [
-   210,
-   108,
+   268,
+   94,
    64,
    26
   ],
   "thai-binh/det-chieu": [
-   276,
-   108,
+   334,
+   94,
    52,
    26
   ],
-  "thai-binh/cau-tan-de": [
-   330,
-   108,
-   64,
-   26
-  ],
   "thai-binh/banh-cay": [
-   396,
-   108,
+   388,
+   94,
    44,
    26
   ],
   "thai-binh/cang-ca": [
-   442,
-   108,
+   434,
+   94,
    64,
    24
   ],
   "thai-binh/bg-lua-chin": [
    0,
-   140,
+   126,
    70,
    24
   ],
   "thai-binh/bg-de": [
    72,
-   140,
+   126,
    62,
    24
   ],
   "thai-binh/may-cay": [
    136,
-   140,
+   126,
    44,
    22
   ],
   "thai-binh/phoi-thoc": [
    182,
-   140,
+   126,
    42,
    20
   ],
   "thai-binh/bg-kenh": [
    226,
-   140,
+   126,
    68,
    20
   ],
   "thai-binh/bg-lua-xanh": [
    296,
-   140,
+   126,
    68,
    20
   ],
   "thai-binh/bg-bien-dong-chau": [
    366,
-   140,
+   126,
    64,
    20
   ],
   "thai-binh/trau": [
    432,
-   140,
+   126,
    44,
    18
   ]
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "thai-binh/den-dong-bang",
-   "name": "Đền Đồng Bằng",
+   "key": "thai-binh/den-mau",
+   "name": "Đền Mẫu Thái Bình",
    "row": "back",
    "pos": 7
   },
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "thai-binh/den-tran",
-   "name": "Đền Trần Thái Bình",
+   "key": "thai-binh/bao-tang",
+   "name": "Bảo tàng Thái Bình",
    "row": "back",
    "pos": 4
   },
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "thai-binh/cau-tan-de",
-   "name": "Cầu Tân Đệ",
+   "key": "thai-binh/nha-van-hoa",
+   "name": "Nhà văn hóa Lao động",
    "row": "back",
    "pos": 1
   },
@@ -352,8 +352,8 @@
    "pos": 12
   },
   {
-   "key": "thai-binh/gac-chuong-keo",
-   "name": "Gác chuông chùa Keo",
+   "key": "thai-binh/chua-keo",
+   "name": "Chùa Keo",
    "row": "back",
    "pos": 6
   }

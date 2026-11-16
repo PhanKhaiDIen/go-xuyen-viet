@@ -28,6 +28,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -42,14 +46,14 @@
    "w": 22
   },
   {
-   "id": "thien-hau",
-   "name": "Đền Thiên Hậu",
-   "sheet": "a",
-   "cell": 5,
+   "id": "den-da-hoa",
+   "name": "Đền Đa Hòa",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 5,
-   "h": 30,
-   "w": 30
+   "h": 28,
+   "w": 32
   },
   {
    "id": "huong-tram",
@@ -62,14 +66,14 @@
    "w": 26
   },
   {
-   "id": "cau-nom",
-   "name": "Cầu đá làng Nôm",
-   "sheet": "a",
-   "cell": 7,
+   "id": "nha-kinh-van-giang",
+   "name": "Nhà kính hoa cây cảnh Văn Giang",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 7,
-   "h": 20,
-   "w": 30
+   "h": 22,
+   "w": 32
   },
   {
    "id": "ga-dong-tao",
@@ -122,14 +126,14 @@
    "w": 22
   },
   {
-   "id": "den-mau",
-   "name": "Đền Mẫu",
-   "sheet": "a",
-   "cell": 3,
+   "id": "choi-vuon-nhan",
+   "name": "Vườn nhãn có chòi canh",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 3,
    "h": 28,
-   "w": 30
+   "w": 28
   },
   {
    "id": "kieu-ruoc",

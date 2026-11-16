@@ -52,8 +52,9 @@ SWAP = {
          "a plastic greenhouse full of rows of potted kumquat trees and flowers"),
     ],
     "ha-nam": [
-        ("tam-chuc", "ho-tam-chuc", "Hồ Tam Chúc", 30, 32,
-         "File:Hồ Tam Chúc.jpg", "Tam Chuc lake: steep limestone karst islands rising from calm water, as one compact scene"),
+        # Hồ Tam Chúc vẽ ra dẹt, nhỏ, trùng 2 ô Tam Chúc khác → cổng Đền Trần Thương làm công trình chính
+        ("tam-chuc", "den-tran-thuong", "Đền Trần Thương", 32, 32,
+         "File:Đền Trần Thương.jpg", "Tran Thuong temple: its old stone triple-arch gateway with small tiled roofs on top"),
         ("tam-quan", "ben-do", "Bến đò sông Đáy", 20, 32, None,
          "a river ferry landing with a wooden ferry boat and a small waiting shelter"),
         ("long-doi", "lo-voi", "Lò vôi thủ công", 30, 26, None,

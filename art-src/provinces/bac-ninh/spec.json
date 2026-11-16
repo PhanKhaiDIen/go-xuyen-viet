@@ -32,6 +32,10 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -166,13 +170,13 @@
    "w": 22
   },
   {
-   "id": "nha-hat-quan-ho",
-   "name": "Nhà hát Quan họ",
-   "sheet": "a",
-   "cell": 2,
+   "id": "tt-van-hoa",
+   "name": "Trung tâm văn hóa Kinh Bắc",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 2,
-   "h": 30,
+   "h": 26,
    "w": 32
   },
   {

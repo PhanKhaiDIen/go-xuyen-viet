@@ -1,207 +1,207 @@
 {
  "img": "art/hai-duong.png",
  "frames": {
-  "hai-duong/nha-tho": [
-   0,
-   0,
-   52,
-   74
-  ],
   "hai-duong/thap-nuoc": [
-   54,
+   0,
    0,
    32,
    68
   ],
   "hai-duong/xuong-banh": [
-   88,
+   34,
    0,
    60,
    48
   ],
   "hai-duong/con-son": [
-   150,
+   96,
    0,
    64,
    42
   ],
   "hai-duong/pha-lai": [
-   216,
+   162,
    0,
    60,
    42
   ],
+  "hai-duong/rung-thong": [
+   224,
+   0,
+   56,
+   42
+  ],
   "hai-duong/dao-co": [
-   278,
+   282,
    0,
    60,
    40
   ],
   "hai-duong/kiep-bac": [
-   340,
+   344,
    0,
    64,
    40
   ],
   "hai-duong/gom-chu-dau": [
-   406,
+   410,
    0,
    60,
    38
   ],
   "hai-duong/bg-doi-an-phu": [
    0,
-   76,
+   70,
    88,
    38
   ],
   "hai-duong/bg-nui-con-son": [
    90,
-   76,
+   70,
    100,
    36
   ],
-  "hai-duong/chu-van-an": [
-   192,
-   76,
-   52,
-   34
-  ],
   "hai-duong/cong-mo-trach": [
-   246,
-   76,
+   192,
+   70,
    52,
    34
   ],
   "hai-duong/banh-da-ke-sat": [
-   300,
-   76,
+   246,
+   70,
    48,
    34
   ],
   "hai-duong/cay-vai": [
-   350,
-   76,
+   296,
+   70,
    52,
    34
   ],
   "hai-duong/banh-dau-xanh": [
-   404,
-   76,
+   350,
+   70,
    48,
    34
   ],
   "hai-duong/can-vai": [
-   454,
-   76,
+   400,
+   70,
    44,
    32
   ],
   "hai-duong/ben-kinh-thay": [
-   0,
-   116,
+   446,
+   70,
    64,
    32
   ],
   "hai-duong/bg-vuon-vai": [
-   66,
-   116,
+   0,
+   110,
    88,
    32
   ],
   "hai-duong/ga": [
-   156,
-   116,
+   90,
+   110,
    64,
    30
   ],
   "hai-duong/bg-pha-lai-xa": [
-   222,
-   116,
+   156,
+   110,
    60,
    30
   ],
   "hai-duong/tuong-go": [
-   284,
-   116,
+   218,
+   110,
    44,
    28
   ],
   "hai-duong/bg-dao-co-xa": [
-   330,
-   116,
+   264,
+   110,
    80,
    28
   ],
   "hai-duong/bg-bai-ngo": [
-   412,
-   116,
+   346,
+   110,
    88,
    28
   ],
   "hai-duong/gieng": [
-   0,
-   150,
+   436,
+   110,
    26,
    26
   ],
   "hai-duong/gom-lam": [
-   28,
-   150,
+   464,
+   110,
    44,
    26
   ],
+  "hai-duong/van-mieu-mao-dien": [
+   0,
+   144,
+   64,
+   26
+  ],
   "hai-duong/banh-gai": [
-   74,
-   150,
+   66,
+   144,
    44,
    26
   ],
   "hai-duong/sap-vai": [
-   120,
-   150,
+   112,
+   144,
    48,
    26
   ],
   "hai-duong/cha-ruoi": [
-   170,
-   150,
+   162,
+   144,
    44,
    26
   ],
   "hai-duong/bg-cau-xa": [
-   216,
-   150,
+   208,
+   144,
    100,
    26
   ],
   "hai-duong/ruou-phu-loc": [
-   318,
-   150,
+   310,
+   144,
    44,
    24
   ],
   "hai-duong/bg-song-thai-binh": [
-   364,
-   150,
+   356,
+   144,
    88,
    24
   ],
   "hai-duong/ban-co-tien": [
-   454,
-   150,
+   446,
+   144,
    48,
    22
   ],
   "hai-duong/bg-choi-vai": [
    0,
-   178,
+   172,
    60,
    22
   ],
   "hai-duong/cau-phu-luong": [
    62,
-   178,
+   172,
    64,
    8
   ]
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "hai-duong/chu-van-an",
-   "name": "Đền Chu Văn An",
+   "key": "hai-duong/van-mieu-mao-dien",
+   "name": "Văn miếu Mao Điền",
    "row": "back",
    "pos": 4
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "hai-duong/nha-tho",
-   "name": "Nhà thờ chính tòa Hải Dương",
+   "key": "hai-duong/rung-thong",
+   "name": "Rừng thông Côn Sơn",
    "row": "back",
    "pos": 2
   },

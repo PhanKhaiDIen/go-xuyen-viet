@@ -25,38 +25,38 @@
    52,
    66
   ],
-  "vinh-phuc/nha-tho-da": [
+  "vinh-phuc/thap-chuong-tay-thien": [
    176,
    0,
-   52,
-   62
+   48,
+   56
   ],
   "vinh-phuc/tay-thien": [
-   230,
+   226,
    0,
    64,
    48
   ],
   "vinh-phuc/nha-nghi": [
-   296,
+   292,
    0,
    36,
    48
   ],
   "vinh-phuc/thong": [
-   334,
+   330,
    0,
    40,
    44
   ],
   "vinh-phuc/den-mau": [
-   376,
+   372,
    0,
    56,
    44
   ],
   "vinh-phuc/lo-gom": [
-   434,
+   430,
    0,
    60,
    44
@@ -73,32 +73,26 @@
    88,
    44
   ],
-  "vinh-phuc/truyen-hinh": [
-   152,
-   70,
-   32,
-   42
-  ],
   "vinh-phuc/bg-rung-thong": [
-   186,
+   152,
    70,
    80,
    40
   ],
   "vinh-phuc/kiem-lam": [
-   268,
+   234,
    70,
    56,
    38
   ],
   "vinh-phuc/bg-nui-tam-dao": [
-   326,
+   292,
    70,
    100,
    38
   ],
   "vinh-phuc/bg-duong-xi": [
-   428,
+   394,
    70,
    72,
    38
@@ -109,99 +103,105 @@
    68,
    36
   ],
-  "vinh-phuc/ong-nhom": [
+  "vinh-phuc/chua-thuong": [
    70,
+   116,
+   64,
+   34
+  ],
+  "vinh-phuc/ong-nhom": [
+   136,
    116,
    20,
    32
   ],
   "vinh-phuc/ca-phe-may": [
-   92,
+   158,
    116,
    48,
    30
   ],
   "vinh-phuc/com-lam": [
-   142,
+   208,
    116,
    42,
    30
   ],
   "vinh-phuc/nha-may-oto": [
-   186,
+   252,
    116,
    64,
    30
   ],
   "vinh-phuc/ben-dai-lai": [
-   252,
+   318,
    116,
    64,
    28
   ],
   "vinh-phuc/xe-su-su": [
-   318,
+   384,
    116,
    44,
    28
   ],
   "vinh-phuc/thien-nga": [
-   364,
+   430,
    116,
    42,
    28
   ],
   "vinh-phuc/bg-may": [
-   408,
-   116,
+   0,
+   154,
    92,
    28
   ],
   "vinh-phuc/bg-dai-lai": [
-   0,
+   94,
    154,
    86,
    28
   ],
   "vinh-phuc/bg-biet-thu-xa": [
-   88,
+   182,
    154,
    60,
    28
   ],
   "vinh-phuc/chum-gom": [
-   150,
+   244,
    154,
    44,
    26
   ],
   "vinh-phuc/nha-san-diu": [
-   196,
+   290,
    154,
    48,
    26
   ],
   "vinh-phuc/bg-cot-ang-ten": [
-   246,
+   340,
    154,
    40,
    26
   ],
   "vinh-phuc/cam-tu-cau": [
-   288,
+   382,
    154,
    52,
    24
   ],
   "vinh-phuc/su-su": [
-   342,
+   436,
    154,
    48,
    24
   ],
   "vinh-phuc/nuong-dem": [
-   392,
-   154,
+   0,
+   184,
    48,
    24
   ]
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "vinh-phuc/nha-tho-da",
-   "name": "Nhà thờ đá Tam Đảo",
+   "key": "vinh-phuc/thap-chuong-tay-thien",
+   "name": "Tháp chuông Tây Thiên",
    "row": "back",
    "pos": 2
   },
@@ -334,8 +334,8 @@
    "pos": 0
   },
   {
-   "key": "vinh-phuc/truyen-hinh",
-   "name": "Tháp truyền hình Tam Đảo",
+   "key": "vinh-phuc/chua-thuong",
+   "name": "Chùa Thượng Tây Thiên",
    "row": "back",
    "pos": 0
   },

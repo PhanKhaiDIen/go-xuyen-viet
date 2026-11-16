@@ -24,6 +24,10 @@
   "d": [
    3,
    3
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -38,14 +42,14 @@
    "w": 28
   },
   {
-   "id": "long-doi",
-   "name": "Chùa Long Đọi Sơn",
-   "sheet": "a",
-   "cell": 5,
+   "id": "lo-voi",
+   "name": "Lò vôi thủ công",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 5,
-   "h": 32,
-   "w": 28
+   "h": 30,
+   "w": 26
   },
   {
    "id": "lua-phoi",
@@ -58,13 +62,13 @@
    "w": 24
   },
   {
-   "id": "tam-quan",
-   "name": "Tam quan Tam Chúc",
-   "sheet": "a",
-   "cell": 7,
+   "id": "ben-do",
+   "name": "Bến đò sông Đáy",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 7,
-   "h": 32,
+   "h": 20,
    "w": 32
   },
   {
@@ -118,14 +122,14 @@
    "w": 20
   },
   {
-   "id": "cau-hong-phu",
-   "name": "Cầu Hồng Phú",
-   "sheet": "a",
+   "id": "khu-do-thi",
+   "name": "Khu đô thị mới Phủ Lý",
+   "sheet": "s1",
    "cell": 3,
    "row": "back",
    "pos": 3,
-   "h": 28,
-   "w": 32
+   "h": 36,
+   "w": 26
   },
   {
    "id": "sap-trong",
@@ -268,13 +272,13 @@
    "w": 28
   },
   {
-   "id": "tam-chuc",
-   "name": "Chùa Tam Chúc",
-   "sheet": "a",
-   "cell": 6,
+   "id": "den-tran-thuong",
+   "name": "Đền Trần Thương",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
-   "h": 40,
+   "h": 32,
    "w": 32
   }
  ],

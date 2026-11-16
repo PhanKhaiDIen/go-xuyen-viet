@@ -32,6 +32,10 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -166,14 +170,14 @@
    "w": 22
   },
   {
-   "id": "cho-rong",
-   "name": "Chợ Rồng",
-   "sheet": "a",
-   "cell": 2,
+   "id": "rap-chieu-bong",
+   "name": "Rạp chiếu bóng cũ",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 2,
    "h": 26,
-   "w": 32
+   "w": 30
   },
   {
    "id": "may-det",
@@ -276,10 +280,10 @@
    "w": 28
   },
   {
-   "id": "den-tran",
-   "name": "Đền Trần Nam Định",
-   "sheet": "a",
-   "cell": 6,
+   "id": "bui-chu",
+   "name": "Nhà thờ Bùi Chu",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 36,

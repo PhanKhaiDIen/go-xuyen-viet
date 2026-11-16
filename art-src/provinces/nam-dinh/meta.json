@@ -31,32 +31,32 @@
    56,
    62
   ],
-  "nam-dinh/biet-thu": [
+  "nam-dinh/bui-chu": [
    194,
+   0,
+   64,
+   56
+  ],
+  "nam-dinh/rap-chieu-bong": [
+   260,
    0,
    56,
    52
   ],
-  "nam-dinh/den-tran": [
-   252,
+  "nam-dinh/biet-thu": [
+   318,
    0,
-   64,
-   46
+   56,
+   52
   ],
   "nam-dinh/thap-chim": [
-   318,
+   376,
    0,
    44,
    38
   ],
-  "nam-dinh/cho-rong": [
-   364,
-   0,
-   64,
-   38
-  ],
   "nam-dinh/choi-thinh-long": [
-   430,
+   422,
    0,
    48,
    36
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "nam-dinh/cho-rong",
-   "name": "Chợ Rồng",
+   "key": "nam-dinh/rap-chieu-bong",
+   "name": "Rạp chiếu bóng cũ",
    "row": "back",
    "pos": 2
   },
@@ -352,8 +352,8 @@
    "pos": 12
   },
   {
-   "key": "nam-dinh/den-tran",
-   "name": "Đền Trần Nam Định",
+   "key": "nam-dinh/bui-chu",
+   "name": "Nhà thờ Bùi Chu",
    "row": "back",
    "pos": 6
   }

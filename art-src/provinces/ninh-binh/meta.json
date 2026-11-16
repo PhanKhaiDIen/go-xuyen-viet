@@ -1,23 +1,23 @@
 {
  "img": "art/ninh-binh.png",
  "frames": {
-  "ninh-binh/hang-mua": [
+  "ninh-binh/bai-dinh-thap": [
    0,
+   0,
+   36,
+   80
+  ],
+  "ninh-binh/hang-mua": [
+   38,
    0,
    60,
    62
   ],
   "ninh-binh/bg-karst-1": [
-   62,
+   100,
    0,
    76,
    60
-  ],
-  "ninh-binh/bai-dinh-thap": [
-   140,
-   0,
-   36,
-   56
   ],
   "ninh-binh/cong-hoa-lu": [
    178,
@@ -45,163 +45,163 @@
   ],
   "ninh-binh/cay-gao": [
    0,
-   64,
+   82,
    48,
    42
   ],
   "ninh-binh/lang-kong": [
    50,
-   64,
+   82,
    60,
    40
   ],
   "ninh-binh/bg-karst-2": [
    112,
-   64,
+   82,
    88,
    40
   ],
   "ninh-binh/bg-nui-ma-yen": [
    202,
-   64,
+   82,
    88,
    40
   ],
   "ninh-binh/bich-dong": [
    292,
-   64,
+   82,
    56,
    38
   ],
   "ninh-binh/thung-nham": [
    350,
-   64,
+   82,
    56,
    38
   ],
   "ninh-binh/dong-thien-ha": [
    408,
-   64,
+   82,
    60,
    38
   ],
   "ninh-binh/den-dinh": [
    0,
-   108,
+   126,
    64,
    36
   ],
   "ninh-binh/xi-mang": [
    66,
-   108,
+   126,
    52,
    36
   ],
   "ninh-binh/bg-tre": [
    120,
-   108,
+   126,
    54,
    36
   ],
   "ninh-binh/nha-da": [
    176,
-   108,
+   126,
    52,
    34
   ],
   "ninh-binh/phat-diem": [
    230,
-   108,
+   126,
    64,
    34
   ],
   "ninh-binh/ga": [
    296,
-   108,
+   126,
    64,
    32
   ],
   "ninh-binh/da-ninh-van": [
    362,
-   108,
+   126,
    52,
    30
   ],
   "ninh-binh/de-tren-da": [
    416,
-   108,
+   126,
    40,
    30
   ],
   "ninh-binh/xe-dien": [
    458,
-   108,
+   126,
    52,
    28
   ],
   "ninh-binh/van-long": [
    0,
-   146,
+   164,
    64,
    28
   ],
   "ninh-binh/de-nui": [
    66,
-   146,
+   164,
    48,
    28
   ],
   "ninh-binh/non-la": [
    116,
-   146,
+   164,
    44,
    26
   ],
   "ninh-binh/ben-thuyen": [
    162,
-   146,
+   164,
    48,
    24
   ],
   "ninh-binh/sen": [
    212,
-   146,
+   164,
    52,
    20
   ],
   "ninh-binh/bg-song-sao-khe": [
    266,
-   146,
+   164,
    44,
    20
   ],
   "ninh-binh/bg-lua-tam-coc": [
    312,
-   146,
+   164,
    46,
    20
   ],
   "ninh-binh/bg-thuyen-xa": [
    360,
-   146,
+   164,
    44,
    20
   ],
   "ninh-binh/com-chay": [
    406,
-   146,
+   164,
    48,
    18
   ],
   "ninh-binh/thuyen-tam-coc": [
    456,
-   146,
+   164,
    56,
    18
   ],
   "ninh-binh/be-tre": [
    0,
-   176,
+   194,
    46,
    16
   ]

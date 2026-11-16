@@ -1,207 +1,207 @@
 {
  "img": "art/ha-nam.png",
  "frames": {
-  "ha-nam/xi-mang": [
+  "ha-nam/khu-do-thi": [
    0,
+   0,
+   52,
+   48
+  ],
+  "ha-nam/lo-voi": [
+   54,
+   0,
+   52,
+   44
+  ],
+  "ha-nam/xi-mang": [
+   108,
    0,
    52,
    42
   ],
-  "ha-nam/tam-chuc": [
-   54,
-   0,
-   64,
-   42
-  ],
-  "ha-nam/tam-quan": [
-   120,
-   0,
-   64,
-   40
-  ],
   "ha-nam/mo-da": [
-   186,
+   162,
    0,
    64,
    40
   ],
   "ha-nam/trong-doi-tam": [
-   252,
+   228,
    0,
    60,
    40
   ],
   "ha-nam/lua-nha-xa": [
-   314,
+   290,
    0,
    60,
    40
   ],
   "ha-nam/may-tre": [
-   376,
+   352,
    0,
    56,
    40
   ],
-  "ha-nam/cot-kinh": [
-   434,
+  "ha-nam/den-tran-thuong": [
+   410,
    0,
+   64,
+   40
+  ],
+  "ha-nam/cot-kinh": [
+   0,
+   50,
    60,
    38
   ],
-  "ha-nam/long-doi": [
-   0,
-   44,
-   56,
-   36
-  ],
   "ha-nam/ben-tam-chuc": [
-   58,
-   44,
+   62,
+   50,
    54,
    36
   ],
   "ha-nam/vo-be": [
-   114,
-   44,
+   118,
+   50,
    52,
    34
   ],
   "ha-nam/bg-kem-trong": [
-   168,
-   44,
+   172,
+   50,
    88,
    34
   ],
   "ha-nam/xe-ben": [
-   258,
-   44,
+   262,
+   50,
    56,
    32
   ],
   "ha-nam/banh-cuon-cha": [
-   316,
-   44,
+   320,
+   50,
    44,
    32
   ],
   "ha-nam/ga-phu-ly": [
-   362,
-   44,
+   366,
+   50,
    64,
    32
   ],
   "ha-nam/bg-nui-tam-chuc": [
    0,
-   82,
+   90,
    100,
    32
   ],
   "ha-nam/nha-ba-kien": [
    102,
-   82,
+   90,
    60,
    30
   ],
   "ha-nam/leu-chi-pheo": [
    164,
-   82,
+   90,
    48,
    30
   ],
   "ha-nam/lua-phoi": [
    214,
-   82,
+   90,
    48,
    28
   ],
-  "ha-nam/cau-hong-phu": [
-   264,
-   82,
-   64,
-   28
-  ],
   "ha-nam/ro-ra": [
-   330,
-   82,
+   264,
+   90,
    44,
    26
   ],
   "ha-nam/sap-trong": [
-   376,
-   82,
+   310,
+   90,
    44,
    26
   ],
   "ha-nam/che-chen": [
-   422,
-   82,
+   356,
+   90,
    44,
    26
   ],
   "ha-nam/bg-mo-da-xa": [
-   0,
-   116,
+   402,
+   90,
    88,
    26
   ],
   "ha-nam/chuoi-ngu": [
-   90,
-   116,
+   0,
+   124,
    40,
    24
   ],
   "ha-nam/ca-kho": [
-   132,
-   116,
+   42,
+   124,
    44,
    24
   ],
   "ha-nam/ruou": [
-   178,
-   116,
+   88,
+   124,
    26,
    24
   ],
-  "ha-nam/bg-ngu-dong-son": [
-   206,
+  "ha-nam/ben-do": [
    116,
+   124,
+   64,
+   22
+  ],
+  "ha-nam/bg-ngu-dong-son": [
+   182,
+   124,
    88,
    22
   ],
   "ha-nam/bg-nui-xa": [
-   296,
-   116,
+   272,
+   124,
    100,
    22
   ],
   "ha-nam/thuyen-tam-chuc": [
-   398,
-   116,
+   374,
+   124,
    44,
    20
   ],
   "ha-nam/bg-song-day": [
    0,
-   144,
+   150,
    100,
    20
   ],
   "ha-nam/bg-nha-may-xa": [
    102,
-   144,
+   150,
    72,
    20
   ],
   "ha-nam/bg-dong-chiem": [
    176,
-   144,
+   150,
    100,
    20
   ],
   "ha-nam/bg-ho-tam-chuc": [
    278,
-   144,
+   150,
    100,
    18
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "ha-nam/long-doi",
-   "name": "Chùa Long Đọi Sơn",
+   "key": "ha-nam/lo-voi",
+   "name": "Lò vôi thủ công",
    "row": "back",
    "pos": 5
   },
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "ha-nam/tam-quan",
-   "name": "Tam quan Tam Chúc",
+   "key": "ha-nam/ben-do",
+   "name": "Bến đò sông Đáy",
    "row": "back",
    "pos": 7
   },
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "ha-nam/cau-hong-phu",
-   "name": "Cầu Hồng Phú",
+   "key": "ha-nam/khu-do-thi",
+   "name": "Khu đô thị mới Phủ Lý",
    "row": "back",
    "pos": 3
   },
@@ -352,8 +352,8 @@
    "pos": 12
   },
   {
-   "key": "ha-nam/tam-chuc",
-   "name": "Chùa Tam Chúc",
+   "key": "ha-nam/den-tran-thuong",
+   "name": "Đền Trần Thương",
    "row": "back",
    "pos": 6
   }

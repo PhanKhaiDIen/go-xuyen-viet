@@ -37,171 +37,171 @@
    64,
    38
   ],
-  "bac-ninh/nha-hat-quan-ho": [
-   356,
-   0,
-   64,
-   38
-  ],
   "bac-ninh/nha-co-diem": [
-   422,
+   356,
    0,
    60,
    38
   ],
   "bac-ninh/nha-may": [
+   418,
    0,
-   62,
    64,
    38
   ],
   "bac-ninh/but-thap": [
-   66,
+   0,
    62,
    52,
    36
   ],
   "bac-ninh/xuong-dong-ho": [
-   120,
+   54,
    62,
    60,
    36
   ],
   "bac-ninh/sap-tranh": [
-   182,
+   116,
    62,
    52,
    36
   ],
   "bac-ninh/giay-do": [
-   236,
+   170,
    62,
    60,
    36
   ],
   "bac-ninh/non-quai-thao": [
-   298,
+   232,
    62,
    44,
    32
   ],
   "bac-ninh/lo-ren": [
-   344,
+   278,
    62,
    48,
    32
   ],
   "bac-ninh/go-dong-ky": [
-   394,
+   328,
    62,
    52,
    30
   ],
   "bac-ninh/nem-bui": [
-   448,
+   382,
    62,
    44,
    30
   ],
   "bac-ninh/bg-doi-lim": [
    0,
-   102,
+   100,
    88,
    30
   ],
   "bac-ninh/xe-tranh": [
    90,
-   102,
+   100,
    44,
    28
   ],
   "bac-ninh/hoa-phong": [
    136,
-   102,
+   100,
    44,
    28
   ],
   "bac-ninh/banh-phu-the": [
    182,
-   102,
+   100,
    44,
    28
   ],
   "bac-ninh/xe-thep": [
    228,
-   102,
+   100,
    48,
    28
   ],
   "bac-ninh/dong-dai-bai": [
    278,
-   102,
+   100,
    46,
    28
   ],
   "bac-ninh/gom-phu-lang": [
    326,
-   102,
+   100,
    44,
    26
   ],
   "bac-ninh/thuyen-quan-ho": [
    372,
-   102,
+   100,
    52,
    26
   ],
   "bac-ninh/bg-kcn": [
    0,
-   134,
+   132,
    88,
    26
   ],
   "bac-ninh/bg-khoi-gom": [
    90,
-   134,
+   132,
    80,
    26
   ],
   "bac-ninh/bg-ao-lang": [
    172,
-   134,
+   132,
    74,
    24
   ],
-  "bac-ninh/bg-luy-tre": [
+  "bac-ninh/tt-van-hoa": [
    248,
-   134,
+   132,
+   64,
+   22
+  ],
+  "bac-ninh/bg-luy-tre": [
+   314,
+   132,
    88,
    22
   ],
   "bac-ninh/bg-phat-tich": [
-   338,
-   134,
+   404,
+   132,
    88,
    22
   ],
   "bac-ninh/bg-mai-diem": [
    0,
-   162,
+   160,
    88,
    22
   ],
   "bac-ninh/trau-cau": [
    90,
-   162,
+   160,
    36,
    20
   ],
   "bac-ninh/bg-cau-duong": [
    128,
-   162,
+   160,
    100,
    20
   ],
   "bac-ninh/bg-song-cau": [
    230,
-   162,
+   160,
    100,
    18
   ]
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "bac-ninh/nha-hat-quan-ho",
-   "name": "Nhà hát Quan họ",
+   "key": "bac-ninh/tt-van-hoa",
+   "name": "Trung tâm văn hóa Kinh Bắc",
    "row": "back",
    "pos": 2
   },

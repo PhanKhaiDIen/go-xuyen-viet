@@ -32,6 +32,10 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -86,14 +90,14 @@
    "w": 22
   },
   {
-   "id": "chu-van-an",
-   "name": "Đền Chu Văn An",
-   "sheet": "a",
-   "cell": 4,
+   "id": "van-mieu-mao-dien",
+   "name": "Văn miếu Mao Điền",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 4,
-   "h": 32,
-   "w": 26
+   "h": 30,
+   "w": 32
   },
   {
    "id": "can-vai",
@@ -166,14 +170,14 @@
    "w": 24
   },
   {
-   "id": "nha-tho",
-   "name": "Nhà thờ chính tòa Hải Dương",
-   "sheet": "a",
-   "cell": 2,
+   "id": "rung-thong",
+   "name": "Rừng thông Côn Sơn",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 2,
-   "h": 40,
-   "w": 26
+   "h": 30,
+   "w": 28
   },
   {
    "id": "banh-da-ke-sat",

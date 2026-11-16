@@ -31,177 +31,177 @@
    60,
    46
   ],
-  "hung-yen/den-mau": [
-   290,
-   0,
-   60,
-   44
-  ],
   "hung-yen/lau-bat-giac": [
-   352,
+   290,
    0,
    52,
    42
   ],
-  "hung-yen/thien-hau": [
-   406,
-   0,
-   60,
-   40
-  ],
   "hung-yen/cay-nhan": [
+   344,
    0,
-   82,
    52,
    40
   ],
   "hung-yen/nha-co-nom": [
-   54,
-   82,
+   398,
+   0,
    52,
    40
   ],
   "hung-yen/kieu-ruoc": [
-   108,
-   82,
+   452,
+   0,
    48,
    36
   ],
   "hung-yen/quat-van-giang": [
-   158,
+   0,
    82,
    40,
    36
   ],
   "hung-yen/dao-van-giang": [
-   200,
+   42,
    82,
    44,
    36
   ],
   "hung-yen/ba-gac": [
-   246,
+   88,
    82,
    52,
    34
   ],
+  "hung-yen/choi-vuon-nhan": [
+   142,
+   82,
+   56,
+   34
+  ],
   "hung-yen/xuong-tuong": [
-   300,
+   200,
    82,
    64,
    34
   ],
+  "hung-yen/den-da-hoa": [
+   266,
+   82,
+   64,
+   32
+  ],
   "hung-yen/cho-pho-hien": [
-   366,
+   332,
    82,
    60,
    32
   ],
   "hung-yen/che-sen": [
-   428,
+   394,
    82,
    44,
    32
   ],
   "hung-yen/bg-ecopark-xa": [
    0,
-   124,
+   120,
    80,
    32
   ],
-  "hung-yen/cau-nom": [
+  "hung-yen/nha-kinh-van-giang": [
    82,
-   124,
-   60,
+   120,
+   64,
    28
   ],
   "hung-yen/ga-dong-tao": [
-   144,
-   124,
+   148,
+   120,
    28,
    28
   ],
   "hung-yen/bg-de-song-hong": [
-   174,
-   124,
+   178,
+   120,
    86,
    28
   ],
   "hung-yen/bg-lang-hoa": [
-   262,
-   124,
+   266,
+   120,
    84,
    28
   ],
   "hung-yen/huong-tram": [
-   348,
-   124,
+   352,
+   120,
    52,
    26
   ],
   "hung-yen/sap-nhan": [
-   402,
-   124,
+   406,
+   120,
    48,
    26
   ],
   "hung-yen/bg-vuon-nhan": [
    0,
-   158,
+   154,
    88,
    26
   ],
   "hung-yen/bg-bai-chuoi": [
    90,
-   158,
+   154,
    80,
    26
   ],
   "hung-yen/bg-mai-pho-hien": [
    172,
-   158,
+   154,
    88,
    26
   ],
   "hung-yen/chum-tuong": [
    262,
-   158,
+   154,
    44,
    24
   ],
   "hung-yen/bg-cau-xa": [
    308,
-   158,
+   154,
    100,
    24
   ],
   "hung-yen/bg-ho-ban-nguyet": [
    410,
-   158,
+   154,
    66,
    24
   ],
   "hung-yen/bg-song-luoc": [
    0,
-   186,
+   182,
    88,
    24
   ],
   "hung-yen/long-nhan": [
    90,
-   186,
+   182,
    40,
    20
   ],
   "hung-yen/cau-yen-lenh": [
    132,
-   186,
+   182,
    64,
    20
   ],
   "hung-yen/thuyen-nhan": [
    198,
-   186,
+   182,
    50,
    20
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "hung-yen/thien-hau",
-   "name": "Đền Thiên Hậu",
+   "key": "hung-yen/den-da-hoa",
+   "name": "Đền Đa Hòa",
    "row": "back",
    "pos": 5
   },
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "hung-yen/cau-nom",
-   "name": "Cầu đá làng Nôm",
+   "key": "hung-yen/nha-kinh-van-giang",
+   "name": "Nhà kính hoa cây cảnh Văn Giang",
    "row": "back",
    "pos": 7
   },
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "hung-yen/den-mau",
-   "name": "Đền Mẫu",
+   "key": "hung-yen/choi-vuon-nhan",
+   "name": "Vườn nhãn có chòi canh",
    "row": "back",
    "pos": 3
   },

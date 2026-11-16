@@ -25,6 +25,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -59,13 +63,13 @@
    "w": 16
   },
   {
-   "id": "den-dong-bang",
-   "name": "Đền Đồng Bằng",
-   "sheet": "a",
-   "cell": 7,
+   "id": "den-mau",
+   "name": "Đền Mẫu Thái Bình",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 7,
-   "h": 30,
+   "h": 26,
    "w": 30
   },
   {
@@ -79,13 +83,13 @@
    "w": 26
   },
   {
-   "id": "den-tran",
-   "name": "Đền Trần Thái Bình",
-   "sheet": "a",
-   "cell": 4,
+   "id": "bao-tang",
+   "name": "Bảo tàng Thái Bình",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 4,
-   "h": 30,
+   "h": 28,
    "w": 32
   },
   {
@@ -199,10 +203,10 @@
    "w": 26
   },
   {
-   "id": "cau-tan-de",
-   "name": "Cầu Tân Đệ",
-   "sheet": "a",
-   "cell": 1,
+   "id": "nha-van-hoa",
+   "name": "Nhà văn hóa Lao động",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 1,
    "h": 26,
@@ -269,14 +273,14 @@
    "w": 32
   },
   {
-   "id": "gac-chuong-keo",
-   "name": "Gác chuông chùa Keo",
-   "sheet": "a",
-   "cell": 6,
+   "id": "chua-keo",
+   "name": "Chùa Keo",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
-   "h": 42,
-   "w": 26
+   "h": 30,
+   "w": 32
   }
  ],
  "backdrop": [

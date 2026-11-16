@@ -1,207 +1,207 @@
 {
  "img": "art/hai-phong.png",
  "frames": {
-  "hai-phong/hai-dang": [
-   0,
-   0,
-   24,
-   80
-  ],
   "hai-phong/le-chan": [
-   26,
+   0,
    0,
    32,
    72
   ],
   "hai-phong/can-cau": [
-   60,
+   34,
    0,
    60,
    64
   ],
+  "hai-phong/casino-do-son": [
+   96,
+   0,
+   62,
+   52
+  ],
   "hai-phong/pho-phap": [
-   122,
+   160,
    0,
    40,
    48
   ],
   "hai-phong/ga": [
-   164,
+   202,
    0,
    64,
    48
   ],
-  "hai-phong/bao-tang": [
-   230,
+  "hai-phong/du-hang": [
+   268,
    0,
-   60,
+   56,
    46
   ],
   "hai-phong/choi-cuu-ho": [
-   292,
+   326,
    0,
    30,
    44
   ],
   "hai-phong/phao-dai": [
-   324,
+   358,
    0,
    60,
    44
   ],
   "hai-phong/bao-dai": [
-   386,
+   420,
    0,
    60,
    42
   ],
   "hai-phong/cau-binh": [
-   448,
    0,
+   74,
    60,
    42
   ],
   "hai-phong/xi-mang": [
-   0,
-   82,
+   62,
+   74,
    52,
    42
   ],
   "hai-phong/bg-lan-ha": [
-   54,
-   82,
+   116,
+   74,
    100,
    42
   ],
   "hai-phong/nha-hat": [
-   156,
-   82,
+   218,
+   74,
    64,
    40
   ],
   "hai-phong/tau-container": [
-   222,
-   82,
+   284,
+   74,
    64,
    38
   ],
   "hai-phong/nha-tho": [
-   288,
-   82,
+   350,
+   74,
    48,
    36
   ],
   "hai-phong/phuong": [
-   338,
-   82,
+   400,
+   74,
    56,
    36
   ],
   "hai-phong/banh-da-cua": [
-   396,
-   82,
+   458,
+   74,
    48,
    36
   ],
   "hai-phong/o-bien": [
-   446,
-   82,
+   0,
+   118,
    48,
    34
   ],
   "hai-phong/bg-hang-phuong": [
-   0,
-   126,
+   50,
+   118,
    88,
    34
   ],
   "hai-phong/bg-doi-do-son": [
-   90,
-   126,
+   140,
+   118,
    88,
    34
   ],
   "hai-phong/bg-cau-bach-dang": [
-   180,
-   126,
+   230,
+   118,
    100,
    34
   ],
   "hai-phong/bg-can-cau-xa": [
-   282,
-   126,
+   332,
+   118,
    80,
    32
   ],
   "hai-phong/bg-tau-xa": [
-   364,
-   126,
+   414,
+   118,
    90,
    32
   ],
-  "hai-phong/dinh-hang-kenh": [
-   0,
-   162,
-   64,
-   30
-  ],
   "hai-phong/banh-mi-que": [
-   66,
-   162,
+   0,
+   154,
    42,
    30
   ],
   "hai-phong/hai-san-kho": [
-   110,
-   162,
+   44,
+   154,
    42,
    30
   ],
   "hai-phong/bg-rung-cat-ba": [
+   88,
    154,
-   162,
    88,
    30
   ],
   "hai-phong/xich-lo": [
-   244,
-   162,
+   178,
+   154,
    42,
    28
   ],
   "hai-phong/quan-oc": [
-   288,
-   162,
+   222,
+   154,
    48,
    28
   ],
   "hai-phong/xe-container": [
-   338,
-   162,
+   272,
+   154,
    60,
    28
   ],
   "hai-phong/bg-do-thi": [
-   400,
-   162,
+   334,
+   154,
    80,
    28
   ],
+  "hai-phong/ben-tau": [
+   416,
+   154,
+   64,
+   24
+  ],
   "hai-phong/long-be": [
    0,
-   194,
+   186,
    46,
    24
   ],
   "hai-phong/thuyen-thung": [
    48,
-   194,
+   186,
    38,
    20
   ],
   "hai-phong/bg-bien": [
    88,
-   194,
+   186,
    60,
    20
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "hai-phong/dinh-hang-kenh",
-   "name": "Đình Hàng Kênh",
+   "key": "hai-phong/casino-do-son",
+   "name": "Casino Đồ Sơn",
    "row": "back",
    "pos": 5
   },
@@ -274,8 +274,8 @@
    "pos": 8
   },
   {
-   "key": "hai-phong/hai-dang",
-   "name": "Hải đăng Long Châu",
+   "key": "hai-phong/ben-tau",
+   "name": "Bến tàu đi Cát Bà",
    "row": "back",
    "pos": 9
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "hai-phong/bao-tang",
-   "name": "Bảo tàng Hải Phòng",
+   "key": "hai-phong/du-hang",
+   "name": "Chùa Dư Hàng",
    "row": "back",
    "pos": 2
   },
