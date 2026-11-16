@@ -93,7 +93,7 @@ def main():
     from PIL import Image
     with Image.open(out / "generated.png") as im:
         size = im.size
-    job = {"route": "codex-cli", "tool": "image_gen", "thread": thread, "source": str(src),
+    job = {"route": "codex-cli", "tool": "image_gen", "thread": thread, "source": "CODEX_HOME/" + src.relative_to(home).as_posix(),
            "references": [Path(r).name for r in refs], "size": size,
            "startedAt": datetime.fromtimestamp(started, timezone.utc).isoformat(),
            "seconds": round(time.time() - started)}
