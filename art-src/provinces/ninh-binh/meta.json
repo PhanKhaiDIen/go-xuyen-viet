@@ -1,0 +1,420 @@
+{
+ "img": "art/ninh-binh.png",
+ "frames": {
+  "ninh-binh/bai-dinh-thap": [
+   0,
+   0,
+   36,
+   80
+  ],
+  "ninh-binh/hang-mua": [
+   38,
+   0,
+   60,
+   62
+  ],
+  "ninh-binh/bg-karst-1": [
+   100,
+   0,
+   76,
+   60
+  ],
+  "ninh-binh/cong-hoa-lu": [
+   178,
+   0,
+   64,
+   54
+  ],
+  "ninh-binh/bg-karst-hang": [
+   244,
+   0,
+   80,
+   46
+  ],
+  "ninh-binh/hang-thuyen": [
+   326,
+   0,
+   64,
+   44
+  ],
+  "ninh-binh/bg-karst-3": [
+   392,
+   0,
+   88,
+   44
+  ],
+  "ninh-binh/cay-gao": [
+   0,
+   82,
+   48,
+   42
+  ],
+  "ninh-binh/lang-kong": [
+   50,
+   82,
+   60,
+   40
+  ],
+  "ninh-binh/bg-karst-2": [
+   112,
+   82,
+   88,
+   40
+  ],
+  "ninh-binh/bg-nui-ma-yen": [
+   202,
+   82,
+   88,
+   40
+  ],
+  "ninh-binh/bich-dong": [
+   292,
+   82,
+   56,
+   38
+  ],
+  "ninh-binh/thung-nham": [
+   350,
+   82,
+   56,
+   38
+  ],
+  "ninh-binh/dong-thien-ha": [
+   408,
+   82,
+   60,
+   38
+  ],
+  "ninh-binh/den-dinh": [
+   0,
+   126,
+   64,
+   36
+  ],
+  "ninh-binh/xi-mang": [
+   66,
+   126,
+   52,
+   36
+  ],
+  "ninh-binh/bg-tre": [
+   120,
+   126,
+   54,
+   36
+  ],
+  "ninh-binh/nha-da": [
+   176,
+   126,
+   52,
+   34
+  ],
+  "ninh-binh/phat-diem": [
+   230,
+   126,
+   64,
+   34
+  ],
+  "ninh-binh/ga": [
+   296,
+   126,
+   64,
+   32
+  ],
+  "ninh-binh/da-ninh-van": [
+   362,
+   126,
+   52,
+   30
+  ],
+  "ninh-binh/de-tren-da": [
+   416,
+   126,
+   40,
+   30
+  ],
+  "ninh-binh/xe-dien": [
+   458,
+   126,
+   52,
+   28
+  ],
+  "ninh-binh/van-long": [
+   0,
+   164,
+   64,
+   28
+  ],
+  "ninh-binh/de-nui": [
+   66,
+   164,
+   48,
+   28
+  ],
+  "ninh-binh/non-la": [
+   116,
+   164,
+   44,
+   26
+  ],
+  "ninh-binh/ben-thuyen": [
+   162,
+   164,
+   48,
+   24
+  ],
+  "ninh-binh/sen": [
+   212,
+   164,
+   52,
+   20
+  ],
+  "ninh-binh/bg-song-sao-khe": [
+   266,
+   164,
+   44,
+   20
+  ],
+  "ninh-binh/bg-lua-tam-coc": [
+   312,
+   164,
+   46,
+   20
+  ],
+  "ninh-binh/bg-thuyen-xa": [
+   360,
+   164,
+   44,
+   20
+  ],
+  "ninh-binh/com-chay": [
+   406,
+   164,
+   48,
+   18
+  ],
+  "ninh-binh/thuyen-tam-coc": [
+   456,
+   164,
+   56,
+   18
+  ],
+  "ninh-binh/be-tre": [
+   0,
+   194,
+   46,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "ninh-binh/nha-da",
+   "name": "Nhà đá cổ Kim Sơn",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "ninh-binh/bai-dinh-thap",
+   "name": "Tháp Bái Đính",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "ninh-binh/da-ninh-van",
+   "name": "Xưởng đá Ninh Vân",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "ninh-binh/phat-diem",
+   "name": "Nhà thờ đá Phát Diệm",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "ninh-binh/xe-dien",
+   "name": "Xe điện du lịch",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "ninh-binh/hang-thuyen",
+   "name": "Hang Tràng An",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "ninh-binh/cay-gao",
+   "name": "Cây gạo",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "ninh-binh/lang-kong",
+   "name": "Làng thổ dân Kong",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "ninh-binh/com-chay",
+   "name": "Nong cơm cháy",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "ninh-binh/bich-dong",
+   "name": "Chùa Bích Động",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "ninh-binh/non-la",
+   "name": "Sạp nón lá thêu",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "ninh-binh/van-long",
+   "name": "Bến xuồng Vân Long",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "ninh-binh/de-nui",
+   "name": "Quán dê núi",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "ninh-binh/den-dinh",
+   "name": "Đền vua Đinh Tiên Hoàng",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "ninh-binh/be-tre",
+   "name": "Bè tre",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "ninh-binh/thung-nham",
+   "name": "Vườn chim Thung Nham",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "ninh-binh/ben-thuyen",
+   "name": "Bến thuyền Tràng An",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "ninh-binh/cong-hoa-lu",
+   "name": "Cổng thành Hoa Lư",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "ninh-binh/sen",
+   "name": "Đầm sen Tràng An",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "ninh-binh/xi-mang",
+   "name": "Nhà máy xi măng Tam Điệp",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "ninh-binh/thuyen-tam-coc",
+   "name": "Thuyền chèo chân Tam Cốc",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "ninh-binh/ga",
+   "name": "Ga Ninh Bình",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "ninh-binh/de-tren-da",
+   "name": "Dê núi trên mỏm đá",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "ninh-binh/dong-thien-ha",
+   "name": "Cửa động Thiên Hà",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "ninh-binh/hang-mua",
+   "name": "Hang Múa",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "ninh-binh/bg-karst-1",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-karst-2",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-song-sao-khe",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-lua-tam-coc",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-karst-hang",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-thuyen-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-tre",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-nui-ma-yen",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-binh/bg-karst-3",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river"
+ }
+}

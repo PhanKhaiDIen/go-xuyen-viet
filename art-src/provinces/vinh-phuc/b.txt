@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of VINH PHUC province (Tam Dao misty hill station, Tay Thien, Binh Son tower, Dai Lai lake), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: cool misty pine green, weathered grey stone, white mist, with hydrangea blue-purple accents.
+
+Row 1, left to right:
+1. A Huong Canh pottery dome kiln of brown bricks with a short chimney, smoke, stacks of brown clay jars.
+2. A modern car assembly plant: long silver factory hall with a saw-tooth roof and a shiny new white car in front (no logos, no writing).
+3. A wooden forest ranger station on stilts with a green roof and a lookout ladder.
+
+Row 2, left to right:
+4. A tall wooden lookout tower with stairs zig-zagging up to a small roofed platform (TALL: clearly taller than wide).
+5. A Tam Dao night grill stall: charcoal grill with meat skewers, corn and sweet potatoes, a glowing lamp (low: wider than tall).
+6. A roadside stall piled high with green chayote (su su) and bundles of chayote shoots in bamboo baskets (low: wider than tall).
+
+Row 3, left to right:
+7. A narrow three-storey pastel pink hillside guesthouse with balconies of flower pots.
+8. A small wooden cafe terrace on tall stilts with a railing, string lights and wisps of cloud around it.
+9. A San Diu ethnic house with rammed yellow earth walls, a small door and a dark tile roof.

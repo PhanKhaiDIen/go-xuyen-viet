@@ -59,7 +59,8 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
   công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
 - Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
-- XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): menu khay "Xem thử các tỉnh" (IPC `open-preview`)
+- XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): nút ống nhòm `#btnPreview` trên HUD, nút trong bảng Hành trình,
+  menu khay "Xem thử các tỉnh" (IPC `open-preview`)
   hoặc `?xem` trên trình duyệt → `openPreviewList` (63 tỉnh, xanh = đã có hình riêng) → `startPreview(id)`.
   `rt.preview {id, step, auto}` (runtime) đè `viewProv()` / `viewBuildings()` = `fullVillage(id).slice(0, step)`;
   HUD thêm lớp `.preview` (ẩn tiến độ, hiện `#pvBar`: ◀ ▶, "Xây từng bước" 0,35 s/công trình, Danh sách, Thoát).
@@ -79,6 +80,34 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   rồi gộp mọi meta vào `src/renderer/art/index.js` (`PROVINCE_ART`). Xem `art-src/provinces/<id>/review.png`.
 - art.js đăng ký công trình tỉnh vào `BUILDINGS["<id>/<công trình>"]`; `ART.drawBackdrop`; tỉnh chưa có hình
   dùng `GENERIC_PLAN` (nhà chung xen kẽ 2 hàng). Nền đất theo `ground.type` (`drawPavement` cho phố).
+- LÀM THEO VÙNG (từ ĐBSH): viết `art-src/content_<vùng>.py` (mỗi tỉnh: `back` 13 công trình TRÁI→PHẢI, phần tử
+  index 6 = biểu tượng xây cuối ở giữa; `front` 12; `backdrop` 9; `ground`) → `python -I -X utf8 art-src/make_prompts.py
+  content_<vùng>` sinh a/b/c/d.txt + spec.json → chạy Codex (3 luồng song song, mỗi tỉnh 4 lượt, bỏ qua sheet đã có)
+  → `build_province.py <tỉnh…>`. Nền: `pavement` (phố/cảng, đổi màu bằng plaza/brick/road), `village` (đường gạch
+  nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), mặc định cỏ.
+- QUY TẮC ĐA DẠNG (người dùng chê bản ĐBSH đầu "các hình vẽ rất giống nhau": 5-10/25 công trình là đền/chùa/đình
+  mái ngói cam, cây đa / giếng / cổng làng lặp nhiều tỉnh, chung tông màu → vẽ lại cả 9 tỉnh):
+  - TỐI ĐA 4 công trình tâm linh mỗi tỉnh, chỉ chọn cái có HÌNH DÁNG RIÊNG (tháp gạch, gác chuông, nhà thờ, vách đá…).
+    Codex không biết di tích ít nổi tiếng → vẽ ra cùng khuôn "đền mái ngói cam".
+  - Món chung (cây đa, giếng, cổng làng, lũy tre, ao sen, xe đạp/xe máy chở hàng, thuyền nan…) chỉ MỘT tỉnh trong vùng.
+  - Lấp chỗ bằng nghề truyền thống, món ăn, thiên nhiên, công nghiệp / hiện đại, giao thông, đời sống riêng.
+  - Mỗi tỉnh một `palette` (màu chủ đạo) → make_prompts ghi "Color direction" vào prompt.
+  - ĐỊA DANH NỔI TIẾNG PHẢI GIỐNG NGOÀI ĐỜI (người dùng 16/11/2026: "để không bị trùng lặp"): trong content đánh dấu
+    trường thứ 6 `"real"` → prompt thêm `REAL_NOTE` (vẽ đúng kiến trúc thật). Mô tả phải CỤ THỂ (vật liệu, số tầng /
+    số mái, dáng mái / tháp, màu, chi tiết nhận diện), không chỉ ghi tên. Chỉ chọn địa danh đủ nổi tiếng để Codex
+    biết; di tích ít người biết thì bỏ. Soát review.png: địa danh nào lệch so với thật → vẽ lại sheet đó.
+- VẼ ĐỊA DANH THEO ẢNH THẬT (người dùng 16/11/2026: "không muốn bịa ra hình, phải thật sát với thực tế"):
+  `art-src/landmarks_<vùng>.py` liệt kê địa danh (id, từ khoá, mô tả) → `fetch_refs.py` tải ảnh Wikimedia Commons
+  GIẤY PHÉP TỰ DO (CC BY / BY-SA / CC0 / PD) về `provinces/<tỉnh>/ref/` (KHÔNG vào git) + `credits.json` + `ref/contact.png`.
+  PHẢI soát contact.png bằng mắt: tìm kiếm Commons hay ra ảnh sai hẳn (ca sĩ, chùa Campuchia, logo...). Ứng viên khác:
+  `preview_refs.py` (4 ảnh nhỏ / địa danh) → `fetch_refs.py --file tỉnh/id="File:..."`. Không có ảnh đúng → chuyển vào
+  `NO_PHOTO` (giữ bản vẽ cũ, báo người dùng là CHƯA kiểm chứng; người dùng có thể tự bỏ ảnh vào ref/).
+  `make_ref_prompts.py` → tấm r1, r2… lưới 2×2: CODEX CHỈ NHẬN TỐI ĐA 5 ẢNH (1 style + 4 ảnh thật), sửa spec.json trỏ
+  công trình sang tấm r* → `bash art-src/run_ref_sheets.sh <tỉnh…>` → build_province. Ảnh có vật khác che (vd Tháp Rùa
+  trước Bưu điện) → ghi rõ trong mô tả vẽ cái nào. Ghi công: `art-src/CREDITS-ANH.md` (sinh từ credits.json).
+  Địa danh KHÔNG có ảnh → THAY bằng địa danh khác có ảnh, hoặc cảnh đời thường tiêu biểu không mang tên công trình cụ thể
+  (`swap_dbsh.py`, tấm `s1`). ⚠️ KHÔNG chạy lại make_prompts.py cho tỉnh đã có tấm r*/s*: nó ghi đè spec.json và mất
+  phần trỏ sang tấm vẽ theo ảnh.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)

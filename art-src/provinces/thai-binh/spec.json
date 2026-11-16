@@ -1,0 +1,360 @@
+{
+ "id": "thai-binh",
+ "ground": {
+  "type": "paddy"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "s1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "xe-lua",
+   "name": "Xe đạp chở lúa",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 15,
+   "w": 24
+  },
+  {
+   "id": "kho-thoc",
+   "name": "Kho thóc hợp tác xã",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "bu-nhin",
+   "name": "Bù nhìn rơm",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 20,
+   "w": 16
+  },
+  {
+   "id": "den-mau",
+   "name": "Đền Mẫu Thái Bình",
+   "sheet": "s1",
+   "cell": 2,
+   "row": "back",
+   "pos": 7,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "phoi-thoc",
+   "name": "Sân phơi thóc",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 10,
+   "w": 26
+  },
+  {
+   "id": "bao-tang",
+   "name": "Bảo tàng Thái Bình",
+   "sheet": "s1",
+   "cell": 1,
+   "row": "back",
+   "pos": 4,
+   "h": 28,
+   "w": 32
+  },
+  {
+   "id": "choi-vit",
+   "name": "Chòi canh vịt",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 18,
+   "w": 22
+  },
+  {
+   "id": "tram-bom",
+   "name": "Trạm bơm thủy lợi",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 24,
+   "w": 28
+  },
+  {
+   "id": "may-cay",
+   "name": "Máy cày",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "cang-ca",
+   "name": "Cảng cá Diêm Điền",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "canh-ca",
+   "name": "Quán canh cá Quỳnh Côi",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "lo-gach",
+   "name": "Lò gạch thủ công",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 30,
+   "w": 26
+  },
+  {
+   "id": "dong-rom",
+   "name": "Đống rơm",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 18,
+   "w": 22
+  },
+  {
+   "id": "nha-tho",
+   "name": "Nhà thờ chính tòa Thái Bình",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 2,
+   "h": 40,
+   "w": 26
+  },
+  {
+   "id": "trau",
+   "name": "Trâu cày",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "cho-que",
+   "name": "Chợ quê",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 20,
+   "w": 32
+  },
+  {
+   "id": "det-chieu",
+   "name": "Khung dệt chiếu cói",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 16,
+   "w": 26
+  },
+  {
+   "id": "nha-van-hoa",
+   "name": "Nhà văn hóa Lao động",
+   "sheet": "s1",
+   "cell": 3,
+   "row": "back",
+   "pos": 1,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "loa-lang",
+   "name": "Loa phát thanh làng",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 26,
+   "w": 12
+  },
+  {
+   "id": "lau-bach-thuan",
+   "name": "Làng vườn Bách Thuận",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 26,
+   "w": 28
+  },
+  {
+   "id": "banh-cay",
+   "name": "Bánh cáy làng Nguyễn",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "nha-may-dien",
+   "name": "Nhà máy điện Thái Bình",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 38,
+   "w": 26
+  },
+  {
+   "id": "may-gat",
+   "name": "Máy gặt đập liên hợp",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 18,
+   "w": 28
+  },
+  {
+   "id": "truong-lang",
+   "name": "Trường làng xưa",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "chua-keo",
+   "name": "Chùa Keo",
+   "sheet": "s1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 30,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "lua-chin",
+   "sheet": "d",
+   "cell": 0,
+   "h": 12,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "dong-rom-xa",
+   "sheet": "d",
+   "cell": 1,
+   "h": 14,
+   "w": 40,
+   "x": 58
+  },
+  {
+   "id": "phi-lao",
+   "sheet": "d",
+   "cell": 2,
+   "h": 22,
+   "w": 44,
+   "x": 95
+  },
+  {
+   "id": "de",
+   "sheet": "d",
+   "cell": 3,
+   "h": 12,
+   "w": 50,
+   "x": 132
+  },
+  {
+   "id": "kenh",
+   "sheet": "d",
+   "cell": 4,
+   "h": 10,
+   "w": 50,
+   "x": 170
+  },
+  {
+   "id": "canh-co",
+   "sheet": "d",
+   "cell": 5,
+   "h": 16,
+   "w": 44,
+   "x": 208
+  },
+  {
+   "id": "dien-cao-the",
+   "sheet": "d",
+   "cell": 6,
+   "h": 26,
+   "w": 30,
+   "x": 245
+  },
+  {
+   "id": "lua-xanh",
+   "sheet": "d",
+   "cell": 7,
+   "h": 10,
+   "w": 50,
+   "x": 282
+  },
+  {
+   "id": "bien-dong-chau",
+   "sheet": "d",
+   "cell": 8,
+   "h": 10,
+   "w": 50,
+   "x": 320
+  }
+ ]
+}

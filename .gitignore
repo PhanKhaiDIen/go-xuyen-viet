@@ -9,3 +9,5 @@ art-src/.forge/
 art-src/provinces/*/review.png
 art-src/provinces/*/.forge/
 __pycache__/
+art-src/provinces/*/ref/
+art-src/provinces/*/[rs]*.refs

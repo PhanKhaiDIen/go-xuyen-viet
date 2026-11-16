@@ -5,202 +5,202 @@
    0,
    0,
    32,
-   70
+   74
   ],
   "ha-noi/keangnam": [
    34,
    0,
    32,
-   70
+   74
   ],
-  "ha-noi/buu-dien": [
+  "ha-noi/cot-co": [
    68,
    0,
-   52,
-   66
+   68,
+   70
+  ],
+  "ha-noi/thap-rua": [
+   138,
+   0,
+   54,
+   68
   ],
   "ha-noi/khue-van-cac": [
-   122,
+   194,
+   0,
+   52,
+   64
+  ],
+  "ha-noi/nha-tho-lon": [
+   248,
    0,
    52,
    62
   ],
-  "ha-noi/nha-tho-lon": [
-   176,
-   0,
-   52,
-   56
-  ],
-  "ha-noi/mot-cot": [
-   230,
-   0,
-   50,
-   56
-  ],
-  "ha-noi/thap-rua": [
-   282,
-   0,
-   56,
-   56
-  ],
-  "ha-noi/nha-hat-lon": [
-   340,
-   0,
-   64,
-   54
-  ],
   "ha-noi/nha-ong-hoa": [
-   406,
+   302,
    0,
    30,
    52
   ],
-  "ha-noi/the-huc": [
-   438,
+  "ha-noi/nha-hat-lon": [
+   334,
    0,
    64,
-   52
-  ],
-  "ha-noi/cot-co": [
-   0,
-   72,
-   44,
    50
   ],
   "ha-noi/nha-ong": [
-   46,
-   72,
+   400,
+   0,
    28,
    48
   ],
+  "ha-noi/mua-roi": [
+   430,
+   0,
+   56,
+   48
+  ],
   "ha-noi/bg-tap-the": [
+   0,
    76,
-   72,
    72,
    48
   ],
+  "ha-noi/mot-cot": [
+   74,
+   76,
+   52,
+   46
+  ],
   "ha-noi/bg-lieu": [
-   150,
-   72,
+   128,
+   76,
    48,
    44
   ],
   "ha-noi/bg-hoa-sua": [
-   200,
-   72,
+   178,
+   76,
    48,
    44
   ],
   "ha-noi/bg-thap-nuoc": [
-   250,
-   72,
+   228,
+   76,
    36,
    44
   ],
-  "ha-noi/mua-roi": [
-   288,
-   72,
-   56,
-   42
-  ],
   "ha-noi/bg-skyline": [
-   346,
-   72,
+   266,
+   76,
    88,
    42
   ],
   "ha-noi/hang-ma": [
-   436,
-   72,
+   356,
+   76,
    48,
    40
   ],
-  "ha-noi/doan-mon": [
-   0,
-   124,
-   64,
-   40
-  ],
   "ha-noi/ca-phe-trung": [
-   66,
-   124,
+   406,
+   76,
    40,
    38
   ],
+  "ha-noi/doan-mon": [
+   448,
+   76,
+   64,
+   38
+  ],
   "ha-noi/bg-cot-dien": [
-   108,
-   124,
+   0,
+   126,
    52,
    38
   ],
   "ha-noi/ga-ha-noi": [
-   162,
-   124,
+   54,
+   126,
    64,
    36
   ],
   "ha-noi/pho": [
-   228,
-   124,
+   120,
+   126,
    42,
    36
   ],
   "ha-noi/ma-may": [
-   272,
-   124,
+   164,
+   126,
    44,
    36
   ],
   "ha-noi/mau-dich": [
-   318,
-   124,
+   210,
+   126,
    48,
    34
   ],
   "ha-noi/cay-bang": [
-   368,
-   124,
+   260,
+   126,
    52,
    34
   ],
+  "ha-noi/the-huc": [
+   314,
+   126,
+   64,
+   34
+  ],
   "ha-noi/bg-cay-sau": [
-   422,
-   124,
+   380,
+   126,
    84,
    34
   ],
-  "ha-noi/tau-dien": [
+  "ha-noi/buu-dien": [
    0,
+   166,
+   52,
+   32
+  ],
+  "ha-noi/tau-dien": [
+   54,
    166,
    48,
    32
   ],
   "ha-noi/bia-hoi": [
-   50,
+   104,
    166,
    40,
    30
   ],
   "ha-noi/bg-mai-pho": [
-   92,
+   146,
    166,
    80,
    30
   ],
   "ha-noi/bg-long-bien": [
-   174,
+   228,
    166,
    58,
    28
   ],
   "ha-noi/xe-hoa": [
-   234,
+   288,
    166,
    38,
    26
   ],
   "ha-noi/bun-cha": [
-   274,
+   328,
    166,
    40,
    26

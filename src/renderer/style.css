@@ -102,6 +102,9 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 #pvBar { display: none; align-items: center; gap: 6px; flex: 1; justify-content: flex-end; min-width: 0; }
 #pvInfo { flex: 1; min-width: 0; color: var(--gold-lt); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #hud.preview #pvBar { display: flex; }
+#btnPreview { padding: 0 5px; }
+#btnPreview .ic { color: var(--sky); --ic2: var(--wood); }
+#hud.preview #btnPreview,
 #hud.preview #build, #hud.preview .stat, #hud.preview #btnTrain, #hud.preview #btnBack, #hud.preview #btnCollection { display: none; }
 #hud.preview .sign { background: var(--sky); }
 #pvStep.on { background: var(--leaf); color: var(--ink); }

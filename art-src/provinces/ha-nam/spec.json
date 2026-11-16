@@ -1,0 +1,359 @@
+{
+ "id": "ha-nam",
+ "ground": {
+  "type": "village",
+  "path": "#a8a39a",
+  "pathDk": "#89847b",
+  "grass": "#6cbc58"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "s1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "xe-ben",
+   "name": "Xe ben chở đá",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 18,
+   "w": 28
+  },
+  {
+   "id": "lo-voi",
+   "name": "Lò vôi thủ công",
+   "sheet": "s1",
+   "cell": 2,
+   "row": "back",
+   "pos": 5,
+   "h": 30,
+   "w": 26
+  },
+  {
+   "id": "lua-phoi",
+   "name": "Lụa Nha Xá phơi",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 18,
+   "w": 24
+  },
+  {
+   "id": "ben-do",
+   "name": "Bến đò sông Đáy",
+   "sheet": "s1",
+   "cell": 1,
+   "row": "back",
+   "pos": 7,
+   "h": 20,
+   "w": 32
+  },
+  {
+   "id": "thuyen-tam-chuc",
+   "name": "Thuyền hồ Tam Chúc",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 10,
+   "w": 26
+  },
+  {
+   "id": "nha-ba-kien",
+   "name": "Nhà Bá Kiến",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "ro-ra",
+   "name": "Mây tre đan",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 13,
+   "w": 24
+  },
+  {
+   "id": "cot-kinh",
+   "name": "Vườn cột kinh đá",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "chuoi-ngu",
+   "name": "Chuối ngự Đại Hoàng",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 14,
+   "w": 20
+  },
+  {
+   "id": "khu-do-thi",
+   "name": "Khu đô thị mới Phủ Lý",
+   "sheet": "s1",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 36,
+   "w": 26
+  },
+  {
+   "id": "sap-trong",
+   "name": "Sạp trống nhỏ",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "ben-tam-chuc",
+   "name": "Bến thuyền Tam Chúc",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 18,
+   "w": 32
+  },
+  {
+   "id": "banh-cuon-cha",
+   "name": "Bánh cuốn chả Phủ Lý",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "mo-da",
+   "name": "Mỏ đá vôi",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 28,
+   "w": 32
+  },
+  {
+   "id": "che-chen",
+   "name": "Quán chè chén",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 15,
+   "w": 22
+  },
+  {
+   "id": "trong-doi-tam",
+   "name": "Xưởng trống Đọi Tam",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "ca-kho",
+   "name": "Cá kho làng Vũ Đại",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 13,
+   "w": 22
+  },
+  {
+   "id": "xi-mang",
+   "name": "Nhà máy xi măng Bút Sơn",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 36,
+   "w": 26
+  },
+  {
+   "id": "vo-be",
+   "name": "Vó bè kéo cá",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 22,
+   "w": 26
+  },
+  {
+   "id": "lua-nha-xa",
+   "name": "Làng lụa Nha Xá",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "leu-chi-pheo",
+   "name": "Lều Chí Phèo",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 18,
+   "w": 24
+  },
+  {
+   "id": "ga-phu-ly",
+   "name": "Ga Phủ Lý",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "ruou",
+   "name": "Rượu Chí Phèo",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "may-tre",
+   "name": "Làng mây tre Ngọc Động",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 24,
+   "w": 28
+  },
+  {
+   "id": "den-tran-thuong",
+   "name": "Đền Trần Thương",
+   "sheet": "s1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 32,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "nui-tam-chuc",
+   "sheet": "d",
+   "cell": 0,
+   "h": 30,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "ho-tam-chuc",
+   "sheet": "d",
+   "cell": 1,
+   "h": 10,
+   "w": 50,
+   "x": 58
+  },
+  {
+   "id": "ngu-dong-son",
+   "sheet": "d",
+   "cell": 2,
+   "h": 26,
+   "w": 44,
+   "x": 95
+  },
+  {
+   "id": "song-day",
+   "sheet": "d",
+   "cell": 3,
+   "h": 12,
+   "w": 50,
+   "x": 132
+  },
+  {
+   "id": "kem-trong",
+   "sheet": "d",
+   "cell": 4,
+   "h": 26,
+   "w": 44,
+   "x": 170
+  },
+  {
+   "id": "mo-da-xa",
+   "sheet": "d",
+   "cell": 5,
+   "h": 22,
+   "w": 44,
+   "x": 208
+  },
+  {
+   "id": "nha-may-xa",
+   "sheet": "d",
+   "cell": 6,
+   "h": 22,
+   "w": 36,
+   "x": 245
+  },
+  {
+   "id": "nui-xa",
+   "sheet": "d",
+   "cell": 7,
+   "h": 22,
+   "w": 50,
+   "x": 282
+  },
+  {
+   "id": "dong-chiem",
+   "sheet": "d",
+   "cell": 8,
+   "h": 10,
+   "w": 50,
+   "x": 320
+  }
+ ]
+}

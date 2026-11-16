@@ -1,0 +1,423 @@
+{
+ "img": "art/hung-yen.png",
+ "frames": {
+  "hung-yen/ecopark": [
+   0,
+   0,
+   40,
+   80
+  ],
+  "hung-yen/thuong-diem": [
+   42,
+   0,
+   52,
+   60
+  ],
+  "hung-yen/van-mieu": [
+   96,
+   0,
+   64,
+   50
+  ],
+  "hung-yen/chua-chuong": [
+   162,
+   0,
+   64,
+   50
+  ],
+  "hung-yen/thuyen-buon": [
+   228,
+   0,
+   60,
+   46
+  ],
+  "hung-yen/lau-bat-giac": [
+   290,
+   0,
+   52,
+   42
+  ],
+  "hung-yen/cay-nhan": [
+   344,
+   0,
+   52,
+   40
+  ],
+  "hung-yen/nha-co-nom": [
+   398,
+   0,
+   52,
+   40
+  ],
+  "hung-yen/kieu-ruoc": [
+   452,
+   0,
+   48,
+   36
+  ],
+  "hung-yen/quat-van-giang": [
+   0,
+   82,
+   40,
+   36
+  ],
+  "hung-yen/dao-van-giang": [
+   42,
+   82,
+   44,
+   36
+  ],
+  "hung-yen/ba-gac": [
+   88,
+   82,
+   52,
+   34
+  ],
+  "hung-yen/choi-vuon-nhan": [
+   142,
+   82,
+   56,
+   34
+  ],
+  "hung-yen/xuong-tuong": [
+   200,
+   82,
+   64,
+   34
+  ],
+  "hung-yen/den-da-hoa": [
+   266,
+   82,
+   64,
+   32
+  ],
+  "hung-yen/cho-pho-hien": [
+   332,
+   82,
+   60,
+   32
+  ],
+  "hung-yen/che-sen": [
+   394,
+   82,
+   44,
+   32
+  ],
+  "hung-yen/bg-ecopark-xa": [
+   0,
+   120,
+   80,
+   32
+  ],
+  "hung-yen/nha-kinh-van-giang": [
+   82,
+   120,
+   64,
+   28
+  ],
+  "hung-yen/ga-dong-tao": [
+   148,
+   120,
+   28,
+   28
+  ],
+  "hung-yen/bg-de-song-hong": [
+   178,
+   120,
+   86,
+   28
+  ],
+  "hung-yen/bg-lang-hoa": [
+   266,
+   120,
+   84,
+   28
+  ],
+  "hung-yen/huong-tram": [
+   352,
+   120,
+   52,
+   26
+  ],
+  "hung-yen/sap-nhan": [
+   406,
+   120,
+   48,
+   26
+  ],
+  "hung-yen/bg-vuon-nhan": [
+   0,
+   154,
+   88,
+   26
+  ],
+  "hung-yen/bg-bai-chuoi": [
+   90,
+   154,
+   80,
+   26
+  ],
+  "hung-yen/bg-mai-pho-hien": [
+   172,
+   154,
+   88,
+   26
+  ],
+  "hung-yen/chum-tuong": [
+   262,
+   154,
+   44,
+   24
+  ],
+  "hung-yen/bg-cau-xa": [
+   308,
+   154,
+   100,
+   24
+  ],
+  "hung-yen/bg-ho-ban-nguyet": [
+   410,
+   154,
+   66,
+   24
+  ],
+  "hung-yen/bg-song-luoc": [
+   0,
+   182,
+   88,
+   24
+  ],
+  "hung-yen/long-nhan": [
+   90,
+   182,
+   40,
+   20
+  ],
+  "hung-yen/cau-yen-lenh": [
+   132,
+   182,
+   64,
+   20
+  ],
+  "hung-yen/thuyen-nhan": [
+   198,
+   182,
+   50,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "hung-yen/chum-tuong",
+   "name": "Chum tương Bần",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "hung-yen/den-da-hoa",
+   "name": "Đền Đa Hòa",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "hung-yen/huong-tram",
+   "name": "Làng hương",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "hung-yen/nha-kinh-van-giang",
+   "name": "Nhà kính hoa cây cảnh Văn Giang",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "hung-yen/ga-dong-tao",
+   "name": "Gà Đông Tảo",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "hung-yen/van-mieu",
+   "name": "Văn miếu Xích Đằng",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "hung-yen/ba-gac",
+   "name": "Xe ba gác chở cây cảnh",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "hung-yen/cho-pho-hien",
+   "name": "Chợ Phố Hiến xưa",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "hung-yen/che-sen",
+   "name": "Chè sen long nhãn",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "hung-yen/choi-vuon-nhan",
+   "name": "Vườn nhãn có chòi canh",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "hung-yen/kieu-ruoc",
+   "name": "Kiệu rước hội Phố Hiến",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "hung-yen/thuyen-buon",
+   "name": "Thuyền buồm buôn cổ",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "hung-yen/long-nhan",
+   "name": "Nong phơi long nhãn",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "hung-yen/thuong-diem",
+   "name": "Thương điếm Hà Lan Phố Hiến",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "hung-yen/quat-van-giang",
+   "name": "Chậu quất Văn Giang",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "hung-yen/xuong-tuong",
+   "name": "Xưởng tương Bần",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "hung-yen/sap-nhan",
+   "name": "Sạp nhãn lồng",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "hung-yen/cau-yen-lenh",
+   "name": "Cầu Yên Lệnh",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "hung-yen/dao-van-giang",
+   "name": "Chậu đào Văn Giang",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "hung-yen/lau-bat-giac",
+   "name": "Lầu Bát giác hồ Bán Nguyệt",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "hung-yen/cay-nhan",
+   "name": "Cây nhãn lồng",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "hung-yen/ecopark",
+   "name": "Tòa nhà Ecopark",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "hung-yen/thuyen-nhan",
+   "name": "Thuyền chở nhãn",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "hung-yen/nha-co-nom",
+   "name": "Nhà cổ làng Nôm",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "hung-yen/chua-chuong",
+   "name": "Chùa Chuông",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "hung-yen/bg-vuon-nhan",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-de-song-hong",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-ecopark-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-cau-xa",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-bai-chuoi",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-ho-ban-nguyet",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-lang-hoa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-mai-pho-hien",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hung-yen/bg-song-luoc",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b4a184",
+  "pathDk": "#958265",
+  "grass": "#70c25b"
+ }
+}

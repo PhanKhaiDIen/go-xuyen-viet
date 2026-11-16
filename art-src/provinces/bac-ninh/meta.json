@@ -1,0 +1,423 @@
+{
+ "img": "art/bac-ninh.png",
+ "frames": {
+  "bac-ninh/do-thi": [
+   0,
+   0,
+   44,
+   60
+  ],
+  "bac-ninh/du-hoi-lim": [
+   46,
+   0,
+   48,
+   50
+  ],
+  "bac-ninh/cong-thanh": [
+   96,
+   0,
+   60,
+   50
+  ],
+  "bac-ninh/dinh-bang": [
+   158,
+   0,
+   64,
+   42
+  ],
+  "bac-ninh/den-do": [
+   224,
+   0,
+   64,
+   40
+  ],
+  "bac-ninh/lo-bac-thang": [
+   290,
+   0,
+   64,
+   38
+  ],
+  "bac-ninh/nha-co-diem": [
+   356,
+   0,
+   60,
+   38
+  ],
+  "bac-ninh/nha-may": [
+   418,
+   0,
+   64,
+   38
+  ],
+  "bac-ninh/but-thap": [
+   0,
+   62,
+   52,
+   36
+  ],
+  "bac-ninh/xuong-dong-ho": [
+   54,
+   62,
+   60,
+   36
+  ],
+  "bac-ninh/sap-tranh": [
+   116,
+   62,
+   52,
+   36
+  ],
+  "bac-ninh/giay-do": [
+   170,
+   62,
+   60,
+   36
+  ],
+  "bac-ninh/non-quai-thao": [
+   232,
+   62,
+   44,
+   32
+  ],
+  "bac-ninh/lo-ren": [
+   278,
+   62,
+   48,
+   32
+  ],
+  "bac-ninh/go-dong-ky": [
+   328,
+   62,
+   52,
+   30
+  ],
+  "bac-ninh/nem-bui": [
+   382,
+   62,
+   44,
+   30
+  ],
+  "bac-ninh/bg-doi-lim": [
+   0,
+   100,
+   88,
+   30
+  ],
+  "bac-ninh/xe-tranh": [
+   90,
+   100,
+   44,
+   28
+  ],
+  "bac-ninh/hoa-phong": [
+   136,
+   100,
+   44,
+   28
+  ],
+  "bac-ninh/banh-phu-the": [
+   182,
+   100,
+   44,
+   28
+  ],
+  "bac-ninh/xe-thep": [
+   228,
+   100,
+   48,
+   28
+  ],
+  "bac-ninh/dong-dai-bai": [
+   278,
+   100,
+   46,
+   28
+  ],
+  "bac-ninh/gom-phu-lang": [
+   326,
+   100,
+   44,
+   26
+  ],
+  "bac-ninh/thuyen-quan-ho": [
+   372,
+   100,
+   52,
+   26
+  ],
+  "bac-ninh/bg-kcn": [
+   0,
+   132,
+   88,
+   26
+  ],
+  "bac-ninh/bg-khoi-gom": [
+   90,
+   132,
+   80,
+   26
+  ],
+  "bac-ninh/bg-ao-lang": [
+   172,
+   132,
+   74,
+   24
+  ],
+  "bac-ninh/tt-van-hoa": [
+   248,
+   132,
+   64,
+   22
+  ],
+  "bac-ninh/bg-luy-tre": [
+   314,
+   132,
+   88,
+   22
+  ],
+  "bac-ninh/bg-phat-tich": [
+   404,
+   132,
+   88,
+   22
+  ],
+  "bac-ninh/bg-mai-diem": [
+   0,
+   160,
+   88,
+   22
+  ],
+  "bac-ninh/trau-cau": [
+   90,
+   160,
+   36,
+   20
+  ],
+  "bac-ninh/bg-cau-duong": [
+   128,
+   160,
+   100,
+   20
+  ],
+  "bac-ninh/bg-song-cau": [
+   230,
+   160,
+   100,
+   18
+  ]
+ },
+ "buildings": [
+  {
+   "key": "bac-ninh/gom-phu-lang",
+   "name": "Gốm Phù Lãng",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "bac-ninh/lo-bac-thang",
+   "name": "Lò gốm Phù Lãng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "bac-ninh/xe-tranh",
+   "name": "Xe đạp chở tranh",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "bac-ninh/but-thap",
+   "name": "Chùa Bút Tháp",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "bac-ninh/go-dong-ky",
+   "name": "Đồ gỗ Đồng Kỵ",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "bac-ninh/hoa-phong",
+   "name": "Tháp Hòa Phong – chùa Dâu",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "bac-ninh/non-quai-thao",
+   "name": "Sạp nón quai thao",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "bac-ninh/xuong-dong-ho",
+   "name": "Xưởng in tranh Đông Hồ",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "bac-ninh/nem-bui",
+   "name": "Quán nem Bùi",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "bac-ninh/dinh-bang",
+   "name": "Đình Đình Bảng",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "bac-ninh/sap-tranh",
+   "name": "Sạp tranh Đông Hồ",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "bac-ninh/du-hoi-lim",
+   "name": "Cây đu hội Lim",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "bac-ninh/banh-phu-the",
+   "name": "Bánh phu thê Đình Bảng",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "bac-ninh/tt-van-hoa",
+   "name": "Trung tâm văn hóa Kinh Bắc",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "bac-ninh/lo-ren",
+   "name": "Lò rèn Đa Hội",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "bac-ninh/giay-do",
+   "name": "Giấy dó Phong Khê",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "bac-ninh/trau-cau",
+   "name": "Mâm trầu cau",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "bac-ninh/cong-thanh",
+   "name": "Cổng thành cổ Bắc Ninh",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "bac-ninh/xe-thep",
+   "name": "Xe máy chở thép",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "bac-ninh/nha-co-diem",
+   "name": "Nhà cổ làng Diềm",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "bac-ninh/thuyen-quan-ho",
+   "name": "Thuyền hát quan họ",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "bac-ninh/nha-may",
+   "name": "Khu công nghiệp điện tử",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "bac-ninh/dong-dai-bai",
+   "name": "Đồ đồng Đại Bái",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "bac-ninh/do-thi",
+   "name": "Tòa nhà đô thị mới",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "bac-ninh/den-do",
+   "name": "Đền Đô – Lý Bát Đế",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "bac-ninh/bg-song-cau",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-doi-lim",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-kcn",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-luy-tre",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-phat-tich",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-cau-duong",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-khoi-gom",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-ao-lang",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-ninh/bg-mai-diem",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b5523b",
+  "pathDk": "#8e3d2c",
+  "grass": "#72c45c"
+ }
+}

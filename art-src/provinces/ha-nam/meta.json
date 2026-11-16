@@ -1,0 +1,423 @@
+{
+ "img": "art/ha-nam.png",
+ "frames": {
+  "ha-nam/khu-do-thi": [
+   0,
+   0,
+   52,
+   48
+  ],
+  "ha-nam/lo-voi": [
+   54,
+   0,
+   52,
+   44
+  ],
+  "ha-nam/xi-mang": [
+   108,
+   0,
+   52,
+   42
+  ],
+  "ha-nam/mo-da": [
+   162,
+   0,
+   64,
+   40
+  ],
+  "ha-nam/trong-doi-tam": [
+   228,
+   0,
+   60,
+   40
+  ],
+  "ha-nam/lua-nha-xa": [
+   290,
+   0,
+   60,
+   40
+  ],
+  "ha-nam/may-tre": [
+   352,
+   0,
+   56,
+   40
+  ],
+  "ha-nam/den-tran-thuong": [
+   410,
+   0,
+   64,
+   40
+  ],
+  "ha-nam/cot-kinh": [
+   0,
+   50,
+   60,
+   38
+  ],
+  "ha-nam/ben-tam-chuc": [
+   62,
+   50,
+   54,
+   36
+  ],
+  "ha-nam/vo-be": [
+   118,
+   50,
+   52,
+   34
+  ],
+  "ha-nam/bg-kem-trong": [
+   172,
+   50,
+   88,
+   34
+  ],
+  "ha-nam/xe-ben": [
+   262,
+   50,
+   56,
+   32
+  ],
+  "ha-nam/banh-cuon-cha": [
+   320,
+   50,
+   44,
+   32
+  ],
+  "ha-nam/ga-phu-ly": [
+   366,
+   50,
+   64,
+   32
+  ],
+  "ha-nam/bg-nui-tam-chuc": [
+   0,
+   90,
+   100,
+   32
+  ],
+  "ha-nam/nha-ba-kien": [
+   102,
+   90,
+   60,
+   30
+  ],
+  "ha-nam/leu-chi-pheo": [
+   164,
+   90,
+   48,
+   30
+  ],
+  "ha-nam/lua-phoi": [
+   214,
+   90,
+   48,
+   28
+  ],
+  "ha-nam/ro-ra": [
+   264,
+   90,
+   44,
+   26
+  ],
+  "ha-nam/sap-trong": [
+   310,
+   90,
+   44,
+   26
+  ],
+  "ha-nam/che-chen": [
+   356,
+   90,
+   44,
+   26
+  ],
+  "ha-nam/bg-mo-da-xa": [
+   402,
+   90,
+   88,
+   26
+  ],
+  "ha-nam/chuoi-ngu": [
+   0,
+   124,
+   40,
+   24
+  ],
+  "ha-nam/ca-kho": [
+   42,
+   124,
+   44,
+   24
+  ],
+  "ha-nam/ruou": [
+   88,
+   124,
+   26,
+   24
+  ],
+  "ha-nam/ben-do": [
+   116,
+   124,
+   64,
+   22
+  ],
+  "ha-nam/bg-ngu-dong-son": [
+   182,
+   124,
+   88,
+   22
+  ],
+  "ha-nam/bg-nui-xa": [
+   272,
+   124,
+   100,
+   22
+  ],
+  "ha-nam/thuyen-tam-chuc": [
+   374,
+   124,
+   44,
+   20
+  ],
+  "ha-nam/bg-song-day": [
+   0,
+   150,
+   100,
+   20
+  ],
+  "ha-nam/bg-nha-may-xa": [
+   102,
+   150,
+   72,
+   20
+  ],
+  "ha-nam/bg-dong-chiem": [
+   176,
+   150,
+   100,
+   20
+  ],
+  "ha-nam/bg-ho-tam-chuc": [
+   278,
+   150,
+   100,
+   18
+  ]
+ },
+ "buildings": [
+  {
+   "key": "ha-nam/xe-ben",
+   "name": "Xe ben chở đá",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "ha-nam/lo-voi",
+   "name": "Lò vôi thủ công",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "ha-nam/lua-phoi",
+   "name": "Lụa Nha Xá phơi",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "ha-nam/ben-do",
+   "name": "Bến đò sông Đáy",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "ha-nam/thuyen-tam-chuc",
+   "name": "Thuyền hồ Tam Chúc",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "ha-nam/nha-ba-kien",
+   "name": "Nhà Bá Kiến",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "ha-nam/ro-ra",
+   "name": "Mây tre đan",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "ha-nam/cot-kinh",
+   "name": "Vườn cột kinh đá",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "ha-nam/chuoi-ngu",
+   "name": "Chuối ngự Đại Hoàng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "ha-nam/khu-do-thi",
+   "name": "Khu đô thị mới Phủ Lý",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "ha-nam/sap-trong",
+   "name": "Sạp trống nhỏ",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "ha-nam/ben-tam-chuc",
+   "name": "Bến thuyền Tam Chúc",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "ha-nam/banh-cuon-cha",
+   "name": "Bánh cuốn chả Phủ Lý",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "ha-nam/mo-da",
+   "name": "Mỏ đá vôi",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "ha-nam/che-chen",
+   "name": "Quán chè chén",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "ha-nam/trong-doi-tam",
+   "name": "Xưởng trống Đọi Tam",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "ha-nam/ca-kho",
+   "name": "Cá kho làng Vũ Đại",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "ha-nam/xi-mang",
+   "name": "Nhà máy xi măng Bút Sơn",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "ha-nam/vo-be",
+   "name": "Vó bè kéo cá",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "ha-nam/lua-nha-xa",
+   "name": "Làng lụa Nha Xá",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "ha-nam/leu-chi-pheo",
+   "name": "Lều Chí Phèo",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "ha-nam/ga-phu-ly",
+   "name": "Ga Phủ Lý",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "ha-nam/ruou",
+   "name": "Rượu Chí Phèo",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "ha-nam/may-tre",
+   "name": "Làng mây tre Ngọc Động",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "ha-nam/den-tran-thuong",
+   "name": "Đền Trần Thương",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "ha-nam/bg-nui-tam-chuc",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-ho-tam-chuc",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-ngu-dong-son",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-song-day",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-kem-trong",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-mo-da-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-nha-may-xa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-nui-xa",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-nam/bg-dong-chiem",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#a8a39a",
+  "pathDk": "#89847b",
+  "grass": "#6cbc58"
+ }
+}
