@@ -92,6 +92,10 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   - Món chung (cây đa, giếng, cổng làng, lũy tre, ao sen, xe đạp/xe máy chở hàng, thuyền nan…) chỉ MỘT tỉnh trong vùng.
   - Lấp chỗ bằng nghề truyền thống, món ăn, thiên nhiên, công nghiệp / hiện đại, giao thông, đời sống riêng.
   - Mỗi tỉnh một `palette` (màu chủ đạo) → make_prompts ghi "Color direction" vào prompt.
+  - ĐỊA DANH NỔI TIẾNG PHẢI GIỐNG NGOÀI ĐỜI (người dùng 16/11/2026: "để không bị trùng lặp"): trong content đánh dấu
+    trường thứ 6 `"real"` → prompt thêm `REAL_NOTE` (vẽ đúng kiến trúc thật). Mô tả phải CỤ THỂ (vật liệu, số tầng /
+    số mái, dáng mái / tháp, màu, chi tiết nhận diện), không chỉ ghi tên. Chỉ chọn địa danh đủ nổi tiếng để Codex
+    biết; di tích ít người biết thì bỏ. Soát review.png: địa danh nào lệch so với thật → vẽ lại sheet đó.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)

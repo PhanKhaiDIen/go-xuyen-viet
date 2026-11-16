@@ -28,6 +28,11 @@ These are FAR BACKGROUND scenery pieces of {en}, Vietnam, that will sit far behi
 Color direction for this place: {palette}.
 """
 
+# mục có trường thứ 6 = "real": địa danh có thật, phải vẽ GIỐNG NGOÀI ĐỜI (người dùng yêu cầu 16/11/2026)
+REAL_NOTE = (" REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette,"
+             " proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese"
+             " people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.")
+
 FRONT_ORDER = [5, 6, 4, 7, 3, 8, 2, 9, 1, 10, 0, 11]
 BACK_ORDER = [5, 7, 4, 8, 3, 9, 2, 10, 1, 11, 0, 12]  # 6 = công trình biểu tượng, xây cuối
 
@@ -47,8 +52,9 @@ def cells_text(items, empty_from=None):
         if c == 0:
             out.append(f"\nRow {r + 1}, left to right:")
         if i < len(items):
-            _id, _vn, h, w, desc = items[i]
-            out.append(f"{i + 1}. {desc[0].upper() + desc[1:]}{shape_note(h, w)}.")
+            _id, _vn, h, w, desc = items[i][:5]
+            real = REAL_NOTE if len(items[i]) > 5 and items[i][5] == "real" else ""
+            out.append(f"{i + 1}. {desc[0].upper() + desc[1:]}{shape_note(h, w)}.{real}")
         else:
             out.append(f"{i + 1}. Leave this cell completely empty magenta.")
     return "\n".join(out) + "\n"
@@ -82,7 +88,7 @@ def make(p):
         return ("b", 4 + idx) if idx < 5 else ("c", idx - 5)
 
     def entry(row, idx):
-        _id, vn, h, w, _desc = (back if row == "back" else front)[idx]
+        _id, vn, h, w, _desc = (back if row == "back" else front)[idx][:5]
         sheet, cell = where(row, idx)
         return {"id": _id, "name": vn, "sheet": sheet, "cell": cell, "row": row, "pos": idx, "h": h, "w": w}
 
