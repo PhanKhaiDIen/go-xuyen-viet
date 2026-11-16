@@ -1191,6 +1191,7 @@
     pv.next = now + 350;
     updateHud();
   }
+  $('btnPreview').addEventListener('click', openPreviewList);
   $('pvPrev').addEventListener('click', () => shiftPreview(-1));
   $('pvNext').addEventListener('click', () => shiftPreview(1));
   $('pvList').addEventListener('click', openPreviewList);
