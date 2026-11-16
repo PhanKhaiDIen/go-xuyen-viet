@@ -72,6 +72,9 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .sign:hover { background: var(--paper-lt); }
 #provName { max-width: 120px; overflow: hidden; text-overflow: ellipsis; }
 #provCount { font-size: inherit; color: var(--ink-mid); }
+.sign.visit { background: var(--leaf); box-shadow: inset var(--u) var(--u) 0 #c8f0a8, inset calc(var(--u) * -1) calc(var(--u) * -1) 0 var(--leaf-dk), var(--out); }
+.key.pv.on { background: var(--leaf); color: var(--ink); }
+.homePick > .key.gold { margin: 2px 0 8px; }
 
 .stat { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; color: var(--paper); }
 .stat .ic { color: var(--sky); --ic2: var(--wood-lt); }

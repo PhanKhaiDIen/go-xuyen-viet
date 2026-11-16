@@ -115,7 +115,7 @@
   const rt = {
     vill: [], pets: [], particles: [], bubbles: [], recent: [],
     lastKey: 0, cheerUntil: 0, minuteKeys: 0, activeMin: 0, idleMin: 0, lastRest: 0,
-    nextChat: performance.now() + 20000, hover: null, interactive: false, dragging: false,
+    nextChat: performance.now() + 20000, hover: null, interactive: false, dragging: false, visit: null,
   };
 
   function buildRuntime() {
@@ -245,16 +245,39 @@
   }
 
   const TRAIN_MS = 7000;
-  function boardTrain(toId) {
+  // mode: 'move' = sang tỉnh mới xây tiếp · 'visit' = ghé thăm tỉnh đã đóng dấu · 'return' = về tỉnh đang xây
+  function boardTrain(toId, mode = 'move') {
     const J = S.journey;
-    if (!J.pending || rt.train) return;
-    const km = PV.distKm(PV.BY_ID[J.cur], PV.BY_ID[toId]);
-    rt.train = { t0: performance.now(), from: J.cur, to: toId, swapped: false };
-    toast({ title: `Tàu Thống Nhất: ${provName(J.cur)} → ${provName(toId)}`, sub: `${fmt(km)} km · cả làng cùng lên tàu`, color: '#4aa3ff', icon: iconTrain });
+    if (rt.train) return;
+    if (mode === 'move' && (!J.pending || rt.visit)) return;
+    if (mode === 'visit' && (!J.stamps[toId] || toId === viewProv())) return;
+    const from = viewProv();
+    const km = PV.distKm(PV.BY_ID[from], PV.BY_ID[toId]);
+    rt.train = { t0: performance.now(), from, to: toId, swapped: false, mode };
+    const sub = mode === 'visit' ? `${fmt(km)} km · ghé thăm làng cũ, phím gõ vẫn xây ${provName(J.cur)}`
+      : mode === 'return' ? `${fmt(km)} km · về lại công trường` : `${fmt(km)} km · cả làng cùng lên tàu`;
+    toast({ title: `Tàu Thống Nhất: ${provName(from)} → ${provName(toId)}`, sub, color: '#4aa3ff', icon: iconTrain });
     rt.bubbles.forEach((b) => b.el.remove());
     rt.bubbles = [];
     $('tooltip').hidden = true;
     updateHud();
+  }
+
+  const viewProv = () => rt.visit || S.journey.cur;
+  const visitCache = {};
+  function viewBuildings() {
+    if (!rt.visit) return S.buildings;
+    if (visitCache[rt.visit]) return visitCache[rt.visit];
+    const used = new Set();
+    const list = [];
+    for (const p of provincePlan(rt.visit)) {
+      let slot = p.pos != null ? (p.row === 'front' ? p.pos : 12 + p.pos) : null;
+      if (slot == null || used.has(slot)) slot = ROW_ORDER[p.row].concat(ROW_ORDER[p.row === 'back' ? 'front' : 'back']).find((x) => !used.has(x));
+      if (slot == null) break;
+      used.add(slot);
+      list.push({ slot, type: p.type, lvl: 1 });
+    }
+    return (visitCache[rt.visit] = list);
   }
 
   // giữa chuyến tàu: dọn làng cũ, sang tỉnh mới (cư dân, thú, đồ sưu tập đi theo)
@@ -276,14 +299,27 @@
     const tr = rt.train;
     if (!tr) return;
     const k = (now - tr.t0) / TRAIN_MS;
-    if (k >= 0.5 && !tr.swapped) { tr.swapped = true; arrive(tr.to); }
+    if (k >= 0.5 && !tr.swapped) {
+      tr.swapped = true;
+      if (tr.mode === 'visit') rt.visit = tr.to;
+      else if (tr.mode === 'return') rt.visit = null;
+      else arrive(tr.to);
+      for (const v of rt.vill) { v.x = v.target = rand(30, W - 30); v.state = 'idle'; }
+      for (const p of rt.pets) p.x = p.target = rand(20, W - 20);
+    }
     if (k >= 1) {
       rt.train = null;
       rt.cheerUntil = now + 2200;
       burst(W / 2, GY - 18, 30, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
       const p = PV.BY_ID[tr.to];
-      if (rt.vill[0]) say(rt.vill[0], `Xin chào ${p.name}!`, 4000);
-      toast({ title: `Đã tới ${p.name}`, sub: `${PV.REGIONS[p.region]} · nổi tiếng với ${p.mark}`, color: '#7ee081', icon: iconTrain });
+      const st = S.journey.stamps[tr.to];
+      if (tr.mode === 'visit') {
+        if (rt.vill[0]) say(rt.vill[0], `Nhớ ${p.name} quá!`, 4000);
+        toast({ title: `Ghé thăm ${p.name}`, sub: `Đóng dấu ngày ${st ? st.day.split('-').reverse().join('/') : '?'} · bấm "Về ${provName(S.journey.cur)}" để quay lại`, color: '#7ee081', icon: iconStamp });
+      } else {
+        if (rt.vill[0]) say(rt.vill[0], tr.mode === 'return' ? 'Về xây tiếp thôi!' : `Xin chào ${p.name}!`, 4000);
+        toast({ title: tr.mode === 'return' ? `Về lại ${p.name}` : `Đã tới ${p.name}`, sub: `${PV.REGIONS[p.region]} · nổi tiếng với ${p.mark}`, color: '#7ee081', icon: iconTrain });
+      }
       updateHud();
     }
   }
@@ -425,7 +461,7 @@
     rt.recent.push([now, n]);
     rt.minuteKeys += n;
     const site = currentSite();
-    if (site.slot != null) {
+    if (site.slot != null && !rt.visit) {
       const cx = slotX(site.slot);
       for (let i = 0; i < Math.min(n, 3); i++)
         rt.particles.push({ x: cx + rand(-10, 10), y: GY - rand(2, 14), vx: rand(-20, 20), vy: rand(-35, -10), life: 0.5, max: 0.5, c: pick(['#ffd84a', '#fff3b0', '#d9a066']), type: 'spark' });
@@ -549,10 +585,13 @@
     const owned = ITEMS.filter((i) => S.inventory[i.id]).length;
     $('colCount').textContent = `${owned}/${ITEMS.length}`;
     const J = S.journey;
-    $('provName').textContent = J.cur ? provName(J.cur) : 'Chọn quê';
+    $('provName').textContent = J.cur ? provName(viewProv()) : 'Chọn quê';
+    $('provChip').classList.toggle('visit', !!rt.visit);
+    $('btnBack').hidden = !(rt.visit && !rt.train);
+    if (J.cur) $('btnBackName').textContent = provName(J.cur);
     $('provCount').textContent = `${Object.keys(J.stamps).length}/${PV.LIST.length}`;
     $('provChip').title = J.cur ? `${provName(J.cur)} · ${PV.BY_ID[J.cur].mark} · đã đóng dấu ${Object.keys(J.stamps).length}/${PV.LIST.length} tỉnh` : '';
-    $('btnTrain').hidden = !(J.pending && !rt.train);
+    $('btnTrain').hidden = !(J.pending && !rt.train && !rt.visit);
     const site = currentSite();
     if (site.kind === 'station' || site.kind === 'train') {
       $('buildLabel').textContent = site.kind === 'train' ? 'Tàu đang chạy' : 'Xong làng';
@@ -568,7 +607,7 @@
     if (site.kind === 'done') { label = 'Lễ hội làng'; tag = `${pct}%`; }
     else if (site.kind === 'upgrade') { label = `${BUILDINGS[site.type].name} → cấp ${site.lvl}`; tag = `${pct}%`; }
     else { label = BUILDINGS[site.type].name; tag = `${pct}%`; }
-    $('buildLabel').textContent = label;
+    $('buildLabel').textContent = rt.visit ? `${provName(J.cur)}: ${label}` : label;
     $('buildPct').textContent = tag;
     $('build').title = `Đang xây ${label} · ${pct}% · còn ${fmt(left)} phím`;
     $('barFill').style.width = pct + '%';
@@ -612,7 +651,7 @@
     const rate = rt.recent.reduce((a, [, n]) => a + n, 0) / 2;
     const idle = (now - rt.lastKey) / 1000;
     const site = currentSite();
-    const siteX = site.slot != null ? slotX(site.slot) : null;
+    const siteX = site.slot != null && !rt.visit ? slotX(site.slot) : null;
     const cheering = rt.cheerUntil > now;
     updateTrain(now);
 
@@ -715,7 +754,7 @@
   const TUFTS = [18, 47, 83, 121, 150, 188, 222, 259, 297, 324];
 
   function drawGround() {
-    const A = S.journey && ART.provinceArt(S.journey.cur);
+    const A = S.journey && ART.provinceArt(viewProv());
     const g = A && A.ground;
     if (g && g.type === 'pavement') return drawPavement(g);
     // dải đất hàng sau
@@ -777,10 +816,10 @@
   function drawVillage(ctx, now, t, env) {
     const site = currentSite();
     const frac = Math.min(1, S.progress / cost());
-    if (S.journey.cur) ART.drawBackdrop(ctx, S.journey.cur, GY - BACK_DY + 1);
+    if (viewProv()) ART.drawBackdrop(ctx, viewProv(), GY - BACK_DY + 1);
 
     for (const row of ['back', 'front']) {
-      for (const b of S.buildings) {
+      for (const b of viewBuildings()) {
         if (SLOT_POS[b.slot].row !== row) continue;
         const def = BUILDINGS[b.type];
         const cx = slotX(b.slot), base = slotBase(b.slot);
@@ -791,7 +830,7 @@
         def.draw(ctx, cx, base, b.lvl, env);
         drawLevelMarks(ctx, def, cx, base, b.lvl, t);
       }
-      if (site.slot != null && SLOT_POS[site.slot].row === row) drawSite(ctx, site, frac, env);
+      if (!rt.visit && site.slot != null && SLOT_POS[site.slot].row === row) drawSite(ctx, site, frac, env);
     }
 
     for (const dcr of S.decor) DECOR[dcr.id](ctx, dcr.x, GY, t, env);
@@ -858,11 +897,11 @@
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
     const site = currentSite();
     for (const row of ['front', 'back']) {
-      if (site.slot != null && SLOT_POS[site.slot].row === row) {
+      if (!rt.visit && site.slot != null && SLOT_POS[site.slot].row === row) {
         const cx = slotX(site.slot), base = slotBase(site.slot), h = BUILDINGS[site.type].h(site.lvl);
         if (Math.abs(lx - cx) <= 13 && ly >= base - h - 8 && ly <= base) return { type: 'site', x: cx, h, base };
       }
-      for (const b of S.buildings) {
+      for (const b of viewBuildings()) {
         if (SLOT_POS[b.slot].row !== row) continue;
         const cx = slotX(b.slot), base = slotBase(b.slot), h = BUILDINGS[b.type].h(b.lvl);
         if (Math.abs(lx - cx) <= 12 && ly >= base - h && ly <= base) return { type: 'building', b, x: cx, h, base };
@@ -888,7 +927,7 @@
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager') ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
-      showTooltip(ART.provinceArt(S.journey.cur) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
+      showTooltip((rt.visit || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
@@ -998,7 +1037,43 @@
     }
   }
   $('btnTrain').addEventListener('click', openStations);
-  $('provChip').addEventListener('click', () => { if (S.journey.pending) openStations(); });
+  // bấm biển tên tỉnh: danh sách tỉnh đã đóng dấu để ghé thăm (+ lên tàu nếu đang chờ)
+  function openJourney() {
+    const J = S.journey;
+    if (!J.cur || rt.train) return;
+    const done = Object.keys(J.stamps);
+    const body = travelPanel('Hành trình', `Đang xây ở ${provName(J.cur)} · đã đóng dấu ${done.length}/${PV.LIST.length} tỉnh`, true);
+    body.className = 'homePick';
+    if (J.pending && !rt.visit) {
+      const go = document.createElement('button');
+      go.className = 'key gold';
+      go.innerHTML = pxIcon('train') + '<span></span>';
+      go.querySelector('span').textContent = `Làng ${provName(J.cur)} đã xong · lên tàu đi tiếp`;
+      go.addEventListener('click', openStations);
+      body.appendChild(go);
+    }
+    const head = document.createElement('div');
+    head.className = 'region';
+    head.textContent = done.length ? 'Ghé thăm làng đã xây xong' : 'Chưa có tỉnh nào xây xong — xây đủ 25 công trình để đóng dấu';
+    body.appendChild(head);
+    const row = document.createElement('div');
+    row.className = 'chips';
+    for (const id of done) {
+      const b = document.createElement('button');
+      b.className = 'key pv' + (id === viewProv() ? ' on' : '');
+      b.textContent = provName(id);
+      b.title = `${PV.BY_ID[id].mark} · đóng dấu ${J.stamps[id].day.split('-').reverse().join('/')}`;
+      b.addEventListener('click', () => {
+        closeTravel();
+        if (id === J.cur) { if (rt.visit) boardTrain(id, 'return'); }
+        else if (id !== viewProv()) boardTrain(id, 'visit');
+      });
+      row.appendChild(b);
+    }
+    body.appendChild(row);
+  }
+  $('provChip').addEventListener('click', openJourney);
+  $('btnBack').addEventListener('click', () => { if (rt.visit) boardTrain(S.journey.cur, 'return'); });
   $('travelClose').addEventListener('click', closeTravel);
 
   // ---------------- LƯU ----------------
@@ -1043,7 +1118,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, openHomePick };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, openHomePick, openJourney };
   }
   init();
 })();
