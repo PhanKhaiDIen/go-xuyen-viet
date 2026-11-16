@@ -49,8 +49,18 @@ Cập nhật 16/11/2026, 18h. Đọc file này trước, rồi `CLAUDE.md`.
 
 ## Cảnh báo
 
-- XUNG ĐỘT với nhánh `feat/tim-anh-cong-trinh` (đã push, chưa merge): nhánh đó cũng sửa chỗ bấm công trình
-  (`main.js`, `preload.js`, `game.js`) để mở tab Google Hình ảnh. Người dùng CHƯA chọn hướng: chỉ Wikipedia, chỉ Google
-  Hình ảnh, hay cả hai (vd có bài Wikipedia thì mở Wikipedia, không có thì mở Google Hình ảnh). Hỏi người dùng trước khi gộp.
+- GỘP VỚI `feat/tim-anh-cong-trinh` — NGƯỜI DÙNG ĐÃ CHỌN (16/11, nguyên văn): "Wiki, không có thì Google".
+  Công trình có bài trong `WIKI` → mở Wikipedia; chưa có → mở Google Hình ảnh với "<tên công trình> <tỉnh>".
+  Gộp TRÊN NHÁNH NÀY; nhánh `feat/tim-anh-cong-trinh` sẽ KHÔNG merge riêng (đóng / xoá sau khi gộp). Chưa gộp code.
+  Các bước:
+  1. `git fetch origin && git merge origin/feat/tim-anh-cong-trinh` → xung đột ở `src/main.js`, `src/preload.js`,
+     `src/renderer/game.js`. Giữ CẢ HAI: IPC `open-wiki` và `search-images` (main.js, `shell` chỉ import một lần);
+     preload có cả `openWiki` và `searchImages`; mock `api` trong game.js có cả hai hàm.
+  2. game.js: giữ `wikiOf(b)` và `searchQuery(hit)` (từ nhánh kia: bỏ qua nhà chung không có "/" trong key, ghép tên tỉnh
+     nếu tên chưa có). Con trỏ bàn tay khi `searchQuery(hit)` khác null. Tooltip: có wiki → "bấm xem Wikipedia",
+     không có → "bấm xem ảnh". Bấm: `wikiOf(hit.b) ? api.openWiki(wikiOf(hit.b)) : api.searchImages(searchQuery(hit))`.
+  3. `node --check` 3 file; thử trình duyệt: Chùa Một Cột (Hà Nội) mở Wikipedia, một món không có bài (vd "Bánh cuốn
+     chả Phủ Lý", Hà Nam) mở Google Hình ảnh; rồi `npm start` thử bản thật.
+  4. Commit gộp + sửa file này + mục liên quan trong `CLAUDE.md` nếu có, push, mở PR.
 - `wiki.js` sinh tự động: đừng sửa tay, sửa `TITLE` / `SKIP` trong `make_wiki.py` rồi chạy lại.
 - Script gửi request tới vi.wikipedia.org với User-Agent chung `LangGoArtTool/0.1`, chỉ gửi tên công trình.
