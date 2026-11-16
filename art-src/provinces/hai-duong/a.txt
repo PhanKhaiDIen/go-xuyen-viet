@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one landmark or building of HAI DUONG province (Con Son - Kiep Bac, green bean cakes, Thanh Ha lychee, Chu Dau pottery), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one landmark or building of HAI DUONG province (Con Son - Kiep Bac, green bean cakes, Thanh Ha lychee, Chu Dau porcelain), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: fresh lychee red and leaf green, deep pine-forest green, with blue-and-white porcelain accents.
 
 Row 1, left to right:
 1. Hai Duong railway station: a two-storey yellow French colonial station with green shutters and a small clock.
-2. The old Hai Duong water tower in the city centre: a round tower of grey stone with a band of small windows and a flat top (TALL: clearly taller than wide).
-3. Hai Duong cathedral: neo-gothic white and grey church with one tall pointed bell tower (TALL: clearly taller than wide).
+2. The old Hai Duong water tower: a round tower of grey stone with a band of small windows and a crenellated top (TALL: clearly taller than wide).
+3. Hai Duong cathedral: a neo-gothic white church with one tall pointed bell tower (TALL: clearly taller than wide).
 
 Row 2, left to right:
-4. A section of Phu Luong bridge over Thai Binh river: concrete arches and railings.
-5. Chu Van An temple on Phuong Hoang mountain: stone steps leading up to a wooden temple hall with curved roof among pine trees.
-6. Con Son pagoda: a wooden pagoda with layered curved tile roofs at the foot of a pine forest mountain.
+4. Pha Lai power plant: big grey turbine halls with two very tall red-and-white chimneys (TALL: clearly taller than wide).
+5. Chu Van An temple on Phuong Hoang mountain: a long stone stairway climbing a green hill up to a small temple among pines.
+6. Con Son pagoda at the foot of a pine forest mountain with a big rock behind.
 
 Row 3, left to right:
-7. Kiep Bac temple of Tran Hung Dao: a grand red and gold temple gate and main hall with layered curved roofs and dragons on the ridge, a big drum.
-8. Thanh Mai pagoda: a mountain pagoda with a small brick stupa beside its curved-roof hall.
-9. Giam pagoda: an old pagoda with a tall three-tier bell tower gate with curved roofs.
+7. Kiep Bac temple of Tran Hung Dao: a grand red and gold temple gate with layered curved roofs, dragons on the ridge and a huge drum.
+8. A section of Phu Luong bridge: concrete arches and street lamps (low: wider than tall).
+9. A Chu Dau porcelain kiln: brick kiln with a chimney and shelves full of blue-and-white vases.

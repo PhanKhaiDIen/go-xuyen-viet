@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one landmark or building of NAM DINH province (Tran dynasty homeland, Pho Minh tower, churches, Nam Dinh pho), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one landmark or building of NAM DINH province (Tran dynasty homeland, Pho Minh tower, churches, textile city, Nam Dinh pho), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: old brick red of Pho Minh tower, church stone grey and cream, deep sea blue.
 
 Row 1, left to right:
 1. The historic Nam Dinh textile factory: long brick workshops with saw-tooth roofs and a tall chimney.
 2. Nam Dinh railway station: yellow French colonial station building.
-3. Nam Dinh flag tower: an old octagonal brick tower on a stone base with a red flag with a yellow star (TALL: clearly taller than wide).
+3. Rong market: a big old multi-storey market building with arched entrances and crowds of stalls.
 
 Row 2, left to right:
-4. Phu Nhai cathedral: a huge neo-gothic church with a very tall central spire and two smaller towers (TALL: clearly taller than wide).
-5. Hai Ly ruined church: a lone broken gothic bell tower ruin standing on the beach, sea at its base (TALL: clearly taller than wide).
+4. Nam Dinh flag tower: an old octagonal brick tower on a stone base with a red flag with a yellow star (TALL: clearly taller than wide).
+5. Phu Nhai cathedral: a huge neo-gothic church with a very tall central spire and two smaller towers (TALL: clearly taller than wide).
 6. Pho Minh tower: a slim fourteen-storey square tower, stone base and red brick upper tiers, each tier slightly smaller, pointed top (TALL: clearly taller than wide).
 
 Row 3, left to right:
 7. Tran temple of Nam Dinh: the grand Thien Truong temple with a red gate, curved tile roofs, golden ornaments and a lotus pond in front.
-8. Phu Day mother goddess shrine: colorful temple gate with curved roofs and red lanterns.
-9. Co Le pagoda: a gothic-style pagoda tower with nine tiers shaped like a lotus, beside a curved-roof hall (TALL: clearly taller than wide).
+8. A bronze statue of general Tran Hung Dao holding a sword, on a tall stone base (TALL: clearly taller than wide).
+9. Hai Ly ruined church: a lone broken gothic bell tower ruin standing in the sea surf (TALL: clearly taller than wide).

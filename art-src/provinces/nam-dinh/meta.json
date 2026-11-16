@@ -1,215 +1,215 @@
 {
  "img": "art/nam-dinh.png",
  "frames": {
-  "nam-dinh/phu-nhai": [
-   0,
-   0,
-   56,
-   76
-  ],
   "nam-dinh/tuong-thd": [
-   58,
    0,
-   42,
+   0,
+   44,
    72
   ],
   "nam-dinh/pho-minh": [
-   102,
+   46,
    0,
    36,
-   68
+   70
   ],
-  "nam-dinh/bui-chu": [
-   140,
+  "nam-dinh/phu-nhai": [
+   84,
    0,
    56,
    68
   ],
-  "nam-dinh/keo-hanh-thien": [
-   198,
-   0,
-   54,
-   64
-  ],
-  "nam-dinh/co-le": [
-   254,
-   0,
-   52,
-   56
-  ],
   "nam-dinh/cot-co": [
-   308,
+   142,
    0,
    44,
-   56
+   64
   ],
-  "nam-dinh/hai-ly": [
-   354,
+  "nam-dinh/biet-thu": [
+   188,
    0,
-   48,
-   50
-  ],
-  "nam-dinh/pho-co": [
-   404,
-   0,
-   38,
-   48
+   56,
+   52
   ],
   "nam-dinh/den-tran": [
-   444,
+   246,
    0,
    64,
-   42
+   46
   ],
-  "nam-dinh/nha-may-det": [
+  "nam-dinh/hai-ly": [
+   312,
    0,
-   78,
-   60,
+   48,
+   40
+  ],
+  "nam-dinh/thap-chim": [
+   362,
+   0,
+   44,
    38
   ],
-  "nam-dinh/cay-da": [
-   62,
-   78,
-   52,
+  "nam-dinh/cho-rong": [
+   408,
+   0,
+   64,
+   38
+  ],
+  "nam-dinh/choi-thinh-long": [
+   0,
+   74,
+   48,
    36
   ],
-  "nam-dinh/phu-day": [
+  "nam-dinh/ga": [
+   50,
+   74,
+   64,
+   36
+  ],
+  "nam-dinh/nha-may-det": [
    116,
-   78,
+   74,
+   60,
+   36
+  ],
+  "nam-dinh/bg-nha-may-xa": [
+   178,
+   74,
+   80,
+   36
+  ],
+  "nam-dinh/xe-do": [
+   260,
+   74,
    60,
    34
   ],
-  "nam-dinh/choi-thinh-long": [
-   178,
-   78,
+  "nam-dinh/kho-muoi": [
+   322,
+   74,
+   60,
+   34
+  ],
+  "nam-dinh/cay-canh": [
+   384,
+   74,
+   52,
+   32
+  ],
+  "nam-dinh/may-det": [
+   438,
+   74,
    48,
-   34
+   32
   ],
-  "nam-dinh/pho-bo": [
-   228,
-   78,
-   48,
-   34
-  ],
-  "nam-dinh/bg-nha-may-xa": [
-   278,
-   78,
-   80,
-   34
-  ],
-  "nam-dinh/ga": [
-   360,
-   78,
+  "nam-dinh/cang-hai-thinh": [
+   0,
+   112,
    64,
    32
   ],
-  "nam-dinh/bao-loc": [
-   426,
-   78,
-   60,
+  "nam-dinh/pho-bo": [
+   66,
+   112,
+   48,
    32
   ],
   "nam-dinh/bg-rung-ngap-man": [
-   0,
-   118,
-   78,
+   116,
+   112,
+   82,
    32
   ],
-  "nam-dinh/bg-luy-tre": [
-   80,
-   118,
-   80,
-   32
-  ],
-  "nam-dinh/bg-tha-chuong": [
-   162,
-   118,
+  "nam-dinh/bg-thap-chuong": [
+   200,
+   112,
    44,
-   32
-  ],
-  "nam-dinh/xe-vai": [
-   208,
-   118,
-   48,
-   30
-  ],
-  "nam-dinh/cay-canh": [
-   258,
-   118,
-   52,
-   30
-  ],
-  "nam-dinh/cho-rong": [
-   312,
-   118,
-   48,
    30
   ],
   "nam-dinh/thuyen-ca": [
-   362,
-   118,
-   54,
+   246,
+   112,
+   42,
+   28
+  ],
+  "nam-dinh/siu-chau": [
+   290,
+   112,
+   44,
+   28
+  ],
+  "nam-dinh/banh-nha-chung": [
+   336,
+   112,
+   44,
+   28
+  ],
+  "nam-dinh/sap-vai": [
+   382,
+   112,
+   48,
+   28
+  ],
+  "nam-dinh/xe-pho": [
+   432,
+   112,
+   44,
    28
   ],
   "nam-dinh/nem-nam": [
-   418,
-   118,
-   44,
-   24
-  ],
-  "nam-dinh/siu-chau": [
-   464,
-   118,
-   44,
-   24
-  ],
-  "nam-dinh/banh-nha-chung": [
    0,
-   152,
+   146,
    44,
    24
   ],
   "nam-dinh/bg-bien-thuyen": [
    46,
-   152,
-   78,
+   146,
+   88,
    24
   ],
   "nam-dinh/bg-song-dao": [
-   126,
-   152,
-   72,
+   136,
+   146,
+   76,
    24
   ],
-  "nam-dinh/muoi": [
-   200,
-   152,
-   50,
-   20
+  "nam-dinh/bg-con-lu": [
+   214,
+   146,
+   70,
+   24
   ],
-  "nam-dinh/bg-lua": [
-   252,
-   152,
-   92,
+  "nam-dinh/bg-nha-tho-lang": [
+   286,
+   146,
+   68,
+   24
+  ],
+  "nam-dinh/ruong-muoi": [
+   356,
+   146,
+   44,
    20
   ],
   "nam-dinh/bg-de-bien": [
-   346,
-   152,
-   94,
+   402,
+   146,
+   50,
    20
   ],
-  "nam-dinh/bg-mai-lang": [
+  "nam-dinh/bg-muoi-xa": [
    0,
-   178,
-   80,
-   16
+   172,
+   78,
+   20
   ]
  },
  "buildings": [
   {
-   "key": "nam-dinh/xe-vai",
-   "name": "Xe đạp thồ vải",
+   "key": "nam-dinh/xe-do",
+   "name": "Xe đò cổ",
    "row": "front",
    "pos": 5
   },
@@ -220,14 +220,14 @@
    "pos": 5
   },
   {
-   "key": "nam-dinh/pho-co",
-   "name": "Nhà phố cổ Nam Định",
+   "key": "nam-dinh/choi-thinh-long",
+   "name": "Chòi biển Thịnh Long",
    "row": "front",
    "pos": 6
   },
   {
-   "key": "nam-dinh/phu-day",
-   "name": "Phủ Dầy",
+   "key": "nam-dinh/tuong-thd",
+   "name": "Tượng đài Trần Hưng Đạo",
    "row": "back",
    "pos": 7
   },
@@ -238,20 +238,20 @@
    "pos": 4
   },
   {
-   "key": "nam-dinh/hai-ly",
-   "name": "Nhà thờ đổ Hải Lý",
+   "key": "nam-dinh/phu-nhai",
+   "name": "Nhà thờ Phú Nhai",
    "row": "back",
    "pos": 4
   },
   {
-   "key": "nam-dinh/choi-thinh-long",
-   "name": "Chòi biển Thịnh Long",
+   "key": "nam-dinh/thuyen-ca",
+   "name": "Thuyền đánh cá",
    "row": "front",
    "pos": 7
   },
   {
-   "key": "nam-dinh/co-le",
-   "name": "Chùa Cổ Lễ",
+   "key": "nam-dinh/hai-ly",
+   "name": "Nhà thờ đổ Hải Lý",
    "row": "back",
    "pos": 8
   },
@@ -262,20 +262,20 @@
    "pos": 3
   },
   {
-   "key": "nam-dinh/phu-nhai",
-   "name": "Nhà thờ Phú Nhai",
+   "key": "nam-dinh/cot-co",
+   "name": "Cột cờ Nam Định",
    "row": "back",
    "pos": 3
   },
   {
-   "key": "nam-dinh/thuyen-ca",
-   "name": "Thuyền đánh cá",
+   "key": "nam-dinh/ruong-muoi",
+   "name": "Đồng muối Bạch Long",
    "row": "front",
    "pos": 8
   },
   {
-   "key": "nam-dinh/tuong-thd",
-   "name": "Tượng đài Trần Hưng Đạo",
+   "key": "nam-dinh/thap-chim",
+   "name": "Trạm ngắm chim Xuân Thủy",
    "row": "back",
    "pos": 9
   },
@@ -286,20 +286,20 @@
    "pos": 2
   },
   {
-   "key": "nam-dinh/cot-co",
-   "name": "Cột cờ Nam Định",
+   "key": "nam-dinh/cho-rong",
+   "name": "Chợ Rồng",
    "row": "back",
    "pos": 2
   },
   {
-   "key": "nam-dinh/muoi",
-   "name": "Đồng muối Bạch Long",
+   "key": "nam-dinh/may-det",
+   "name": "Máy dệt cổ",
    "row": "front",
    "pos": 9
   },
   {
-   "key": "nam-dinh/bui-chu",
-   "name": "Nhà thờ Bùi Chu",
+   "key": "nam-dinh/kho-muoi",
+   "name": "Kho muối Bạch Long",
    "row": "back",
    "pos": 10
   },
@@ -316,14 +316,14 @@
    "pos": 1
   },
   {
-   "key": "nam-dinh/cho-rong",
-   "name": "Sạp chợ Rồng",
+   "key": "nam-dinh/sap-vai",
+   "name": "Sạp vải chợ Rồng",
    "row": "front",
    "pos": 10
   },
   {
-   "key": "nam-dinh/bao-loc",
-   "name": "Đền Bảo Lộc",
+   "key": "nam-dinh/cang-hai-thinh",
+   "name": "Cảng cá Hải Thịnh",
    "row": "back",
    "pos": 11
   },
@@ -340,14 +340,14 @@
    "pos": 0
   },
   {
-   "key": "nam-dinh/cay-da",
-   "name": "Cây đa",
+   "key": "nam-dinh/xe-pho",
+   "name": "Gánh phở rong",
    "row": "front",
    "pos": 11
   },
   {
-   "key": "nam-dinh/keo-hanh-thien",
-   "name": "Chùa Keo Hành Thiện",
+   "key": "nam-dinh/biet-thu",
+   "name": "Biệt thự Pháp Nam Định",
    "row": "back",
    "pos": 12
   },
@@ -366,49 +366,49 @@
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-lua",
+   "key": "nam-dinh/bg-nha-may-xa",
    "x": 58,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-nha-may-xa",
+   "key": "nam-dinh/bg-bien-thuyen",
    "x": 95,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-luy-tre",
+   "key": "nam-dinh/bg-thap-chuong",
    "x": 132,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-bien-thuyen",
+   "key": "nam-dinh/bg-song-dao",
    "x": 170,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-tha-chuong",
+   "key": "nam-dinh/bg-de-bien",
    "x": 208,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-mai-lang",
+   "key": "nam-dinh/bg-muoi-xa",
    "x": 245,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-song-dao",
+   "key": "nam-dinh/bg-con-lu",
    "x": 282,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "nam-dinh/bg-de-bien",
+   "key": "nam-dinh/bg-nha-tho-lang",
    "x": 320,
    "dy": 0,
    "flip": false

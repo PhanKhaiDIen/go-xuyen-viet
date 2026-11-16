@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one street-life building or object of VINH PHUC province (Tam Dao hill station, Tay Thien, Binh Son tower), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one street-life building or object of VINH PHUC province (Tam Dao misty hill station, Tay Thien, Binh Son tower, Dai Lai lake), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: cool misty pine green, weathered grey stone, white mist, with hydrangea blue-purple accents.
 
 Row 1, left to right:
 1. A group of big brown glazed Huong Canh clay jars and pots of different sizes (low: wider than tall).
-2. An old motorbike facing right loaded with big baskets of green chayote (low: wider than tall).
-3. A tall Tam Dao pine tree with layered dark green needles (TALL: clearly taller than wide).
+2. An old motorbike facing right loaded with huge baskets of green chayote (low: wider than tall).
+3. A tall Tam Dao pine tree with layered dark green needle clumps (TALL: clearly taller than wide).
 
 Row 2, left to right:
-4. A white and red Vietnamese road kilometre marker stone (no writing) with a little grass.
-5. A bed of blue, purple and pink hydrangea bushes behind a low wooden fence (low: wider than tall).
-6. A small fire with bamboo tubes of com lam rice roasting over it, smoke rising (low: wider than tall).
+4. A bed of big blue, purple and pink hydrangea bushes behind a low wooden fence (low: wider than tall).
+5. A small campfire with bamboo tubes of com lam rice roasting, smoke rising (low: wider than tall).
+6. A coin-operated tourist viewing binocular on a metal post.
 
 Row 3, left to right:
-7. A coin-operated tourist viewing binocular on a metal post.
+7. A white swan-shaped pedal boat (low: wider than tall).
 8. Leave this cell completely empty magenta.
 9. Leave this cell completely empty magenta.

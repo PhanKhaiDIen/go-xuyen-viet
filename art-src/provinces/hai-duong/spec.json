@@ -28,14 +28,14 @@
  },
  "buildings": [
   {
-   "id": "go-dong-giao",
-   "name": "Đồ gỗ Đông Giao",
+   "id": "tuong-go",
+   "name": "Tượng gỗ Đông Giao",
    "sheet": "c",
    "cell": 0,
    "row": "front",
    "pos": 5,
    "h": 18,
-   "w": 26
+   "w": 22
   },
   {
    "id": "con-son",
@@ -44,28 +44,28 @@
    "cell": 5,
    "row": "back",
    "pos": 5,
-   "h": 32,
+   "h": 30,
    "w": 32
   },
   {
-   "id": "nha-co",
-   "name": "Nhà cổ Mộ Trạch",
+   "id": "gieng",
+   "name": "Giếng làng Mộ Trạch",
    "sheet": "c",
    "cell": 1,
    "row": "front",
    "pos": 6,
-   "h": 20,
-   "w": 26
+   "h": 13,
+   "w": 18
   },
   {
-   "id": "thanh-mai",
-   "name": "Chùa Thanh Mai",
+   "id": "cau-phu-luong",
+   "name": "Cầu Phú Lương",
    "sheet": "a",
    "cell": 7,
    "row": "back",
    "pos": 7,
-   "h": 30,
-   "w": 28
+   "h": 22,
+   "w": 32
   },
   {
    "id": "gom-lam",
@@ -84,27 +84,27 @@
    "cell": 4,
    "row": "back",
    "pos": 4,
-   "h": 30,
-   "w": 30
+   "h": 32,
+   "w": 26
   },
   {
-   "id": "gieng",
-   "name": "Giếng làng",
+   "id": "can-vai",
+   "name": "Cân đòn bán vải",
    "sheet": "c",
    "cell": 2,
    "row": "front",
    "pos": 7,
-   "h": 13,
-   "w": 18
+   "h": 16,
+   "w": 22
   },
   {
-   "id": "chua-giam",
-   "name": "Chùa Giám",
+   "id": "gom-chu-dau",
+   "name": "Lò gốm Chu Đậu",
    "sheet": "a",
    "cell": 8,
    "row": "back",
    "pos": 8,
-   "h": 30,
+   "h": 26,
    "w": 30
   },
   {
@@ -118,34 +118,34 @@
    "w": 22
   },
   {
-   "id": "cau-phu-luong",
-   "name": "Cầu Phú Lương",
+   "id": "pha-lai",
+   "name": "Nhà máy nhiệt điện Phả Lại",
    "sheet": "a",
    "cell": 3,
    "row": "back",
    "pos": 3,
-   "h": 24,
-   "w": 32
+   "h": 38,
+   "w": 30
   },
   {
-   "id": "xe-vai",
-   "name": "Xe máy chở vải",
+   "id": "ruou-phu-loc",
+   "name": "Rượu làng Phú Lộc",
    "sheet": "c",
    "cell": 3,
    "row": "front",
    "pos": 8,
-   "h": 15,
-   "w": 24
+   "h": 13,
+   "w": 22
   },
   {
-   "id": "mo-trach",
-   "name": "Đình Mộ Trạch",
+   "id": "cong-mo-trach",
+   "name": "Cổng làng Mộ Trạch",
    "sheet": "b",
    "cell": 0,
    "row": "back",
    "pos": 9,
-   "h": 28,
-   "w": 30
+   "h": 26,
+   "w": 26
   },
   {
    "id": "sap-vai",
@@ -168,18 +168,18 @@
    "w": 26
   },
   {
-   "id": "ruou-phu-loc",
-   "name": "Rượu làng Phú Lộc",
+   "id": "banh-da-ke-sat",
+   "name": "Bánh đa Kẻ Sặt",
    "sheet": "c",
    "cell": 4,
    "row": "front",
    "pos": 9,
-   "h": 13,
-   "w": 22
+   "h": 18,
+   "w": 24
   },
   {
-   "id": "gom-chu-dau",
-   "name": "Xưởng gốm Chu Đậu",
+   "id": "dao-co",
+   "name": "Đảo cò Chi Lăng Nam",
    "sheet": "b",
    "cell": 1,
    "row": "back",
@@ -205,27 +205,27 @@
    "row": "back",
    "pos": 1,
    "h": 34,
-   "w": 24
+   "w": 22
   },
   {
-   "id": "thuyen-nan",
-   "name": "Thuyền nan",
+   "id": "ban-co-tien",
+   "name": "Bàn cờ tiên Côn Sơn",
    "sheet": "c",
    "cell": 5,
    "row": "front",
    "pos": 10,
-   "h": 10,
+   "h": 12,
    "w": 24
   },
   {
-   "id": "cong-mo-trach",
-   "name": "Cổng làng Mộ Trạch",
+   "id": "ben-kinh-thay",
+   "name": "Bến sông Kinh Thầy",
    "sheet": "b",
    "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 26,
-   "w": 26
+   "h": 20,
+   "w": 32
   },
   {
    "id": "banh-dau-xanh",
@@ -248,24 +248,24 @@
    "w": 32
   },
   {
-   "id": "cay-da",
-   "name": "Cây đa sân đình",
+   "id": "cha-ruoi",
+   "name": "Chả rươi Tứ Kỳ",
    "sheet": "c",
    "cell": 6,
    "row": "front",
    "pos": 11,
-   "h": 28,
-   "w": 26
+   "h": 14,
+   "w": 22
   },
   {
-   "id": "van-mieu",
-   "name": "Văn miếu Mao Điền",
+   "id": "xuong-banh",
+   "name": "Xưởng bánh đậu xanh",
    "sheet": "b",
    "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 30,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
    "id": "kiep-bac",
@@ -288,10 +288,10 @@
    "x": 20
   },
   {
-   "id": "dao-co",
+   "id": "dao-co-xa",
    "sheet": "d",
    "cell": 1,
-   "h": 20,
+   "h": 18,
    "w": 40,
    "x": 58
   },
@@ -312,43 +312,43 @@
    "x": 132
   },
   {
-   "id": "luy-tre",
+   "id": "pha-lai-xa",
    "sheet": "d",
    "cell": 4,
-   "h": 20,
-   "w": 40,
+   "h": 28,
+   "w": 30,
    "x": 170
-  },
-  {
-   "id": "lua",
-   "sheet": "d",
-   "cell": 5,
-   "h": 10,
-   "w": 50,
-   "x": 208
-  },
-  {
-   "id": "mai-lang",
-   "sheet": "d",
-   "cell": 6,
-   "h": 16,
-   "w": 40,
-   "x": 245
   },
   {
    "id": "cau-xa",
    "sheet": "d",
-   "cell": 7,
+   "cell": 5,
    "h": 14,
    "w": 50,
+   "x": 208
+  },
+  {
+   "id": "doi-an-phu",
+   "sheet": "d",
+   "cell": 6,
+   "h": 20,
+   "w": 44,
+   "x": 245
+  },
+  {
+   "id": "bai-ngo",
+   "sheet": "d",
+   "cell": 7,
+   "h": 14,
+   "w": 44,
    "x": 282
   },
   {
-   "id": "nha-may",
+   "id": "choi-vai",
    "sheet": "d",
    "cell": 8,
    "h": 18,
-   "w": 36,
+   "w": 30,
    "x": 320
   }
  ]

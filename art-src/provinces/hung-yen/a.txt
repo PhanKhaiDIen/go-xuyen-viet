@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one landmark or building of HUNG YEN province (ancient Pho Hien, longan fruit, Dong Tao chicken), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one landmark or building of HUNG YEN province (Pho Hien ancient trading port, longan, Dong Tao chicken, Van Giang flower village), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: golden longan amber and brown, pond green, with Chinese-merchant red and jade-green glazed tiles.
 
 Row 1, left to right:
-1. A modern green residential tower with plants on every balcony (TALL: clearly taller than wide).
-2. Xich Dang Temple of Literature: wooden hall with curved tile roof and a stone gate.
-3. Mau temple of Pho Hien: temple hall with curved roofs beside an ancient banyan tree by a lake.
+1. A modern residential tower covered with plants on every balcony (TALL: clearly taller than wide).
+2. A section of Yen Lenh bridge over the Red River: long concrete span on tall piers (low: wider than tall).
+3. A 17th-century Dutch trading house: white plaster walls, tall stepped gable roof of red tiles, wooden shutters.
 
 Row 2, left to right:
-4. Tran temple of Hung Yen: red pillars, curved tile roof, a pair of stone guardian dogs.
-5. Thien Hau temple built by Chinese merchants: ornate Chinese-style gate with green glazed tiles and red lanterns.
-6. Da Hoa temple of Chu Dong Tu on the Red River bank: temple hall with curved roofs and a stone gate.
+4. Mau temple of Pho Hien by a lake, under a huge ancient banyan tree whose roots wrap the gate.
+5. Xich Dang Temple of Literature: wooden hall with curved tile roof behind a stone gate.
+6. Thien Hau temple built by Chinese merchants: ornate Chinese-style gate with green glazed tiles, colorful ceramic figures on the roof ridge, red lanterns.
 
 Row 3, left to right:
-7. Chuong pagoda of Pho Hien: a three-arched gate tower (tam quan) with two-tier curved roofs and a big bronze bell hanging inside, lotus pond in front.
-8. Da Trach temple: a temple hall among trees with curved tile roof.
-9. Thai Lac pagoda: ancient wooden pagoda with deeply carved beams and a heavy curved roof.
+7. Chuong pagoda of Pho Hien: a three-arched gate tower with two-tier curved roofs and a big bronze bell hanging inside, lotus pond in front.
+8. Nom village ancient covered bridge: a short stone arch bridge with a little tiled roof on wooden posts over it (low: wider than tall).
+9. An old open market hall with a tile roof on wooden posts and baskets of goods.

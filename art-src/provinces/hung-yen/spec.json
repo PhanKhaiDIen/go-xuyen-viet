@@ -28,18 +28,18 @@
  },
  "buildings": [
   {
-   "id": "ao-sen",
-   "name": "Ao sen Bán Nguyệt",
+   "id": "chum-tuong",
+   "name": "Chum tương Bần",
    "sheet": "c",
    "cell": 0,
    "row": "front",
    "pos": 5,
-   "h": 11,
-   "w": 26
+   "h": 13,
+   "w": 22
   },
   {
-   "id": "den-da-hoa",
-   "name": "Đền Đa Hòa",
+   "id": "thien-hau",
+   "name": "Đền Thiên Hậu",
    "sheet": "a",
    "cell": 5,
    "row": "back",
@@ -48,144 +48,144 @@
    "w": 30
   },
   {
-   "id": "xe-nhan",
-   "name": "Xe đạp chở nhãn",
+   "id": "huong-tram",
+   "name": "Làng hương",
    "sheet": "c",
    "cell": 1,
    "row": "front",
    "pos": 6,
-   "h": 14,
-   "w": 24
-  },
-  {
-   "id": "da-trach",
-   "name": "Đền Dạ Trạch",
-   "sheet": "a",
-   "cell": 7,
-   "row": "back",
-   "pos": 7,
-   "h": 28,
-   "w": 30
-  },
-  {
-   "id": "gieng-co",
-   "name": "Giếng cổ",
-   "sheet": "b",
-   "cell": 8,
-   "row": "front",
-   "pos": 4,
-   "h": 13,
-   "w": 18
-  },
-  {
-   "id": "thien-hau",
-   "name": "Đền Thiên Hậu",
-   "sheet": "a",
-   "cell": 4,
-   "row": "back",
-   "pos": 4,
-   "h": 28,
-   "w": 30
-  },
-  {
-   "id": "che-sen",
-   "name": "Quán chè sen long nhãn",
-   "sheet": "c",
-   "cell": 2,
-   "row": "front",
-   "pos": 7,
    "h": 16,
-   "w": 22
-  },
-  {
-   "id": "thai-lac",
-   "name": "Chùa Thái Lạc",
-   "sheet": "a",
-   "cell": 8,
-   "row": "back",
-   "pos": 8,
-   "h": 30,
-   "w": 30
-  },
-  {
-   "id": "nha-co",
-   "name": "Nhà cổ Phố Hiến",
-   "sheet": "b",
-   "cell": 7,
-   "row": "front",
-   "pos": 3,
-   "h": 20,
    "w": 26
   },
   {
-   "id": "den-tran",
-   "name": "Đền Trần Hưng Yên",
+   "id": "cau-nom",
+   "name": "Cầu đá làng Nôm",
    "sheet": "a",
-   "cell": 3,
+   "cell": 7,
    "row": "back",
-   "pos": 3,
-   "h": 30,
+   "pos": 7,
+   "h": 20,
    "w": 30
   },
   {
    "id": "ga-dong-tao",
    "name": "Gà Đông Tảo",
-   "sheet": "c",
-   "cell": 3,
+   "sheet": "b",
+   "cell": 8,
    "row": "front",
-   "pos": 8,
+   "pos": 4,
    "h": 14,
    "w": 18
   },
   {
-   "id": "cau-nom",
-   "name": "Cầu đá làng Nôm",
-   "sheet": "b",
-   "cell": 0,
+   "id": "van-mieu",
+   "name": "Văn miếu Xích Đằng",
+   "sheet": "a",
+   "cell": 4,
    "row": "back",
-   "pos": 9,
+   "pos": 4,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "ba-gac",
+   "name": "Xe ba gác chở cây cảnh",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
    "h": 18,
+   "w": 26
+  },
+  {
+   "id": "cho-pho-hien",
+   "name": "Chợ Phố Hiến xưa",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 24,
    "w": 30
   },
   {
-   "id": "tuong-ban",
-   "name": "Tương Bần",
+   "id": "che-sen",
+   "name": "Chè sen long nhãn",
    "sheet": "b",
-   "cell": 6,
+   "cell": 7,
    "row": "front",
-   "pos": 2,
-   "h": 13,
+   "pos": 3,
+   "h": 16,
    "w": 22
   },
   {
    "id": "den-mau",
    "name": "Đền Mẫu",
    "sheet": "a",
-   "cell": 2,
+   "cell": 3,
    "row": "back",
-   "pos": 2,
-   "h": 30,
+   "pos": 3,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "kieu-ruoc",
+   "name": "Kiệu rước hội Phố Hiến",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 18,
+   "w": 24
+  },
+  {
+   "id": "thuyen-buon",
+   "name": "Thuyền buồm buôn cổ",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 32,
    "w": 30
   },
   {
    "id": "long-nhan",
    "name": "Nong phơi long nhãn",
-   "sheet": "c",
-   "cell": 4,
+   "sheet": "b",
+   "cell": 6,
    "row": "front",
-   "pos": 9,
+   "pos": 2,
    "h": 10,
    "w": 26
   },
   {
-   "id": "dinh-nom",
-   "name": "Đình làng Nôm",
+   "id": "thuong-diem",
+   "name": "Thương điếm Hà Lan Phố Hiến",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 30,
+   "w": 26
+  },
+  {
+   "id": "quat-van-giang",
+   "name": "Chậu quất Văn Giang",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 18,
+   "w": 22
+  },
+  {
+   "id": "xuong-tuong",
+   "name": "Xưởng tương Bần",
    "sheet": "b",
    "cell": 1,
    "row": "back",
    "pos": 10,
-   "h": 28,
-   "w": 30
+   "h": 22,
+   "w": 32
   },
   {
    "id": "sap-nhan",
@@ -198,33 +198,33 @@
    "w": 24
   },
   {
-   "id": "van-mieu",
-   "name": "Văn miếu Xích Đằng",
+   "id": "cau-yen-lenh",
+   "name": "Cầu Yên Lệnh",
    "sheet": "a",
    "cell": 1,
    "row": "back",
    "pos": 1,
-   "h": 30,
+   "h": 22,
    "w": 32
   },
   {
-   "id": "huong-tram",
-   "name": "Làng hương",
+   "id": "dao-van-giang",
+   "name": "Chậu đào Văn Giang",
    "sheet": "c",
    "cell": 5,
    "row": "front",
    "pos": 10,
-   "h": 16,
-   "w": 26
+   "h": 22,
+   "w": 22
   },
   {
-   "id": "cong-nom",
-   "name": "Cổng làng Nôm",
+   "id": "lau-bat-giac",
+   "name": "Lầu Bát giác hồ Bán Nguyệt",
    "sheet": "b",
    "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 26,
+   "h": 30,
    "w": 26
   },
   {
@@ -248,24 +248,24 @@
    "w": 24
   },
   {
-   "id": "cay-da",
-   "name": "Cây đa bến nước",
+   "id": "thuyen-nhan",
+   "name": "Thuyền chở nhãn",
    "sheet": "c",
    "cell": 6,
    "row": "front",
    "pos": 11,
-   "h": 28,
+   "h": 10,
    "w": 26
   },
   {
-   "id": "cho-pho-hien",
-   "name": "Chợ Phố Hiến xưa",
+   "id": "nha-co-nom",
+   "name": "Nhà cổ làng Nôm",
    "sheet": "b",
    "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 24,
-   "w": 30
+   "h": 26,
+   "w": 26
   },
   {
    "id": "chua-chuong",
@@ -296,59 +296,59 @@
    "x": 58
   },
   {
-   "id": "luy-tre",
+   "id": "ecopark-xa",
    "sheet": "d",
    "cell": 2,
-   "h": 20,
+   "h": 26,
    "w": 40,
    "x": 95
   },
   {
-   "id": "mai-lang",
+   "id": "cau-xa",
    "sheet": "d",
    "cell": 3,
-   "h": 16,
-   "w": 40,
-   "x": 132
-  },
-  {
-   "id": "ho-ban-nguyet",
-   "sheet": "d",
-   "cell": 4,
-   "h": 12,
-   "w": 44,
-   "x": 170
-  },
-  {
-   "id": "lua",
-   "sheet": "d",
-   "cell": 5,
-   "h": 10,
-   "w": 50,
-   "x": 208
-  },
-  {
-   "id": "ecopark-xa",
-   "sheet": "d",
-   "cell": 6,
-   "h": 26,
-   "w": 40,
-   "x": 245
-  },
-  {
-   "id": "cau-yen-lenh",
-   "sheet": "d",
-   "cell": 7,
    "h": 14,
    "w": 50,
-   "x": 282
+   "x": 132
   },
   {
    "id": "bai-chuoi",
    "sheet": "d",
-   "cell": 8,
+   "cell": 4,
    "h": 18,
    "w": 40,
+   "x": 170
+  },
+  {
+   "id": "ho-ban-nguyet",
+   "sheet": "d",
+   "cell": 5,
+   "h": 12,
+   "w": 44,
+   "x": 208
+  },
+  {
+   "id": "lang-hoa",
+   "sheet": "d",
+   "cell": 6,
+   "h": 14,
+   "w": 44,
+   "x": 245
+  },
+  {
+   "id": "mai-pho-hien",
+   "sheet": "d",
+   "cell": 7,
+   "h": 16,
+   "w": 44,
+   "x": 282
+  },
+  {
+   "id": "song-luoc",
+   "sheet": "d",
+   "cell": 8,
+   "h": 12,
+   "w": 50,
    "x": 320
   }
  ]

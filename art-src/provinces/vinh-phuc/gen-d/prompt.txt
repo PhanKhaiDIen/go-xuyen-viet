@@ -4,7 +4,8 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its objects.
 
-These are FAR BACKGROUND scenery pieces of VINH PHUC province (Tam Dao hill station, Tay Thien, Binh Son tower), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+These are FAR BACKGROUND scenery pieces of VINH PHUC province (Tam Dao misty hill station, Tay Thien, Binh Son tower, Dai Lai lake), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: cool misty pine green, weathered grey stone, white mist, with hydrangea blue-purple accents.
 
 Row 1, left to right:
 1. The three peaks of Tam Dao mountain range, blue-green, with mist (low: wider than tall).
@@ -13,10 +14,10 @@ Row 1, left to right:
 
 Row 2, left to right:
 4. Dai Lai lake with small green hills behind (low: wider than tall).
-5. Rolling green hills with terraced vegetable gardens (low: wider than tall).
-6. A far French villa on a hill among trees.
+5. Giant tree ferns of the primeval forest (low: wider than tall).
+6. A far French villa on a hill among pines.
 
 Row 3, left to right:
-7. A clump of bamboo (low: wider than tall).
+7. A far cable car line climbing a forested mountain (low: wider than tall).
 8. A winding mountain road on a green hillside (low: wider than tall).
-9. A far radio mast on a hilltop (TALL: clearly taller than wide).
+9. A far radio mast on a misty hilltop (TALL: clearly taller than wide).

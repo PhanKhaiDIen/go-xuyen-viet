@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one landmark or building of VINH PHUC province (Tam Dao hill station, Tay Thien, Binh Son tower), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one landmark or building of VINH PHUC province (Tam Dao misty hill station, Tay Thien, Binh Son tower, Dai Lai lake), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: cool misty pine green, weathered grey stone, white mist, with hydrangea blue-purple accents.
 
 Row 1, left to right:
-1. The red-and-white steel TV transmission tower standing on Tam Dao peak, very tall and slim (TALL: clearly taller than wide).
-2. An old French colonial stone villa of Tam Dao hill station, grey stone walls, red tile roof, chimney, arched windows.
-3. The old Tam Dao stone church: weathered grey stone facade with a square bell tower and a cross, pointed arch door (TALL: clearly taller than wide).
+1. The red-and-white steel lattice TV tower standing on Tam Dao peak, very tall and slim, with dish antennas (TALL: clearly taller than wide).
+2. An old French colonial villa of grey rough stone, steep red tile roof with a tall chimney, arched windows, a little turret.
+3. The old Tam Dao stone church: rough grey stone facade, one square bell tower with a cross, pointed arch door, moss (TALL: clearly taller than wide).
 
 Row 2, left to right:
-4. Tay Thien Zen monastery main hall on a stone terrace, double curved dark tile roofs with upturned corners, wooden pillars.
-5. A small mountain temple of Tay Thien built of stone on rocks, curved tile roof, red doors, incense smoke.
-6. Silver Waterfall of Tam Dao: a thin white waterfall cascading down a tall mossy rock cliff with ferns (TALL: clearly taller than wide).
+4. A mountain cable car: a steel pylon with cables and a small red gondola cabin hanging from it.
+5. Silver Waterfall: a thin white waterfall cascading down a tall mossy grey rock cliff with ferns (TALL: clearly taller than wide).
+6. A wooden lake pier at Dai Lai with a small white pavilion and a row of swan pedal boats moored (low: wider than tall).
 
 Row 3, left to right:
 7. Binh Son tower: an ancient eleven-storey slim square tower of red-brown terracotta bricks, every storey covered with carved flower and dragon reliefs, tapering to a pointed top (TALL: clearly taller than wide).
-8. Ha Tien pagoda: three-entrance gate (tam quan) with two-tier curved tile roofs, white walls, red wooden doors.
-9. Tho Tang village communal house (dinh): a long low wooden hall with a huge sweeping dark tile roof and dragon-tipped corners.
+8. Tay Thien Zen monastery hall on a high stone terrace in the forest, double dark grey tile roofs, long stone stairs.
+9. A small mountain shrine built on top of big boulders beside a stream, with incense smoke.

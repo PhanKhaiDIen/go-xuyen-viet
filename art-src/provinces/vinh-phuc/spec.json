@@ -2,9 +2,9 @@
  "id": "vinh-phuc",
  "ground": {
   "type": "village",
-  "path": "#b9a78a",
-  "pathDk": "#9c8a6c",
-  "grass": "#6fbf5a"
+  "path": "#a9a59a",
+  "pathDk": "#8a867c",
+  "grass": "#5fae5c"
  },
  "haze": "#dde6ea",
  "hazeMix": 0.38,
@@ -38,14 +38,14 @@
    "w": 22
   },
   {
-   "id": "thac-bac",
-   "name": "Thác Bạc",
+   "id": "ben-dai-lai",
+   "name": "Bến du thuyền Đại Lải",
    "sheet": "a",
    "cell": 5,
    "row": "back",
    "pos": 5,
-   "h": 34,
-   "w": 26
+   "h": 22,
+   "w": 32
   },
   {
    "id": "xe-su-su",
@@ -58,14 +58,14 @@
    "w": 24
   },
   {
-   "id": "ha-tien",
-   "name": "Chùa Hà Tiên",
+   "id": "tay-thien",
+   "name": "Thiền viện Tây Thiên",
    "sheet": "a",
    "cell": 7,
    "row": "back",
    "pos": 7,
-   "h": 30,
-   "w": 30
+   "h": 32,
+   "w": 32
   },
   {
    "id": "nha-san-diu",
@@ -78,14 +78,14 @@
    "w": 24
   },
   {
-   "id": "den-thuong",
-   "name": "Đền Thượng Tây Thiên",
+   "id": "thac-bac",
+   "name": "Thác Bạc",
    "sheet": "a",
    "cell": 4,
    "row": "back",
    "pos": 4,
-   "h": 30,
-   "w": 28
+   "h": 34,
+   "w": 26
   },
   {
    "id": "thong",
@@ -98,14 +98,14 @@
    "w": 20
   },
   {
-   "id": "dinh-tho-tang",
-   "name": "Đình Thổ Tang",
+   "id": "den-mau",
+   "name": "Đền Mẫu Tây Thiên",
    "sheet": "a",
    "cell": 8,
    "row": "back",
    "pos": 8,
    "h": 28,
-   "w": 32
+   "w": 28
   },
   {
    "id": "ca-phe-may",
@@ -118,33 +118,33 @@
    "w": 24
   },
   {
-   "id": "tay-thien",
-   "name": "Thiền viện Tây Thiên",
+   "id": "cap-treo",
+   "name": "Cáp treo Tây Thiên",
    "sheet": "a",
    "cell": 3,
    "row": "back",
    "pos": 3,
-   "h": 32,
-   "w": 32
+   "h": 34,
+   "w": 28
   },
   {
-   "id": "cot-km",
-   "name": "Cột cây số Tam Đảo",
+   "id": "cam-tu-cau",
+   "name": "Vườn cẩm tú cầu",
    "sheet": "c",
    "cell": 3,
    "row": "front",
    "pos": 8,
-   "h": 13,
-   "w": 12
+   "h": 14,
+   "w": 26
   },
   {
-   "id": "dinh-huong-canh",
-   "name": "Đình Hương Canh",
+   "id": "lo-gom",
+   "name": "Lò gốm Hương Canh",
    "sheet": "b",
    "cell": 0,
    "row": "back",
    "pos": 9,
-   "h": 28,
+   "h": 26,
    "w": 30
   },
   {
@@ -168,24 +168,24 @@
    "w": 26
   },
   {
-   "id": "cam-tu-cau",
-   "name": "Vườn cẩm tú cầu",
+   "id": "com-lam",
+   "name": "Bếp cơm lam",
    "sheet": "c",
    "cell": 4,
    "row": "front",
    "pos": 9,
-   "h": 14,
-   "w": 26
+   "h": 15,
+   "w": 22
   },
   {
-   "id": "lo-gom",
-   "name": "Lò gốm Hương Canh",
+   "id": "nha-may-oto",
+   "name": "Nhà máy ô tô",
    "sheet": "b",
    "cell": 1,
    "row": "back",
    "pos": 10,
    "h": 26,
-   "w": 30
+   "w": 32
   },
   {
    "id": "su-su",
@@ -208,24 +208,24 @@
    "w": 30
   },
   {
-   "id": "com-lam",
-   "name": "Bếp cơm lam",
+   "id": "ong-nhom",
+   "name": "Ống nhòm ngắm cảnh",
    "sheet": "c",
    "cell": 5,
    "row": "front",
    "pos": 10,
-   "h": 15,
-   "w": 22
+   "h": 16,
+   "w": 14
   },
   {
-   "id": "dai-lai",
-   "name": "Khu nghỉ Đại Lải",
+   "id": "kiem-lam",
+   "name": "Trạm kiểm lâm Tam Đảo",
    "sheet": "b",
    "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 30,
-   "w": 30
+   "h": 24,
+   "w": 28
   },
   {
    "id": "nuong-dem",
@@ -248,24 +248,24 @@
    "w": 16
   },
   {
-   "id": "ong-nhom",
-   "name": "Ống nhòm ngắm cảnh",
+   "id": "thien-nga",
+   "name": "Thuyền thiên nga Đại Lải",
    "sheet": "c",
    "cell": 6,
    "row": "front",
    "pos": 11,
-   "h": 16,
-   "w": 14
+   "h": 14,
+   "w": 22
   },
   {
-   "id": "cong-lang",
-   "name": "Cổng làng Sán Dìu",
+   "id": "vong-canh",
+   "name": "Đài ngắm cảnh gỗ",
    "sheet": "b",
    "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 26,
-   "w": 26
+   "h": 34,
+   "w": 22
   },
   {
    "id": "binh-son",
@@ -312,11 +312,11 @@
    "x": 132
   },
   {
-   "id": "doi-xanh",
+   "id": "duong-xi",
    "sheet": "d",
    "cell": 4,
-   "h": 18,
-   "w": 44,
+   "h": 22,
+   "w": 36,
    "x": 170
   },
   {
@@ -328,11 +328,11 @@
    "x": 208
   },
   {
-   "id": "tre",
+   "id": "cap-treo-xa",
    "sheet": "d",
    "cell": 6,
-   "h": 20,
-   "w": 30,
+   "h": 22,
+   "w": 44,
    "x": 245
   },
   {

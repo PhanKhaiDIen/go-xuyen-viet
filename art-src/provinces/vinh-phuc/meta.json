@@ -1,209 +1,209 @@
 {
  "img": "art/vinh-phuc.png",
  "frames": {
-  "vinh-phuc/binh-son": [
+  "vinh-phuc/vong-canh": [
    0,
    0,
    34,
-   88
-  ],
-  "vinh-phuc/truyen-hinh": [
-   36,
-   0,
-   32,
-   80
+   68
   ],
   "vinh-phuc/nha-tho-da": [
-   70,
+   36,
    0,
    52,
-   64
+   62
   ],
   "vinh-phuc/thac-bac": [
-   124,
+   90,
    0,
    52,
-   54
+   50
   ],
   "vinh-phuc/nha-nghi": [
-   178,
+   144,
    0,
-   40,
+   36,
    48
   ],
-  "vinh-phuc/ha-tien": [
+  "vinh-phuc/binh-son": [
+   182,
+   0,
+   36,
+   48
+  ],
+  "vinh-phuc/tay-thien": [
    220,
    0,
-   60,
+   64,
    46
   ],
-  "vinh-phuc/den-thuong": [
-   282,
+  "vinh-phuc/thong": [
+   286,
+   0,
+   40,
+   44
+  ],
+  "vinh-phuc/den-mau": [
+   328,
    0,
    56,
    44
   ],
-  "vinh-phuc/thong": [
-   340,
+  "vinh-phuc/lo-gom": [
+   386,
    0,
-   40,
+   60,
    44
   ],
   "vinh-phuc/biet-thu": [
-   382,
+   448,
    0,
    60,
    44
   ],
-  "vinh-phuc/dai-lai": [
-   444,
+  "vinh-phuc/bg-cap-treo-xa": [
    0,
-   60,
+   70,
+   88,
    44
   ],
-  "vinh-phuc/tay-thien": [
-   0,
+  "vinh-phuc/truyen-hinh": [
    90,
-   64,
+   70,
+   32,
    42
   ],
-  "vinh-phuc/dinh-huong-canh": [
-   66,
-   90,
-   60,
+  "vinh-phuc/cap-treo": [
+   124,
+   70,
+   56,
    40
   ],
-  "vinh-phuc/lo-gom": [
-   128,
-   90,
-   60,
-   36
+  "vinh-phuc/bg-rung-thong": [
+   182,
+   70,
+   80,
+   40
+  ],
+  "vinh-phuc/kiem-lam": [
+   264,
+   70,
+   56,
+   38
+  ],
+  "vinh-phuc/bg-nui-tam-dao": [
+   322,
+   70,
+   100,
+   38
+  ],
+  "vinh-phuc/bg-duong-xi": [
+   424,
+   70,
+   72,
+   38
   ],
   "vinh-phuc/bg-deo": [
-   190,
-   90,
-   80,
+   0,
+   116,
+   68,
    36
   ],
-  "vinh-phuc/ca-phe-may": [
-   272,
-   90,
-   48,
-   34
-  ],
-  "vinh-phuc/bg-doi-xanh": [
-   322,
-   90,
-   88,
-   34
-  ],
   "vinh-phuc/ong-nhom": [
-   412,
-   90,
+   70,
+   116,
    20,
    32
   ],
-  "vinh-phuc/cong-lang": [
-   434,
-   90,
-   52,
-   32
-  ],
-  "vinh-phuc/bg-nui-tam-dao": [
-   0,
-   134,
-   100,
-   32
-  ],
-  "vinh-phuc/bg-tre": [
-   102,
-   134,
-   60,
-   32
-  ],
-  "vinh-phuc/bg-cot-ang-ten": [
-   164,
-   134,
-   40,
-   32
-  ],
-  "vinh-phuc/dinh-tho-tang": [
-   206,
-   134,
-   64,
+  "vinh-phuc/ca-phe-may": [
+   92,
+   116,
+   48,
    30
   ],
   "vinh-phuc/com-lam": [
-   272,
-   134,
-   40,
+   142,
+   116,
+   42,
    30
   ],
-  "vinh-phuc/bg-rung-thong": [
-   314,
-   134,
-   80,
+  "vinh-phuc/nha-may-oto": [
+   186,
+   116,
+   64,
    30
+  ],
+  "vinh-phuc/ben-dai-lai": [
+   252,
+   116,
+   64,
+   28
   ],
   "vinh-phuc/xe-su-su": [
-   396,
-   134,
-   46,
+   318,
+   116,
+   44,
    28
   ],
-  "vinh-phuc/nha-san-diu": [
-   444,
-   134,
-   48,
+  "vinh-phuc/thien-nga": [
+   364,
+   116,
+   42,
    28
   ],
-  "vinh-phuc/nuong-dem": [
-   0,
-   168,
-   48,
+  "vinh-phuc/bg-may": [
+   408,
+   116,
+   92,
    28
   ],
   "vinh-phuc/bg-dai-lai": [
-   50,
-   168,
-   92,
+   0,
+   154,
+   86,
    28
   ],
-  "vinh-phuc/cam-tu-cau": [
-   144,
-   168,
-   52,
+  "vinh-phuc/bg-biet-thu-xa": [
+   88,
+   154,
+   60,
+   28
+  ],
+  "vinh-phuc/chum-gom": [
+   150,
+   154,
+   44,
    26
   ],
-  "vinh-phuc/su-su": [
-   198,
-   168,
+  "vinh-phuc/nha-san-diu": [
+   196,
+   154,
    48,
    26
   ],
-  "vinh-phuc/bg-biet-thu-xa": [
-   248,
-   168,
-   60,
+  "vinh-phuc/bg-cot-ang-ten": [
+   246,
+   154,
+   40,
    26
   ],
-  "vinh-phuc/chum-gom": [
-   310,
-   168,
-   44,
-   22
+  "vinh-phuc/cam-tu-cau": [
+   288,
+   154,
+   52,
+   24
   ],
-  "vinh-phuc/cot-km": [
-   356,
-   168,
-   24,
-   22
+  "vinh-phuc/su-su": [
+   342,
+   154,
+   48,
+   24
   ],
-  "vinh-phuc/bg-may": [
-   382,
-   168,
-   92,
-   22
+  "vinh-phuc/nuong-dem": [
+   392,
+   154,
+   48,
+   24
   ]
  },
  "buildings": [
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "vinh-phuc/thac-bac",
-   "name": "Thác Bạc",
+   "key": "vinh-phuc/ben-dai-lai",
+   "name": "Bến du thuyền Đại Lải",
    "row": "back",
    "pos": 5
   },
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "vinh-phuc/ha-tien",
-   "name": "Chùa Hà Tiên",
+   "key": "vinh-phuc/tay-thien",
+   "name": "Thiền viện Tây Thiên",
    "row": "back",
    "pos": 7
   },
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "vinh-phuc/den-thuong",
-   "name": "Đền Thượng Tây Thiên",
+   "key": "vinh-phuc/thac-bac",
+   "name": "Thác Bạc",
    "row": "back",
    "pos": 4
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "vinh-phuc/dinh-tho-tang",
-   "name": "Đình Thổ Tang",
+   "key": "vinh-phuc/den-mau",
+   "name": "Đền Mẫu Tây Thiên",
    "row": "back",
    "pos": 8
   },
@@ -262,20 +262,20 @@
    "pos": 3
   },
   {
-   "key": "vinh-phuc/tay-thien",
-   "name": "Thiền viện Tây Thiên",
+   "key": "vinh-phuc/cap-treo",
+   "name": "Cáp treo Tây Thiên",
    "row": "back",
    "pos": 3
   },
   {
-   "key": "vinh-phuc/cot-km",
-   "name": "Cột cây số Tam Đảo",
+   "key": "vinh-phuc/cam-tu-cau",
+   "name": "Vườn cẩm tú cầu",
    "row": "front",
    "pos": 8
   },
   {
-   "key": "vinh-phuc/dinh-huong-canh",
-   "name": "Đình Hương Canh",
+   "key": "vinh-phuc/lo-gom",
+   "name": "Lò gốm Hương Canh",
    "row": "back",
    "pos": 9
   },
@@ -292,14 +292,14 @@
    "pos": 2
   },
   {
-   "key": "vinh-phuc/cam-tu-cau",
-   "name": "Vườn cẩm tú cầu",
+   "key": "vinh-phuc/com-lam",
+   "name": "Bếp cơm lam",
    "row": "front",
    "pos": 9
   },
   {
-   "key": "vinh-phuc/lo-gom",
-   "name": "Lò gốm Hương Canh",
+   "key": "vinh-phuc/nha-may-oto",
+   "name": "Nhà máy ô tô",
    "row": "back",
    "pos": 10
   },
@@ -316,14 +316,14 @@
    "pos": 1
   },
   {
-   "key": "vinh-phuc/com-lam",
-   "name": "Bếp cơm lam",
+   "key": "vinh-phuc/ong-nhom",
+   "name": "Ống nhòm ngắm cảnh",
    "row": "front",
    "pos": 10
   },
   {
-   "key": "vinh-phuc/dai-lai",
-   "name": "Khu nghỉ Đại Lải",
+   "key": "vinh-phuc/kiem-lam",
+   "name": "Trạm kiểm lâm Tam Đảo",
    "row": "back",
    "pos": 11
   },
@@ -340,14 +340,14 @@
    "pos": 0
   },
   {
-   "key": "vinh-phuc/ong-nhom",
-   "name": "Ống nhòm ngắm cảnh",
+   "key": "vinh-phuc/thien-nga",
+   "name": "Thuyền thiên nga Đại Lải",
    "row": "front",
    "pos": 11
   },
   {
-   "key": "vinh-phuc/cong-lang",
-   "name": "Cổng làng Sán Dìu",
+   "key": "vinh-phuc/vong-canh",
+   "name": "Đài ngắm cảnh gỗ",
    "row": "back",
    "pos": 12
   },
@@ -384,7 +384,7 @@
    "flip": false
   },
   {
-   "key": "vinh-phuc/bg-doi-xanh",
+   "key": "vinh-phuc/bg-duong-xi",
    "x": 170,
    "dy": 0,
    "flip": false
@@ -396,7 +396,7 @@
    "flip": false
   },
   {
-   "key": "vinh-phuc/bg-tre",
+   "key": "vinh-phuc/bg-cap-treo-xa",
    "x": 245,
    "dy": 0,
    "flip": false
@@ -416,8 +416,8 @@
  ],
  "ground": {
   "type": "village",
-  "path": "#b9a78a",
-  "pathDk": "#9c8a6c",
-  "grass": "#6fbf5a"
+  "path": "#a9a59a",
+  "pathDk": "#8a867c",
+  "grass": "#5fae5c"
  }
 }

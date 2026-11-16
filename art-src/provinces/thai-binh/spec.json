@@ -35,13 +35,13 @@
    "w": 24
   },
   {
-   "id": "tam-quan-keo",
-   "name": "Tam quan chùa Keo",
+   "id": "kho-thoc",
+   "name": "Kho thóc hợp tác xã",
    "sheet": "a",
    "cell": 5,
    "row": "back",
    "pos": 5,
-   "h": 30,
+   "h": 22,
    "w": 32
   },
   {
@@ -55,8 +55,8 @@
    "w": 16
   },
   {
-   "id": "den-tien-la",
-   "name": "Đền Tiên La",
+   "id": "den-dong-bang",
+   "name": "Đền Đồng Bằng",
    "sheet": "a",
    "cell": 7,
    "row": "back",
@@ -75,34 +75,34 @@
    "w": 26
   },
   {
-   "id": "den-dong-bang",
-   "name": "Đền Đồng Bằng",
+   "id": "den-tran",
+   "name": "Đền Trần Thái Bình",
    "sheet": "a",
    "cell": 4,
    "row": "back",
    "pos": 4,
    "h": 30,
-   "w": 30
+   "w": 32
   },
   {
-   "id": "nha-ngoi",
-   "name": "Nhà ngói ba gian",
+   "id": "choi-vit",
+   "name": "Chòi canh vịt",
    "sheet": "c",
    "cell": 2,
    "row": "front",
    "pos": 7,
-   "h": 20,
-   "w": 26
+   "h": 18,
+   "w": 22
   },
   {
-   "id": "le-quy-don",
-   "name": "Đền Lê Quý Đôn",
+   "id": "tram-bom",
+   "name": "Trạm bơm thủy lợi",
    "sheet": "a",
    "cell": 8,
    "row": "back",
    "pos": 8,
-   "h": 28,
-   "w": 30
+   "h": 24,
+   "w": 28
   },
   {
    "id": "may-cay",
@@ -115,34 +115,34 @@
    "w": 22
   },
   {
-   "id": "den-tran",
-   "name": "Đền Trần Thái Bình",
+   "id": "cang-ca",
+   "name": "Cảng cá Diêm Điền",
    "sheet": "a",
    "cell": 3,
    "row": "back",
    "pos": 3,
-   "h": 30,
+   "h": 22,
    "w": 32
   },
   {
-   "id": "choi-vit",
-   "name": "Chòi canh vịt",
+   "id": "canh-ca",
+   "name": "Quán canh cá Quỳnh Côi",
    "sheet": "c",
    "cell": 3,
    "row": "front",
    "pos": 8,
-   "h": 18,
+   "h": 16,
    "w": 22
   },
   {
-   "id": "dinh-lang",
-   "name": "Đình làng",
+   "id": "lo-gach",
+   "name": "Lò gạch thủ công",
    "sheet": "b",
    "cell": 0,
    "row": "back",
    "pos": 9,
-   "h": 28,
-   "w": 30
+   "h": 30,
+   "w": 26
   },
   {
    "id": "dong-rom",
@@ -165,23 +165,23 @@
    "w": 26
   },
   {
-   "id": "canh-ca",
-   "name": "Quán canh cá Quỳnh Côi",
+   "id": "trau",
+   "name": "Trâu cày",
    "sheet": "c",
    "cell": 4,
    "row": "front",
    "pos": 9,
-   "h": 16,
+   "h": 14,
    "w": 22
   },
   {
-   "id": "kho-thoc",
-   "name": "Kho thóc hợp tác xã",
+   "id": "cho-que",
+   "name": "Chợ quê",
    "sheet": "b",
    "cell": 1,
    "row": "back",
    "pos": 10,
-   "h": 22,
+   "h": 20,
    "w": 32
   },
   {
@@ -205,23 +205,23 @@
    "w": 32
   },
   {
-   "id": "cay-da",
-   "name": "Cây đa giếng nước",
+   "id": "loa-lang",
+   "name": "Loa phát thanh làng",
    "sheet": "c",
    "cell": 5,
    "row": "front",
    "pos": 10,
-   "h": 28,
-   "w": 26
+   "h": 26,
+   "w": 12
   },
   {
-   "id": "tram-bom",
-   "name": "Trạm bơm thủy lợi",
+   "id": "lau-bach-thuan",
+   "name": "Làng vườn Bách Thuận",
    "sheet": "b",
    "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 24,
+   "h": 26,
    "w": 28
   },
   {
@@ -245,24 +245,24 @@
    "w": 26
   },
   {
-   "id": "trau",
-   "name": "Trâu cày",
+   "id": "may-gat",
+   "name": "Máy gặt đập liên hợp",
    "sheet": "c",
    "cell": 6,
    "row": "front",
    "pos": 11,
-   "h": 14,
-   "w": 22
+   "h": 18,
+   "w": 28
   },
   {
-   "id": "lau-bach-thuan",
-   "name": "Làng vườn Bách Thuận",
+   "id": "truong-lang",
+   "name": "Trường làng xưa",
    "sheet": "b",
    "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 26,
-   "w": 28
+   "h": 22,
+   "w": 32
   },
   {
    "id": "gac-chuong-keo",
@@ -285,7 +285,7 @@
    "x": 20
   },
   {
-   "id": "dong-rom",
+   "id": "dong-rom-xa",
    "sheet": "d",
    "cell": 1,
    "h": 14,
@@ -293,55 +293,55 @@
    "x": 58
   },
   {
-   "id": "luy-tre",
-   "sheet": "d",
-   "cell": 2,
-   "h": 20,
-   "w": 40,
-   "x": 95
-  },
-  {
-   "id": "mai-lang",
-   "sheet": "d",
-   "cell": 3,
-   "h": 16,
-   "w": 40,
-   "x": 132
-  },
-  {
    "id": "phi-lao",
    "sheet": "d",
-   "cell": 4,
+   "cell": 2,
    "h": 22,
    "w": 44,
-   "x": 170
+   "x": 95
   },
   {
    "id": "de",
    "sheet": "d",
-   "cell": 5,
+   "cell": 3,
    "h": 12,
    "w": 50,
-   "x": 208
+   "x": 132
   },
   {
    "id": "kenh",
    "sheet": "d",
-   "cell": 6,
+   "cell": 4,
    "h": 10,
    "w": 50,
+   "x": 170
+  },
+  {
+   "id": "canh-co",
+   "sheet": "d",
+   "cell": 5,
+   "h": 16,
+   "w": 44,
+   "x": 208
+  },
+  {
+   "id": "dien-cao-the",
+   "sheet": "d",
+   "cell": 6,
+   "h": 26,
+   "w": 30,
    "x": 245
   },
   {
-   "id": "nha-tho-xa",
+   "id": "lua-xanh",
    "sheet": "d",
    "cell": 7,
-   "h": 26,
-   "w": 24,
+   "h": 10,
+   "w": 50,
    "x": 282
   },
   {
-   "id": "lua-xanh",
+   "id": "bien-dong-chau",
    "sheet": "d",
    "cell": 8,
    "h": 10,

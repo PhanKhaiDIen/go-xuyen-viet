@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one landmark or building of BAC NINH province (Kinh Bac, quan ho folk songs, Dong Ho paintings), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one landmark or building of BAC NINH province (Kinh Bac, quan ho folk songs, Dong Ho paintings, craft villages), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Kinh Bac earthy dark-brown wood and brick red, with the indigo and purple-brown of quan ho singers' four-panel dresses and gold accents.
 
 Row 1, left to right:
-1. Kinh Duong Vuong mausoleum: a stone tomb with a small curved-roof pavilion and stone pillars.
-2. Diem village communal house, the cradle of quan ho: old wooden hall with curved tile roof, beside a round well.
-3. Ngoc well of Diem village: a round stone well with a little tiled roof on four pillars.
+1. The Lim festival bamboo swing: four tall bamboo poles tied at the top with a red ribbon, a swing seat hanging (TALL: clearly taller than wide).
+2. A paper-making workshop with tall bamboo racks of white do paper sheets drying in the sun.
+3. A traditional Kinh Bac three-room wooden house with carved doors and a brick yard.
 
 Row 2, left to right:
-4. An old Kinh Bac village gate: brick gateway with a small curved tile roof, moss, banyan roots.
-5. A traditional three-room quan ho house with dark wooden doors, tile roof, a pair of conical hats and a tray of betel on the porch.
-6. A Dong Ho folk painting stall with colorful woodblock prints of pigs, roosters and children hung on strings (pictures only, no writing) (low: wider than tall).
+4. A modern blue glass office tower with a crown of lights (TALL: clearly taller than wide).
+5. A small wooden dragon boat for quan ho singing floating on a little lotus pond (low: wider than tall).
+6. A red lacquered tray with betel leaves and areca nuts on a low wooden stand (low: wider than tall).
 
 Row 3, left to right:
-7. A small Phu Lang pottery workshop with a wheel and rows of eel-skin brown glazed pots (low: wider than tall).
-8. A display of Phu Lang brown and green glazed vases and jars (low: wider than tall).
-9. A stall of square husband-and-wife cakes wrapped in green leaves tied with red strings, stacked high (low: wider than tall).
+7. A stall of square husband-and-wife cakes wrapped in green leaves tied with red strings, stacked high (low: wider than tall).
+8. A little street stall with nem Bui rolls in leaves and baskets of herbs.
+9. A woodwork shop of Dong Ky with carved dark wooden cabinets and chairs inlaid with mother-of-pearl (low: wider than tall).

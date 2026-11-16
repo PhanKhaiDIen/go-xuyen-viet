@@ -26,7 +26,7 @@
  "buildings": [
   {
    "id": "nha-da",
-   "name": "Nhà đá cổ",
+   "name": "Nhà đá cổ Kim Sơn",
    "sheet": "c",
    "cell": 0,
    "row": "front",
@@ -35,52 +35,12 @@
    "w": 26
   },
   {
-   "id": "bai-dinh-dien",
-   "name": "Điện Bái Đính",
+   "id": "bai-dinh-thap",
+   "name": "Tháp Bái Đính",
    "sheet": "a",
    "cell": 5,
    "row": "back",
    "pos": 5,
-   "h": 34,
-   "w": 32
-  },
-  {
-   "id": "cong-lang-da",
-   "name": "Cổng làng đá",
-   "sheet": "c",
-   "cell": 1,
-   "row": "front",
-   "pos": 6,
-   "h": 22,
-   "w": 24
-  },
-  {
-   "id": "den-dinh",
-   "name": "Đền vua Đinh Tiên Hoàng",
-   "sheet": "a",
-   "cell": 7,
-   "row": "back",
-   "pos": 7,
-   "h": 30,
-   "w": 32
-  },
-  {
-   "id": "xe-dap",
-   "name": "Xe đạp dạo đồng",
-   "sheet": "b",
-   "cell": 8,
-   "row": "front",
-   "pos": 4,
-   "h": 14,
-   "w": 22
-  },
-  {
-   "id": "bai-dinh-thap",
-   "name": "Tháp Bái Đính",
-   "sheet": "a",
-   "cell": 4,
-   "row": "back",
-   "pos": 4,
    "h": 44,
    "w": 18
   },
@@ -88,20 +48,60 @@
    "id": "da-ninh-van",
    "name": "Xưởng đá Ninh Vân",
    "sheet": "c",
-   "cell": 2,
+   "cell": 1,
    "row": "front",
-   "pos": 7,
+   "pos": 6,
    "h": 16,
    "w": 26
   },
   {
-   "id": "den-le",
-   "name": "Đền vua Lê Đại Hành",
+   "id": "phat-diem",
+   "name": "Nhà thờ đá Phát Diệm",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 34,
+   "w": 32
+  },
+  {
+   "id": "xe-dien",
+   "name": "Xe điện du lịch",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 16,
+   "w": 26
+  },
+  {
+   "id": "hang-thuyen",
+   "name": "Hang Tràng An",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "cay-gao",
+   "name": "Cây gạo",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 30,
+   "w": 24
+  },
+  {
+   "id": "lang-kong",
+   "name": "Làng thổ dân Kong",
    "sheet": "a",
    "cell": 8,
    "row": "back",
    "pos": 8,
-   "h": 30,
+   "h": 26,
    "w": 30
   },
   {
@@ -115,33 +115,33 @@
    "w": 24
   },
   {
-   "id": "phuong-dinh",
-   "name": "Phương đình Phát Diệm",
+   "id": "bich-dong",
+   "name": "Chùa Bích Động",
    "sheet": "a",
    "cell": 3,
    "row": "back",
    "pos": 3,
-   "h": 36,
+   "h": 32,
    "w": 28
   },
   {
-   "id": "cay-gao",
-   "name": "Cây gạo",
+   "id": "non-la",
+   "name": "Sạp nón lá thêu",
    "sheet": "c",
    "cell": 3,
    "row": "front",
    "pos": 8,
-   "h": 30,
-   "w": 24
+   "h": 14,
+   "w": 22
   },
   {
-   "id": "cong-hoa-lu",
-   "name": "Cổng thành Hoa Lư",
+   "id": "van-long",
+   "name": "Bến xuồng Vân Long",
    "sheet": "b",
    "cell": 0,
    "row": "back",
    "pos": 9,
-   "h": 28,
+   "h": 18,
    "w": 32
   },
   {
@@ -155,33 +155,33 @@
    "w": 24
   },
   {
-   "id": "phat-diem",
-   "name": "Nhà thờ đá Phát Diệm",
+   "id": "den-dinh",
+   "name": "Đền vua Đinh Tiên Hoàng",
    "sheet": "a",
    "cell": 2,
    "row": "back",
    "pos": 2,
-   "h": 32,
+   "h": 30,
    "w": 32
   },
   {
-   "id": "non-la",
-   "name": "Sạp nón lá",
+   "id": "be-tre",
+   "name": "Bè tre",
    "sheet": "c",
    "cell": 4,
    "row": "front",
    "pos": 9,
-   "h": 14,
-   "w": 22
+   "h": 8,
+   "w": 28
   },
   {
-   "id": "bich-dong",
-   "name": "Chùa Bích Động",
+   "id": "thung-nham",
+   "name": "Vườn chim Thung Nham",
    "sheet": "b",
    "cell": 1,
    "row": "back",
    "pos": 10,
-   "h": 32,
+   "h": 28,
    "w": 28
   },
   {
@@ -195,34 +195,34 @@
    "w": 28
   },
   {
-   "id": "non-nuoc",
-   "name": "Chùa Non Nước",
+   "id": "cong-hoa-lu",
+   "name": "Cổng thành Hoa Lư",
    "sheet": "a",
    "cell": 1,
    "row": "back",
    "pos": 1,
-   "h": 34,
-   "w": 26
+   "h": 28,
+   "w": 32
   },
   {
-   "id": "be-tre",
-   "name": "Bè tre",
+   "id": "sen",
+   "name": "Đầm sen Tràng An",
    "sheet": "c",
    "cell": 5,
    "row": "front",
    "pos": 10,
-   "h": 8,
-   "w": 28
+   "h": 11,
+   "w": 26
   },
   {
-   "id": "thai-vi",
-   "name": "Đền Thái Vi",
+   "id": "xi-mang",
+   "name": "Nhà máy xi măng Tam Điệp",
    "sheet": "b",
    "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 28,
-   "w": 28
+   "h": 36,
+   "w": 26
   },
   {
    "id": "thuyen-tam-coc",
@@ -245,18 +245,18 @@
    "w": 32
   },
   {
-   "id": "sen",
-   "name": "Đầm sen",
+   "id": "de-tren-da",
+   "name": "Dê núi trên mỏm đá",
    "sheet": "c",
    "cell": 6,
    "row": "front",
    "pos": 11,
-   "h": 11,
-   "w": 26
+   "h": 18,
+   "w": 20
   },
   {
-   "id": "lang-kong",
-   "name": "Làng thổ dân Kong",
+   "id": "dong-thien-ha",
+   "name": "Cửa động Thiên Hà",
    "sheet": "b",
    "cell": 3,
    "row": "back",

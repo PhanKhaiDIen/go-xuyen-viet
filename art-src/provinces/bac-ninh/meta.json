@@ -4,236 +4,236 @@
   "bac-ninh/hoa-phong": [
    0,
    0,
-   42,
+   44,
    72
   ],
-  "bac-ninh/lang-kdv": [
+  "bac-ninh/do-thi": [
+   46,
+   0,
    44,
-   0,
-   60,
-   44
+   60
   ],
-  "bac-ninh/gieng-ngoc": [
-   106,
+  "bac-ninh/du-hoi-lim": [
+   92,
    0,
-   42,
-   44
+   48,
+   50
   ],
   "bac-ninh/but-thap": [
-   150,
+   142,
    0,
-   60,
+   52,
    42
   ],
   "bac-ninh/cong-thanh": [
-   212,
+   196,
    0,
    60,
    42
   ],
-  "bac-ninh/van-mieu": [
-   274,
-   0,
-   64,
-   40
-  ],
   "bac-ninh/den-do": [
-   340,
+   258,
    0,
    64,
    40
   ],
-  "bac-ninh/chua-phat-tich": [
-   406,
+  "bac-ninh/lo-bac-thang": [
+   324,
    0,
-   60,
+   64,
    38
   ],
-  "bac-ninh/cong-lang": [
+  "bac-ninh/nha-hat-quan-ho": [
+   390,
    0,
-   74,
-   52,
+   64,
    38
   ],
-  "bac-ninh/cay-da": [
-   54,
-   74,
-   52,
-   36
-  ],
-  "bac-ninh/ba-chua-kho": [
-   108,
-   74,
-   56,
-   36
-  ],
-  "bac-ninh/dinh-diem": [
-   166,
+  "bac-ninh/nha-co-diem": [
+   0,
    74,
    60,
-   34
-  ],
-  "bac-ninh/tranh-dong-ho": [
-   228,
-   74,
-   52,
-   34
+   38
   ],
   "bac-ninh/nha-may": [
-   282,
+   62,
    74,
    64,
-   34
+   38
   ],
-  "bac-ninh/bg-doi-phat-tich": [
-   348,
+  "bac-ninh/xuong-dong-ho": [
+   128,
    74,
-   88,
-   34
+   60,
+   36
+  ],
+  "bac-ninh/sap-tranh": [
+   190,
+   74,
+   52,
+   36
+  ],
+  "bac-ninh/giay-do": [
+   244,
+   74,
+   60,
+   36
   ],
   "bac-ninh/dinh-bang": [
-   438,
+   306,
    74,
    64,
-   32
+   34
   ],
-  "bac-ninh/nem-bui": [
-   0,
-   114,
+  "bac-ninh/non-quai-thao": [
+   372,
+   74,
    44,
    32
   ],
-  "bac-ninh/bg-cay-gao": [
-   46,
-   114,
-   52,
+  "bac-ninh/lo-ren": [
+   418,
+   74,
+   48,
    32
   ],
-  "bac-ninh/lo-phu-lang": [
+  "bac-ninh/go-dong-ky": [
+   0,
+   114,
+   52,
+   30
+  ],
+  "bac-ninh/nem-bui": [
+   54,
+   114,
+   44,
+   30
+  ],
+  "bac-ninh/bg-doi-lim": [
    100,
    114,
-   48,
-   30
-  ],
-  "bac-ninh/nha-chua": [
-   150,
-   114,
-   52,
-   30
-  ],
-  "bac-ninh/bg-mai-lang": [
-   204,
-   114,
    88,
    30
-  ],
-  "bac-ninh/go-dong-ky": [
-   294,
-   114,
-   52,
-   28
   ],
   "bac-ninh/xe-tranh": [
-   348,
+   190,
    114,
-   46,
-   28
-  ],
-  "bac-ninh/bg-luy-tre": [
-   396,
-   114,
-   88,
-   28
-  ],
-  "bac-ninh/bg-nha-may-xa": [
-   0,
-   148,
-   80,
+   44,
    28
   ],
   "bac-ninh/banh-phu-the": [
-   82,
-   148,
+   236,
+   114,
    44,
-   26
+   28
   ],
-  "bac-ninh/gieng-lang": [
-   128,
-   148,
-   28,
+  "bac-ninh/xe-thep": [
+   282,
+   114,
+   48,
+   28
+  ],
+  "bac-ninh/dong-dai-bai": [
+   332,
+   114,
+   46,
+   28
+  ],
+  "bac-ninh/gom-phu-lang": [
+   380,
+   114,
+   44,
    26
   ],
   "bac-ninh/thuyen-quan-ho": [
-   158,
-   148,
+   426,
+   114,
    52,
+   26
+  ],
+  "bac-ninh/bg-kcn": [
+   0,
+   146,
+   88,
+   26
+  ],
+  "bac-ninh/bg-khoi-gom": [
+   90,
+   146,
+   80,
+   26
+  ],
+  "bac-ninh/bg-ao-lang": [
+   172,
+   146,
+   74,
    24
   ],
-  "bac-ninh/chum-phu-lang": [
-   212,
-   148,
-   44,
-   24
-  ],
-  "bac-ninh/trau-cau": [
-   258,
-   148,
-   36,
-   24
-  ],
-  "bac-ninh/bg-song-cau": [
-   296,
-   148,
-   100,
-   24
-  ],
-  "bac-ninh/bg-ao-sen": [
-   398,
-   148,
+  "bac-ninh/bg-luy-tre": [
+   248,
+   146,
    88,
    22
   ],
-  "bac-ninh/bg-dinh-xa": [
-   0,
-   178,
-   68,
+  "bac-ninh/bg-phat-tich": [
+   338,
+   146,
+   88,
    22
   ],
-  "bac-ninh/bg-lua": [
-   70,
-   178,
-   80,
+  "bac-ninh/bg-mai-diem": [
+   0,
+   174,
+   88,
+   22
+  ],
+  "bac-ninh/trau-cau": [
+   90,
+   174,
+   36,
    20
+  ],
+  "bac-ninh/bg-cau-duong": [
+   128,
+   174,
+   100,
+   20
+  ],
+  "bac-ninh/bg-song-cau": [
+   230,
+   174,
+   100,
+   18
   ]
  },
  "buildings": [
   {
-   "key": "bac-ninh/thuyen-quan-ho",
-   "name": "Thuyền hát quan họ",
+   "key": "bac-ninh/gom-phu-lang",
+   "name": "Gốm Phù Lãng",
    "row": "front",
    "pos": 5
+  },
+  {
+   "key": "bac-ninh/lo-bac-thang",
+   "name": "Lò gốm Phù Lãng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "bac-ninh/xe-tranh",
+   "name": "Xe đạp chở tranh",
+   "row": "front",
+   "pos": 6
   },
   {
    "key": "bac-ninh/but-thap",
    "name": "Chùa Bút Tháp",
    "row": "back",
-   "pos": 5
-  },
-  {
-   "key": "bac-ninh/cay-da",
-   "name": "Cây đa đầu làng",
-   "row": "front",
-   "pos": 6
-  },
-  {
-   "key": "bac-ninh/dinh-bang",
-   "name": "Đình Đình Bảng",
-   "row": "back",
    "pos": 7
   },
   {
-   "key": "bac-ninh/banh-phu-the",
-   "name": "Bánh phu thê Đình Bảng",
+   "key": "bac-ninh/go-dong-ky",
+   "name": "Đồ gỗ Đồng Kỵ",
    "row": "front",
    "pos": 4
   },
@@ -244,68 +244,68 @@
    "pos": 4
   },
   {
-   "key": "bac-ninh/go-dong-ky",
-   "name": "Đồ gỗ Đồng Kỵ",
+   "key": "bac-ninh/non-quai-thao",
+   "name": "Sạp nón quai thao",
    "row": "front",
    "pos": 7
   },
   {
-   "key": "bac-ninh/ba-chua-kho",
-   "name": "Đền Bà Chúa Kho",
+   "key": "bac-ninh/xuong-dong-ho",
+   "name": "Xưởng in tranh Đông Hồ",
    "row": "back",
    "pos": 8
-  },
-  {
-   "key": "bac-ninh/chum-phu-lang",
-   "name": "Gốm Phù Lãng",
-   "row": "front",
-   "pos": 3
-  },
-  {
-   "key": "bac-ninh/chua-phat-tich",
-   "name": "Chùa Phật Tích",
-   "row": "back",
-   "pos": 3
   },
   {
    "key": "bac-ninh/nem-bui",
    "name": "Quán nem Bùi",
    "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "bac-ninh/dinh-bang",
+   "name": "Đình Đình Bảng",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "bac-ninh/sap-tranh",
+   "name": "Sạp tranh Đông Hồ",
+   "row": "front",
    "pos": 8
   },
   {
-   "key": "bac-ninh/lang-kdv",
-   "name": "Lăng Kinh Dương Vương",
+   "key": "bac-ninh/du-hoi-lim",
+   "name": "Cây đu hội Lim",
    "row": "back",
    "pos": 9
   },
   {
-   "key": "bac-ninh/lo-phu-lang",
-   "name": "Lò gốm Phù Lãng",
+   "key": "bac-ninh/banh-phu-the",
+   "name": "Bánh phu thê Đình Bảng",
    "row": "front",
    "pos": 2
   },
   {
-   "key": "bac-ninh/van-mieu",
-   "name": "Văn miếu Bắc Ninh",
+   "key": "bac-ninh/nha-hat-quan-ho",
+   "name": "Nhà hát Quan họ",
    "row": "back",
    "pos": 2
   },
   {
-   "key": "bac-ninh/trau-cau",
-   "name": "Mâm trầu cau",
+   "key": "bac-ninh/lo-ren",
+   "name": "Lò rèn Đa Hội",
    "row": "front",
    "pos": 9
   },
   {
-   "key": "bac-ninh/dinh-diem",
-   "name": "Đình làng Diềm",
+   "key": "bac-ninh/giay-do",
+   "name": "Giấy dó Phong Khê",
    "row": "back",
    "pos": 10
   },
   {
-   "key": "bac-ninh/tranh-dong-ho",
-   "name": "Làng tranh Đông Hồ",
+   "key": "bac-ninh/trau-cau",
+   "name": "Mâm trầu cau",
    "row": "front",
    "pos": 1
   },
@@ -316,20 +316,20 @@
    "pos": 1
   },
   {
-   "key": "bac-ninh/xe-tranh",
-   "name": "Xe đạp chở tranh",
+   "key": "bac-ninh/xe-thep",
+   "name": "Xe máy chở thép",
    "row": "front",
    "pos": 10
   },
   {
-   "key": "bac-ninh/gieng-ngoc",
-   "name": "Giếng Ngọc làng Diềm",
+   "key": "bac-ninh/nha-co-diem",
+   "name": "Nhà cổ làng Diềm",
    "row": "back",
    "pos": 11
   },
   {
-   "key": "bac-ninh/nha-chua",
-   "name": "Nhà chứa quan họ",
+   "key": "bac-ninh/thuyen-quan-ho",
+   "name": "Thuyền hát quan họ",
    "row": "front",
    "pos": 0
   },
@@ -340,14 +340,14 @@
    "pos": 0
   },
   {
-   "key": "bac-ninh/gieng-lang",
-   "name": "Giếng làng",
+   "key": "bac-ninh/dong-dai-bai",
+   "name": "Đồ đồng Đại Bái",
    "row": "front",
    "pos": 11
   },
   {
-   "key": "bac-ninh/cong-lang",
-   "name": "Cổng làng Đình Bảng",
+   "key": "bac-ninh/do-thi",
+   "name": "Tòa nhà đô thị mới",
    "row": "back",
    "pos": 12
   },
@@ -360,55 +360,55 @@
  ],
  "backdrop": [
   {
-   "key": "bac-ninh/bg-luy-tre",
+   "key": "bac-ninh/bg-song-cau",
    "x": 20,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-ao-sen",
+   "key": "bac-ninh/bg-doi-lim",
    "x": 58,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-mai-lang",
+   "key": "bac-ninh/bg-kcn",
    "x": 95,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-song-cau",
+   "key": "bac-ninh/bg-luy-tre",
    "x": 132,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-doi-phat-tich",
+   "key": "bac-ninh/bg-phat-tich",
    "x": 170,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-cay-gao",
+   "key": "bac-ninh/bg-cau-duong",
    "x": 208,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-nha-may-xa",
+   "key": "bac-ninh/bg-khoi-gom",
    "x": 245,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-lua",
+   "key": "bac-ninh/bg-ao-lang",
    "x": 282,
    "dy": 0,
    "flip": false
   },
   {
-   "key": "bac-ninh/bg-dinh-xa",
+   "key": "bac-ninh/bg-mai-diem",
    "x": 320,
    "dy": 0,
    "flip": false

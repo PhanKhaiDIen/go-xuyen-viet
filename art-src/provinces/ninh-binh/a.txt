@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one landmark or building of NINH BINH province (Trang An, Tam Coc limestone karst, Bai Dinh, Hoa Lu ancient capital, Phat Diem), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one landmark or building of NINH BINH province (Trang An, Tam Coc limestone karst, Bai Dinh, Hoa Lu ancient capital, Phat Diem), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: karst limestone grey-green, jade green river water, golden rice of Tam Coc.
 
 Row 1, left to right:
 1. Ninh Binh railway station: a yellow station building with a red roof.
-2. Non Nuoc pagoda on Duc Thuy mountain: a small pagoda and stupa on top of a rocky limestone hill (TALL: clearly taller than wide).
-3. Phat Diem stone cathedral: a unique church built in Vietnamese pagoda style of stone and wood, layered curved roofs.
+2. Hoa Lu ancient citadel gate: grey stone gate with an arched entrance and a curved-roof pavilion on top.
+3. King Dinh Tien Hoang temple of Hoa Lu: an ancient dark wooden temple with curved tile roofs and a stone dragon bed in front.
 
 Row 2, left to right:
-4. Phat Diem bell pavilion: a massive square stone tower with arched gateway and a curved pagoda roof on top (TALL: clearly taller than wide).
-5. Bai Dinh pagoda stupa: a tall thirteen-storey square tower with golden roof tips (TALL: clearly taller than wide).
-6. Bai Dinh main hall: a huge wooden hall with double curved tile roofs on a high stone terrace with long stairs.
+4. Bich Dong pagoda: small pagoda roofs built into a sheer limestone cliff with a cave mouth.
+5. A limestone mountain with a low cave tunnel at water level and a rowing boat entering it.
+6. Bai Dinh pagoda stupa: a tall thirteen-storey square tower with golden roof tips (TALL: clearly taller than wide).
 
 Row 3, left to right:
 7. Mua cave peak: a steep green limestone peak with a stone stairway and a long stone dragon winding up to a small pavilion on the summit (TALL: clearly taller than wide).
-8. King Dinh Tien Hoang temple of Hoa Lu: an ancient wooden temple with curved tile roofs and a stone dragon bed in front.
-9. King Le Dai Hanh temple of Hoa Lu: old wooden temple with curved roof.
+8. Phat Diem stone cathedral: a unique church in Vietnamese pagoda style built of grey stone and wood, with layered curved roofs and a stone bell pavilion.
+9. The tribal village film set: thatched huts on wooden stilts with tall pointed roofs.

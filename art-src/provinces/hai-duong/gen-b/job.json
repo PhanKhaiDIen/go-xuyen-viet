@@ -7,14 +7,14 @@
   "options": {
     "tool": "image_gen"
   },
-  "promptSha256": "0d0c4b2056bdd4679cf32a20115bc26b0761fa879f15489678816bfb0bd96433",
+  "promptSha256": "99719692d6592a09bb55afefa8e9bfc934fea1e8f021954d0e3dab317f92f4f6",
   "references": [
     {
       "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
       "bytes": 1648953
     }
   ],
-  "fingerprint": "44968dbea2ac673af3867d86b0d1e82e9e9462dfccdac74d7cde10eaee2a9c81",
+  "fingerprint": "2192c654f88007e47fbce7606f793d9bf8c8cca2b5e1805d319fbe1dd24cb4bd",
   "estimate": {
     "usd": 0.0,
     "currency": "USD",
@@ -36,39 +36,39 @@
   "execution": "execute",
   "status": "done",
   "receipt": {
-    "startedAt": "2026-11-16T05:12:55.800Z",
-    "submittedAt": "2026-11-16T05:12:55.819Z",
-    "completedAt": "2026-11-16T05:14:03.399Z",
-    "wallMs": 67598,
-    "providerMs": 67546,
+    "startedAt": "2026-11-16T07:07:54.762Z",
+    "submittedAt": "2026-11-16T07:07:54.787Z",
+    "completedAt": "2026-11-16T07:09:23.365Z",
+    "wallMs": 88603,
+    "providerMs": 88547,
     "attempt": 1,
-    "purpose": "Lang Go hai-duong b",
+    "purpose": "Lang Go hai-duong b v2",
     "toolVersion": "cli_media/0.5.0",
     "outcomeCode": "ok"
   },
   "ledger": {
     "projectDir": "..",
-    "reservationId": "e7513717bd7e426b8cb597fc09f259f1",
+    "reservationId": "ab7c88c495f346969cc3c325b30e8d26",
     "status": "done"
   },
   "cliRun": {
     "tool": "codex",
-    "runId": "72a29dd946f6463c9513ed5eab567173",
-    "cwd": "<tmp>/forge-cli-72a29dd946f6-fd072fa4",
-    "startedAt": "2026-11-16T05:12:55.800Z",
+    "runId": "82e02d40ede643f9a651809048e8cde1",
+    "cwd": "<tmp>/forge-cli-82e02d40ede6-f4bbc17d",
+    "startedAt": "2026-11-16T07:07:54.762Z",
     "version": "0.167.1",
     "versionText": "codex-cli 0.167.1",
     "recipe": "codex-exec-imagegen/1",
     "home": "CODEX_HOME",
     "verifiedBefore": true,
-    "threadId": "01a1e2c5-cb77-7911-b168-66b5939ff2e2"
+    "threadId": "01a1e32f-1082-7cb3-85a2-52760963de9a"
   },
   "adoption": {
     "method": "native-run-folder",
-    "source": "CODEX_HOME/generated_images/01a1e2c5-cb77-7911-b168-66b5939ff2e2/exec-e5893bd8-8644-4c55-b1cf-9a6909b00f0e.png",
-    "sourceSha256": "c57bf2286cc2ad7df2e8dea4ca437fd27929ba0f27efbbfdd40c521dbd04b3df",
-    "sourceMtime": "2026-11-16T05:13:59Z",
-    "freshAfter": "2026-11-16T05:12:55.828Z",
+    "source": "CODEX_HOME/generated_images/01a1e32f-1082-7cb3-85a2-52760963de9a/exec-195142f4-cda5-4126-9917-535c9092663c.png",
+    "sourceSha256": "7e1d1360f6047ede41df7c9328f0d64f6fd4d719ff9977fc28a1a273d4fa8b76",
+    "sourceMtime": "2026-11-16T07:09:15Z",
+    "freshAfter": "2026-11-16T07:07:54.794Z",
     "checks": [
       "inside the CLI's own folder for this run",
       "no symlink or junction",
@@ -83,8 +83,8 @@
   },
   "artifact": {
     "path": "generated.png",
-    "sha256": "c57bf2286cc2ad7df2e8dea4ca437fd27929ba0f27efbbfdd40c521dbd04b3df",
-    "bytes": 2121137,
+    "sha256": "7e1d1360f6047ede41df7c9328f0d64f6fd4d719ff9977fc28a1a273d4fa8b76",
+    "bytes": 2363841,
     "format": "PNG",
     "size": [
       1536,

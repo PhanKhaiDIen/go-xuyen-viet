@@ -4,19 +4,20 @@ A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x34
 
 The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
 
-Each cell holds exactly one street-life building or object of THAI BINH province (land of rice, Keo pagoda bell tower), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details.
+Each cell holds exactly one street-life building or object of THAI BINH province (land of rice, Keo pagoda bell tower, sedge mats, Dong Chau sea), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: golden ripe rice and straw yellow, fresh paddy green, and clear sky-blue water.
 
 Row 1, left to right:
 1. An old bicycle facing right loaded with bundles of rice stalks (low: wider than tall).
 2. A straw scarecrow wearing a conical hat and old shirt (TALL: clearly taller than wide).
-3. A traditional three-room tile-roof farmhouse with a brick yard.
+3. A small bamboo duck-watching hut on stilts with a flock of ducks.
 
 Row 2, left to right:
-4. A small bamboo duck-watching hut on stilts by a pond.
-5. A stall with bowls of fish noodle soup and a big pot.
-6. An old banyan tree beside a well.
+4. A stall with bowls of fish noodle soup and a big pot.
+5. A water buffalo pulling a wooden plough facing right (low: wider than tall).
+6. A tall concrete pole with two grey village loudspeakers on top (TALL: clearly taller than wide).
 
 Row 3, left to right:
-7. A water buffalo pulling a wooden plough facing right (low: wider than tall).
+7. A red combine harvester facing right (low: wider than tall).
 8. Leave this cell completely empty magenta.
 9. Leave this cell completely empty magenta.
