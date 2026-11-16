@@ -757,6 +757,9 @@
     const A = S.journey && ART.provinceArt(viewProv());
     const g = A && A.ground;
     if (g && g.type === 'pavement') return drawPavement(g);
+    if (g && g.type === 'village') return drawVillageRoad(g);
+    if (g && g.type === 'paddy') return drawPaddy(g);
+    if (g && g.type === 'river') return drawRiver(g);
     // dải đất hàng sau
     R(ctx, 2, GY - BACK_DY, W - 4, BACK_DY, '#7cc75e');
     R(ctx, 2, GY - BACK_DY, W - 4, 1, '#94d870');
@@ -785,6 +788,54 @@
     R(ctx, 0, GY + 5, W, 1, g.curbDk || '#8d877c');
     R(ctx, 0, GY + 6, W, H - GY - 6, g.road || '#4a4d52');
     for (let x = 10; x < W; x += 24) R(ctx, x, GY + 8, 10, 1, g.mark || '#d9d4ca');
+  }
+
+  // dải cỏ hàng sau dùng chung cho nền làng / ruộng / sông
+  function backGrass(c, lt) {
+    const top = GY - BACK_DY;
+    R(ctx, 0, top, W, BACK_DY, c);
+    R(ctx, 0, top, W, 1, lt);
+    for (const x of TUFTS) R(ctx, x + 5, top + 2, 1, 1, lt);
+  }
+
+  // đường làng lát gạch nghiêng, hai bên cỏ
+  function drawVillageRoad(g) {
+    const grass = g.grass || '#6fc05a';
+    backGrass(grass, '#94d870');
+    R(ctx, 0, GY, W, 1, g.pathDk || '#8e3d2c');
+    R(ctx, 0, GY + 1, W, 4, g.path || '#b5523b');
+    for (let x = 0; x < W; x += 4) {
+      R(ctx, x, GY + 1 + ((x / 4) % 2), 2, 1, g.pathDk || '#8e3d2c');
+      R(ctx, x + 2, GY + 3 + ((x / 4) % 2), 1, 1, g.pathDk || '#8e3d2c');
+    }
+    R(ctx, 0, GY + 5, W, 1, '#94d870');
+    R(ctx, 0, GY + 6, W, H - GY - 6, grass);
+    R(ctx, 0, H - 2, W, 2, '#4f9a40');
+    for (const x of TUFTS) { R(ctx, x, GY + 7, 1, 1, '#94d870'); R(ctx, x + 6, GY + 8, 1, 1, '#ffd84a'); }
+  }
+
+  // bờ đê đất + ruộng lúa có hàng mạ và nước loáng
+  function drawPaddy(g) {
+    backGrass('#74c25c', '#9ad874');
+    R(ctx, 0, GY, W, 3, g.dike || '#b8a27e');
+    R(ctx, 0, GY, W, 1, '#cdb894');
+    R(ctx, 0, GY + 3, W, 1, '#8c7859');
+    R(ctx, 0, GY + 4, W, H - GY - 4, g.water || '#6aa36a');
+    for (let r = 0; r < 3; r++)
+      for (let x = (r % 2) * 3; x < W; x += 6) R(ctx, x, GY + 5 + r * 2, 1, 2, r ? '#9bd36e' : '#b6e384');
+    for (let x = 11; x < W; x += 37) R(ctx, x, GY + 8, 4, 1, '#a9d6d0');
+  }
+
+  // bờ cỏ kè đá + mặt sông gợn sóng (Tràng An, miền Tây...)
+  function drawRiver(g) {
+    backGrass('#70c25b', '#96d872');
+    R(ctx, 0, GY, W, 2, '#6fc05a');
+    R(ctx, 0, GY, W, 1, '#94d870');
+    for (let x = 0; x < W; x += 7) R(ctx, x, GY + 2, 6, 2, (x / 7) % 2 ? '#9a9488' : '#aea898');
+    R(ctx, 0, GY + 4, W, H - GY - 4, g.water || '#3f8fa0');
+    const sh = Math.floor(performance.now() / 400) % 8;
+    for (let r = 0; r < 3; r++)
+      for (let x = (r * 13 + sh) % 24; x < W; x += 24) R(ctx, x, GY + 5 + r * 2, 5, 1, g.ripple || '#7cc3cf');
   }
 
   function drawScaffold(cx, h, base) {
