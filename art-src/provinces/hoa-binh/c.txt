@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one street-life building or object of HOA BINH province (Muong people culture, Hoa Binh hydropower dam on the Da river, Mai Chau valley of the Thai, Cao Phong oranges, purple sugarcane, Thac Bo), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Muong indigo-black and deep red brocade, reservoir turquoise, with bright Cao Phong orange and purple sugarcane accents.
+
+Row 1, left to right:
+1. A tall bamboo water pipe on a little stand.
+2. Black Muong skirts with bright patterned waistbands drying on a pole (low: wider than tall).
+3. A woven bamboo back basket full of cassava.
+
+Row 2, left to right:
+4. A bicycle with a basket, facing right (low: wider than tall).
+5. A wooden rice steamer on a clay stove with steam.
+6. A Muong feast laid on a row of big banana leaves (low: wider than tall).
+
+Row 3, left to right:
+7. A woven bamboo lantern on a post.
+8. Leave this cell completely empty magenta.
+9. Leave this cell completely empty magenta.

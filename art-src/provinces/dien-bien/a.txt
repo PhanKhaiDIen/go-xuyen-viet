@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of DIEN BIEN province (Dien Bien Phu 1954 victory, Muong Thanh valley rice, Thai people, white ban flowers), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: olive army green and khaki, rusted steel and sandbag beige, with bright red flag and white ban-flower accents.
+
+Row 1, left to right:
+1. A bauhinia tree covered in big white flowers with faint pink-purple veins, few leaves (TALL: clearly taller than wide).
+2. The De Castries command bunker (low: wider than tall). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+3. A rice drying yard of golden grain spread on concrete, with a small husking mill shed (low: wider than tall).
+
+Row 2, left to right:
+4. The Muong Thanh bridge (low: wider than tall). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+5. A low army barracks hut with woven bamboo walls and a thick grey thatched roof, camouflage leaves on top.
+6. The Dien Bien Phu Victory Museum. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+
+Row 3, left to right:
+7. The Dien Bien Phu Victory Monument (TALL: clearly taller than wide). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+8. A flat plot of ripe golden rice with a straw scarecrow and a low earth dyke (low: wider than tall).
+9. A small airport control tower: white concrete shaft with a glass cabin on top and a radar dish (TALL: clearly taller than wide).

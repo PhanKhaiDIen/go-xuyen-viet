@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of DIEN BIEN province (Dien Bien Phu 1954 victory, Muong Thanh valley rice, Thai people, white ban flowers), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: olive army green and khaki, rusted steel and sandbag beige, with bright red flag and white ban-flower accents.
+
+Row 1, left to right:
+1. A wide flat green valley ringed by rounded hills (low: wider than tall).
+2. A far low green hill with a small monument on top (low: wider than tall).
+3. A far road winding up a steep mountain pass (low: wider than tall).
+
+Row 2, left to right:
+4. Far hillsides dotted with white flowering ban trees (low: wider than tall).
+5. Far flat rice fields in green and gold (low: wider than tall).
+6. A row of small round grassy hills (low: wider than tall).
+
+Row 3, left to right:
+7. A far Thai village of dark roofs among trees (low: wider than tall).
+8. Soft white clouds over the valley (low: wider than tall).
+9. A slow brown river through the fields (low: wider than tall).

@@ -1,0 +1,423 @@
+{
+ "img": "art/bac-giang.png",
+ "frames": {
+  "bac-giang/cong-tho-ha": [
+   0,
+   0,
+   60,
+   54
+  ],
+  "bac-giang/lo-say-vai": [
+   62,
+   0,
+   54,
+   48
+  ],
+  "bac-giang/vinh-nghiem": [
+   118,
+   0,
+   64,
+   46
+  ],
+  "bac-giang/lo-gom-tho-ha": [
+   184,
+   0,
+   60,
+   38
+  ],
+  "bac-giang/nha-may-dam": [
+   246,
+   0,
+   56,
+   38
+  ],
+  "bac-giang/banh-da-ke": [
+   304,
+   0,
+   60,
+   36
+  ],
+  "bac-giang/doi-vai": [
+   366,
+   0,
+   60,
+   36
+  ],
+  "bac-giang/cay-vai-co": [
+   428,
+   0,
+   56,
+   36
+  ],
+  "bac-giang/nha-co-tho-ha": [
+   0,
+   56,
+   60,
+   34
+  ],
+  "bac-giang/cho-vai": [
+   62,
+   56,
+   64,
+   30
+  ],
+  "bac-giang/kho-lanh": [
+   128,
+   56,
+   64,
+   30
+  ],
+  "bac-giang/can-vai": [
+   194,
+   56,
+   24,
+   28
+  ],
+  "bac-giang/bg-yen-tu-tay": [
+   220,
+   56,
+   100,
+   26
+  ],
+  "bac-giang/ruou-lang-van": [
+   322,
+   56,
+   36,
+   24
+  ],
+  "bac-giang/coi-xay-thoc": [
+   360,
+   56,
+   32,
+   24
+  ],
+  "bac-giang/ben-do-song-cau": [
+   394,
+   56,
+   64,
+   24
+  ],
+  "bac-giang/sot-vai": [
+   460,
+   56,
+   44,
+   24
+  ],
+  "bac-giang/bg-doi-vai-xa": [
+   0,
+   92,
+   92,
+   24
+  ],
+  "bac-giang/chum-gom": [
+   94,
+   92,
+   44,
+   22
+  ],
+  "bac-giang/bg-nha-may-xa-bg": [
+   140,
+   92,
+   72,
+   22
+  ],
+  "bac-giang/bg-may-bg": [
+   214,
+   92,
+   92,
+   22
+  ],
+  "bac-giang/bg-doi-thong-bg": [
+   308,
+   92,
+   80,
+   22
+  ],
+  "bac-giang/mi-chu": [
+   390,
+   92,
+   40,
+   20
+  ],
+  "bac-giang/thuyen-nan": [
+   432,
+   92,
+   52,
+   20
+  ],
+  "bac-giang/banh-da": [
+   0,
+   118,
+   36,
+   20
+  ],
+  "bac-giang/ga-doi": [
+   38,
+   118,
+   36,
+   20
+  ],
+  "bac-giang/ganh-vai": [
+   76,
+   118,
+   40,
+   20
+  ],
+  "bac-giang/nong-vai-say": [
+   118,
+   118,
+   48,
+   20
+  ],
+  "bac-giang/cau-song-thuong": [
+   168,
+   118,
+   64,
+   20
+  ],
+  "bac-giang/bg-song-cau-bg": [
+   234,
+   118,
+   80,
+   20
+  ],
+  "bac-giang/bg-lang-tho-ha": [
+   316,
+   118,
+   80,
+   20
+  ],
+  "bac-giang/bg-ruong-bg": [
+   398,
+   118,
+   80,
+   20
+  ],
+  "bac-giang/ngan": [
+   0,
+   140,
+   36,
+   18
+  ],
+  "bac-giang/bg-song-thuong": [
+   38,
+   140,
+   92,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "bac-giang/chum-gom",
+   "name": "Chum gốm Thổ Hà",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "bac-giang/nha-co-tho-ha",
+   "name": "Nhà cổ gạch",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "bac-giang/ruou-lang-van",
+   "name": "Rượu làng Vân",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "bac-giang/cho-vai",
+   "name": "Chợ vải",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "bac-giang/mi-chu",
+   "name": "Mì Chũ",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "bac-giang/lo-say-vai",
+   "name": "Lò sấy vải",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "bac-giang/thuyen-nan",
+   "name": "Thuyền nan sông Cầu",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "bac-giang/banh-da-ke",
+   "name": "Xưởng bánh đa",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "bac-giang/banh-da",
+   "name": "Chồng bánh đa Kế",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "bac-giang/doi-vai",
+   "name": "Đồi vải thiều",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "bac-giang/coi-xay-thoc",
+   "name": "Cối xay thóc",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "bac-giang/ben-do-song-cau",
+   "name": "Bến đò sông Cầu",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "bac-giang/ga-doi",
+   "name": "Gà đồi Yên Thế",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "bac-giang/vinh-nghiem",
+   "name": "Chùa Vĩnh Nghiêm",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "bac-giang/ganh-vai",
+   "name": "Gánh vải",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "bac-giang/kho-lanh",
+   "name": "Kho lạnh nông sản",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "bac-giang/can-vai",
+   "name": "Cân vải",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "bac-giang/lo-gom-tho-ha",
+   "name": "Lò gốm Thổ Hà",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "bac-giang/ngan",
+   "name": "Đàn ngan",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "bac-giang/cay-vai-co",
+   "name": "Cây vải cổ thụ",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "bac-giang/sot-vai",
+   "name": "Sọt vải thiều",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "bac-giang/nha-may-dam",
+   "name": "Nhà máy đạm",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "bac-giang/nong-vai-say",
+   "name": "Nong vải sấy",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "bac-giang/cau-song-thuong",
+   "name": "Cầu sông Thương",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "bac-giang/cong-tho-ha",
+   "name": "Cổng làng Thổ Hà",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "bac-giang/bg-yen-tu-tay",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-doi-vai-xa",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-song-thuong",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-song-cau-bg",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-nha-may-xa-bg",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-may-bg",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-lang-tho-ha",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-doi-thong-bg",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-giang/bg-ruong-bg",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#a87c62",
+  "pathDk": "#87604a",
+  "grass": "#5ea84d"
+ }
+}
