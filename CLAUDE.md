@@ -1,0 +1,61 @@
+# Làng Gõ — ứng dụng Electron (Windows)
+
+Ngôi làng pixel nằm trên taskbar, lớn lên theo số phím người dùng gõ. Chỉ ĐẾM phím, không đọc mã phím,
+không gửi dữ liệu đi đâu. Lưu tại `%APPDATA%\Lang Go\lang-go-save.json`.
+
+## ⚠️ Quy tắc bắt buộc
+
+- **KHÔNG thêm attribution vào commit/PR**: không `Co-Authored-By: Claude`, không "Generated with Claude Code".
+  Repo chỉ có một contributor là người dùng.
+- **Mỗi tính năng một nhánh mới từ `main` rồi mở PR**, không commit thẳng vào `main`.
+  Tên nhánh: `<loai>/<mo-ta-ngan>` (vd `feat/den-cua-so-ban-dem`, `fix/hitbox-ruong`).
+- **Commit chuyên nghiệp** — tiếng Việt KHÔNG dấu, theo Conventional Commits:
+  - Tiêu đề `<loai>(<pham-vi>): <mo ta>` — loai: feat · fix · docs · refactor · style · perf · test · chore · art;
+    phạm vi: hud · village · art · sprites · game · main · tray · tools · docs… Mệnh lệnh, viết thường,
+    ≤ 72 ký tự, không chấm cuối. Vd `feat(village): them den cua so sang vao ban dem`.
+  - Dòng trống → thân: 1-2 câu VÌ SAO (vấn đề / yêu cầu) rồi gạch đầu dòng THAY ĐỔI GÌ, xuống dòng ~72 ký tự.
+    Chân nếu cần: `BREAKING CHANGE: …` (đổi định dạng file lưu không tương thích).
+  - Mỗi commit MỘT thay đổi logic (tách code / tài liệu / art khi độc lập); `git add` đúng từng file.
+  - Trước khi commit: `node --check` các file JS đã sửa + `git diff --stat`.
+  - Message nhiều dòng: ghi ra file tạm rồi `git commit -F <file>` (tránh lỗi quote/encoding trên Windows).
+  - Mô tả PR cũng tiếng Việt không dấu: vì sao, thay đổi gì, đã soát thế nào.
+- **Hạn chế dùng Codex**: việc Claude tự làm được thì tự làm; HỎI TRƯỚC khi chạy Codex sinh ảnh.
+- Không có bundler/test framework: luôn `node --check` file JS đã sửa và soát bằng trình duyệt.
+
+## Kiến trúc
+
+```
+src/main.js              Electron: cửa sổ trong suốt 680×164 luôn trên cùng, góc phải dưới; đếm phím toàn hệ
+                         thống (uiohook-napi, gửi lô 50ms); khay hệ thống; lưu/đọc file save; kéo cửa sổ
+src/preload.js           cầu nối window.langgo (onKeys, loadState/saveState, setMouse, dragBy…)
+src/renderer/index.html  HUD (#hud) + canvas làng (#village) + toast + bảng Bộ sưu tập + hộp xác nhận
+src/renderer/style.css   giao diện HUD 28px, toast, bảng sưu tập
+src/renderer/game.js     logic: hằng số cân bằng ở đầu file (W=340 H=66 GY=56 logic, slot 33px), xây dựng,
+                         rương, độ hiếm, chuỗi ngày, cư dân, render 30fps, hitTest, lưu 10s/lần
+src/renderer/art.js      vẽ: ưu tiên sprite trong atlas (spr()), thiếu ảnh thì lùi về hình vẽ bằng code
+src/renderer/sprites.png atlas 2x (SINH TỪ art-src — đừng sửa tay)
+src/renderer/sprites.js  window.SPRITES {img, frames {key: [x,y,w,h,(neo x)]}, vil {stand, sleep, hats}}
+art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và build_atlas.py
+```
+
+- Canvas thật 680×132, `ctx.setTransform(2,…)` → mọi toạ độ vẫn là logic 340×66; sprite lưu ở 2x.
+- Biểu tượng (toast, bộ sưu tập) dùng `prepIcon()` cũng 2x.
+- `?demo=200` giả lập 200 phím/giây; `window.__langgo` (keyIn, openChest, openCollection, state, rt, spawnChest) để thử.
+
+## Art (sprite do Codex vẽ)
+
+- 3 sheet nền magenta: `gen-buildings` (11 công trình, 4×3), `gen-props` (9 trang trí + 4 thú + 2 rương, 4×4),
+  `gen-villager` (7 tư thế + 4 mũ, 4×3). Prompt ở `art-src/*.txt`.
+- Dựng lại atlas: `python -I -X utf8 art-src/build_atlas.py art-src/gen-buildings/generated.png
+  art-src/gen-props/generated.png art-src/gen-villager/generated.png` → xem `art-src/review.png`.
+- Kích thước logic từng sprite: bảng `BUILDINGS` / `PROPS` / `VIL_H` trong build_atlas.py. Chiều cao công trình
+  trong game (`def.h`) đọc từ atlas.
+- Cư dân: áo vẽ XANH LÁ đánh dấu → build_atlas nhuộm sẵn 9 màu `SHIRTS` (PHẢI khớp `SHIRTS` trong game.js),
+  key `vil_<tư thế>_<màu>`; mũ `hat_<id>` đặt theo `SPRITES.vil` (đỉnh đầu + độ lún mũ).
+- Sinh ảnh: skill `generate2dsprite` / `generate2dmedia` (`route_media.py --route codex-cli`). Hỏi trước khi chạy.
+- Còn vẽ bằng code: cờ cấp, giàn giáo, mặt đất, hạt hiệu ứng. Ban đêm cửa sổ chưa sáng (chỉ phủ lớp tối).
+
+## Soát giao diện
+
+- `.claude/launch.json` cấu hình "renderer" (python http.server cổng 8765, thư mục src/renderer) → mở
+  `http://localhost:8765/index.html` trong trình duyệt của app; chạy thật: `npm start`.
