@@ -70,7 +70,7 @@
   const isMock = !window.langgo;
   const api = window.langgo || {
     onKeys(cb) { window.addEventListener('keydown', () => cb(1)); },
-    onOpenCollection() {}, onResetRequest() {},
+    onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
   };
@@ -249,6 +249,7 @@
   function boardTrain(toId, mode = 'move') {
     const J = S.journey;
     if (rt.train) return;
+    if (rt.preview) return;
     if (mode === 'move' && (!J.pending || rt.visit)) return;
     if (mode === 'visit' && (!J.stamps[toId] || toId === viewProv())) return;
     const from = viewProv();
@@ -263,21 +264,27 @@
     updateHud();
   }
 
-  const viewProv = () => rt.visit || S.journey.cur;
+  const viewProv = () => (rt.preview && rt.preview.id) || rt.visit || S.journey.cur;
+  const viewing = () => !!(rt.visit || rt.preview);
   const visitCache = {};
   function viewBuildings() {
+    if (rt.preview) return fullVillage(rt.preview.id).slice(0, rt.preview.step);
     if (!rt.visit) return S.buildings;
-    if (visitCache[rt.visit]) return visitCache[rt.visit];
+    return fullVillage(rt.visit);
+  }
+  // làng đủ 25 công trình của một tỉnh, dựng lại theo kế hoạch (thứ tự xây)
+  function fullVillage(id) {
+    if (visitCache[id]) return visitCache[id];
     const used = new Set();
     const list = [];
-    for (const p of provincePlan(rt.visit)) {
+    for (const p of provincePlan(id)) {
       let slot = p.pos != null ? (p.row === 'front' ? p.pos : 12 + p.pos) : null;
       if (slot == null || used.has(slot)) slot = ROW_ORDER[p.row].concat(ROW_ORDER[p.row === 'back' ? 'front' : 'back']).find((x) => !used.has(x));
       if (slot == null) break;
       used.add(slot);
       list.push({ slot, type: p.type, lvl: 1 });
     }
-    return (visitCache[rt.visit] = list);
+    return (visitCache[id] = list);
   }
 
   // giữa chuyến tàu: dọn làng cũ, sang tỉnh mới (cư dân, thú, đồ sưu tập đi theo)
@@ -461,7 +468,7 @@
     rt.recent.push([now, n]);
     rt.minuteKeys += n;
     const site = currentSite();
-    if (site.slot != null && !rt.visit) {
+    if (site.slot != null && !viewing()) {
       const cx = slotX(site.slot);
       for (let i = 0; i < Math.min(n, 3); i++)
         rt.particles.push({ x: cx + rand(-10, 10), y: GY - rand(2, 14), vx: rand(-20, 20), vy: rand(-35, -10), life: 0.5, max: 0.5, c: pick(['#ffd84a', '#fff3b0', '#d9a066']), type: 'spark' });
@@ -587,6 +594,12 @@
     const J = S.journey;
     $('provName').textContent = J.cur ? provName(viewProv()) : 'Chọn quê';
     $('provChip').classList.toggle('visit', !!rt.visit);
+    $('hud').classList.toggle('preview', !!rt.preview);
+    if (rt.preview) {
+      const i = PV.LIST.findIndex((p) => p.id === rt.preview.id);
+      $('pvInfo').textContent = `${i + 1}/${PV.LIST.length} · ${ART.provinceArt(rt.preview.id) ? 'hình riêng' : 'nhà chung'} · ${rt.preview.step}/${SLOTS}`;
+      $('pvStep').classList.toggle('on', !!rt.preview.auto);
+    }
     $('btnBack').hidden = !(rt.visit && !rt.train);
     if (J.cur) $('btnBackName').textContent = provName(J.cur);
     $('provCount').textContent = `${Object.keys(J.stamps).length}/${PV.LIST.length}`;
@@ -651,7 +664,8 @@
     const rate = rt.recent.reduce((a, [, n]) => a + n, 0) / 2;
     const idle = (now - rt.lastKey) / 1000;
     const site = currentSite();
-    const siteX = site.slot != null && !rt.visit ? slotX(site.slot) : null;
+    const siteX = site.slot != null && !viewing() ? slotX(site.slot) : null;
+    updatePreview(now);
     const cheering = rt.cheerUntil > now;
     updateTrain(now);
 
@@ -830,7 +844,7 @@
         def.draw(ctx, cx, base, b.lvl, env);
         drawLevelMarks(ctx, def, cx, base, b.lvl, t);
       }
-      if (!rt.visit && site.slot != null && SLOT_POS[site.slot].row === row) drawSite(ctx, site, frac, env);
+      if (!viewing() && site.slot != null && SLOT_POS[site.slot].row === row) drawSite(ctx, site, frac, env);
     }
 
     for (const dcr of S.decor) DECOR[dcr.id](ctx, dcr.x, GY, t, env);
@@ -897,7 +911,7 @@
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
     const site = currentSite();
     for (const row of ['front', 'back']) {
-      if (!rt.visit && site.slot != null && SLOT_POS[site.slot].row === row) {
+      if (!viewing() && site.slot != null && SLOT_POS[site.slot].row === row) {
         const cx = slotX(site.slot), base = slotBase(site.slot), h = BUILDINGS[site.type].h(site.lvl);
         if (Math.abs(lx - cx) <= 13 && ly >= base - h - 8 && ly <= base) return { type: 'site', x: cx, h, base };
       }
@@ -927,7 +941,7 @@
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager') ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
-      showTooltip((rt.visit || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
+      showTooltip((viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
@@ -1072,7 +1086,64 @@
     }
     body.appendChild(row);
   }
-  $('provChip').addEventListener('click', openJourney);
+  // ---------------- XEM THỬ CÁC TỈNH (chỉ để soát hình, không đổi tiến độ thật) ----------------
+  function openPreviewList() {
+    if (rt.train) return;
+    const n = PV.LIST.filter((p) => ART.provinceArt(p.id)).length;
+    const body = travelPanel('Xem thử các tỉnh', `${n}/${PV.LIST.length} tỉnh đã có hình riêng · chỉ xem, không đổi tiến độ`, true);
+    body.className = 'homePick';
+    for (const [rid, rname] of Object.entries(PV.REGIONS)) {
+      const head = document.createElement('div');
+      head.className = 'region';
+      head.textContent = rname;
+      body.appendChild(head);
+      const row = document.createElement('div');
+      row.className = 'chips';
+      for (const p of PV.LIST.filter((x) => x.region === rid)) {
+        const b = document.createElement('button');
+        b.className = 'key pv' + (ART.provinceArt(p.id) ? ' has' : '');
+        b.textContent = p.name;
+        b.title = ART.provinceArt(p.id) ? `${p.mark} · đã có hình riêng` : 'chưa có hình riêng (dùng nhà chung)';
+        b.addEventListener('click', () => { closeTravel(); startPreview(p.id); });
+        row.appendChild(b);
+      }
+      body.appendChild(row);
+    }
+  }
+  function startPreview(id, auto = false) {
+    rt.preview = { id, step: auto ? 0 : SLOTS, auto, next: 0 };
+    ART.provAtlas(id);
+    $('tooltip').hidden = true;
+    setInteractive(true);
+    updateHud();
+  }
+  function shiftPreview(d) {
+    if (!rt.preview) return;
+    const i = PV.LIST.findIndex((p) => p.id === rt.preview.id);
+    startPreview(PV.LIST[(i + d + PV.LIST.length) % PV.LIST.length].id, rt.preview.auto);
+  }
+  function stopPreview() { rt.preview = null; updateHud(); }
+  // "xây từng bước": hiện thêm 1 công trình mỗi 0,35 giây theo đúng thứ tự xây
+  function updatePreview(now) {
+    const pv = rt.preview;
+    if (!pv || !pv.auto || pv.step >= SLOTS || now < pv.next) return;
+    pv.step++;
+    pv.next = now + 350;
+    updateHud();
+  }
+  $('pvPrev').addEventListener('click', () => shiftPreview(-1));
+  $('pvNext').addEventListener('click', () => shiftPreview(1));
+  $('pvList').addEventListener('click', openPreviewList);
+  $('pvExit').addEventListener('click', stopPreview);
+  $('pvStep').addEventListener('click', () => {
+    if (!rt.preview) return;
+    rt.preview.auto = !rt.preview.auto;
+    if (rt.preview.auto && rt.preview.step >= SLOTS) rt.preview.step = 0;
+    if (!rt.preview.auto) rt.preview.step = SLOTS;
+    updateHud();
+  });
+
+  $('provChip').addEventListener('click', () => (rt.preview ? openPreviewList() : openJourney()));
   $('btnBack').addEventListener('click', () => { if (rt.visit) boardTrain(S.journey.cur, 'return'); });
   $('travelClose').addEventListener('click', closeTravel);
 
@@ -1101,6 +1172,7 @@
 
     api.onKeys(keyIn);
     api.onOpenCollection(openCollection);
+    if (api.onOpenPreview) api.onOpenPreview(openPreviewList);
     api.onResetRequest(() => { $('confirm').hidden = false; setInteractive(true); });
 
     const hookOk = await api.hookStatus();
@@ -1110,6 +1182,7 @@
     }
 
     const params = new URLSearchParams(location.search);
+    if (params.has('xem') && S.journey.cur) openPreviewList();
     const demo = Number(params.get('demo')) || 0;
     if (demo) setInterval(() => keyIn(Math.max(1, Math.round(demo / 10))), 100);
 
@@ -1118,7 +1191,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, openHomePick, openJourney };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, openHomePick, openJourney, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
