@@ -1,0 +1,359 @@
+{
+ "id": "lao-cai",
+ "ground": {
+  "type": "village",
+  "path": "#a4a39e",
+  "pathDk": "#84837e",
+  "grass": "#69a85f"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "bai-da-co",
+   "name": "Bãi đá cổ",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 12,
+   "w": 24
+  },
+  {
+   "id": "mo-apatit",
+   "name": "Mỏ apatit",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "xoi-ngu-sac",
+   "name": "Xôi ngũ sắc",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "chop-fansipan",
+   "name": "Chóp Fansipan",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 7,
+   "h": 26,
+   "w": 20
+  },
+  {
+   "id": "man-bac-ha",
+   "name": "Sạp mận Bắc Hà",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "lo-thao-qua",
+   "name": "Lò sấy thảo quả",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 22,
+   "w": 28
+  },
+  {
+   "id": "lon-cap-nach",
+   "name": "Lợn cắp nách",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 10,
+   "w": 20
+  },
+  {
+   "id": "tau-muong-hoa",
+   "name": "Tàu hỏa leo núi",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 20,
+   "w": 32
+  },
+  {
+   "id": "bo-thao-qua",
+   "name": "Bó thảo quả",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "nha-dao-do",
+   "name": "Nhà gỗ người Dao đỏ",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "rau-cai-meo",
+   "name": "Rau cải mèo",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 12,
+   "w": 22
+  },
+  {
+   "id": "vuon-dau",
+   "name": "Vườn dâu tây",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 18,
+   "w": 30
+  },
+  {
+   "id": "lau-ca-hoi",
+   "name": "Lẩu cá hồi",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "khach-san-sapa",
+   "name": "Khách sạn phố núi",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 34,
+   "w": 22
+  },
+  {
+   "id": "gui-dao",
+   "name": "Gùi người Dao",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 14,
+   "w": 16
+  },
+  {
+   "id": "cho-bac-ha",
+   "name": "Lán chợ phiên",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "khan-dao",
+   "name": "Khăn Dao đỏ",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 14,
+   "w": 20
+  },
+  {
+   "id": "cap-treo",
+   "name": "Cáp treo lên đỉnh núi",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 36,
+   "w": 26
+  },
+  {
+   "id": "bep-nuong-sapa",
+   "name": "Bếp nướng trứng",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "do-quyen",
+   "name": "Cây đỗ quyên",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 26,
+   "w": 24
+  },
+  {
+   "id": "ngua-bac-ha",
+   "name": "Ngựa Bắc Hà",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "ga-nui",
+   "name": "Ga tàu núi",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "tho-cam",
+   "name": "Túi thổ cẩm",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 14,
+   "w": 18
+  },
+  {
+   "id": "pomu",
+   "name": "Cây pơ mu",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 34,
+   "w": 22
+  },
+  {
+   "id": "hoang-a-tuong",
+   "name": "Dinh Hoàng A Tưởng",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 32,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "hoang-lien-son",
+   "sheet": "d",
+   "cell": 0,
+   "h": 32,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "ruong-bac-thang-lc",
+   "sheet": "d",
+   "cell": 1,
+   "h": 18,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "bien-may",
+   "sheet": "d",
+   "cell": 2,
+   "h": 14,
+   "w": 50,
+   "x": 95
+  },
+  {
+   "id": "cap-xa",
+   "sheet": "d",
+   "cell": 3,
+   "h": 22,
+   "w": 44,
+   "x": 132
+  },
+  {
+   "id": "thung-lung-muong-hoa",
+   "sheet": "d",
+   "cell": 4,
+   "h": 14,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "thi-tran",
+   "sheet": "d",
+   "cell": 5,
+   "h": 18,
+   "w": 40,
+   "x": 208
+  },
+  {
+   "id": "rung-thong-lc",
+   "sheet": "d",
+   "cell": 6,
+   "h": 20,
+   "w": 36,
+   "x": 245
+  },
+  {
+   "id": "suong",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "ban-cat-cat",
+   "sheet": "d",
+   "cell": 8,
+   "h": 16,
+   "w": 36,
+   "x": 320
+  }
+ ]
+}
