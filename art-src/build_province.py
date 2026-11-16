@@ -25,22 +25,32 @@ OUT_DIR = ROOT / "src" / "renderer" / "art"
 
 
 def cells_of(path, rows, cols):
+    """cắt theo QUYỀN SỞ HỮU: mỗi mảng hình thuộc ô chứa tâm của nó (Codex hay vẽ lấn ranh giới ô vài px,
+    cắt theo lưới cứng sẽ làm cụt chân nhà và để lại vạch thừa ở ô bên dưới)."""
     im = np.asarray(Image.open(path).convert("RGB")).astype(np.float32)
     H, W = im.shape[:2]
     rgb, alpha = key_magenta(im)
+    lab, n = ndimage.label(alpha > 0.5)
+    if n == 0:
+        return {}
+    idx = np.arange(1, n + 1)
+    sizes = ndimage.sum(np.ones_like(lab), lab, idx)
+    cents = ndimage.center_of_mass(np.ones_like(lab), lab, idx)
+    owner = {}
+    for k, (cy, cx), sz in zip(idx, cents, sizes):
+        r = min(rows - 1, int(cy * rows / H))
+        c = min(cols - 1, int(cx * cols / W))
+        owner.setdefault(r * cols + c, []).append((k, sz))
     out = {}
-    for i in range(rows * cols):
-        r, c = divmod(i, cols)
-        y0, y1 = round(r * H / rows), round((r + 1) * H / rows)
-        x0, x1 = round(c * W / cols), round((c + 1) * W / cols)
-        a = alpha[y0:y1, x0:x1].copy()
-        mask = biggest_parts(a, 0.02)
-        a[~ndimage.binary_dilation(mask, iterations=2)] = 0
+    for cell, comps in owner.items():
+        big = max(sz for _, sz in comps)
+        keep = [k for k, sz in comps if sz >= big * 0.02]
+        mask = np.isin(lab, keep)
+        mask = ndimage.binary_dilation(mask, iterations=2)
+        a = np.where(mask, alpha, 0)
         ys, xs = np.nonzero(a > 0.05)
-        if len(ys) == 0:
-            continue
         cy0, cy1, cx0, cx1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
-        out[i] = (rgb[y0:y1, x0:x1][cy0:cy1, cx0:cx1], a[cy0:cy1, cx0:cx1])
+        out[cell] = (rgb[cy0:cy1, cx0:cx1], a[cy0:cy1, cx0:cx1])
     return out
 
 
