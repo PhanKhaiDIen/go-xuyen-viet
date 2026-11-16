@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go kon-tum a",
+  "requestedSize": "1536x1024",
+  "promptSha256": "6748060d813cca1602c43792b89ab658642f6933ee214bb4d916e7b29aa9a90c",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:21:11.619167+00:00",
+  "wallMs": 98008,
+  "threadId": "01a1e560-9e58-7e60-8e14-2314ccb59b98",
+  "source": "CODEX_HOME/generated_images/01a1e560-9e58-7e60-8e14-2314ccb59b98/exec-5c3e1117-4879-4cd2-a25e-cfc49e9af204.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "bd59610b49b8d6dad6adc1ea922039b50410c3eb2faed843b9c975baa14bb298",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
