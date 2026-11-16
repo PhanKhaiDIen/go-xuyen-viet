@@ -4,6 +4,15 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy phép của ảnh gốc.
 
 
+## bac-giang
+
+- `vinh-nghiem`: [Chùa Vĩnh Nghiêm - Yên Dũng - Bắc Giang - panoramio (24).jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_-_Y%C3%AAn_D%C5%A9ng_-_B%E1%BA%AFc_Giang_-_panoramio_(24).jpg) — ngocchat1014 — CC BY 3.0
+- `cong-tho-ha`: [Vietnam - village gate of Tho Ha.jpg](https://commons.wikimedia.org/wiki/File:Vietnam_-_village_gate_of_Tho_Ha.jpg) — P. Hughes — CC BY 4.0
+
+## bac-kan
+
+- `ba-be`: [Ba Be Lake 5.jpg](https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_5.jpg) — Pilip — CC BY-SA 2.0
+
 ## bac-ninh
 
 - `dinh-bang`: [Đình Bảng communal house.JPG](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_B%E1%BA%A3ng_communal_house.JPG) — Bình Giang — Public domain
@@ -12,6 +21,16 @@ bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy
 - `hoa-phong`: [Dau pagoda.jpg](https://commons.wikimedia.org/wiki/File:Dau_pagoda.jpg) — Chitto — CC BY-SA 3.0
 - `but-thap`: [Chùa Bút Tháp.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%BAt_Th%C3%A1p.jpg) — Jean-Pierre Dalbéra — CC BY 2.0
 - `tt-van-hoa`: [Trung tâm văn hóa Kinh Bắc.jpg](https://commons.wikimedia.org/wiki/File:Trung_t%C3%A2m_v%C4%83n_h%C3%B3a_Kinh_B%E1%BA%AFc.jpg) — Chrisvomberg — CC BY-SA 3.0
+
+## cao-bang
+
+- `ban-gioc`: [Ban Gioc - Detian Falls2.jpg](https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg) — jankgo — CC BY 2.0
+
+## ha-giang
+
+- `lung-cu`: [Lung Cu flag tower of Ha Giang in 2014 01.jpg](https://commons.wikimedia.org/wiki/File:Lung_Cu_flag_tower_of_Ha_Giang_in_2014_01.jpg) — Vuong Tri Binh — CC BY-SA 4.0
+- `vuong`: [Dinh thự vua Mèo họ Vương - Vuong’s Palace, Đồng Văn.jpg](https://commons.wikimedia.org/wiki/File:Dinh_th%E1%BB%B1_vua_M%C3%A8o_h%E1%BB%8D_V%C6%B0%C6%A1ng_-_Vuong%E2%80%99s_Palace,_%C4%90%E1%BB%93ng_V%C4%83n.jpg) — Khánh Hmoong — CC BY 2.0
+- `pho-co-dong-van`: [Tt. Đồng Văn, Đồng Văn, Hà Giang, Vietnam - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Tt._%C4%90%E1%BB%93ng_V%C4%83n,_%C4%90%E1%BB%93ng_V%C4%83n,_H%C3%A0_Giang,_Vietnam_-_panoramio.jpg) — trungydang — CC BY 3.0
 
 ## ha-nam
 
@@ -60,6 +79,15 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `chua-chuong`: [Chùa Chuông Hưng Yên.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Chu%C3%B4ng_H%C6%B0ng_Y%C3%AAn.jpg) — Thu Mơ — CC BY 3.0
 - `den-da-hoa`: [Den Da Hoa (Den Chu Dong Tu - Tien Dung).jpg](https://commons.wikimedia.org/wiki/File:Den_Da_Hoa_(Den_Chu_Dong_Tu_-_Tien_Dung).jpg) — Wkpd.donhat89 — CC BY-SA 4.0
 
+## lang-son
+
+- `cot-co-ls`: [Cột cờ Lạng Sơn.jpg](https://commons.wikimedia.org/wiki/File:C%E1%BB%99t_c%E1%BB%9D_L%E1%BA%A1ng_S%C6%A1n.jpg) — Minh Chu — CC BY-SA 2.0
+
+## lao-cai
+
+- `hoang-a-tuong`: [Hoang A Tuong Palace - Bac Ha - Lao Cai Province - Vietnam - 04 (48195125621).jpg](https://commons.wikimedia.org/wiki/File:Hoang_A_Tuong_Palace_-_Bac_Ha_-_Lao_Cai_Province_-_Vietnam_-_04_(48195125621).jpg) — Adam Jones from Kelowna, BC, Canada — CC BY-SA 2.0
+- `chop-fansipan`: [Fansipan Summit Mark.jpg](https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark.jpg) — MinhVN123 — CC BY-SA 4.0
+
 ## nam-dinh
 
 - `cot-co`: [Cột cờ Nam Định (Flag Tower of Nam Dinh) (01).jpg](https://commons.wikimedia.org/wiki/File:C%E1%BB%99t_c%E1%BB%9D_Nam_%C4%90%E1%BB%8Bnh_(Flag_Tower_of_Nam_Dinh)_(01).jpg) — TaiwaneseWaveVN — CC BY-SA 4.0
@@ -78,6 +106,18 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `bich-dong`: [Bich Dong Pagoda, Ninh Binh, Vietnam, 20240203 1132 5634.jpg](https://commons.wikimedia.org/wiki/File:Bich_Dong_Pagoda,_Ninh_Binh,_Vietnam,_20240203_1132_5634.jpg) — Jakub Hałun — CC BY 4.0
 - `bai-dinh-thap`: [Chua Bai Dinh X18.JPG](https://commons.wikimedia.org/wiki/File:Chua_Bai_Dinh_X18.JPG) — Kien1980v (thảo luận) 02:05, ngày 3 tháng 9 năm 2017 (UTC) — Public domain
 
+## phu-tho
+
+- `den-thuong`: [Thuong temple.JPG](https://commons.wikimedia.org/wiki/File:Thuong_temple.JPG) — Viethavvh at vi.wikipedia — Public domain
+
+## quang-ninh
+
+- `cua-van`: [Cua Van Floating Village.jpg](https://commons.wikimedia.org/wiki/File:Cua_Van_Floating_Village.jpg) — David Stanley — CC BY 4.0
+- `bai-chay`: [Le pont suspendu d'Halong.jpg](https://commons.wikimedia.org/wiki/File:Le_pont_suspendu_d%27Halong.jpg) — Jean-Pierre Dalbéra — CC BY 2.0
+- `bao-tang-qn`: [Quang Ninh Museum facade 1.jpg](https://commons.wikimedia.org/wiki/File:Quang_Ninh_Museum_facade_1.jpg) — Hoangkid — CC BY-SA 4.0
+- `sun-wheel`: [Sun Wheel-Halong Vietnam-Andres Larin.jpg](https://commons.wikimedia.org/wiki/File:Sun_Wheel-Halong_Vietnam-Andres_Larin.jpg) — Saaremees — CC BY-SA 4.0
+- `yen-tu`: [Vườn tháp Huệ Quang, chùa Đồng, Yên Tử.jpg](https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_th%C3%A1p_Hu%E1%BB%87_Quang,_ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD.jpg) — Thang Nguyen from Nottingham, United Kingdom — CC BY-SA 2.0
+
 ## thai-binh
 
 - `nha-tho`: [Nha tho chinh toa Thai Binh.jpg](https://commons.wikimedia.org/wiki/File:Nha_tho_chinh_toa_Thai_Binh.jpg) — Daaé — Public domain
@@ -85,6 +125,11 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `bao-tang`: [ThaiBinh Museum.jpg](https://commons.wikimedia.org/wiki/File:ThaiBinh_Museum.jpg) — Quan Nguyen — CC BY-SA 4.0
 - `den-mau`: [Mother Goddess temple in Thai Binh, 2018.jpg](https://commons.wikimedia.org/wiki/File:Mother_Goddess_temple_in_Thai_Binh,_2018.jpg) — Kien1980v at Vietnamese Wikipedia — Public domain
 - `nha-van-hoa`: [Nha Van Hoa Lao Dong Thai Binh.jpg](https://commons.wikimedia.org/wiki/File:Nha_Van_Hoa_Lao_Dong_Thai_Binh.jpg) — Daaé — Public domain
+
+## tuyen-quang
+
+- `dinh-tan-trao`: [Đình Tân Trào.jpg](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_T%C3%A2n_Tr%C3%A0o.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 4.0
+- `cay-da-tan-trao`: [Cây Đa lịch sử Tân Trào.JPG](https://commons.wikimedia.org/wiki/File:C%C3%A2y_%C4%90a_l%E1%BB%8Bch_s%E1%BB%AD_T%C3%A2n_Tr%C3%A0o.JPG) — Liftold (thảo luận) — CC BY-SA 3.0
 
 ## vinh-phuc
 

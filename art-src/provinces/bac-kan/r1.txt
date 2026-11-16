@@ -7,7 +7,7 @@ Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charm
 Attached images 2 to 2 are real PHOTOGRAPHS of famous landmarks of BAC KAN province (Ba Be lake, Puong cave, Tay stilt villages, seedless persimmons), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo.
 
 Row 1, left to right:
-1. The landmark in attached image 2: Ba Be lake: a steep green limestone peak rising from calm emerald water, with long blue wooden tourist boats at its foot, as one compact tall scene (about as tall as wide).
+1. The landmark in attached image 2: Ba Be lake: ONE single steep green limestone rock island standing alone in a small oval patch of emerald water, with two long blue-roofed wooden tourist boats at its foot. Draw it as a free-standing object cut out on magenta: NO background mountains, NO sky, NO rectangular frame or straight edges (about as tall as wide).
 2. Leave this cell completely empty magenta.
 
 Row 2, left to right:

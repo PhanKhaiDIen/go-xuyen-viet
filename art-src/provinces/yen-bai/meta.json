@@ -1,0 +1,420 @@
+{
+ "img": "art/yen-bai.png",
+ "frames": {
+  "yen-bai/doi-que": [
+   0,
+   0,
+   48,
+   56
+  ],
+  "yen-bai/ruong-bac-thang": [
+   50,
+   0,
+   64,
+   54
+  ],
+  "yen-bai/choi-canh-lua": [
+   116,
+   0,
+   38,
+   52
+  ],
+  "yen-bai/con-nuoc": [
+   156,
+   0,
+   60,
+   44
+  ],
+  "yen-bai/nha-van-hoa-thai": [
+   218,
+   0,
+   60,
+   44
+  ],
+  "yen-bai/nha-san-thai": [
+   280,
+   0,
+   64,
+   44
+  ],
+  "yen-bai/cay-pomu-yb": [
+   346,
+   0,
+   52,
+   42
+  ],
+  "yen-bai/kho-lua": [
+   400,
+   0,
+   52,
+   42
+  ],
+  "yen-bai/deo-khau-pha": [
+   0,
+   58,
+   64,
+   42
+  ],
+  "yen-bai/du-luon": [
+   66,
+   58,
+   52,
+   38
+  ],
+  "yen-bai/dap-thac-ba": [
+   120,
+   58,
+   64,
+   36
+  ],
+  "yen-bai/bg-deo-xa-yb": [
+   186,
+   58,
+   88,
+   32
+  ],
+  "yen-bai/bg-doi-que-xa": [
+   276,
+   58,
+   80,
+   30
+  ],
+  "yen-bai/gui-lua": [
+   358,
+   58,
+   30,
+   28
+  ],
+  "yen-bai/ben-thac-ba": [
+   390,
+   58,
+   64,
+   28
+  ],
+  "yen-bai/lo-say-que": [
+   456,
+   58,
+   56,
+   28
+  ],
+  "yen-bai/bg-ruong-xa": [
+   0,
+   102,
+   100,
+   28
+  ],
+  "yen-bai/bg-nui-yb": [
+   102,
+   102,
+   100,
+   28
+  ],
+  "yen-bai/bg-ho-thac-ba": [
+   204,
+   102,
+   100,
+   28
+  ],
+  "yen-bai/bg-may-yb": [
+   306,
+   102,
+   92,
+   28
+  ],
+  "yen-bai/khan-pieu": [
+   400,
+   102,
+   44,
+   26
+  ],
+  "yen-bai/bg-du-xa": [
+   446,
+   102,
+   60,
+   26
+  ],
+  "yen-bai/tao-meo": [
+   0,
+   132,
+   44,
+   24
+  ],
+  "yen-bai/trau-dam": [
+   46,
+   132,
+   48,
+   24
+  ],
+  "yen-bai/com-tu-le": [
+   96,
+   132,
+   26,
+   24
+  ],
+  "yen-bai/bg-muong-lo": [
+   124,
+   132,
+   84,
+   24
+  ],
+  "yen-bai/bg-ban-thai": [
+   210,
+   132,
+   72,
+   24
+  ],
+  "yen-bai/ruong-ma": [
+   284,
+   132,
+   50,
+   20
+  ],
+  "yen-bai/mat-ong": [
+   336,
+   132,
+   36,
+   20
+  ],
+  "yen-bai/bo-que": [
+   374,
+   132,
+   44,
+   20
+  ],
+  "yen-bai/lua-phoi": [
+   420,
+   132,
+   48,
+   18
+  ],
+  "yen-bai/con-dao-cat": [
+   470,
+   132,
+   32,
+   16
+  ],
+  "yen-bai/ca-suoi": [
+   0,
+   158,
+   32,
+   16
+  ],
+  "yen-bai/non-thai": [
+   34,
+   158,
+   32,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "yen-bai/ruong-ma",
+   "name": "Ruộng mạ",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "yen-bai/choi-canh-lua",
+   "name": "Chòi canh lúa",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "yen-bai/tao-meo",
+   "name": "Sạp táo mèo",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "yen-bai/du-luon",
+   "name": "Điểm bay dù lượn",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "yen-bai/gui-lua",
+   "name": "Gùi lúa chín",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "yen-bai/con-nuoc",
+   "name": "Cọn nước",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "yen-bai/mat-ong",
+   "name": "Mật ong rừng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "yen-bai/nha-van-hoa-thai",
+   "name": "Sân xòe",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "yen-bai/trau-dam",
+   "name": "Trâu đầm",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "yen-bai/ben-thac-ba",
+   "name": "Bến thuyền hồ",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "yen-bai/lua-phoi",
+   "name": "Lúa phơi",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "yen-bai/cay-pomu-yb",
+   "name": "Cây táo mèo",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "yen-bai/khan-pieu",
+   "name": "Khăn piêu",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "yen-bai/doi-que",
+   "name": "Đồi quế",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "yen-bai/con-dao-cat",
+   "name": "Liềm gặt",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "yen-bai/kho-lua",
+   "name": "Kho lúa",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "yen-bai/bo-que",
+   "name": "Bó quế",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "yen-bai/lo-say-que",
+   "name": "Lò sấy quế",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "yen-bai/ca-suoi",
+   "name": "Giỏ cá suối",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "yen-bai/deo-khau-pha",
+   "name": "Đèo Khau Phạ",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "yen-bai/com-tu-le",
+   "name": "Xôi Tú Lệ",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "yen-bai/nha-san-thai",
+   "name": "Nhà sàn Thái",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "yen-bai/non-thai",
+   "name": "Nón Thái",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "yen-bai/dap-thac-ba",
+   "name": "Đập thủy điện",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "yen-bai/ruong-bac-thang",
+   "name": "Ruộng bậc thang Mù Cang Chải",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "yen-bai/bg-ruong-xa",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-nui-yb",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-ho-thac-ba",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-du-xa",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-muong-lo",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-may-yb",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-ban-thai",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-deo-xa-yb",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "yen-bai/bg-doi-que-xa",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "paddy"
+ }
+}

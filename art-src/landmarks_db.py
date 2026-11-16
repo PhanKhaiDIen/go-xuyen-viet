@@ -26,7 +26,7 @@ LANDMARKS = {
     ],
     "bac-kan": [
         ("ba-be", "File:Ba Be Lake 5.jpg",
-         "Ba Be lake: a steep green limestone peak rising from calm emerald water, with long blue wooden tourist boats at its foot, as one compact tall scene"),
+         "Ba Be lake: ONE single steep green limestone rock island standing alone in a small oval patch of emerald water, with two long blue-roofed wooden tourist boats at its foot. Draw it as a free-standing object cut out on magenta: NO background mountains, NO sky, NO rectangular frame or straight edges"),
     ],
     "lang-son": [
         ("cot-co-ls", "File:Cột cờ Lạng Sơn.jpg",

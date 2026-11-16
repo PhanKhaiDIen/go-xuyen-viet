@@ -1,0 +1,420 @@
+{
+ "img": "art/cao-bang.png",
+ "frames": {
+  "cao-bang/ban-gioc": [
+   0,
+   0,
+   64,
+   54
+  ],
+  "cao-bang/lang-huong": [
+   66,
+   0,
+   60,
+   42
+  ],
+  "cao-bang/don-bien-phong": [
+   128,
+   0,
+   60,
+   40
+  ],
+  "cao-bang/lo-vit-quay": [
+   190,
+   0,
+   56,
+   40
+  ],
+  "cao-bang/mat-than": [
+   248,
+   0,
+   60,
+   38
+  ],
+  "cao-bang/rung-truc": [
+   310,
+   0,
+   52,
+   38
+  ],
+  "cao-bang/lo-ren": [
+   364,
+   0,
+   60,
+   38
+  ],
+  "cao-bang/bg-nui-karst": [
+   0,
+   56,
+   100,
+   38
+  ],
+  "cao-bang/nha-dat-nung": [
+   102,
+   56,
+   60,
+   36
+  ],
+  "cao-bang/cay-gao": [
+   164,
+   56,
+   52,
+   36
+  ],
+  "cao-bang/nha-xay-lua": [
+   218,
+   56,
+   52,
+   34
+  ],
+  "cao-bang/dan-truc": [
+   272,
+   56,
+   60,
+   32
+  ],
+  "cao-bang/dan-tinh": [
+   334,
+   56,
+   16,
+   32
+  ],
+  "cao-bang/cho-phien-cb": [
+   352,
+   56,
+   64,
+   32
+  ],
+  "cao-bang/ap-chao": [
+   418,
+   56,
+   34,
+   28
+  ],
+  "cao-bang/banh-cuon-trung": [
+   454,
+   56,
+   42,
+   28
+  ],
+  "cao-bang/gui-hat-de": [
+   0,
+   96,
+   32,
+   28
+  ],
+  "cao-bang/vit-quay": [
+   34,
+   96,
+   24,
+   28
+  ],
+  "cao-bang/hat-de": [
+   60,
+   96,
+   42,
+   28
+  ],
+  "cao-bang/bg-thung-lung": [
+   104,
+   96,
+   90,
+   28
+  ],
+  "cao-bang/bg-may-cb": [
+   196,
+   96,
+   78,
+   28
+  ],
+  "cao-bang/cau-da": [
+   276,
+   96,
+   64,
+   26
+  ],
+  "cao-bang/rao-truc": [
+   342,
+   96,
+   52,
+   24
+  ],
+  "cao-bang/bep-cui": [
+   396,
+   96,
+   30,
+   24
+  ],
+  "cao-bang/bg-thac-xa": [
+   428,
+   96,
+   80,
+   24
+  ],
+  "cao-bang/bg-song-quay-son": [
+   0,
+   126,
+   88,
+   24
+  ],
+  "cao-bang/bg-bien-gioi": [
+   90,
+   126,
+   88,
+   24
+  ],
+  "cao-bang/be-tre": [
+   180,
+   126,
+   52,
+   22
+  ],
+  "cao-bang/bg-rung-truc-xa": [
+   234,
+   126,
+   72,
+   22
+  ],
+  "cao-bang/bg-canh-dong": [
+   308,
+   126,
+   80,
+   22
+  ],
+  "cao-bang/cot-moc-da": [
+   390,
+   126,
+   38,
+   20
+  ],
+  "cao-bang/long-ga": [
+   430,
+   126,
+   26,
+   20
+  ],
+  "cao-bang/cuoc-xeng": [
+   458,
+   126,
+   36,
+   20
+  ],
+  "cao-bang/bg-ban-tay": [
+   0,
+   152,
+   72,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "cao-bang/ap-chao",
+   "name": "Bánh áp chao",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "cao-bang/dan-truc",
+   "name": "Xưởng đan trúc",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "cao-bang/rao-truc",
+   "name": "Hàng rào trúc",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "cao-bang/mat-than",
+   "name": "Núi Mắt Thần",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "cao-bang/dan-tinh",
+   "name": "Đàn tính",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "cao-bang/cau-da",
+   "name": "Cầu đá suối",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "cao-bang/cot-moc-da",
+   "name": "Đá hộc ven suối",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "cao-bang/don-bien-phong",
+   "name": "Đồn biên phòng",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "cao-bang/banh-cuon-trung",
+   "name": "Bánh cuốn trứng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "cao-bang/cho-phien-cb",
+   "name": "Chợ phiên",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "cao-bang/gui-hat-de",
+   "name": "Gùi hạt dẻ",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "cao-bang/rung-truc",
+   "name": "Rừng trúc",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "cao-bang/vit-quay",
+   "name": "Vịt quay",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "cao-bang/lang-huong",
+   "name": "Làng hương",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "cao-bang/long-ga",
+   "name": "Lồng gà tre",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "cao-bang/lo-vit-quay",
+   "name": "Lò vịt quay",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "cao-bang/hat-de",
+   "name": "Sạp hạt dẻ Trùng Khánh",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "cao-bang/lo-ren",
+   "name": "Lò rèn Phúc Sen",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "cao-bang/cuoc-xeng",
+   "name": "Nông cụ rèn",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "cao-bang/nha-xay-lua",
+   "name": "Nhà xay lúa",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "cao-bang/be-tre",
+   "name": "Bè tre",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "cao-bang/nha-dat-nung",
+   "name": "Nhà đất người Nùng",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "cao-bang/bep-cui",
+   "name": "Bếp củi",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "cao-bang/cay-gao",
+   "name": "Cây gạo",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "cao-bang/ban-gioc",
+   "name": "Thác Bản Giốc",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "cao-bang/bg-nui-karst",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-thung-lung",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-thac-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-song-quay-son",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-may-cb",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-rung-truc-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-ban-tay",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-bien-gioi",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "cao-bang/bg-canh-dong",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river"
+ }
+}
