@@ -53,7 +53,11 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `boardTrain` (7 giây, `drawTrain` vẽ bằng code) → giữa chuyến `arrive` xoá nhà, giữ cư dân/thú/đồ/rương.
   Khi chờ tàu không xây (`canBuild`), phím vẫn dồn tiến độ tối đa 1 công trình. Đi hết 63 tỉnh → `done`, quay lại
   nâng cấp + lễ hội như cũ.
-- Thử: `__langgo.startJourney('hue')`, `openStations()`, `boardTrain(id)`, `openHomePick()`.
+- Thử: `__langgo.startJourney('hue')`, `openStations()`, `boardTrain(id)`, `openHomePick()`, `openJourney()`.
+- GHÉ THĂM tỉnh cũ (người dùng: "đi tàu qua tỉnh khác thì không về tỉnh cũ được"): bấm biển tên tỉnh → `openJourney`
+  liệt kê tỉnh đã đóng dấu → `boardTrain(id, 'visit')`; `rt.visit` (chỉ runtime, không lưu) → `viewProv()` /
+  `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
+  công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
 - Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
