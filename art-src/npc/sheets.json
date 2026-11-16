@@ -1,0 +1,32 @@
+{
+ "n1": [
+  "ha-noi/ong-do",
+  "ha-noi/hang-rong",
+  "bac-ninh/lien-chi",
+  "bac-ninh/lien-anh"
+ ],
+ "n2": [
+  "vinh-phuc/choi-trau",
+  "vinh-phuc/su-su",
+  "hai-duong/roi-nuoc",
+  "hai-duong/vai-thieu"
+ ],
+ "n3": [
+  "hai-phong/ngu-dan",
+  "hai-phong/cong-nhan-cang",
+  "hung-yen/nhan-long",
+  "hung-yen/ga-dong-tao"
+ ],
+ "n4": [
+  "ha-nam/tho-trong",
+  "ha-nam/dan-may",
+  "thai-binh/cay-lua",
+  "thai-binh/banh-cay"
+ ],
+ "n5": [
+  "nam-dinh/hau-dong",
+  "nam-dinh/ganh-pho",
+  "ninh-binh/lai-do",
+  "ninh-binh/chan-de"
+ ]
+}
