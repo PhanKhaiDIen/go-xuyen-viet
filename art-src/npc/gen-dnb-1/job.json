@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e557-c4ba-7d03-a001-db23da7e0a75",
+ "source": "CODEX_HOME/generated_images/01a1e557-c4ba-7d03-a001-db23da7e0a75/exec-65f422a1-4ae9-433f-8806-158cbb4cf4e8.png",
+ "references": [
+  "generated.png",
+  "binh-phuoc-nong-dan-dieu.jpg",
+  "binh-phuoc-cao-mu.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:11:36.690432+00:00",
+ "seconds": 70
+}

@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e559-a26d-7b93-a57e-376d4102f3e7",
+ "source": "CODEX_HOME/generated_images/01a1e559-a26d-7b93-a57e-376d4102f3e7/exec-5a3d7eda-125e-49e6-ade8-565d2036c80e.png",
+ "references": [
+  "generated.png",
+  "da-nang-thung-chai.jpg",
+  "da-nang-mi-quang.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:13:39.068819+00:00",
+ "seconds": 74
+}

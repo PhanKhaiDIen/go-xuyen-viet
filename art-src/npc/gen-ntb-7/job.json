@@ -1,0 +1,19 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55b-db42-7dd0-ad9f-0c8f29d75016",
+ "source": "CODEX_HOME/generated_images/01a1e55b-db42-7dd0-ad9f-0c8f29d75016/exec-dcf16711-40ee-4548-ba38-9a5072eef761.png",
+ "references": [
+  "generated.png",
+  "ninh-thuan-doi-nuoc.jpg",
+  "ninh-thuan-gom-bau-truc.jpg",
+  "ninh-thuan-hai-nho.jpg",
+  "ninh-thuan-chan-cuu.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:16:04.695464+00:00",
+ "seconds": 77
+}

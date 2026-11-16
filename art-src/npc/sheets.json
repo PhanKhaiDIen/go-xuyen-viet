@@ -76,5 +76,305 @@
   "quang-binh/do-phong-nha",
   "quang-binh/dua-thuyen",
   "quang-binh/ngu-dan-nhat-le"
+ ],
+ "btb-5": [
+  "quang-tri/bru-van-kieu",
+  "quang-tri/ca-phe-khe-sanh",
+  "quang-tri/ho-tieu",
+  "quang-tri/hien-luong"
+ ],
+ "btb-6": [
+  "hue/ao-dai-non-la",
+  "hue/ca-hue",
+  "hue/dan-nguyet",
+  "hue/bun-bo"
+ ],
+ "db-1": [
+  "ha-giang/lo-lo",
+  "ha-giang/me-hmong",
+  "ha-giang/dat-bo",
+  "ha-giang/lai-do-nho-que"
+ ],
+ "db-2": [
+  "cao-bang/co-tay",
+  "cao-bang/hat-then",
+  "cao-bang/tho-ren",
+  "cao-bang/hat-de"
+ ],
+ "db-3": [
+  "lao-cai/hmong-den",
+  "lao-cai/dao-do",
+  "lao-cai/hmong-hoa",
+  "lao-cai/giay"
+ ],
+ "db-4": [
+  "bac-kan/hong-khong-hat",
+  "bac-kan/ba-tay",
+  "bac-kan/thuyen-ba-be",
+  "bac-kan/mien-dong"
+ ],
+ "db-5": [
+  "lang-son/hai-hoi",
+  "lang-son/lon-quay",
+  "lang-son/na-chi-lang",
+  "lang-son/bien-phong"
+ ],
+ "db-6": [
+  "tuyen-quang/pa-then",
+  "tuyen-quang/cam-sanh",
+  "tuyen-quang/long-den",
+  "tuyen-quang/dao-quan-trang"
+ ],
+ "db-7": [
+  "yen-bai/hmong-mcc",
+  "yen-bai/che-shan",
+  "yen-bai/boc-que",
+  "yen-bai/xoe-muong-lo"
+ ],
+ "db-8": [
+  "thai-nguyen/hai-che",
+  "thai-nguyen/sao-che",
+  "thai-nguyen/cong-nhan-dien-tu",
+  "thai-nguyen/gang-thep"
+ ],
+ "db-9": [
+  "phu-tho/hat-xoan",
+  "phu-tho/buoi",
+  "phu-tho/muong",
+  "phu-tho/banh-chung"
+ ],
+ "db-10": [
+  "bac-giang/hai-vai",
+  "bac-giang/mi-chu",
+  "bac-giang/ga-yen-the",
+  "bac-giang/banh-da"
+ ],
+ "db-11": [
+  "quang-ninh/dao-thanh-phan",
+  "quang-ninh/cha-muc",
+  "quang-ninh/tho-mo",
+  "quang-ninh/su-yen-tu"
+ ],
+ "ntb-1": [
+  "da-nang/thung-chai",
+  "da-nang/mi-quang",
+  "da-nang/cuu-ho",
+  "da-nang/tho-da"
+ ],
+ "ntb-2": [
+  "quang-nam/hoa-dang",
+  "quang-nam/long-den",
+  "quang-nam/bai-choi",
+  "quang-nam/tra-que"
+ ],
+ "ntb-3": [
+  "quang-ngai/toi-ly-son",
+  "quang-ngai/chan-trau",
+  "quang-ngai/duong-phen",
+  "quang-ngai/ca-bong"
+ ],
+ "ntb-4": [
+  "binh-dinh/vo-su",
+  "binh-dinh/nong-dan",
+  "binh-dinh/banh-it",
+  "binh-dinh/ruou-bau-da"
+ ],
+ "ntb-5": [
+  "phu-yen/banh-trang",
+  "phu-yen/ca-ngu",
+  "phu-yen/so-huyet",
+  "phu-yen/dua-ngua"
+ ],
+ "ntb-6": [
+  "khanh-hoa/raglai",
+  "khanh-hoa/yen-sao",
+  "khanh-hoa/lam-muoi",
+  "khanh-hoa/lan-bien"
+ ],
+ "ntb-7": [
+  "ninh-thuan/doi-nuoc",
+  "ninh-thuan/gom-bau-truc",
+  "ninh-thuan/hai-nho",
+  "ninh-thuan/chan-cuu"
+ ],
+ "ntb-8": [
+  "binh-thuan/kate",
+  "binh-thuan/thanh-long",
+  "binh-thuan/luot-van",
+  "binh-thuan/nuoc-mam"
+ ],
+ "tn-1": [
+  "kon-tum/gui-ba-na",
+  "kon-tum/xo-dang",
+  "kon-tum/cong-chieng",
+  "kon-tum/sam-ngoc-linh"
+ ],
+ "tn-2": [
+  "gia-lai/dan-gia-rai",
+  "gia-lai/nong-dan-gia-rai",
+  "gia-lai/hai-tieu",
+  "gia-lai/hai-che"
+ ],
+ "tn-3": [
+  "dak-lak/thieu-nu-e-de",
+  "dak-lak/hai-ca-phe",
+  "dak-lak/quan-tuong",
+  "dak-lak/dan-bro"
+ ],
+ "tn-4": [
+  "dak-nong/me-m-nong",
+  "dak-nong/chang-trai-m-nong",
+  "dak-nong/mac-ca",
+  "dak-nong/dia-chat"
+ ],
+ "tn-5": [
+  "lam-dong/co-gai-k-ho",
+  "lam-dong/det-k-ho",
+  "lam-dong/ban-dau",
+  "lam-dong/trong-hoa"
+ ],
+ "dnb-1": [
+  "binh-phuoc/nong-dan-dieu",
+  "binh-phuoc/cao-mu",
+  "binh-phuoc/bien-phong",
+  "binh-phuoc/ban-hat-dieu"
+ ],
+ "dnb-2": [
+  "tay-ninh/tin-do-cao-dai",
+  "tay-ninh/banh-trang",
+  "tay-ninh/muoi-tom",
+  "tay-ninh/mang-cau"
+ ],
+ "dnb-3": [
+  "binh-duong/gom-lai-thieu",
+  "binh-duong/son-mai",
+  "binh-duong/mang-cut",
+  "binh-duong/cong-nhan"
+ ],
+ "dnb-4": [
+  "dong-nai/kiem-lam",
+  "dong-nai/gom-bien-hoa",
+  "dong-nai/buoi",
+  "dong-nai/chom-chom"
+ ],
+ "dnb-5": [
+  "tp-hcm/xe-om",
+  "tp-hcm/banh-mi",
+  "tp-hcm/ca-phe-vot",
+  "tp-hcm/hu-tieu-go"
+ ],
+ "dnb-6": [
+  "ba-ria-vung-tau/ngu-dan",
+  "ba-ria-vung-tau/dau-khi",
+  "ba-ria-vung-tau/banh-khot",
+  "ba-ria-vung-tau/rua-bien"
+ ],
+ "tnb-1": [
+  "long-an/thanh-long",
+  "long-an/chan-vit",
+  "long-an/gao-cho-dao",
+  "long-an/cong-nhan"
+ ],
+ "tnb-2": [
+  "dong-thap/hai-sen",
+  "dong-thap/hoa-sa-dec",
+  "dong-thap/ca-linh",
+  "dong-thap/xoai"
+ ],
+ "tnb-3": [
+  "an-giang/co-gai-cham",
+  "an-giang/dua-bo",
+  "an-giang/thot-not",
+  "an-giang/ban-mam"
+ ],
+ "tnb-4": [
+  "tien-giang/cho-noi-cai-be",
+  "tien-giang/vu-sua",
+  "tien-giang/hu-tieu",
+  "tien-giang/nuoi-ong"
+ ],
+ "tnb-5": [
+  "vinh-long/tho-gach",
+  "vinh-long/buoi-nam-roi",
+  "vinh-long/khoai-lang",
+  "vinh-long/nha-vuon"
+ ],
+ "tnb-6": [
+  "ben-tre/keo-dua",
+  "ben-tre/ganh-dua",
+  "ben-tre/dan-la-dua",
+  "ben-tre/cay-giong"
+ ],
+ "tnb-7": [
+  "can-tho/cho-noi-cai-rang",
+  "can-tho/banh-trang",
+  "can-tho/ky-su-lua",
+  "can-tho/sinh-vien"
+ ],
+ "tnb-8": [
+  "kien-giang/cho-phu-quoc",
+  "kien-giang/nuoc-mam",
+  "kien-giang/ngoc-trai",
+  "kien-giang/cau-muc"
+ ],
+ "tnb-9": [
+  "tra-vinh/dua-sap",
+  "tra-vinh/banh-tet",
+  "tra-vinh/bun-nuoc-leo",
+  "tra-vinh/ao-ba-om"
+ ],
+ "tnb-10": [
+  "hau-giang/khom",
+  "hau-giang/mia",
+  "hau-giang/cha-ca",
+  "hau-giang/gat-lua"
+ ],
+ "tnb-11": [
+  "soc-trang/su-khmer",
+  "soc-trang/ghe-ngo",
+  "soc-trang/banh-pia",
+  "soc-trang/hanh-tim"
+ ],
+ "tnb-12": [
+  "bac-lieu/don-ca",
+  "bac-lieu/lam-muoi",
+  "bac-lieu/dien-gio",
+  "bac-lieu/hai-nhan"
+ ],
+ "tnb-13": [
+  "ca-mau/ban-cua",
+  "ca-mau/keo-vo",
+  "ca-mau/than-duoc",
+  "ca-mau/mat-ong"
+ ],
+ "dbsh2-1": [
+  "ha-noi/com-vong",
+  "ha-noi/gom-bat-trang",
+  "bac-ninh/tranh-dong-ho",
+  "bac-ninh/banh-phu-the"
+ ],
+ "dbsh2-2": [
+  "vinh-phuc/gom-huong-canh",
+  "vinh-phuc/tho-moc",
+  "hai-duong/banh-dau-xanh",
+  "hai-duong/gom-chu-dau"
+ ],
+ "dbsh2-3": [
+  "hai-phong/banh-da-cua",
+  "hai-phong/kiem-lam-cat-ba",
+  "hung-yen/tuong-ban",
+  "hung-yen/hoa-van-giang"
+ ],
+ "dbsh2-4": [
+  "ha-nam/lua-nha-xa",
+  "ha-nam/ca-kho-vu-dai",
+  "thai-binh/cham-bac",
+  "thai-binh/canh-ca"
+ ],
+ "dbsh2-5": [
+  "nam-dinh/cong-nhan-det",
+  "nam-dinh/duc-dong",
+  "ninh-binh/coi-kim-son",
+  "ninh-binh/tho-da"
  ]
 }

@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e561-45d0-7b32-a88a-e7cc09a427f4",
+ "source": "CODEX_HOME/generated_images/01a1e561-45d0-7b32-a88a-e7cc09a427f4/exec-725e8d4f-43c5-427c-abd8-9369e075c205.png",
+ "references": [
+  "generated.png",
+  "vinh-long-tho-gach.jpg",
+  "vinh-long-buoi-nam-roi.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:21:59.596931+00:00",
+ "seconds": 78
+}

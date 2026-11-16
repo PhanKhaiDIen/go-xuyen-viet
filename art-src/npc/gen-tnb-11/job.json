@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55f-54db-7a12-9322-f61a2684339e",
+ "source": "CODEX_HOME/generated_images/01a1e55f-54db-7a12-9322-f61a2684339e/exec-33025eaf-bb47-4541-ada8-7f17fd9e2085.png",
+ "references": [
+  "generated.png",
+  "soc-trang-su-khmer.jpg",
+  "soc-trang-ghe-ngo.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:19:52.397022+00:00",
+ "seconds": 53
+}

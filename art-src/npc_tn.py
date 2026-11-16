@@ -51,8 +51,8 @@ NPCS = {
     "dak-lak": [
         ("thieu-nu-e-de", "Thiếu nữ Ê Đê", "File:The young child people of Ede.jpg",
          "an Ede woman wearing the traditional costume of the woman in the photo: black blouse and long black wrap skirt "
-         "with narrow red and white woven stripes at the hem, hair tied back, holding the hand of a little girl in a "
-         "pink dress", 15, 16,
+         "with narrow red and white woven stripes at the hem, hair tied back, holding a small woven bamboo basket "
+         "(draw only her, no child)", 15, 14,
          ["Mời khách vào nhà dài uống ly cà phê!", "Người Ê Đê ở nhà dài sàn gỗ."]),
         ("hai-ca-phe", "Người hái cà phê", "File:The papoose of people Ede.jpg",
          "a coffee picker woman with a conical hat and long-sleeved shirt, carrying on her back the woven bamboo Ede "

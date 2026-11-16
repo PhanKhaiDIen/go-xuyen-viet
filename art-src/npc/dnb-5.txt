@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A character sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE: draw every character in exactly the same art style and the same cute chibi proportions as the villager in image 1 (big round head about 40% of the body height, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its green shirt or hats.
+
+Attached images 2 to 4 are real PHOTOGRAPHS used as costume and object references. Copy the clothing (cut, layers, colors, headwear), tools, animals and objects FAITHFULLY from the photo named in each cell so people who know the tradition recognize it instantly. Do not draw the real person's face: draw a generic cute chibi face in the style of image 1.
+
+Every cell: ONE Vietnamese local character seen from the side for a 2D side-scrolling game, FACING RIGHT, full body with feet (or seat / boat bottom) on the bottom edge of its cell, horizontally centered, the person about 300 px tall, with at least 30 px of magenta margin on the left, right and top. Any animal or object they hold is drawn at true scale next to them. No ground strip, no water, no background, no other people, no lettering.
+
+Row 1, left to right:
+1. (costume reference: attached image 2) an old motorcycle-taxi driver exactly as in the photo: flat cap, short-sleeved shirt, sitting sideways on his small motorbike parked at the curb, waiting for customers (draw only the man and his motorbike).
+2. (costume reference: attached image 3) a woman vendor in a cap and an apron standing beside a small stainless-steel street cart with a glass case full of baguettes on top, like the cart in the photo.
+
+Row 2, left to right:
+3. (costume reference: attached image 4) an old man in a short-sleeved shirt lifting a long cloth coffee sock filter on a wire handle out of a dented aluminium kettle, a small charcoal stove beside him, exactly like the coffee tools in the photo.
+4. (everyday clothes, no photo) a boy in a T-shirt and shorts with flip-flops, knocking two short bamboo sticks together to call customers, a tray with a bowl of noodle soup in his other hand.

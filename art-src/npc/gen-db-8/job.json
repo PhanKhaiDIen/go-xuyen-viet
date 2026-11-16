@@ -1,0 +1,15 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e555-6654-7a23-a476-ab41ad9a1cae",
+ "source": "CODEX_HOME/generated_images/01a1e555-6654-7a23-a476-ab41ad9a1cae/exec-698dae38-1a65-4831-a9d8-020b614dae8f.png",
+ "references": [
+  "generated.png"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:09:01.442510+00:00",
+ "seconds": 55
+}
