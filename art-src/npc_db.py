@@ -6,7 +6,7 @@ Mỗi NPC: (id, tên, "File:..." ảnh Wikimedia đã soát bằng mắt hoặc 
 - None: chỉ dùng cho đồ thường ngày (nón lá, áo lao động, áo phản quang...) không cần kiểm chứng.
 Câu nói là sự thật về tỉnh (đừng bịa) hoặc lời rao / chào hỏi.
 Cao / rộng là đơn vị logic của game (cư dân cao 13).
-Lưu ý: hết giờ khi đang tìm ảnh → Tuyên Quang, Yên Bái chỉ có 3 NPC; Thái Nguyên, Bắc Giang chưa có ảnh nào.
+Lưu ý: Thái Nguyên, Bắc Giang chưa có ảnh nào (đồ thường ngày).
 """
 
 NPCS = {
@@ -112,6 +112,12 @@ NPCS = {
         ("long-den", "Người rước đèn Trung thu", None,
          "a young man in a red T-shirt holding up a big glowing star-shaped paper lantern on a bamboo pole", 15, 16,
          ["Tuyên Quang có lễ hội Thành Tuyên vào dịp Trung thu.", "Rước đèn vui lắm!"]),
+        ("dao-quan-trang", "Cô gái Dao Quần Trắng",
+         "File:Headdress 1, Dao Quan Trang, Tuyen Quang, 1980 - Vietnamese Women's Museum - Hanoi, Vietnam - DSC03719.JPG",
+         "a Dao Quan Trang (White-Trousers Dao) woman: on her head the black triangular headscarf from the photo, "
+         "embroidered with a red and white eight-pointed star and hanging red-orange tassels at the point; dark indigo "
+         "long-sleeved jacket and plain WHITE trousers", 15, 14,
+         ["Người Dao Quần Trắng mặc quần màu trắng nên có tên như vậy.", "Chào bạn đến Tuyên Quang!"]),
     ],
     "yen-bai": [
         ("hmong-mcc", "Cô gái H'Mông Mù Cang Chải", "File:PXL 20230910 035616715.PORTRAIT.jpg",
@@ -126,6 +132,11 @@ NPCS = {
          "a man in plain work clothes sitting and peeling bark from a cinnamon log with a knife, a bundle of rolled "
          "brown cinnamon bark beside him", 13, 20,
          ["Quế Văn Yên thơm lắm!", "Phơi quế khô rồi mới đem bán."]),
+        ("xoe-muong-lo", "Cô gái Thái múa xòe", "File:Muong Lo, Nghia Lo market.jpg",
+         "a Thai woman of Muong Lo wearing the costume on the white mannequin in the photo: tight short white blouse with "
+         "a vertical row of small silver buttons down the front, bright green sash at the waist, long plain black tube "
+         "skirt, black hair tied in a high bun; holding a small open fan for the xoe dance (draw only the woman)", 15, 14,
+         ["Nghệ thuật Xòe Thái là di sản văn hóa của nhân loại.", "Nhất Thanh, nhì Lò: cánh đồng Mường Lò rộng lắm!"]),
     ],
     "thai-nguyen": [
         ("hai-che", "Cô hái chè Tân Cương", None,
