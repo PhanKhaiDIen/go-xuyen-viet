@@ -74,6 +74,7 @@
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
     openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
+    searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
   };
   // công trình / món ăn có bài Wikipedia tiếng Việt (art-src/make_wiki.py) → bấm để mở
   const wikiOf = (b) => (window.WIKI || {})[b.type] || null;
@@ -1030,11 +1031,12 @@
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
-    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc' || (hit.type === 'building' && wikiOf(hit.b))) ? 'pointer' : 'default';
+    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc' || searchQuery(hit)) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
       const label = (viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`;
-      showTooltip(wikiOf(hit.b) ? `${label} · bấm xem Wikipedia` : label, hit.x, hit.base - hit.h - 2);
+      const hint = wikiOf(hit.b) ? ' · bấm xem Wikipedia' : searchQuery(hit) ? ' · bấm xem ảnh' : '';
+      showTooltip(label + hint, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
@@ -1050,11 +1052,22 @@
     $('tooltip').hidden = true;
   });
 
+  // Bấm công trình đã xây của tỉnh → tìm "<tên> <tỉnh>" ở tab Hình ảnh của Google (trình duyệt mặc định).
+  // Nhà chung (không có "/" trong key) không có tên riêng nên bỏ qua.
+  function searchQuery(hit) {
+    if (!hit || hit.type !== 'building' || !hit.b.type.includes('/')) return null;
+    const prov = provName(hit.b.type.split('/')[0]);
+    const name = BUILDINGS[hit.b.type].name;
+    return name.includes(prov) ? name : `${name} ${prov}`;
+  }
+
   canvas.addEventListener('click', (e) => {
     const hit = hitTest(e.clientX, e.clientY);
     if (!hit) return;
     if (hit.type === 'chest') { openChest(hit.i); $('tooltip').hidden = true; }
+    // có bài Wikipedia thì mở Wikipedia, chưa có thì tìm ảnh Google ("Wiki, không có thì Google")
     if (hit.type === 'building' && wikiOf(hit.b)) { api.openWiki(wikiOf(hit.b)); $('tooltip').hidden = true; }
+    else if (searchQuery(hit)) { api.searchImages(searchQuery(hit)); $('tooltip').hidden = true; }
     if (hit.type === 'npc') {
       const n = hit.n;
       n.line = ((n.line == null ? -1 : n.line) + 1) % n.lines.length;

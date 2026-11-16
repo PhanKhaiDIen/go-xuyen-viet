@@ -146,6 +146,15 @@ ipcMain.on('open-wiki', (_e, title) => {
   shell.openExternal('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')));
 });
 
+// Bấm công trình đã xây → mở trình duyệt mặc định ở tab Hình ảnh của Google.
+// Chỉ nhận chuỗi tên (không nhận URL) để renderer không mở được địa chỉ tuỳ ý.
+ipcMain.on('search-images', (_e, query) => {
+  if (typeof query !== 'string') return;
+  const q = query.replace(/\s+/g, ' ').trim().slice(0, 120);
+  if (!q) return;
+  shell.openExternal('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q));
+});
+
 // Kéo làng sang trái/phải bằng tay cầm
 ipcMain.on('drag-by', (_e, dx, dy) => {
   if (!win) return;
