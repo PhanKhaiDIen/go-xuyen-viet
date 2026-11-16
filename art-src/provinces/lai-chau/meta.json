@@ -1,0 +1,423 @@
+{
+ "img": "art/lai-chau.png",
+ "frames": {
+  "lai-chau/cot-phat-song": [
+   0,
+   0,
+   36,
+   84
+  ],
+  "lai-chau/cay-sa-mu": [
+   38,
+   0,
+   40,
+   70
+  ],
+  "lai-chau/thac-nuoc": [
+   80,
+   0,
+   52,
+   62
+  ],
+  "lai-chau/che-co-thu": [
+   134,
+   0,
+   48,
+   58
+  ],
+  "lai-chau/nha-lu": [
+   184,
+   0,
+   60,
+   46
+  ],
+  "lai-chau/nha-may-che": [
+   246,
+   0,
+   60,
+   42
+  ],
+  "lai-chau/nha-van-hoa": [
+   308,
+   0,
+   60,
+   40
+  ],
+  "lai-chau/tuong-dai-lc": [
+   370,
+   0,
+   60,
+   40
+  ],
+  "lai-chau/bg-nui-cao": [
+   0,
+   86,
+   100,
+   38
+  ],
+  "lai-chau/ruong-bac-thang": [
+   102,
+   86,
+   64,
+   36
+  ],
+  "lai-chau/bg-ruong-xa": [
+   168,
+   86,
+   88,
+   34
+  ],
+  "lai-chau/bg-hem-nam-na": [
+   258,
+   86,
+   88,
+   34
+  ],
+  "lai-chau/bg-rung-che": [
+   348,
+   86,
+   80,
+   32
+  ],
+  "lai-chau/bg-cao-nguyen": [
+   0,
+   126,
+   92,
+   32
+  ],
+  "lai-chau/nha-giay": [
+   94,
+   126,
+   60,
+   30
+  ],
+  "lai-chau/luoi-ca": [
+   156,
+   126,
+   48,
+   30
+  ],
+  "lai-chau/trai-bo": [
+   206,
+   126,
+   60,
+   30
+  ],
+  "lai-chau/ca-suoi-nuong": [
+   268,
+   126,
+   44,
+   28
+  ],
+  "lai-chau/vuon-sam": [
+   314,
+   126,
+   64,
+   28
+  ],
+  "lai-chau/coi-gia-gao": [
+   380,
+   126,
+   48,
+   28
+  ],
+  "lai-chau/bg-bien-may-lc": [
+   0,
+   160,
+   100,
+   28
+  ],
+  "lai-chau/trau-den": [
+   102,
+   160,
+   48,
+   26
+  ],
+  "lai-chau/trang-suc-bac": [
+   152,
+   160,
+   40,
+   26
+  ],
+  "lai-chau/may-cay": [
+   194,
+   160,
+   48,
+   26
+  ],
+  "lai-chau/sap-sam": [
+   244,
+   160,
+   44,
+   26
+  ],
+  "lai-chau/mang-chua": [
+   290,
+   160,
+   36,
+   24
+  ],
+  "lai-chau/cau-treo": [
+   328,
+   160,
+   64,
+   24
+  ],
+  "lai-chau/bg-ban-xa-lc": [
+   394,
+   160,
+   72,
+   24
+  ],
+  "lai-chau/bg-may-deo": [
+   0,
+   190,
+   70,
+   24
+  ],
+  "lai-chau/am-tra": [
+   72,
+   190,
+   40,
+   22
+  ],
+  "lai-chau/bao-gao": [
+   114,
+   190,
+   40,
+   22
+  ],
+  "lai-chau/dang-ong": [
+   156,
+   190,
+   40,
+   22
+  ],
+  "lai-chau/nam-huong": [
+   198,
+   190,
+   40,
+   20
+  ],
+  "lai-chau/bg-ho-thuy-dien": [
+   240,
+   190,
+   58,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "lai-chau/trau-den",
+   "name": "Trâu đen",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "lai-chau/ruong-bac-thang",
+   "name": "Ruộng bậc thang",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "lai-chau/trang-suc-bac",
+   "name": "Trang sức bạc",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "lai-chau/nha-giay",
+   "name": "Nhà người Giáy",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "lai-chau/am-tra",
+   "name": "Ấm chè Shan",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "lai-chau/nha-van-hoa",
+   "name": "Nhà văn hóa bản",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "lai-chau/may-cay",
+   "name": "Máy cày tay",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "lai-chau/nha-may-che",
+   "name": "Xưởng chè",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "lai-chau/ca-suoi-nuong",
+   "name": "Cá suối nướng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "lai-chau/thac-nuoc",
+   "name": "Thác nước vách đá",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "lai-chau/luoi-ca",
+   "name": "Lưới đánh cá",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "lai-chau/cot-phat-song",
+   "name": "Trạm phát sóng",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "lai-chau/nam-huong",
+   "name": "Nấm hương",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "lai-chau/che-co-thu",
+   "name": "Cây chè Shan cổ thụ",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "lai-chau/mang-chua",
+   "name": "Măng chua",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "lai-chau/trai-bo",
+   "name": "Chuồng bò cao nguyên",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "lai-chau/bao-gao",
+   "name": "Gạo Séng Cù",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "lai-chau/vuon-sam",
+   "name": "Vườn sâm",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "lai-chau/coi-gia-gao",
+   "name": "Cối giã gạo chân",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "lai-chau/cay-sa-mu",
+   "name": "Cây sa mu",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "lai-chau/sap-sam",
+   "name": "Sạp sâm",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "lai-chau/nha-lu",
+   "name": "Nhà người Lự",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "lai-chau/dang-ong",
+   "name": "Đõ ong",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "lai-chau/cau-treo",
+   "name": "Cầu treo bản",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "lai-chau/tuong-dai-lc",
+   "name": "Tượng đài quảng trường Lai Châu",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "lai-chau/bg-nui-cao",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-bien-may-lc",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-ruong-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-hem-nam-na",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-rung-che",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-cao-nguyen",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-ho-thuy-dien",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-ban-xa-lc",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lai-chau/bg-may-deo",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#8f8a80",
+  "pathDk": "#6f6b62",
+  "grass": "#5f9c58"
+ }
+}
