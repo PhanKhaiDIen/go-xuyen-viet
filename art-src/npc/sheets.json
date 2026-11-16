@@ -28,5 +28,53 @@
   "nam-dinh/ganh-pho",
   "ninh-binh/lai-do",
   "ninh-binh/chan-de"
+ ],
+ "tb-1": [
+  "lai-chau/ha-nhi",
+  "lai-chau/lu",
+  "lai-chau/hmong-lc",
+  "lai-chau/sam"
+ ],
+ "tb-2": [
+  "dien-bien/xoe",
+  "dien-bien/hmong-dan-moi",
+  "dien-bien/lua-muong-thanh",
+  "dien-bien/cuu-chien-binh"
+ ],
+ "tb-3": [
+  "son-la/theu-pieu",
+  "son-la/hai-che",
+  "son-la/hmong-moc-chau",
+  "son-la/bo-sua"
+ ],
+ "tb-4": [
+  "hoa-binh/muong",
+  "hoa-binh/cong-chieng",
+  "hoa-binh/dao-tien",
+  "hoa-binh/cam-cao-phong"
+ ],
+ "btb-1": [
+  "thanh-hoa/nem-chua",
+  "thanh-hoa/trong-dong",
+  "thanh-hoa/chieu-coi",
+  "thanh-hoa/hai-san"
+ ],
+ "btb-2": [
+  "nghe-an/cam-vinh",
+  "nghe-an/det-tho-cam",
+  "nghe-an/vi-giam",
+  "nghe-an/che-thanh-chuong"
+ ],
+ "btb-3": [
+  "ha-tinh/keo-cu-do",
+  "ha-tinh/ca-tru",
+  "ha-tinh/buoi",
+  "ha-tinh/thep-vung-ang"
+ ],
+ "btb-4": [
+  "quang-binh/tham-hiem",
+  "quang-binh/do-phong-nha",
+  "quang-binh/dua-thuyen",
+  "quang-binh/ngu-dan-nhat-le"
  ]
 }
