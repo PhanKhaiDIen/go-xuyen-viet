@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one building of HANOI, Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Each must feel authentically Hanoi.
+
+Row 1, left to right (tall buildings, taller than wide):
+1. Keangnam Landmark 72 skyscraper: very tall slim modern tower of blue glass with vertical light stripes and a flat crown.
+2. Tran Quoc Pagoda stupa: tall slender eleven-tier red-brown brick stupa tower with small arched Buddha niches on every tier, topped with a lotus-shaped finial, on a small stone base.
+3. Hanoi Post Office by Hoan Kiem Lake: four-storey pale yellow and grey building with tall narrow windows and a square clock tower on top.
+
+Row 2, left to right:
+4. Thang Long Water Puppet Theatre: two-storey building with a curved tile roof, red lacquered pillars, carved wooden front, a small water stage in front with two colorful wooden puppets.
+5. Old Quarter tube house (nha ong): very narrow two-storey house, ochre yellow walls, dark brown wooden shutters, small iron balcony, mossy curved clay tile roof, ground floor shop open with goods on shelves.
+6. Old Quarter tube house with bougainvillea: very narrow three-storey old house, pale mint green shutters, a balcony overflowing with bright pink bougainvillea flowers, terracotta roof.
+
+Row 3, left to right (small shops, about as wide as tall):
+7. Street pho shop: tiny open shopfront, a huge steaming pot of broth on a charcoal stove, a low wooden table with blue plastic stools, a hanging lamp, stacked bowls.
+8. Egg coffee cafe: cozy narrow two-storey cafe with warm yellow lights in the windows, a small balcony with plants, a hanging sign shaped like a coffee cup (no writing).
+9. Hang Ma paper-goods shop: shopfront completely hung with red and yellow paper lanterns, paper stars, star-shaped Mid-Autumn lanterns and colorful paper toys.

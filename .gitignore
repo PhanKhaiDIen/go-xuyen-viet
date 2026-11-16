@@ -6,3 +6,6 @@ out/
 art-src/doctor.json
 art-src/review*.png
 art-src/.forge/
+art-src/provinces/*/review.png
+art-src/provinces/*/.forge/
+__pycache__/

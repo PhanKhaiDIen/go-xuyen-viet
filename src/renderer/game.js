@@ -5,10 +5,20 @@
 
   // ---------------- HẰNG SỐ ----------------
   const W = 340, H = 66, GY = 56;
-  const SLOTS = 10;
-  const SLOT_ORDER = [5, 4, 6, 3, 7, 2, 8, 1, 9, 0];
-  const slotX = (i) => 22 + i * 33;
-  const BUILD_SEQ = ['nhatranh', 'gieng', 'nhangoi', 'cayda', 'caphe', 'banhmi', 'nhangoi', 'vanphong', 'nhatranh', 'cayda'];
+  // 25 ô xây mỗi tỉnh, 2 hàng: ô 0-11 hàng trước (nhà thấp), ô 12-24 hàng sau (công trình cao, đứng cao hơn BACK_DY)
+  const SLOTS = 25;
+  const BACK_DY = 5;
+  const SLOT_POS = [...Array(12)].map((_, i) => ({ x: 17 + i * 28, row: 'front' }))
+    .concat([...Array(13)].map((_, j) => ({ x: 14 + j * 26, row: 'back' })));
+  const ROW_ORDER = { front: [5, 6, 4, 7, 3, 8, 2, 9, 1, 10, 0, 11], back: [18, 17, 19, 16, 20, 15, 21, 14, 22, 13, 23, 12, 24] };
+  const slotX = (i) => SLOT_POS[i].x;
+  const slotBase = (i) => (SLOT_POS[i].row === 'back' ? GY - BACK_DY : GY);
+  // tỉnh chưa có hình riêng: xen kẽ nhà chung hàng sau / hàng trước
+  const GENERIC_BACK = ['nhangoi', 'cayda', 'vanphong', 'nhangoi', 'cayda', 'vanphong', 'nhangoi', 'cayda', 'vanphong', 'nhangoi', 'cayda', 'vanphong', 'nhangoi'];
+  const GENERIC_FRONT = ['nhatranh', 'gieng', 'caphe', 'banhmi', 'nhatranh', 'gieng', 'caphe', 'banhmi', 'nhatranh', 'gieng', 'caphe', 'banhmi'];
+  const GENERIC_PLAN = [...Array(25)].map((_, i) => (i % 2 === 0
+    ? { type: GENERIC_BACK[i / 2], row: 'back' }
+    : { type: GENERIC_FRONT[(i - 1) / 2], row: 'front' }));
   const MAX_LVL = 3;
   const CHEST_EVERY = 150;   // cứ 150 phím được tung xúc xắc 1 lần
   const CHEST_CHANCE = 0.3;  // 30% ra rương
@@ -87,7 +97,7 @@
     const a = newVillager([]);
     const b = newVillager([a.name]);
     return {
-      v: 2, totalKeys: 0, keysToday: 0, day: today(), streak: 0, lastGoalDay: null, bestDay: 0,
+      v: 3, totalKeys: 0, keysToday: 0, day: today(), streak: 0, lastGoalDay: null, bestDay: 0,
       completed: 0, progress: 0, buildings: [], nextBlueprint: null,
       villagers: [a, b], inventory: {}, decor: [], pets: [], chests: [], chestMeter: 0,
       journey: freshJourney(),
@@ -126,13 +136,30 @@
   }
 
   // ---------------- CÔNG TRÌNH ----------------
-  const cost = () => Math.min(1500, 250 + 60 * S.completed);
+  const cost = () => (S.buildings.length < SLOTS ? 300 + 25 * S.buildings.length : Math.min(1500, 250 + 60 * S.completed));
+
+  function provincePlan(id) {
+    const A = ART.provinceArt(id);
+    return A ? A.buildings.map((b) => ({ type: b.key, row: b.row, pos: b.pos })) : GENERIC_PLAN;
+  }
+  function freeSlot(row) {
+    const used = new Set(S.buildings.map((b) => b.slot));
+    const other = row === 'back' ? 'front' : 'back';
+    for (const s of ROW_ORDER[row].concat(ROW_ORDER[other])) if (!used.has(s)) return s;
+    return null;
+  }
 
   function currentSite() {
     if (rt.train) return { kind: 'train', slot: null };
     if (S.buildings.length < SLOTS) {
-      const type = S.nextBlueprint || BUILD_SEQ[S.buildings.length % BUILD_SEQ.length];
-      return { kind: 'new', slot: SLOT_ORDER[S.buildings.length], type, lvl: 1 };
+      const plan = provincePlan(S.journey.cur)[S.buildings.length] || GENERIC_PLAN[S.buildings.length];
+      let { type, row } = plan;
+      // bản vẽ hiếm chỉ dùng ở tỉnh chưa có hình riêng
+      if (S.nextBlueprint && !ART.provinceArt(S.journey.cur)) { type = S.nextBlueprint; row = 'back'; }
+      // tỉnh có hình riêng đặt sẵn vị trí từng công trình (pos tính từ trái trong hàng)
+      let slot = plan.pos != null && type === plan.type ? (row === 'front' ? plan.pos : 12 + plan.pos) : null;
+      if (slot == null || S.buildings.some((b) => b.slot === slot)) slot = freeSlot(row);
+      return { kind: 'new', slot, type, lvl: 1 };
     }
     if (!S.journey.done) return { kind: 'station', slot: null };
     let low = null;
@@ -192,6 +219,18 @@
       toast({ title: `Đóng dấu ${provName(J.cur)}!`, sub: `Hộ chiếu ${n}/${PV.LIST.length} tỉnh · bấm "Lên tàu" để đi tiếp`, color: '#ff8f6b', icon: iconStamp });
     }
     dirty = true;
+  }
+
+  // save v2: 10 ô một hàng → xếp lại vào 2 hàng; tỉnh đang chờ tàu với 10 nhà thì xây tiếp tới 25
+  function migrateRows() {
+    const old = S.buildings;
+    S.buildings = [];
+    for (const b of old) {
+      const tall = ['nhangoi', 'vanphong', 'chua', 'thap', 'cayda'].includes(b.type);
+      const slot = freeSlot(tall ? 'back' : 'front');
+      if (slot != null) S.buildings.push({ slot, type: b.type, lvl: b.lvl });
+    }
+    if (S.journey.pending && S.buildings.length < SLOTS) S.journey.pending = false;
   }
 
   function startJourney(id) {
@@ -281,7 +320,7 @@
   }
 
   function checkVillagers() {
-    const want = Math.min(7, 2 + Math.floor(S.buildings.length / 2));
+    const want = Math.min(9, 2 + Math.floor(S.buildings.length / 3));
     while (S.villagers.length < want) {
       const v = newVillager(S.villagers.map((x) => x.name));
       S.villagers.push(v);
@@ -676,6 +715,12 @@
   const TUFTS = [18, 47, 83, 121, 150, 188, 222, 259, 297, 324];
 
   function drawGround() {
+    const A = S.journey && ART.provinceArt(S.journey.cur);
+    const g = A && A.ground;
+    if (g && g.type === 'pavement') return drawPavement(g);
+    // dải đất hàng sau
+    R(ctx, 2, GY - BACK_DY, W - 4, BACK_DY, '#7cc75e');
+    R(ctx, 2, GY - BACK_DY, W - 4, 1, '#94d870');
     R(ctx, 5, GY, 330, 1, '#6fd055');
     R(ctx, 3, GY + 1, 334, 2, '#4caa3c');
     R(ctx, 4, GY + 3, 332, 4, '#8a5a36');
@@ -687,11 +732,27 @@
     R(ctx, 260, GY + 4, 2, 1, '#a57449');
   }
 
-  function drawScaffold(cx, h) {
+  // vỉa hè phố: hàng sau là sân lát đá, hàng trước vỉa hè gạch đỏ, dưới cùng lòng đường nhựa
+  function drawPavement(g) {
+    const top = GY - BACK_DY;
+    R(ctx, 0, top, W, BACK_DY, g.plaza || '#d8cba9');
+    R(ctx, 0, top, W, 1, g.plazaLt || '#e9dfc3');
+    for (let x = 3; x < W; x += 9) R(ctx, x, top + 2, 1, BACK_DY - 2, g.plazaDk || '#c4b48f');
+    R(ctx, 0, GY, W, 1, g.curbLt || '#d9d4ca');
+    R(ctx, 0, GY + 1, W, 4, g.brick || '#b5533c');
+    for (let r = 0; r < 2; r++)
+      for (let x = (r ? 3 : 0); x < W; x += 6) R(ctx, x, GY + 1 + r * 2, 1, 2, g.brickDk || '#8e3d2c');
+    R(ctx, 0, GY + 3, W, 1, g.brickDk || '#8e3d2c');
+    R(ctx, 0, GY + 5, W, 1, g.curbDk || '#8d877c');
+    R(ctx, 0, GY + 6, W, H - GY - 6, g.road || '#4a4d52');
+    for (let x = 10; x < W; x += 24) R(ctx, x, GY + 8, 10, 1, g.mark || '#d9d4ca');
+  }
+
+  function drawScaffold(cx, h, base) {
     const c = '#b07a45';
-    R(ctx, cx - 14, GY - h - 2, 1, h + 2, c);
-    R(ctx, cx + 13, GY - h - 2, 1, h + 2, c);
-    for (let y = GY - 6; y > GY - h - 2; y -= 7) R(ctx, cx - 14, y, 28, 1, c);
+    R(ctx, cx - 14, base - h - 2, 1, h + 2, c);
+    R(ctx, cx + 13, base - h - 2, 1, h + 2, c);
+    for (let y = base - 6; y > base - h - 2; y -= 7) R(ctx, cx - 14, y, 28, 1, c);
   }
 
   function render(now) {
@@ -716,33 +777,21 @@
   function drawVillage(ctx, now, t, env) {
     const site = currentSite();
     const frac = Math.min(1, S.progress / cost());
+    if (S.journey.cur) ART.drawBackdrop(ctx, S.journey.cur, GY - BACK_DY + 1);
 
-    for (const b of S.buildings) {
-      const def = BUILDINGS[b.type];
-      const cx = slotX(b.slot);
-      if (site.ref === b && site.kind === 'replace') { ctx.globalAlpha = 0.35; def.draw(ctx, cx, GY, b.lvl, env); ctx.globalAlpha = 1; continue; }
-      if (site.ref === b && site.kind === 'upgrade' && def.ownLevels) {
-        ctx.globalAlpha = 0.18; def.draw(ctx, cx, GY, b.lvl + 1, env); ctx.globalAlpha = 1;
-      }
-      def.draw(ctx, cx, GY, b.lvl, env);
-      drawLevelMarks(ctx, def, cx, GY, b.lvl, t);
-    }
-
-    if (site.slot != null) {
-      const def = BUILDINGS[site.type];
-      const cx = slotX(site.slot);
-      const h = def.h(site.lvl);
-      if (site.kind !== 'upgrade') {
-        ctx.globalAlpha = 0.16; def.draw(ctx, cx, GY, 1, env); ctx.globalAlpha = 1;
-        const vis = Math.ceil(h * frac);
-        if (vis > 0) {
-          ctx.save(); ctx.beginPath(); ctx.rect(cx - 22, GY - vis, 44, vis + 1); ctx.clip();
-          def.draw(ctx, cx, GY, 1, env); ctx.restore();
+    for (const row of ['back', 'front']) {
+      for (const b of S.buildings) {
+        if (SLOT_POS[b.slot].row !== row) continue;
+        const def = BUILDINGS[b.type];
+        const cx = slotX(b.slot), base = slotBase(b.slot);
+        if (site.ref === b && site.kind === 'replace') { ctx.globalAlpha = 0.35; def.draw(ctx, cx, base, b.lvl, env); ctx.globalAlpha = 1; continue; }
+        if (site.ref === b && site.kind === 'upgrade' && def.ownLevels) {
+          ctx.globalAlpha = 0.18; def.draw(ctx, cx, base, b.lvl + 1, env); ctx.globalAlpha = 1;
         }
+        def.draw(ctx, cx, base, b.lvl, env);
+        drawLevelMarks(ctx, def, cx, base, b.lvl, t);
       }
-      drawScaffold(cx, h);
-      R(ctx, cx - 10, GY - h - 7, 20, 2, 'rgba(0,0,0,0.5)');
-      R(ctx, cx - 10, GY - h - 7, Math.round(20 * frac), 2, '#ffd84a');
+      if (site.slot != null && SLOT_POS[site.slot].row === row) drawSite(ctx, site, frac, env);
     }
 
     for (const dcr of S.decor) DECOR[dcr.id](ctx, dcr.x, GY, t, env);
@@ -750,6 +799,23 @@
     for (const p of rt.pets) PETS[p.id](ctx, Math.round(p.x), GY, p.dir, t);
     for (const v of rt.vill)
       drawVillager(ctx, { x: v.x, dir: v.dir, shirt: v.ref.shirt, hair: v.ref.hair, skin: v.ref.skin, hat: v.ref.hat, state: v.state, phase: v.phase, swing: v.swing }, GY, t);
+  }
+
+  function drawSite(ctx, site, frac, env) {
+    const def = BUILDINGS[site.type];
+    const cx = slotX(site.slot), base = slotBase(site.slot);
+    const h = def.h(site.lvl);
+    if (site.kind !== 'upgrade') {
+      ctx.globalAlpha = 0.16; def.draw(ctx, cx, base, 1, env); ctx.globalAlpha = 1;
+      const vis = Math.ceil(h * frac);
+      if (vis > 0) {
+        ctx.save(); ctx.beginPath(); ctx.rect(cx - 24, base - vis, 48, vis + 1); ctx.clip();
+        def.draw(ctx, cx, base, 1, env); ctx.restore();
+      }
+    }
+    drawScaffold(cx, h, base);
+    R(ctx, cx - 10, base - h - 7, 20, 2, 'rgba(0,0,0,0.5)');
+    R(ctx, cx - 10, base - h - 7, Math.round(20 * frac), 2, '#ffd84a');
   }
 
   function drawParticles() {
@@ -791,13 +857,16 @@
     }
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
     const site = currentSite();
-    if (site.slot != null) {
-      const cx = slotX(site.slot), h = BUILDINGS[site.type].h(site.lvl);
-      if (Math.abs(lx - cx) <= 14 && ly >= GY - h - 8 && ly <= GY) return { type: 'site', x: cx, h };
-    }
-    for (const b of S.buildings) {
-      const cx = slotX(b.slot), h = BUILDINGS[b.type].h(b.lvl);
-      if (Math.abs(lx - cx) <= 12 && ly >= GY - h && ly <= GY) return { type: 'building', b, x: cx, h };
+    for (const row of ['front', 'back']) {
+      if (site.slot != null && SLOT_POS[site.slot].row === row) {
+        const cx = slotX(site.slot), base = slotBase(site.slot), h = BUILDINGS[site.type].h(site.lvl);
+        if (Math.abs(lx - cx) <= 13 && ly >= base - h - 8 && ly <= base) return { type: 'site', x: cx, h, base };
+      }
+      for (const b of S.buildings) {
+        if (SLOT_POS[b.slot].row !== row) continue;
+        const cx = slotX(b.slot), base = slotBase(b.slot), h = BUILDINGS[b.type].h(b.lvl);
+        if (Math.abs(lx - cx) <= 12 && ly >= base - h && ly <= base) return { type: 'building', b, x: cx, h, base };
+      }
     }
     return null;
   }
@@ -819,11 +888,11 @@
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager') ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
-      showTooltip(`${def.name} · cấp ${hit.b.lvl}`, hit.x, GY - hit.h - 2);
+      showTooltip(ART.provinceArt(S.journey.cur) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
-      showTooltip(`${site.kind === 'upgrade' ? 'Nâng cấp' : 'Đang xây'} ${BUILDINGS[site.type].name} · còn ${fmt(left)} phím`, hit.x, GY - hit.h - 8);
+      showTooltip(`${site.kind === 'upgrade' ? 'Nâng cấp' : 'Đang xây'} ${BUILDINGS[site.type].name} · còn ${fmt(left)} phím`, hit.x, hit.base - hit.h - 8);
     } else if (hit && hit.type === 'chest') {
       showTooltip(S.chests[hit.i].rare ? 'Rương quý · bấm để mở' : 'Rương · bấm để mở', hit.x, GY - 12);
     } else $('tooltip').hidden = true;
@@ -944,10 +1013,11 @@
   // ---------------- KHỞI ĐỘNG ----------------
   async function init() {
     const loaded = await api.loadState();
-    if (loaded && (loaded.v === 1 || loaded.v === 2)) {
+    if (loaded && loaded.v >= 1 && loaded.v <= 3) {
       S = Object.assign(freshState(), loaded);
-      S.v = 2;
       S.journey = Object.assign(freshJourney(), loaded.journey || {});
+      if (loaded.v < 3) migrateRows();
+      S.v = 3;
     }
     rollDay();
     buildRuntime();

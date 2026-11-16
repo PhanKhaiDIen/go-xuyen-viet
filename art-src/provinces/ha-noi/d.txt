@@ -1,0 +1,22 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors, bold simple shapes, thin dark outline, light from the upper left). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of HANOI, Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground, no cast shadow, no people, nothing between cells. Make each piece WIDER than it is tall unless stated.
+
+Row 1, left to right:
+1. A row of leafy green sau trees (Hanoi street trees) forming a continuous canopy.
+2. A weeping willow tree leaning over, long drooping green branches (as tall as wide).
+3. A Hanoi electric pole with a chaotic tangle of black cables and wires spreading left and right (taller than wide).
+
+Row 2, left to right:
+4. An old Soviet-style collective apartment block (khu tap the): four storeys, faded yellow, with many small balconies boxed in by metal cages, plants and laundry.
+5. A cluster of distant Old Quarter roofs: overlapping mossy curved clay tile roofs at different heights.
+6. A section of Long Bien Bridge: rusty dark steel truss bridge span on a stone pier.
+
+Row 3, left to right:
+7. Hang Dau water tower: a round cylindrical brick water tower with a band of small windows and a flat rim (as tall as wide).
+8. A milk flower tree (cay hoa sua) with a dense round crown dotted with clusters of tiny creamy white flowers (as tall as wide).
+9. A distant skyline cluster of modern Hanoi high-rise towers, simple blue-grey shapes.

@@ -1,0 +1,420 @@
+{
+ "img": "art/ha-noi.png",
+ "frames": {
+  "ha-noi/tran-quoc": [
+   0,
+   0,
+   32,
+   70
+  ],
+  "ha-noi/keangnam": [
+   34,
+   0,
+   32,
+   70
+  ],
+  "ha-noi/buu-dien": [
+   68,
+   0,
+   52,
+   66
+  ],
+  "ha-noi/khue-van-cac": [
+   122,
+   0,
+   52,
+   62
+  ],
+  "ha-noi/nha-tho-lon": [
+   176,
+   0,
+   52,
+   56
+  ],
+  "ha-noi/mot-cot": [
+   230,
+   0,
+   50,
+   56
+  ],
+  "ha-noi/thap-rua": [
+   282,
+   0,
+   56,
+   56
+  ],
+  "ha-noi/nha-hat-lon": [
+   340,
+   0,
+   64,
+   54
+  ],
+  "ha-noi/nha-ong-hoa": [
+   406,
+   0,
+   30,
+   52
+  ],
+  "ha-noi/the-huc": [
+   438,
+   0,
+   64,
+   52
+  ],
+  "ha-noi/cot-co": [
+   0,
+   72,
+   44,
+   50
+  ],
+  "ha-noi/nha-ong": [
+   46,
+   72,
+   28,
+   48
+  ],
+  "ha-noi/bg-tap-the": [
+   76,
+   72,
+   72,
+   48
+  ],
+  "ha-noi/bg-lieu": [
+   150,
+   72,
+   48,
+   44
+  ],
+  "ha-noi/bg-hoa-sua": [
+   200,
+   72,
+   48,
+   44
+  ],
+  "ha-noi/bg-thap-nuoc": [
+   250,
+   72,
+   36,
+   44
+  ],
+  "ha-noi/mua-roi": [
+   288,
+   72,
+   56,
+   42
+  ],
+  "ha-noi/bg-skyline": [
+   346,
+   72,
+   88,
+   42
+  ],
+  "ha-noi/hang-ma": [
+   436,
+   72,
+   48,
+   40
+  ],
+  "ha-noi/doan-mon": [
+   0,
+   124,
+   64,
+   40
+  ],
+  "ha-noi/ca-phe-trung": [
+   66,
+   124,
+   40,
+   38
+  ],
+  "ha-noi/bg-cot-dien": [
+   108,
+   124,
+   52,
+   38
+  ],
+  "ha-noi/ga-ha-noi": [
+   162,
+   124,
+   64,
+   36
+  ],
+  "ha-noi/pho": [
+   228,
+   124,
+   42,
+   36
+  ],
+  "ha-noi/ma-may": [
+   272,
+   124,
+   44,
+   36
+  ],
+  "ha-noi/mau-dich": [
+   318,
+   124,
+   48,
+   34
+  ],
+  "ha-noi/cay-bang": [
+   368,
+   124,
+   52,
+   34
+  ],
+  "ha-noi/bg-cay-sau": [
+   422,
+   124,
+   84,
+   34
+  ],
+  "ha-noi/tau-dien": [
+   0,
+   166,
+   48,
+   32
+  ],
+  "ha-noi/bia-hoi": [
+   50,
+   166,
+   40,
+   30
+  ],
+  "ha-noi/bg-mai-pho": [
+   92,
+   166,
+   80,
+   30
+  ],
+  "ha-noi/bg-long-bien": [
+   174,
+   166,
+   58,
+   28
+  ],
+  "ha-noi/xe-hoa": [
+   234,
+   166,
+   38,
+   26
+  ],
+  "ha-noi/bun-cha": [
+   274,
+   166,
+   40,
+   26
+  ]
+ },
+ "buildings": [
+  {
+   "key": "ha-noi/nha-ong",
+   "name": "Nhà ống phố cổ",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "ha-noi/ga-ha-noi",
+   "name": "Ga Hà Nội",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "ha-noi/pho",
+   "name": "Quán phở",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "ha-noi/buu-dien",
+   "name": "Bưu điện Bờ Hồ",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "ha-noi/xe-hoa",
+   "name": "Xe đạp bán hoa",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "ha-noi/mua-roi",
+   "name": "Nhà hát múa rối nước",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "ha-noi/ca-phe-trung",
+   "name": "Cà phê trứng",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "ha-noi/tran-quoc",
+   "name": "Chùa Trấn Quốc",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "ha-noi/hang-ma",
+   "name": "Phố Hàng Mã",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "ha-noi/khue-van-cac",
+   "name": "Khuê Văn Các",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "ha-noi/bia-hoi",
+   "name": "Bia hơi vỉa hè",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "ha-noi/nha-hat-lon",
+   "name": "Nhà hát Lớn",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "ha-noi/nha-ong-hoa",
+   "name": "Nhà ống hoa giấy",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "ha-noi/keangnam",
+   "name": "Keangnam Landmark 72",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "ha-noi/mau-dich",
+   "name": "Cửa hàng mậu dịch",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "ha-noi/doan-mon",
+   "name": "Đoan Môn – Hoàng thành",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "ha-noi/bun-cha",
+   "name": "Bún chả than hoa",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "ha-noi/nha-tho-lon",
+   "name": "Nhà thờ Lớn",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "ha-noi/ma-may",
+   "name": "Nhà cổ Mã Mây",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "ha-noi/mot-cot",
+   "name": "Chùa Một Cột",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "ha-noi/cay-bang",
+   "name": "Cây bàng mùa đỏ lá",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "ha-noi/cot-co",
+   "name": "Cột cờ Hà Nội",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "ha-noi/tau-dien",
+   "name": "Tàu điện Hà Nội xưa",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "ha-noi/the-huc",
+   "name": "Cầu Thê Húc – Đền Ngọc Sơn",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "ha-noi/thap-rua",
+   "name": "Tháp Rùa – Hồ Gươm",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "ha-noi/bg-skyline",
+   "x": 22,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-tap-the",
+   "x": 62,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-cay-sau",
+   "x": 100,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-cot-dien",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-mai-pho",
+   "x": 160,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-lieu",
+   "x": 196,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-hoa-sua",
+   "x": 228,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-thap-nuoc",
+   "x": 258,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-noi/bg-long-bien",
+   "x": 300,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "pavement"
+ }
+}
