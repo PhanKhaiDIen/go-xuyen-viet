@@ -96,6 +96,15 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
     trường thứ 6 `"real"` → prompt thêm `REAL_NOTE` (vẽ đúng kiến trúc thật). Mô tả phải CỤ THỂ (vật liệu, số tầng /
     số mái, dáng mái / tháp, màu, chi tiết nhận diện), không chỉ ghi tên. Chỉ chọn địa danh đủ nổi tiếng để Codex
     biết; di tích ít người biết thì bỏ. Soát review.png: địa danh nào lệch so với thật → vẽ lại sheet đó.
+- VẼ ĐỊA DANH THEO ẢNH THẬT (người dùng 16/11/2026: "không muốn bịa ra hình, phải thật sát với thực tế"):
+  `art-src/landmarks_<vùng>.py` liệt kê địa danh (id, từ khoá, mô tả) → `fetch_refs.py` tải ảnh Wikimedia Commons
+  GIẤY PHÉP TỰ DO (CC BY / BY-SA / CC0 / PD) về `provinces/<tỉnh>/ref/` (KHÔNG vào git) + `credits.json` + `ref/contact.png`.
+  PHẢI soát contact.png bằng mắt: tìm kiếm Commons hay ra ảnh sai hẳn (ca sĩ, chùa Campuchia, logo...). Ứng viên khác:
+  `preview_refs.py` (4 ảnh nhỏ / địa danh) → `fetch_refs.py --file tỉnh/id="File:..."`. Không có ảnh đúng → chuyển vào
+  `NO_PHOTO` (giữ bản vẽ cũ, báo người dùng là CHƯA kiểm chứng; người dùng có thể tự bỏ ảnh vào ref/).
+  `make_ref_prompts.py` → tấm r1, r2… lưới 2×2: CODEX CHỈ NHẬN TỐI ĐA 5 ẢNH (1 style + 4 ảnh thật), sửa spec.json trỏ
+  công trình sang tấm r* → `bash art-src/run_ref_sheets.sh <tỉnh…>` → build_province. Ảnh có vật khác che (vd Tháp Rùa
+  trước Bưu điện) → ghi rõ trong mô tả vẽ cái nào. Ghi công: `art-src/CREDITS-ANH.md` (sinh từ credits.json).
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
