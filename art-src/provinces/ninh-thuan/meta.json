@@ -1,0 +1,423 @@
+{
+ "img": "art/ninh-thuan.png",
+ "frames": {
+  "ninh-thuan/po-klong": [
+   0,
+   0,
+   60,
+   66
+  ],
+  "ninh-thuan/xuong-rong": [
+   62,
+   0,
+   52,
+   38
+  ],
+  "ninh-thuan/ham-ruou-vang": [
+   116,
+   0,
+   56,
+   38
+  ],
+  "ninh-thuan/lang-det": [
+   174,
+   0,
+   56,
+   34
+  ],
+  "ninh-thuan/bg-dien-gio-xa": [
+   232,
+   0,
+   80,
+   34
+  ],
+  "ninh-thuan/nha-cham": [
+   314,
+   0,
+   60,
+   32
+  ],
+  "ninh-thuan/lang-gom-bau-truc": [
+   376,
+   0,
+   60,
+   32
+  ],
+  "ninh-thuan/trai-de": [
+   438,
+   0,
+   60,
+   32
+  ],
+  "ninh-thuan/vuon-tao": [
+   0,
+   68,
+   60,
+   30
+  ],
+  "ninh-thuan/bg-nui-da-nt": [
+   62,
+   68,
+   92,
+   30
+  ],
+  "ninh-thuan/dong-cuu": [
+   156,
+   68,
+   60,
+   28
+  ],
+  "ninh-thuan/xe-bo": [
+   218,
+   68,
+   52,
+   26
+  ],
+  "ninh-thuan/vuon-nho": [
+   272,
+   68,
+   64,
+   26
+  ],
+  "ninh-thuan/chau-xuong-rong": [
+   338,
+   68,
+   20,
+   24
+  ],
+  "ninh-thuan/de-nuong": [
+   360,
+   68,
+   26,
+   24
+  ],
+  "ninh-thuan/bg-vinh-vinh-hy": [
+   388,
+   68,
+   92,
+   24
+  ],
+  "ninh-thuan/bg-thap-cham-xa": [
+   0,
+   100,
+   60,
+   24
+  ],
+  "ninh-thuan/ruong-muoi-ca-na": [
+   62,
+   100,
+   64,
+   22
+  ],
+  "ninh-thuan/dien-mat-troi": [
+   128,
+   100,
+   64,
+   22
+  ],
+  "ninh-thuan/ruou-vang": [
+   194,
+   100,
+   28,
+   22
+  ],
+  "ninh-thuan/bg-may-nt": [
+   224,
+   100,
+   92,
+   22
+  ],
+  "ninh-thuan/trong-ginang": [
+   318,
+   100,
+   32,
+   20
+  ],
+  "ninh-thuan/bao-muoi": [
+   352,
+   100,
+   36,
+   20
+  ],
+  "ninh-thuan/cuu-con": [
+   390,
+   100,
+   26,
+   20
+  ],
+  "ninh-thuan/gom-cham": [
+   418,
+   100,
+   32,
+   20
+  ],
+  "ninh-thuan/nho-tim": [
+   452,
+   100,
+   34,
+   20
+  ],
+  "ninh-thuan/bg-doi-cat-nt": [
+   0,
+   126,
+   92,
+   20
+  ],
+  "ninh-thuan/bg-bien-ca-na": [
+   94,
+   126,
+   100,
+   20
+  ],
+  "ninh-thuan/bg-dong-co-kho": [
+   196,
+   126,
+   92,
+   20
+  ],
+  "ninh-thuan/bg-song-dinh": [
+   290,
+   126,
+   92,
+   20
+  ],
+  "ninh-thuan/tao-xanh": [
+   384,
+   126,
+   32,
+   18
+  ],
+  "ninh-thuan/tho-cam": [
+   418,
+   126,
+   28,
+   18
+  ],
+  "ninh-thuan/ao-tom": [
+   448,
+   126,
+   64,
+   18
+  ],
+  "ninh-thuan/ca-com": [
+   0,
+   148,
+   38,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "ninh-thuan/tao-xanh",
+   "name": "Táo xanh",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "ninh-thuan/nha-cham",
+   "name": "Nhà người Chăm",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "ninh-thuan/trong-ginang",
+   "name": "Trống Ginăng",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "ninh-thuan/xuong-rong",
+   "name": "Xương rồng",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "ninh-thuan/ca-com",
+   "name": "Cá cơm phơi",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "ninh-thuan/ruong-muoi-ca-na",
+   "name": "Ruộng muối Cà Ná",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "ninh-thuan/chau-xuong-rong",
+   "name": "Chậu xương rồng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "ninh-thuan/vuon-tao",
+   "name": "Vườn táo",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "ninh-thuan/xe-bo",
+   "name": "Xe bò kéo",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "ninh-thuan/dien-mat-troi",
+   "name": "Cánh đồng điện mặt trời",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "ninh-thuan/bao-muoi",
+   "name": "Bao muối",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "ninh-thuan/lang-det",
+   "name": "Làng dệt thổ cẩm",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "ninh-thuan/de-nuong",
+   "name": "Dê nướng",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "ninh-thuan/dong-cuu",
+   "name": "Đàn cừu",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "ninh-thuan/cuu-con",
+   "name": "Cừu non",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "ninh-thuan/ham-ruou-vang",
+   "name": "Hầm rượu vang",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "ninh-thuan/gom-cham",
+   "name": "Gốm Chăm",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "ninh-thuan/lang-gom-bau-truc",
+   "name": "Làng gốm Bàu Trúc",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "ninh-thuan/tho-cam",
+   "name": "Thổ cẩm Chăm",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "ninh-thuan/ao-tom",
+   "name": "Ao nuôi tôm",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "ninh-thuan/nho-tim",
+   "name": "Nho tím",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "ninh-thuan/vuon-nho",
+   "name": "Vườn nho",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "ninh-thuan/ruou-vang",
+   "name": "Rượu vang nho",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "ninh-thuan/trai-de",
+   "name": "Trại dê",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "ninh-thuan/po-klong",
+   "name": "Tháp Po Klong Garai",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "ninh-thuan/bg-vinh-vinh-hy",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-doi-cat-nt",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-nui-da-nt",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-bien-ca-na",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-dong-co-kho",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-dien-gio-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-thap-cham-xa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-may-nt",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ninh-thuan/bg-song-dinh",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#c79b5f",
+  "pathDk": "#a17a45",
+  "grass": "#a9b866"
+ }
+}

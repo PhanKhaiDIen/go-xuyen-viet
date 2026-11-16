@@ -22,9 +22,30 @@ bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy
 - `but-thap`: [Chùa Bút Tháp.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%BAt_Th%C3%A1p.jpg) — Jean-Pierre Dalbéra — CC BY 2.0
 - `tt-van-hoa`: [Trung tâm văn hóa Kinh Bắc.jpg](https://commons.wikimedia.org/wiki/File:Trung_t%C3%A2m_v%C4%83n_h%C3%B3a_Kinh_B%E1%BA%AFc.jpg) — Chrisvomberg — CC BY-SA 3.0
 
+## binh-dinh
+
+- `thap-doi`: [Tháp Đôi, Quy Nhơn - 43083336701.jpg](https://commons.wikimedia.org/wiki/File:Th%C3%A1p_%C4%90%C3%B4i,_Quy_Nh%C6%A1n_-_43083336701.jpg) — Minh Khiem — CC0
+- `banh-it`: [Thap Banh It, Nhon Hoa 01.jpg](https://commons.wikimedia.org/wiki/File:Thap_Banh_It,_Nhon_Hoa_01.jpg) — Ms Sarah Welch — CC0
+
+## binh-thuan
+
+- `ke-ga`: [Kê Gà Leuchtturm Phan Thiet - Mui Ne - Vietnam.jpg](https://commons.wikimedia.org/wiki/File:K%C3%AA_G%C3%A0_Leuchtturm_Phan_Thiet_-_Mui_Ne_-_Vietnam.jpg) — Stephan Knopf — CC BY 3.0
+- `po-sah-inu`: [Thap Po Sah Inu temples complex, Phu Hai, Vietnam (38690812995).jpg](https://commons.wikimedia.org/wiki/File:Thap_Po_Sah_Inu_temples_complex,_Phu_Hai,_Vietnam_(38690812995).jpg) — Vinnie Cartabiano — CC BY 2.0
+- `thap-nuoc-pt`: [Phan Thiết Water Tower - Bình Thuận Jan 1970 & Mar 1971 - Photo by Robert C Dash (9941844523).jpg](https://commons.wikimedia.org/wiki/File:Phan_Thi%E1%BA%BFt_Water_Tower_-_B%C3%ACnh_Thu%E1%BA%ADn_Jan_1970_%26_Mar_1971_-_Photo_by_Robert_C_Dash_(9941844523).jpg) — tommy japan from japan — CC BY 2.0
+- `doi-cat-mui-ne`: [Vietnam, Mui Ne sand dune.jpg](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_sand_dune.jpg) — Vyacheslav Argenberg — CC BY 4.0
+
 ## cao-bang
 
 - `ban-gioc`: [Ban Gioc - Detian Falls2.jpg](https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg) — jankgo — CC BY 2.0
+
+## da-nang
+
+- `cau-rong`: [Da Nang Dragon Bridge (I).jpg](https://commons.wikimedia.org/wiki/File:Da_Nang_Dragon_Bridge_(I).jpg) — This Photo was taken by Supanut Arunoprayote.
+
+Feel free to use any of my images, but please mention me as the author an — CC BY 4.0
+- `cau-vang`: [Golden Bridge at Ba Na Hills 20250718.jpg](https://commons.wikimedia.org/wiki/File:Golden_Bridge_at_Ba_Na_Hills_20250718.jpg) — DvTor8303 — CC0
+- `linh-ung`: [Son-Tra-Peninsula Da-Nang Vietnam Statue-of-the-Bodhisattva-of-Mercy-01.jpg](https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg) — CEphoto, Uwe Aranas — CC BY-SA 3.0
+- `ngu-hanh-son`: [Da Nang Marble Mountains 2020 IMG 4008.jpg](https://commons.wikimedia.org/wiki/File:Da_Nang_Marble_Mountains_2020_IMG_4008.jpg) — Kuroczynski — CC BY-SA 4.0
 
 ## dien-bien
 
@@ -105,6 +126,13 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `chua-chuong`: [Chùa Chuông Hưng Yên.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Chu%C3%B4ng_H%C6%B0ng_Y%C3%AAn.jpg) — Thu Mơ — CC BY 3.0
 - `den-da-hoa`: [Den Da Hoa (Den Chu Dong Tu - Tien Dung).jpg](https://commons.wikimedia.org/wiki/File:Den_Da_Hoa_(Den_Chu_Dong_Tu_-_Tien_Dung).jpg) — Wkpd.donhat89 — CC BY-SA 4.0
 
+## khanh-hoa
+
+- `ponagar`: [Nha Trang, Po Nagar Cham, North Tower (6223880651).jpg](https://commons.wikimedia.org/wiki/File:Nha_Trang,_Po_Nagar_Cham,_North_Tower_(6223880651).jpg) — Arian Zwegers — CC BY 2.0
+- `nha-tho-nui`: [Nha Trang Cathedral.jpg](https://commons.wikimedia.org/wiki/File:Nha_Trang_Cathedral.jpg) — Vinhtantran — CC BY-SA 3.0
+- `hon-chong`: [Hon Chong from Co Tien beach.JPG](https://commons.wikimedia.org/wiki/File:Hon_Chong_from_Co_Tien_beach.JPG) — Vinhtantran — CC BY-SA 3.0
+- `thap-tram-huong`: [Turo Trầm Hương 03.jpg](https://commons.wikimedia.org/wiki/File:Turo_Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_03.jpg) — RG72 — CC BY-SA 4.0
+
 ## lai-chau
 
 - `tuong-dai-lc`: [Lai Châu Town Square Monument (2014).jpg](https://commons.wikimedia.org/wiki/File:Lai_Ch%C3%A2u_Town_Square_Monument_(2014).jpg) — Idan Robbins — CC BY-SA 4.0
@@ -140,15 +168,31 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `bich-dong`: [Bich Dong Pagoda, Ninh Binh, Vietnam, 20240203 1132 5634.jpg](https://commons.wikimedia.org/wiki/File:Bich_Dong_Pagoda,_Ninh_Binh,_Vietnam,_20240203_1132_5634.jpg) — Jakub Hałun — CC BY 4.0
 - `bai-dinh-thap`: [Chua Bai Dinh X18.JPG](https://commons.wikimedia.org/wiki/File:Chua_Bai_Dinh_X18.JPG) — Kien1980v (thảo luận) 02:05, ngày 3 tháng 9 năm 2017 (UTC) — Public domain
 
+## ninh-thuan
+
+- `po-klong`: [Po Klong Garai 00.jpg](https://commons.wikimedia.org/wiki/File:Po_Klong_Garai_00.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+
 ## phu-tho
 
 - `den-thuong`: [Thuong temple.JPG](https://commons.wikimedia.org/wiki/File:Thuong_temple.JPG) — Viethavvh at vi.wikipedia — Public domain
+
+## phu-yen
+
+- `ganh-da-dia`: [Gành Đá Đĩa - Phú Yên.jpg](https://commons.wikimedia.org/wiki/File:G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg) — Đông Hồ — CC BY-SA 2.0
+- `mang-lang`: [Nhà thờ Mằng Lăng - Phú Yên.jpg](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_M%E1%BA%B1ng_L%C4%83ng_-_Ph%C3%BA_Y%C3%AAn.jpg) — Đông Hồ — CC BY-SA 2.0
+- `thap-nhan`: [Thap Nhan Hindu temple, Tuy Hoa, Phu Yen province, Vietnam 36.jpg](https://commons.wikimedia.org/wiki/File:Thap_Nhan_Hindu_temple,_Tuy_Hoa,_Phu_Yen_province,_Vietnam_36.jpg) — Ms Sarah Welch — CC0
 
 ## quang-binh
 
 - `tam-toa`: [Tam Toa Church, Dong Hoi.jpg](https://commons.wikimedia.org/wiki/File:Tam_Toa_Church,_Dong_Hoi.jpg) — Michael Anranter — CC BY-SA 2.0
 - `cong-dong-hoi`: [Dong Hoi Citadel Gate.JPG](https://commons.wikimedia.org/wiki/File:Dong_Hoi_Citadel_Gate.JPG) — User: (WT-shared) Baklavabaklava at  wts wikivoyage — CC BY-SA 3.0
 - `phong-nha`: [Phong Nha cave entrance.jpg](https://commons.wikimedia.org/wiki/File:Phong_Nha_cave_entrance.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+
+## quang-nam
+
+- `chua-cau`: [Hội An, Chùa Cầu, 2020-01 CN-01.jpg](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg) — Steffen Schmitz (more photos) — CC BY-SA 4.0
+- `nha-co-hoi-an`: [Tiệm153+xeĐạp&cây.jpg](https://commons.wikimedia.org/wiki/File:Ti%E1%BB%87m153%2Bxe%C4%90%E1%BA%A1p%26c%C3%A2y.jpg) — Thong Vo, Titi Wanderer — CC0
+- `hoi-quan`: [Fujian Assembly Hall, Hoi An 20190920.jpg](https://commons.wikimedia.org/wiki/File:Fujian_Assembly_Hall,_Hoi_An_20190920.jpg) — Suicasmo — CC BY-SA 4.0
 
 ## quang-ninh
 
