@@ -509,5 +509,46 @@
     R(ctx, x - 4, gy, 9, 1, 'rgba(0,0,0,0.25)');
   }
 
-  window.ART = { R, spr, blob, ring, BUILDINGS, HATS, PETS, DECOR, drawVillager, drawLevelMarks, drawChest };
+  // ---------------- HÌNH RIÊNG TỪNG TỈNH ----------------
+  // art/index.js: window.PROVINCE_ART = { <tỉnh>: { img, frames, buildings: [{key, name, row}], backdrop: [{key, x}], ground } }
+  // Ảnh từng tỉnh chỉ nạp khi cần. Công trình đăng ký vào BUILDINGS với key "<tỉnh>/<id>".
+  const PROV = window.PROVINCE_ART || {};
+  const provImg = {};
+  function provAtlas(id) {
+    if (!PROV[id]) return null;
+    if (!provImg[id]) { provImg[id] = new Image(); provImg[id].src = PROV[id].img; }
+    return provImg[id];
+  }
+  function sprProv(ctx, id, key, cx, gy, dir) {
+    const A = PROV[id], img = provAtlas(id), f = A && A.frames[key];
+    if (!f || !img.complete || !img.naturalWidth) return false;
+    const [sx, sy, sw, sh] = f;
+    const w = sw / 2, h = sh / 2;
+    const x0 = Math.round(cx - w / 2), y0 = Math.round(gy - h);
+    if (dir < 0) {
+      ctx.save(); ctx.translate(x0 + w, y0); ctx.scale(-1, 1);
+      ctx.drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
+      ctx.restore();
+    } else ctx.drawImage(img, sx, sy, sw, sh, x0, y0, w, h);
+    return true;
+  }
+  for (const [id, A] of Object.entries(PROV)) {
+    for (const b of A.buildings) {
+      const f = A.frames[b.key];
+      BUILDINGS[b.key] = {
+        name: b.name,
+        province: id,
+        h: () => (f ? Math.round(f[3] / 2) : 20),
+        draw(ctx, cx, gy) { sprProv(ctx, id, b.key, cx, gy, 1); },
+      };
+    }
+  }
+  const provinceArt = (id) => PROV[id] || null;
+  function drawBackdrop(ctx, id, base) {
+    const A = PROV[id];
+    if (!A || !A.backdrop) return;
+    for (const p of A.backdrop) sprProv(ctx, id, p.key, p.x, base + (p.dy || 0), p.flip ? -1 : 1);
+  }
+
+  window.ART = { R, spr, provinceArt, drawBackdrop, provAtlas, blob, ring, BUILDINGS, HATS, PETS, DECOR, drawVillager, drawLevelMarks, drawChest };
 })();
