@@ -128,7 +128,7 @@
     const list = id ? ART.npcList(id) : [];
     rt.npcs = list.map((n, i) => {
       const [w, h] = ART.npcSize(n.key);
-      const home = Math.round(W * (list.length === 1 ? 0.5 : 0.22 + 0.56 * i / (list.length - 1)));
+      const home = Math.round(W * (list.length === 1 ? 0.5 : 0.1 + 0.8 * i / (list.length - 1)));
       return { ...n, w, h, x: home, home, target: home, dir: i % 2 ? -1 : 1, state: 'idle', phase: rand(0, 10), pauseUntil: 0 };
     });
   }
@@ -392,8 +392,17 @@
     for (let x = lx + 6; x < lx + len; x += 9) R(ctx, x, GY - 3, 4, 2, '#222');
   }
 
+  // người dùng 16/11/2026: "4 npc, 3 thợ xây" → cư dân (thợ xây) tối đa 3, mỗi tỉnh thêm 4 NPC bản địa
+  const MAX_VILL = 3;
+  function trimVillagers() {
+    if (S.villagers.length <= MAX_VILL) return;
+    // giữ người có mũ trước, rồi theo thứ tự đến làng
+    const keep = [...S.villagers].sort((a, b) => (b.hat ? 1 : 0) - (a.hat ? 1 : 0)).slice(0, MAX_VILL);
+    S.villagers = S.villagers.filter((v) => keep.includes(v));
+    dirty = true;
+  }
   function checkVillagers() {
-    const want = Math.min(9, 2 + Math.floor(S.buildings.length / 3));
+    const want = Math.min(MAX_VILL, 2 + Math.floor(S.buildings.length / 10));
     while (S.villagers.length < want) {
       const v = newVillager(S.villagers.map((x) => x.name));
       S.villagers.push(v);
@@ -1268,6 +1277,7 @@
       S = Object.assign(freshState(), loaded);
       S.journey = Object.assign(freshJourney(), loaded.journey || {});
       if (loaded.v < 3) migrateRows();
+      trimVillagers();
       S.v = 3;
     }
     rollDay();
