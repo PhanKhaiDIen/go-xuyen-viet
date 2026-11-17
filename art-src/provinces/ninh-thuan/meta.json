@@ -7,16 +7,16 @@
    60,
    66
   ],
-  "ninh-thuan/xuong-rong": [
+  "ninh-thuan/thap-po-rome": [
    62,
    0,
-   52,
-   38
-  ],
-  "ninh-thuan/ham-ruou-vang": [
-   116,
-   0,
    56,
+   62
+  ],
+  "ninh-thuan/xuong-rong": [
+   120,
+   0,
+   52,
    38
   ],
   "ninh-thuan/lang-det": [
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "ninh-thuan/ham-ruou-vang",
-   "name": "Hầm rượu vang",
+   "key": "ninh-thuan/thap-po-rome",
+   "name": "Tháp Po Rome",
    "row": "back",
    "pos": 10
   },

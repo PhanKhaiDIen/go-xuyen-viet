@@ -49,17 +49,17 @@
    60,
    40
   ],
-  "hoa-binh/homestay-mai-chau": [
-   0,
-   76,
-   60,
-   38
-  ],
   "hoa-binh/rung-vau": [
-   62,
+   0,
    76,
    52,
    38
+  ],
+  "hoa-binh/nha-san-mai-chau": [
+   54,
+   76,
+   60,
+   36
   ],
   "hoa-binh/bg-nui-da-hb": [
    116,
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "hoa-binh/homestay-mai-chau",
-   "name": "Nhà sàn homestay",
+   "key": "hoa-binh/nha-san-mai-chau",
+   "name": "Nhà sàn bản Lác Mai Châu",
    "row": "back",
    "pos": 8
   },

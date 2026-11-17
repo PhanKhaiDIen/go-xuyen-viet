@@ -13,195 +13,195 @@
    44,
    60
   ],
-  "ha-giang/man-trang": [
-   84,
-   0,
-   48,
-   44
-  ],
   "ha-giang/bg-nui-tai-meo": [
-   134,
+   84,
    0,
    100,
    42
   ],
   "ha-giang/deo-ma-pi-leng": [
-   236,
+   186,
    0,
    60,
    40
   ],
   "ha-giang/truong-vung-cao": [
-   298,
+   248,
    0,
    60,
    40
   ],
   "ha-giang/ruou-ngo": [
-   360,
+   310,
    0,
    56,
    38
   ],
   "ha-giang/homestay": [
-   418,
+   368,
    0,
    56,
    38
   ],
   "ha-giang/kho-ngo": [
+   426,
    0,
-   76,
    44,
    36
   ],
   "ha-giang/bg-nho-que": [
-   46,
+   0,
    76,
    92,
    36
   ],
   "ha-giang/bg-deo-xa": [
-   140,
+   94,
    76,
    88,
    36
   ],
   "ha-giang/det-lanh": [
-   230,
+   184,
    76,
    60,
    34
   ],
   "ha-giang/vuong": [
-   292,
+   246,
    76,
    64,
    34
   ],
   "ha-giang/nha-trinh-tuong": [
-   358,
+   312,
    76,
    60,
    34
   ],
   "ha-giang/xe-may-co": [
-   420,
+   374,
    76,
    48,
    32
   ],
   "ha-giang/khen": [
-   470,
+   424,
    76,
    28,
    32
   ],
   "ha-giang/ngua-tho": [
-   0,
-   114,
+   454,
+   76,
    42,
    32
   ],
   "ha-giang/bg-ruong-ngo": [
-   44,
+   0,
    114,
    70,
    32
   ],
+  "ha-giang/nui-doi-quan-ba": [
+   72,
+   114,
+   64,
+   30
+  ],
   "ha-giang/bo-vang": [
-   116,
+   138,
    114,
    44,
    28
   ],
   "ha-giang/banh-tam-giac": [
-   162,
+   184,
    114,
    44,
    28
   ],
   "ha-giang/gui-ngo": [
-   208,
+   230,
    114,
    26,
    28
   ],
   "ha-giang/vay-xoe": [
-   236,
+   258,
    114,
    44,
    28
   ],
   "ha-giang/cho-phien": [
-   282,
+   304,
    114,
    52,
    28
   ],
   "ha-giang/bg-may-nui": [
-   336,
+   358,
    114,
    84,
    28
   ],
   "ha-giang/bg-ban-xa": [
-   422,
-   114,
+   0,
+   148,
    72,
    28
   ],
   "ha-giang/doi-tam-giac-mach": [
-   0,
+   74,
    148,
    64,
    26
   ],
   "ha-giang/thang-co": [
-   66,
+   140,
    148,
    44,
    26
   ],
   "ha-giang/de-nui": [
-   112,
+   186,
    148,
    44,
    24
   ],
   "ha-giang/cu-ngo": [
-   158,
+   232,
    148,
    30,
    24
   ],
   "ha-giang/bg-hoa-xa": [
-   190,
+   264,
    148,
    74,
    24
   ],
   "ha-giang/bg-nui-doi": [
-   266,
+   340,
    148,
    80,
    22
   ],
   "ha-giang/rao-da": [
-   348,
+   422,
    148,
    52,
    20
   ],
   "ha-giang/bg-cot-co-xa": [
-   402,
-   148,
+   0,
+   178,
    44,
    20
   ],
   "ha-giang/pho-co-dong-van": [
-   448,
-   148,
+   46,
+   178,
    64,
    16
   ]
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "ha-giang/man-trang",
-   "name": "Cây mận trắng",
+   "key": "ha-giang/nui-doi-quan-ba",
+   "name": "Núi đôi Cô Tiên",
    "row": "back",
    "pos": 12
   },

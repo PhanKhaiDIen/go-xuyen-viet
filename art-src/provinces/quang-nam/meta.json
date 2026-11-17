@@ -1,207 +1,207 @@
 {
  "img": "art/quang-nam.png",
  "frames": {
-  "quang-nam/xuong-moc-kim-bong": [
+  "quang-nam/my-son": [
    0,
+   0,
+   52,
+   52
+  ],
+  "quang-nam/xuong-moc-kim-bong": [
+   54,
    0,
    56,
    42
   ],
   "quang-nam/tiem-den-long": [
-   58,
+   112,
    0,
    56,
    40
   ],
   "quang-nam/hoi-quan": [
-   116,
+   170,
    0,
    60,
    40
   ],
   "quang-nam/chua-cau": [
-   178,
+   232,
    0,
    64,
    40
   ],
-  "quang-nam/xuong-dong-ghe": [
-   244,
-   0,
-   60,
-   38
-  ],
   "quang-nam/tiem-may": [
-   306,
+   298,
    0,
    52,
    36
   ],
   "quang-nam/nha-co-hoi-an": [
-   360,
+   352,
    0,
    60,
    36
   ],
   "quang-nam/lo-cao-lau": [
-   422,
+   414,
    0,
    52,
    36
   ],
   "quang-nam/rung-dua-bay-mau": [
    0,
-   44,
+   54,
    56,
    36
   ],
   "quang-nam/gian-hoa-giay": [
    58,
-   44,
+   54,
    52,
    36
   ],
   "quang-nam/quan-tre-bien": [
    112,
-   44,
+   54,
    60,
    34
   ],
   "quang-nam/xe-banh-mi": [
    174,
-   44,
+   54,
    38,
    32
   ],
   "quang-nam/lang-rau-tra-que": [
    214,
-   44,
+   54,
    64,
    32
   ],
   "quang-nam/bg-lang-gach-xa": [
    280,
-   44,
+   54,
    72,
    30
   ],
   "quang-nam/xe-dap-hoa": [
    354,
-   44,
+   54,
    44,
    28
   ],
   "quang-nam/cau-den-long": [
    400,
-   44,
+   54,
    64,
    28
   ],
   "quang-nam/bg-rung-dua-xa": [
    0,
-   82,
+   92,
    88,
    28
   ],
   "quang-nam/thung-chai": [
    90,
-   82,
+   92,
    40,
    24
   ],
   "quang-nam/com-ga": [
    132,
-   82,
+   92,
    40,
    24
   ],
   "quang-nam/mi-quang": [
    174,
-   82,
+   92,
    34,
    24
   ],
   "quang-nam/ghe-mat": [
    210,
-   82,
+   92,
    50,
    24
   ],
   "quang-nam/bg-song-thu-bon": [
    262,
-   82,
+   92,
    100,
    24
   ],
   "quang-nam/bg-nui-my-son": [
    364,
-   82,
+   92,
    92,
    24
   ],
   "quang-nam/bg-pho-co-xa": [
    0,
-   112,
+   122,
    88,
    24
   ],
   "quang-nam/bg-may-qn": [
    90,
-   112,
+   122,
    84,
    24
   ],
   "quang-nam/nuoc-mot": [
    176,
-   112,
+   122,
    28,
    22
   ],
   "quang-nam/ghe-may": [
    206,
-   112,
+   122,
    40,
    22
   ],
   "quang-nam/bg-cu-lao-cham": [
    248,
-   112,
+   122,
    92,
    22
   ],
   "quang-nam/tui-lua": [
    342,
-   112,
+   122,
    28,
    20
   ],
   "quang-nam/den-long-lua": [
    372,
-   112,
+   122,
    28,
    20
   ],
   "quang-nam/trai-dua-nuoc": [
    402,
-   112,
+   122,
    30,
    20
   ],
   "quang-nam/banh-dap": [
    434,
-   112,
+   122,
    34,
    20
   ],
   "quang-nam/bg-bien-cua-dai": [
    0,
-   138,
+   148,
    100,
    20
   ],
   "quang-nam/bg-ruong-hoi-an": [
    102,
-   138,
+   148,
    92,
    20
   ]
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "quang-nam/xuong-dong-ghe",
-   "name": "Xưởng đóng ghe",
+   "key": "quang-nam/my-son",
+   "name": "Thánh địa Mỹ Sơn",
    "row": "back",
    "pos": 11
   },

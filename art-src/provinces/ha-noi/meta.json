@@ -115,50 +115,50 @@
    64,
    38
   ],
-  "ha-noi/bg-cot-dien": [
+  "ha-noi/lang-bac": [
    0,
+   126,
+   56,
+   38
+  ],
+  "ha-noi/bg-cot-dien": [
+   58,
    126,
    52,
    38
   ],
   "ha-noi/ga-ha-noi": [
-   54,
+   112,
    126,
    64,
    36
   ],
   "ha-noi/pho": [
-   120,
+   178,
    126,
    42,
    36
   ],
   "ha-noi/ma-may": [
-   164,
+   222,
    126,
    44,
    36
   ],
   "ha-noi/mau-dich": [
-   210,
+   268,
    126,
    48,
    34
   ],
-  "ha-noi/cay-bang": [
-   260,
-   126,
-   52,
-   34
-  ],
   "ha-noi/the-huc": [
-   314,
+   318,
    126,
    64,
    34
   ],
   "ha-noi/bg-cay-sau": [
-   380,
+   384,
    126,
    84,
    34
@@ -169,40 +169,40 @@
    52,
    32
   ],
-  "ha-noi/tau-dien": [
-   54,
-   166,
-   48,
-   32
-  ],
   "ha-noi/bia-hoi": [
-   104,
+   54,
    166,
    40,
    30
   ],
   "ha-noi/bg-mai-pho": [
-   146,
+   96,
    166,
    80,
    30
   ],
   "ha-noi/bg-long-bien": [
-   228,
+   178,
    166,
    58,
    28
   ],
   "ha-noi/xe-hoa": [
-   288,
+   238,
    166,
    38,
    26
   ],
   "ha-noi/bun-cha": [
-   328,
+   278,
    166,
    40,
+   26
+  ],
+  "ha-noi/cau-long-bien": [
+   320,
+   166,
+   56,
    26
   ]
  },
@@ -328,8 +328,8 @@
    "pos": 7
   },
   {
-   "key": "ha-noi/cay-bang",
-   "name": "Cây bàng mùa đỏ lá",
+   "key": "ha-noi/lang-bac",
+   "name": "Lăng Chủ tịch Hồ Chí Minh",
    "row": "front",
    "pos": 11
   },
@@ -340,8 +340,8 @@
    "pos": 10
   },
   {
-   "key": "ha-noi/tau-dien",
-   "name": "Tàu điện Hà Nội xưa",
+   "key": "ha-noi/cau-long-bien",
+   "name": "Cầu Long Biên",
    "row": "front",
    "pos": 0
   },

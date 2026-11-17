@@ -1,207 +1,207 @@
 {
  "img": "art/ha-tinh.png",
  "frames": {
-  "ha-tinh/nha-tho-giao-xu": [
-   0,
-   0,
-   48,
-   72
-  ],
   "ha-tinh/cot-dien-gio": [
-   50,
+   0,
    0,
    36,
    58
   ],
+  "ha-tinh/nga-ba-dong-loc": [
+   38,
+   0,
+   64,
+   42
+  ],
   "ha-tinh/lo-thep": [
-   88,
+   104,
    0,
    52,
    38
   ],
   "ha-tinh/vuon-buoi-phuc-trach": [
-   142,
+   158,
    0,
    60,
    36
   ],
   "ha-tinh/cang-vung-ang": [
-   204,
+   220,
    0,
    64,
    36
   ],
   "ha-tinh/trai-huou": [
-   270,
+   286,
    0,
    60,
    32
   ],
   "ha-tinh/lo-cu-do": [
-   332,
+   348,
    0,
    56,
    32
   ],
   "ha-tinh/nha-ruong-ht": [
-   390,
+   406,
    0,
    60,
    30
   ],
   "ha-tinh/cot-moc-km": [
-   452,
+   468,
    0,
    24,
    28
   ],
   "ha-tinh/xe-tai": [
    0,
-   74,
+   60,
    52,
    28
   ],
   "ha-tinh/bg-cang-xa": [
    54,
-   74,
+   60,
    88,
    28
   ],
   "ha-tinh/ram-vuong": [
    144,
-   74,
+   60,
    44,
    26
   ],
   "ha-tinh/cho-que": [
    190,
-   74,
+   60,
    60,
    26
   ],
   "ha-tinh/nhung-huou": [
    252,
-   74,
+   60,
    24,
    24
   ],
   "ha-tinh/buoi": [
    278,
-   74,
+   60,
    40,
    24
   ],
   "ha-tinh/doi-sim": [
    320,
-   74,
+   60,
    60,
    24
   ],
   "ha-tinh/bg-nui-hong-linh": [
    382,
-   74,
+   60,
    100,
    24
   ],
   "ha-tinh/bg-may-ht": [
    0,
-   104,
+   90,
    92,
    24
   ],
   "ha-tinh/thuyen-thien-cam": [
    94,
-   104,
+   90,
    36,
    20
   ],
   "ha-tinh/lang-chai": [
    132,
-   104,
+   90,
    60,
    20
   ],
   "ha-tinh/sim": [
    194,
-   104,
+   90,
    36,
    20
   ],
   "ha-tinh/ca-kho": [
    232,
-   104,
+   90,
    32,
    20
   ],
   "ha-tinh/ruou-ke-go": [
    266,
-   104,
+   90,
    32,
    20
   ],
   "ha-tinh/thien-cam": [
    300,
-   104,
+   90,
    64,
    20
   ],
   "ha-tinh/muoi": [
    366,
-   104,
+   90,
    36,
    18
   ],
   "ha-tinh/keo-cu-do": [
    404,
-   104,
+   90,
    40,
    18
   ],
   "ha-tinh/bg-ruong-ht": [
    0,
-   130,
+   116,
    92,
    18
   ],
   "ha-tinh/bg-doi-cat": [
    94,
-   130,
+   116,
    88,
    18
   ],
   "ha-tinh/bg-ho-ke-go": [
    184,
-   130,
+   116,
    88,
    18
   ],
   "ha-tinh/ruong-muoi": [
    274,
-   130,
+   116,
    64,
    16
   ],
   "ha-tinh/bg-song-la": [
    340,
-   130,
+   116,
    92,
    16
   ],
   "ha-tinh/ghe-nhua": [
    434,
-   130,
+   116,
    40,
    14
   ],
   "ha-tinh/bg-lang-xa-ht": [
    0,
-   150,
+   136,
    72,
    14
   ],
   "ha-tinh/bg-bien-ht": [
    74,
-   150,
+   136,
    100,
    10
   ]
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "ha-tinh/nha-tho-giao-xu",
-   "name": "Nhà thờ giáo xứ",
+   "key": "ha-tinh/nga-ba-dong-loc",
+   "name": "Ngã ba Đồng Lộc",
    "row": "back",
    "pos": 10
   },

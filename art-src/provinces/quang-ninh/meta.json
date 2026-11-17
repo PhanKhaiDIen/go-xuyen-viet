@@ -1,207 +1,207 @@
 {
  "img": "art/quang-ninh.png",
  "frames": {
-  "quang-ninh/khach-san-bien": [
-   0,
-   0,
-   44,
-   74
-  ],
   "quang-ninh/sun-wheel": [
-   46,
+   0,
    0,
    60,
    70
   ],
   "quang-ninh/hai-dang": [
-   108,
+   62,
    0,
    32,
    42
   ],
   "quang-ninh/nha-may-nhiet-dien": [
-   142,
+   96,
    0,
    52,
    42
   ],
   "quang-ninh/tau-ngu-dem": [
-   196,
+   150,
    0,
    64,
    40
   ],
   "quang-ninh/bg-dao-karst": [
-   262,
+   216,
    0,
    100,
    40
   ],
   "quang-ninh/mo-than": [
-   364,
+   318,
    0,
    64,
    38
   ],
   "quang-ninh/bao-tang-qn": [
-   430,
+   384,
    0,
    64,
    36
   ],
+  "quang-ninh/chua-dong-yen-tu": [
+   450,
+   0,
+   52,
+   36
+  ],
   "quang-ninh/cua-van": [
    0,
-   76,
+   72,
    64,
    36
   ],
   "quang-ninh/bg-yen-tu-xa": [
    66,
-   76,
+   72,
    92,
    36
   ],
   "quang-ninh/yen-tu": [
    160,
-   76,
+   72,
    56,
    34
   ],
-  "quang-ninh/resort": [
+  "quang-ninh/hon-ga-choi": [
    218,
-   76,
-   60,
+   72,
+   56,
    34
   ],
   "quang-ninh/o-bien": [
-   280,
-   76,
+   276,
+   72,
    40,
    32
   ],
   "quang-ninh/bai-chay": [
-   322,
-   76,
+   318,
+   72,
    64,
    32
   ],
   "quang-ninh/hai-san": [
-   388,
-   76,
+   384,
+   72,
    44,
    28
   ],
   "quang-ninh/trai-ngoc": [
-   434,
-   76,
+   430,
+   72,
    64,
    28
   ],
   "quang-ninh/xe-dien": [
    0,
-   114,
+   110,
    52,
    26
   ],
   "quang-ninh/bg-cau-xa": [
    54,
-   114,
+   110,
    92,
    26
   ],
   "quang-ninh/bg-may-qn": [
    148,
-   114,
+   110,
    92,
    26
   ],
   "quang-ninh/xe-goong": [
    242,
-   114,
+   110,
    42,
    24
   ],
   "quang-ninh/bg-ha-long-city": [
    286,
-   114,
+   110,
    88,
    24
   ],
   "quang-ninh/sa-sung": [
    376,
-   114,
+   110,
    44,
    22
   ],
   "quang-ninh/cha-muc": [
    422,
-   114,
+   110,
    40,
    22
   ],
   "quang-ninh/bg-thuyen-buom": [
    0,
-   142,
+   138,
    60,
    22
   ],
   "quang-ninh/bg-lang-chai-xa": [
    62,
-   142,
+   138,
    80,
    22
   ],
   "quang-ninh/thuyen-thung": [
    144,
-   142,
+   138,
    34,
    20
   ],
   "quang-ninh/ngoc-trai": [
    180,
-   142,
+   138,
    32,
    20
   ],
   "quang-ninh/banh-gat-gu": [
    214,
-   142,
+   138,
    40,
    20
   ],
   "quang-ninh/bg-doi-than": [
    256,
-   142,
+   138,
    88,
    20
   ],
   "quang-ninh/cang-tau": [
    346,
-   142,
+   138,
    64,
    18
   ],
   "quang-ninh/phao-bien": [
    412,
-   142,
+   138,
    36,
    18
   ],
   "quang-ninh/mu-tho-mo": [
    450,
-   142,
+   138,
    32,
    16
   ],
   "quang-ninh/bg-bien-ha-long": [
    0,
-   166,
+   162,
    100,
    14
   ],
   "quang-ninh/kayak": [
    102,
-   166,
+   162,
    52,
    12
   ]
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "quang-ninh/khach-san-bien",
-   "name": "Khách sạn biển",
+   "key": "quang-ninh/hon-ga-choi",
+   "name": "Hòn Gà Chọi",
    "row": "back",
    "pos": 2
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "quang-ninh/resort",
-   "name": "Khu nghỉ dưỡng",
+   "key": "quang-ninh/chua-dong-yen-tu",
+   "name": "Chùa Đồng Yên Tử",
    "row": "back",
    "pos": 11
   },

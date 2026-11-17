@@ -1,207 +1,207 @@
 {
  "img": "art/thanh-hoa.png",
  "frames": {
-  "thanh-hoa/khach-san-bien": [
-   0,
-   0,
-   42,
-   80
-  ],
-  "thanh-hoa/choi-cuu-ho": [
-   44,
-   0,
-   34,
-   60
-  ],
   "thanh-hoa/hang-phi-lao": [
-   80,
+   0,
    0,
    44,
    46
   ],
   "thanh-hoa/lo-nem": [
-   126,
+   46,
    0,
    56,
    44
   ],
   "thanh-hoa/thanh-nha-ho": [
-   184,
+   104,
    0,
    64,
    44
   ],
   "thanh-hoa/rung-ben-en": [
-   250,
+   170,
    0,
    52,
    38
   ],
+  "thanh-hoa/lam-kinh": [
+   224,
+   0,
+   60,
+   36
+  ],
   "thanh-hoa/loc-dau": [
-   304,
+   286,
    0,
    56,
    36
   ],
   "thanh-hoa/xuong-coi": [
-   362,
+   344,
    0,
    60,
    34
   ],
   "thanh-hoa/ruong-coi": [
-   424,
+   406,
    0,
    60,
    32
   ],
   "thanh-hoa/ben-song-ma": [
    0,
-   82,
+   48,
    64,
    32
   ],
   "thanh-hoa/bg-doi-pu-luong": [
    66,
-   82,
+   48,
    92,
    32
   ],
-  "thanh-hoa/xe-dap-doi": [
+  "thanh-hoa/hon-trong-mai": [
    160,
-   82,
+   48,
+   60,
+   30
+  ],
+  "thanh-hoa/xe-dap-doi": [
+   222,
+   48,
    44,
    28
   ],
   "thanh-hoa/voi-da": [
-   206,
-   82,
+   268,
+   48,
    40,
    28
   ],
   "thanh-hoa/cang-ca": [
-   248,
-   82,
+   310,
+   48,
    64,
    28
   ],
   "thanh-hoa/sap-hai-san": [
-   314,
-   82,
+   376,
+   48,
    44,
    28
   ],
   "thanh-hoa/vo-ca": [
-   360,
-   82,
+   422,
+   48,
    40,
    28
   ],
   "thanh-hoa/ham-rong": [
-   402,
+   0,
    82,
    64,
    26
   ],
   "thanh-hoa/bg-nui-truong-le": [
-   0,
-   116,
+   66,
+   82,
    92,
    26
   ],
   "thanh-hoa/ghe-sam-son": [
-   94,
-   116,
+   160,
+   82,
    32,
    24
   ],
   "thanh-hoa/luoi-bien": [
-   128,
-   116,
+   194,
+   82,
    44,
    24
   ],
   "thanh-hoa/lo-banh-gai": [
-   174,
-   116,
+   240,
+   82,
    56,
    24
   ],
   "thanh-hoa/bg-may-th": [
-   232,
-   116,
+   298,
+   82,
    92,
    24
   ],
   "thanh-hoa/thuyen-thung-sam-son": [
-   326,
-   116,
+   392,
+   82,
    32,
    20
   ],
   "thanh-hoa/gio-ca": [
-   360,
-   116,
+   426,
+   82,
    32,
    20
   ],
   "thanh-hoa/bg-thanh-pho-th": [
-   394,
-   116,
+   0,
+   110,
    80,
    20
   ],
   "thanh-hoa/bg-ho-ben-en": [
-   0,
-   144,
+   82,
+   110,
    88,
    20
   ],
   "thanh-hoa/che-lam": [
-   90,
-   144,
+   172,
+   110,
    36,
    18
   ],
   "thanh-hoa/chieu-coi": [
-   128,
-   144,
+   210,
+   110,
    44,
    18
   ],
   "thanh-hoa/nem-chua": [
-   174,
-   144,
+   256,
+   110,
    40,
    18
   ],
   "thanh-hoa/bg-song-ma": [
-   216,
-   144,
+   298,
+   110,
    92,
    18
   ],
   "thanh-hoa/bg-ruong-th": [
-   310,
-   144,
+   392,
+   110,
    92,
    18
   ],
   "thanh-hoa/bg-nha-may-xa-th": [
-   404,
-   144,
+   0,
+   132,
    60,
    18
   ],
   "thanh-hoa/mia": [
-   466,
-   144,
+   62,
+   132,
    32,
    14
   ],
   "thanh-hoa/bg-bien-sam-son": [
-   0,
-   166,
+   96,
+   132,
    100,
    10
   ]
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "thanh-hoa/choi-cuu-ho",
-   "name": "Chòi cứu hộ biển",
+   "key": "thanh-hoa/lam-kinh",
+   "name": "Khu di tích Lam Kinh",
    "row": "back",
    "pos": 8
   },
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "thanh-hoa/khach-san-bien",
-   "name": "Khách sạn biển",
+   "key": "thanh-hoa/hon-trong-mai",
+   "name": "Hòn Trống Mái",
    "row": "back",
    "pos": 3
   },

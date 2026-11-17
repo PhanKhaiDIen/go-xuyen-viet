@@ -1,207 +1,207 @@
 {
  "img": "art/nghe-an.png",
  "frames": {
-  "nghe-an/thap-truyen-hinh": [
+  "nghe-an/quang-truong-hcm-vinh": [
    0,
    0,
-   44,
-   78
+   38,
+   84
   ],
   "nghe-an/rung-pu-mat": [
-   46,
+   40,
    0,
    52,
    46
   ],
+  "nghe-an/thanh-co-vinh": [
+   94,
+   0,
+   64,
+   44
+  ],
   "nghe-an/kim-lien": [
-   100,
+   160,
    0,
    64,
    42
   ],
   "nghe-an/cot-den-lang": [
-   166,
+   226,
    0,
    20,
    40
   ],
   "nghe-an/nha-san-thai-na": [
-   188,
+   248,
    0,
    60,
    38
   ],
   "nghe-an/nha-may-bia": [
-   250,
+   310,
    0,
    60,
    36
   ],
   "nghe-an/cot-co-cua-lo": [
-   312,
+   372,
    0,
    32,
    34
   ],
   "nghe-an/san-khau-vi-giam": [
-   346,
+   406,
    0,
    60,
    32
   ],
   "nghe-an/xuong-dong": [
-   408,
    0,
+   86,
    56,
    32
   ],
-  "nghe-an/cho-vinh": [
-   0,
-   80,
-   64,
-   30
-  ],
   "nghe-an/nha-tranh": [
-   66,
-   80,
+   58,
+   86,
    60,
    30
   ],
   "nghe-an/cam-vinh": [
-   128,
-   80,
+   120,
+   86,
    40,
    28
   ],
   "nghe-an/doi-che-thanh-chuong": [
-   170,
-   80,
+   162,
+   86,
    64,
    28
   ],
   "nghe-an/bep-rom": [
-   236,
-   80,
+   228,
+   86,
    40,
    24
   ],
   "nghe-an/tuong-nam-dan": [
-   278,
-   80,
+   270,
+   86,
    36,
    24
   ],
   "nghe-an/chao-luon": [
-   316,
-   80,
+   308,
+   86,
    40,
    24
   ],
   "nghe-an/bg-rung-na": [
-   358,
-   80,
+   350,
+   86,
    88,
    24
   ],
   "nghe-an/ganh-nuoc": [
-   448,
-   80,
+   440,
+   86,
    36,
    22
   ],
   "nghe-an/trau-cay": [
    0,
-   112,
+   120,
    48,
    22
   ],
   "nghe-an/bg-lang-sen": [
    50,
-   112,
+   120,
    80,
    22
   ],
   "nghe-an/ao-sen": [
    132,
-   112,
+   120,
    64,
    20
   ],
   "nghe-an/me-xung": [
    198,
-   112,
+   120,
    40,
    20
   ],
   "nghe-an/ruong-lac": [
    240,
-   112,
+   120,
    60,
    20
   ],
   "nghe-an/bg-thanh-pho-vinh": [
    302,
-   112,
+   120,
    80,
    20
   ],
   "nghe-an/ga-chuc": [
    384,
-   112,
+   120,
    36,
    18
   ],
   "nghe-an/non-la": [
    422,
-   112,
+   120,
    32,
    18
   ],
   "nghe-an/keo-lac": [
    456,
-   112,
+   120,
    40,
    18
   ],
   "nghe-an/bg-nui-dai-hue": [
    0,
-   136,
+   144,
    92,
    18
   ],
   "nghe-an/bg-doi-che-xa-na": [
    94,
-   136,
+   144,
    88,
    18
   ],
   "nghe-an/bg-ruong-na": [
    184,
-   136,
+   144,
    92,
    18
   ],
   "nghe-an/bg-bien-cua-lo": [
    278,
-   136,
+   144,
    100,
    16
   ],
   "nghe-an/bg-may-na": [
    380,
-   136,
+   144,
    92,
    16
   ],
   "nghe-an/guot-moc": [
    474,
-   136,
+   144,
    32,
    12
   ],
   "nghe-an/bg-song-lam": [
    0,
-   156,
+   164,
    100,
    12
   ]
@@ -274,8 +274,8 @@
    "pos": 8
   },
   {
-   "key": "nghe-an/cho-vinh",
-   "name": "Chợ phố",
+   "key": "nghe-an/thanh-co-vinh",
+   "name": "Thành cổ Vinh",
    "row": "back",
    "pos": 9
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "nghe-an/thap-truyen-hinh",
-   "name": "Tòa nhà Vinh",
+   "key": "nghe-an/quang-truong-hcm-vinh",
+   "name": "Quảng trường Hồ Chí Minh (Vinh)",
    "row": "back",
    "pos": 2
   },

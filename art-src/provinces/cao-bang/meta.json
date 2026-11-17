@@ -13,7 +13,7 @@
    60,
    42
   ],
-  "cao-bang/don-bien-phong": [
+  "cao-bang/nui-mat-than": [
    128,
    0,
    60,
@@ -25,183 +25,183 @@
    56,
    40
   ],
-  "cao-bang/mat-than": [
-   248,
-   0,
-   60,
-   38
-  ],
   "cao-bang/rung-truc": [
-   310,
+   248,
    0,
    52,
    38
   ],
   "cao-bang/lo-ren": [
-   364,
+   302,
    0,
    60,
    38
   ],
   "cao-bang/bg-nui-karst": [
+   364,
    0,
-   56,
    100,
    38
   ],
   "cao-bang/nha-dat-nung": [
-   102,
+   0,
    56,
    60,
    36
   ],
   "cao-bang/cay-gao": [
-   164,
+   62,
    56,
    52,
    36
   ],
+  "cao-bang/chua-truc-lam-ban-gioc": [
+   116,
+   56,
+   64,
+   34
+  ],
   "cao-bang/nha-xay-lua": [
-   218,
+   182,
    56,
    52,
    34
   ],
   "cao-bang/dan-truc": [
-   272,
+   236,
    56,
    60,
    32
   ],
   "cao-bang/dan-tinh": [
-   334,
+   298,
    56,
    16,
    32
   ],
   "cao-bang/cho-phien-cb": [
-   352,
+   316,
    56,
    64,
    32
   ],
   "cao-bang/ap-chao": [
-   418,
+   382,
    56,
    34,
    28
   ],
   "cao-bang/banh-cuon-trung": [
-   454,
+   418,
    56,
    42,
    28
   ],
   "cao-bang/gui-hat-de": [
-   0,
-   96,
+   462,
+   56,
    32,
    28
   ],
   "cao-bang/vit-quay": [
-   34,
-   96,
+   0,
+   94,
    24,
    28
   ],
   "cao-bang/hat-de": [
-   60,
-   96,
+   26,
+   94,
    42,
    28
   ],
   "cao-bang/bg-thung-lung": [
-   104,
-   96,
+   70,
+   94,
    90,
    28
   ],
   "cao-bang/bg-may-cb": [
-   196,
-   96,
+   162,
+   94,
    78,
    28
   ],
   "cao-bang/cau-da": [
-   276,
-   96,
+   242,
+   94,
    64,
    26
   ],
   "cao-bang/rao-truc": [
-   342,
-   96,
+   308,
+   94,
    52,
    24
   ],
   "cao-bang/bep-cui": [
-   396,
-   96,
+   362,
+   94,
    30,
    24
   ],
   "cao-bang/bg-thac-xa": [
-   428,
-   96,
+   394,
+   94,
    80,
    24
   ],
   "cao-bang/bg-song-quay-son": [
    0,
-   126,
+   124,
    88,
    24
   ],
   "cao-bang/bg-bien-gioi": [
    90,
-   126,
+   124,
    88,
    24
   ],
   "cao-bang/be-tre": [
    180,
-   126,
+   124,
    52,
    22
   ],
   "cao-bang/bg-rung-truc-xa": [
    234,
-   126,
+   124,
    72,
    22
   ],
   "cao-bang/bg-canh-dong": [
    308,
-   126,
+   124,
    80,
    22
   ],
   "cao-bang/cot-moc-da": [
    390,
-   126,
+   124,
    38,
    20
   ],
   "cao-bang/long-ga": [
    430,
-   126,
+   124,
    26,
    20
   ],
   "cao-bang/cuoc-xeng": [
    458,
-   126,
+   124,
    36,
    20
   ],
   "cao-bang/bg-ban-tay": [
    0,
-   152,
+   150,
    72,
    20
   ]
@@ -226,7 +226,7 @@
    "pos": 6
   },
   {
-   "key": "cao-bang/mat-than",
+   "key": "cao-bang/nui-mat-than",
    "name": "Núi Mắt Thần",
    "row": "back",
    "pos": 7
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "cao-bang/don-bien-phong",
-   "name": "Đồn biên phòng",
+   "key": "cao-bang/chua-truc-lam-ban-gioc",
+   "name": "Chùa Phật Tích Trúc Lâm Bản Giốc",
    "row": "back",
    "pos": 8
   },

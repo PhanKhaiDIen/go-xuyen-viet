@@ -7,46 +7,46 @@
    48,
    50
   ],
-  "quang-ngai/guong-nuoc": [
+  "quang-ngai/son-my": [
    50,
+   0,
+   60,
+   42
+  ],
+  "quang-ngai/guong-nuoc": [
+   112,
    0,
    64,
    42
   ],
   "quang-ngai/tau-cau-muc": [
-   116,
+   178,
    0,
    64,
    38
   ],
   "quang-ngai/chua-hang": [
-   182,
-   0,
-   60,
-   38
-  ],
-  "quang-ngai/xuong-dong-tau": [
    244,
    0,
    60,
    38
   ],
-  "quang-ngai/vach-da-nui-lua": [
+  "quang-ngai/chua-hang-ly-son": [
    306,
+   0,
+   64,
+   38
+  ],
+  "quang-ngai/vach-da-nui-lua": [
+   372,
    0,
    60,
    38
   ],
   "quang-ngai/vuon-que": [
-   368,
+   434,
    0,
    48,
-   36
-  ],
-  "quang-ngai/lo-mach-nha": [
-   418,
-   0,
-   56,
    36
   ],
   "quang-ngai/quan-don": [
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "quang-ngai/lo-mach-nha",
-   "name": "Lò mạch nha",
+   "key": "quang-ngai/son-my",
+   "name": "Khu chứng tích Sơn Mỹ",
    "row": "back",
    "pos": 3
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "quang-ngai/xuong-dong-tau",
-   "name": "Xưởng đóng tàu",
+   "key": "quang-ngai/chua-hang-ly-son",
+   "name": "Chùa Hang Lý Sơn",
    "row": "back",
    "pos": 2
   },
