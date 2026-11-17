@@ -72,6 +72,28 @@ def fit(crgb, ca, lh, lw):
     return area_resize(crgb, ca, tw, th)
 
 
+def polish(col, aa, sat=1.18, con=1.10, edge=0.55):
+    """Hậu kỳ cho sprite nhỏ (xem art_bible.py): thu nhỏ kiểu trung bình làm màu xỉn và nhoè viền, nên bù tương phản +
+    độ bão hoà, giảm còn 24 màu, rồi tô viền trong 1 px tối màu mực để công trình tách khỏi nền."""
+    solid = aa >= 0.5
+    c = col.astype(np.float32)
+    if solid.any():
+        mean = c[solid].mean(0)
+        c = mean + (c - mean) * con
+        g = c.mean(-1, keepdims=True)
+        c = g + (c - g) * sat
+    im = finish(np.clip(c, 0, 255), aa)
+    px = np.asarray(im)
+    a = px[..., 3] > 0
+    rgb = px[..., :3].astype(np.float32)
+    rim = a & ~ndimage.binary_erosion(a, structure=np.ones((3, 3)), border_value=0)
+    rgb[rim] = rgb[rim] * (1 - edge) + np.array(INK, np.float32) * edge
+    return Image.fromarray(np.dstack([rgb.astype(np.uint8), (a * 255).astype(np.uint8)]), "RGBA")
+
+
+INK = (42, 26, 20)  # màu viền: nâu đen, giống viền của ảnh style
+
+
 def haze(col, hexcol, mix):
     target = np.array([int(hexcol[i:i + 2], 16) for i in (1, 3, 5)], np.float32)
     return col * (1 - mix) + target * mix
@@ -91,7 +113,7 @@ def build(pid):
         lh = b["h"] if b["row"] == "front" else min(b["h"] * WIDE, max(b["h"], BACK_MAX_H))
         col, aa = fit(*cell, lh, b["w"] * WIDE)
         key = f"{pid}/{b['id']}"
-        sprites[key] = finish(col, aa)
+        sprites[key] = polish(col, aa)
         buildings.append({"key": key, "name": b["name"], "row": b["row"], "pos": b.get("pos")})
     for p in spec.get("backdrop", []):
         cell = sheets[p["sheet"]].get(p["cell"])
