@@ -304,6 +304,22 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `hon-trong-mai`: [https://cdn2.tuoitre.vn/plo/image/Uploaded/cuongtrung/2023_03_20/hon-trong-mai-thanh-hoa-sam-son16-2978.jpg](https://plo.vn/can-canh-hon-trong-mai-ngan-nam-o-thanh-pho-bien-sam-son-post724716.html) — plo.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `lam-kinh`: [https://media.thuonghieucongluan.vn/resize_1200x630/uploads/2026/03/08/thai-mieu-1772953152.jpg](https://thuonghieucongluan.com.vn/lam-kinh-noi-lich-su-trieu-hau-le-van-con-vang-vong-a308213.html) — thuonghieucongluan.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
+## tp-hcm
+
+- `landmark-81`: [Landmark 81 view from Saigon River.jpg](https://commons.wikimedia.org/wiki/File:Landmark_81_view_from_Saigon_River.jpg) — Josemite — CC BY-SA 4.0
+- `bitexco`: [Bitexco Financial Tower, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 02.JPG](https://commons.wikimedia.org/wiki/File:Bitexco_Financial_Tower,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_02.JPG) — Diego Delso — CC BY-SA 3.0
+- `nha-tho-tan-dinh`: [Tân Định Church 20190922.jpg](https://commons.wikimedia.org/wiki/File:T%C3%A2n_%C4%90%E1%BB%8Bnh_Church_20190922.jpg) — Suicasmo — CC BY-SA 4.0
+- `vinh-nghiem`: [Chua Vinh nghiem, tphcm vietnam - panoramio (1).jpg](https://commons.wikimedia.org/wiki/File:Chua_Vinh_nghiem,_tphcm_vietnam_-_panoramio_(1).jpg) — trungydang — CC BY 3.0
+- `nha-tho-duc-ba`: [Basílica de Nuestra Señora, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 09.JPG](https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_09.JPG) — Diego Delso — CC BY-SA 3.0
+- `cho-ben-thanh`: [Ben Thanh Market, 2023 (02).jpg](https://commons.wikimedia.org/wiki/File:Ben_Thanh_Market,_2023_(02).jpg) — Bahnfrend — CC BY-SA 4.0
+- `buu-dien`: [Ho Chi Minh City, Central Post Office, 2020-01 CN-01.jpg](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Central_Post_Office,_2020-01_CN-01.jpg) — Steffen Schmitz (more photos) — CC BY-SA 4.0
+- `ubnd-tp`: [Ho Chi Minh City, City Hall, 2020-01 CN-03.jpg](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg) — Steffen Schmitz (more photos) — CC BY-SA 4.0
+- `nha-hat-tp`: [Ho Chi Minh City Opera House (3157990551).jpg](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Opera_House_(3157990551).jpg) — Yun Huang Yong from Harbord, Australia — CC BY 2.0
+- `dinh-doc-lap`: [Independence Palace.jpg](https://commons.wikimedia.org/wiki/File:Independence_Palace.jpg) — David Stanley — CC BY 4.0
+- `ben-nha-rong`: [Dragon Wharf.jpg](https://commons.wikimedia.org/wiki/File:Dragon_Wharf.jpg) — David Stanley — CC BY 4.0
+- `hoi-quan-thien-hau`: [Thien Hau Temple, Cholon (51208102653).jpg](https://commons.wikimedia.org/wiki/File:Thien_Hau_Temple,_Cholon_(51208102653).jpg) — Alexander Synaptic from Taipei, Taiwan — CC BY-SA 2.0
+- `cho-binh-tay`: [Binh Tay Market 2011.jpg](https://commons.wikimedia.org/wiki/File:Binh_Tay_Market_2011.jpg) — Ken Marshall — CC BY 2.0
+
 ## tuyen-quang
 
 - `dinh-tan-trao`: [Đình Tân Trào.jpg](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_T%C3%A2n_Tr%C3%A0o.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 4.0

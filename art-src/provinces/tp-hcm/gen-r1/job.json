@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go tp-hcm r1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "c0e5b6f887fd523ab9752853f1eb5b01abab733127dc866821a007a61a0efeb0",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "54f4b3040ab6085b03d4086cb729c90a99d379699610aa39543cc53ee80e959d",
+      "bytes": 523842
+    },
+    {
+      "sha256": "aa760eae0bc41e565573d3eaea2bd25b1e64aa5eabfd9f12b6884deac2f2e655",
+      "bytes": 381594
+    },
+    {
+      "sha256": "8eaf4ac91c19637866b5e4662ad1926376eb211247ba7ecb72968c613d845c40",
+      "bytes": 286625
+    },
+    {
+      "sha256": "cf55af7c5eb9e9dd9c4e755472627ea427cb8f536632c5ac318f19f744c37c62",
+      "bytes": 388190
+    }
+  ],
+  "startedAt": "2026-11-17T15:46:55.924852+00:00",
+  "wallMs": 71424,
+  "threadId": "01a1ea30-9afd-7881-952f-c2cf8653d569",
+  "source": "CODEX_HOME/generated_images/01a1ea30-9afd-7881-952f-c2cf8653d569/exec-d25264c1-2c31-4c5f-8df8-4bab593a8a8b.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "d9e4fc42df831bfdd5435e0617cff2cc886e45c71f7ba96cce9f441849b052a6",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
