@@ -4,206 +4,206 @@
   "bac-ninh/do-thi": [
    0,
    0,
-   44,
-   60
+   56,
+   74
   ],
   "bac-ninh/du-hoi-lim": [
-   46,
+   58,
    0,
-   48,
-   50
+   60,
+   62
   ],
   "bac-ninh/cong-thanh": [
-   96,
+   120,
    0,
-   60,
-   50
+   76,
+   62
   ],
   "bac-ninh/dinh-bang": [
-   158,
+   198,
    0,
-   64,
-   42
+   80,
+   54
   ],
   "bac-ninh/den-do": [
-   224,
+   280,
    0,
-   64,
-   40
+   80,
+   50
   ],
   "bac-ninh/lo-bac-thang": [
-   290,
+   362,
    0,
-   64,
-   38
-  ],
-  "bac-ninh/nha-co-diem": [
-   356,
-   0,
-   60,
-   38
-  ],
-  "bac-ninh/nha-may": [
-   418,
-   0,
-   64,
-   38
+   80,
+   48
   ],
   "bac-ninh/but-thap": [
+   444,
    0,
-   62,
-   52,
-   36
+   66,
+   46
+  ],
+  "bac-ninh/nha-co-diem": [
+   0,
+   76,
+   76,
+   46
+  ],
+  "bac-ninh/nha-may": [
+   78,
+   76,
+   80,
+   46
   ],
   "bac-ninh/xuong-dong-ho": [
-   54,
-   62,
-   60,
+   160,
+   76,
+   76,
+   44
+  ],
+  "bac-ninh/giay-do": [
+   238,
+   76,
+   76,
+   44
+  ],
+  "bac-ninh/go-dong-ky": [
+   316,
+   76,
+   66,
    36
   ],
   "bac-ninh/sap-tranh": [
-   116,
-   62,
-   52,
+   384,
+   76,
+   54,
    36
-  ],
-  "bac-ninh/giay-do": [
-   170,
-   62,
-   60,
-   36
-  ],
-  "bac-ninh/non-quai-thao": [
-   232,
-   62,
-   44,
-   32
-  ],
-  "bac-ninh/lo-ren": [
-   278,
-   62,
-   48,
-   32
-  ],
-  "bac-ninh/go-dong-ky": [
-   328,
-   62,
-   52,
-   30
-  ],
-  "bac-ninh/nem-bui": [
-   382,
-   62,
-   44,
-   30
   ],
   "bac-ninh/bg-doi-lim": [
    0,
-   100,
-   88,
-   30
-  ],
-  "bac-ninh/xe-tranh": [
-   90,
-   100,
-   44,
-   28
+   124,
+   110,
+   36
   ],
   "bac-ninh/hoa-phong": [
-   136,
+   112,
+   124,
+   56,
+   34
+  ],
+  "bac-ninh/non-quai-thao": [
+   170,
+   124,
+   46,
+   32
+  ],
+  "bac-ninh/nem-bui": [
+   218,
+   124,
+   48,
+   32
+  ],
+  "bac-ninh/lo-ren": [
+   268,
+   124,
+   48,
+   32
+  ],
+  "bac-ninh/bg-kcn": [
+   318,
+   124,
+   110,
+   32
+  ],
+  "bac-ninh/bg-khoi-gom": [
+   0,
+   162,
    100,
+   32
+  ],
+  "bac-ninh/xe-tranh": [
+   102,
+   162,
    44,
    28
   ],
   "bac-ninh/banh-phu-the": [
-   182,
-   100,
-   44,
+   148,
+   162,
+   46,
+   28
+  ],
+  "bac-ninh/tt-van-hoa": [
+   196,
+   162,
+   80,
    28
   ],
   "bac-ninh/xe-thep": [
-   228,
-   100,
+   278,
+   162,
    48,
    28
   ],
   "bac-ninh/dong-dai-bai": [
-   278,
-   100,
+   328,
+   162,
    46,
    28
   ],
+  "bac-ninh/bg-luy-tre": [
+   376,
+   162,
+   110,
+   28
+  ],
+  "bac-ninh/bg-phat-tich": [
+   0,
+   196,
+   110,
+   28
+  ],
+  "bac-ninh/bg-mai-diem": [
+   112,
+   196,
+   110,
+   28
+  ],
   "bac-ninh/gom-phu-lang": [
-   326,
-   100,
+   224,
+   196,
    44,
    26
   ],
   "bac-ninh/thuyen-quan-ho": [
-   372,
-   100,
-   52,
+   270,
+   196,
+   54,
    26
-  ],
-  "bac-ninh/bg-kcn": [
-   0,
-   132,
-   88,
-   26
-  ],
-  "bac-ninh/bg-khoi-gom": [
-   90,
-   132,
-   80,
-   26
-  ],
-  "bac-ninh/bg-ao-lang": [
-   172,
-   132,
-   74,
-   24
-  ],
-  "bac-ninh/tt-van-hoa": [
-   248,
-   132,
-   64,
-   22
-  ],
-  "bac-ninh/bg-luy-tre": [
-   314,
-   132,
-   88,
-   22
-  ],
-  "bac-ninh/bg-phat-tich": [
-   404,
-   132,
-   88,
-   22
-  ],
-  "bac-ninh/bg-mai-diem": [
-   0,
-   160,
-   88,
-   22
   ],
   "bac-ninh/trau-cau": [
-   90,
-   160,
-   36,
-   20
-  ],
-  "bac-ninh/bg-cau-duong": [
-   128,
-   160,
-   100,
-   20
+   326,
+   196,
+   46,
+   24
   ],
   "bac-ninh/bg-song-cau": [
-   230,
-   160,
-   100,
-   18
+   374,
+   196,
+   126,
+   24
+  ],
+  "bac-ninh/bg-cau-duong": [
+   0,
+   226,
+   126,
+   24
+  ],
+  "bac-ninh/bg-ao-lang": [
+   128,
+   226,
+   74,
+   24
   ]
  },
  "buildings": [
@@ -211,7 +211,7 @@
    "key": "bac-ninh/gom-phu-lang",
    "name": "Gốm Phù Lãng",
    "row": "front",
-   "pos": 5
+   "pos": 7
   },
   {
    "key": "bac-ninh/lo-bac-thang",
@@ -241,13 +241,13 @@
    "key": "bac-ninh/hoa-phong",
    "name": "Tháp Hòa Phong – chùa Dâu",
    "row": "back",
-   "pos": 4
+   "pos": 0
   },
   {
    "key": "bac-ninh/non-quai-thao",
    "name": "Sạp nón quai thao",
    "row": "front",
-   "pos": 7
+   "pos": 5
   },
   {
    "key": "bac-ninh/xuong-dong-ho",
@@ -337,7 +337,7 @@
    "key": "bac-ninh/nha-may",
    "name": "Khu công nghiệp điện tử",
    "row": "back",
-   "pos": 0
+   "pos": 4
   },
   {
    "key": "bac-ninh/dong-dai-bai",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "bac-ninh/bg-song-cau",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-doi-lim",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-kcn",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-luy-tre",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-phat-tich",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-cau-duong",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-khoi-gom",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-ao-lang",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-ninh/bg-mai-diem",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

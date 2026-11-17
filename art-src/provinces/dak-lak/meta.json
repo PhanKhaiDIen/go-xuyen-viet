@@ -4,206 +4,206 @@
   "dak-lak/tuong-dai-bmt": [
    0,
    0,
-   48,
-   62
+   60,
+   76
   ],
   "dak-lak/nha-day": [
-   50,
+   62,
    0,
-   54,
-   48
+   66,
+   60
   ],
   "dak-lak/khai-doan": [
-   106,
+   130,
    0,
-   64,
-   46
-  ],
-  "dak-lak/xuong-rang": [
-   172,
-   0,
-   60,
-   44
+   80,
+   58
   ],
   "dak-lak/nha-voi": [
-   234,
+   212,
    0,
-   60,
-   42
+   76,
+   54
+  ],
+  "dak-lak/xuong-rang": [
+   290,
+   0,
+   76,
+   54
   ],
   "dak-lak/vuon-bo": [
-   296,
+   368,
    0,
-   52,
-   40
+   66,
+   50
   ],
   "dak-lak/doi-ca-phe": [
-   350,
+   436,
    0,
-   60,
-   36
+   76,
+   44
   ],
   "dak-lak/quan-ca-phe": [
-   412,
    0,
-   60,
-   36
+   78,
+   76,
+   44
   ],
   "dak-lak/quay-ruou-can": [
-   0,
-   64,
-   56,
-   36
+   78,
+   78,
+   70,
+   44
   ],
   "dak-lak/bg-rung-yok-don": [
-   58,
-   64,
-   88,
-   36
+   150,
+   78,
+   110,
+   44
   ],
   "dak-lak/nha-may-che-bien": [
-   148,
-   64,
-   56,
-   34
+   262,
+   78,
+   70,
+   42
   ],
   "dak-lak/bg-nui-chu-yang-sin": [
-   206,
-   64,
-   92,
-   32
+   334,
+   78,
+   116,
+   40
   ],
   "dak-lak/nha-dai-ede": [
-   300,
-   64,
-   68,
-   30
-  ],
-  "dak-lak/bg-bua-xa": [
-   370,
-   64,
-   80,
-   30
-  ],
-  "dak-lak/san-phoi": [
    0,
-   102,
-   64,
-   28
-  ],
-  "dak-lak/bg-doi-ca-phe-xa": [
-   66,
-   102,
-   92,
-   28
+   124,
+   86,
+   38
   ],
   "dak-lak/bg-thanh-pho-bmt": [
-   160,
-   102,
+   88,
+   124,
+   100,
+   36
+  ],
+  "dak-lak/san-phoi": [
+   190,
+   124,
    80,
-   28
+   34
   ],
   "dak-lak/ben-ho-lak": [
-   242,
-   102,
-   64,
+   272,
+   124,
+   80,
+   32
+  ],
+  "dak-lak/bg-doi-ca-phe-xa": [
+   354,
+   124,
+   112,
+   32
+  ],
+  "dak-lak/bg-bua-xa": [
+   0,
+   164,
+   88,
+   32
+  ],
+  "dak-lak/cay-ca-phe": [
+   90,
+   164,
+   36,
    26
   ],
+  "dak-lak/sinh-to-bo": [
+   128,
+   164,
+   32,
+   24
+  ],
   "dak-lak/bao-ca-phe": [
-   308,
-   102,
+   162,
+   164,
    36,
    24
   ],
   "dak-lak/vong": [
-   346,
-   102,
+   200,
+   164,
    42,
    24
   ],
   "dak-lak/coi-xay": [
-   390,
-   102,
+   244,
+   164,
    22,
    24
   ],
+  "dak-lak/trong-ede": [
+   268,
+   164,
+   44,
+   24
+  ],
   "dak-lak/ca-cao": [
-   414,
-   102,
+   314,
+   164,
    30,
    24
   ],
   "dak-lak/phin": [
-   446,
-   102,
+   346,
+   164,
    16,
    24
   ],
   "dak-lak/bg-song-serepok": [
-   0,
-   132,
+   364,
+   164,
    68,
    24
   ],
   "dak-lak/bg-ho-lak-xa": [
-   70,
-   132,
-   92,
+   0,
+   198,
+   96,
    24
   ],
-  "dak-lak/sinh-to-bo": [
-   164,
-   132,
-   28,
-   22
-  ],
-  "dak-lak/cay-ca-phe": [
-   194,
-   132,
-   28,
-   22
-  ],
   "dak-lak/bg-dong-co": [
-   224,
-   132,
-   92,
-   22
+   98,
+   198,
+   104,
+   24
   ],
   "dak-lak/bg-may-dl": [
-   318,
-   132,
-   92,
-   22
+   204,
+   198,
+   106,
+   24
   ],
-  "dak-lak/ghe-quan-ca-phe": [
-   412,
-   132,
-   36,
+  "dak-lak/ga-nuong": [
+   312,
+   198,
+   42,
    20
   ],
-  "dak-lak/trong-ede": [
-   450,
-   132,
+  "dak-lak/ghe-quan-ca-phe": [
+   356,
+   198,
    36,
    20
   ],
   "dak-lak/bun-do": [
-   0,
-   158,
+   394,
+   198,
    28,
    20
   ],
-  "dak-lak/ga-nuong": [
-   30,
-   158,
-   36,
-   18
-  ],
   "dak-lak/thuyen-doc-moc": [
-   68,
-   158,
-   52,
-   14
+   424,
+   198,
+   60,
+   16
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "dak-lak/bg-song-serepok",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-ho-lak-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-doi-ca-phe-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-rung-yok-don",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-thanh-pho-bmt",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-nui-chu-yang-sin",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-dong-co",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-may-dl",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-lak/bg-bua-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

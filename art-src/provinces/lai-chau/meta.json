@@ -4,204 +4,204 @@
   "lai-chau/cot-phat-song": [
    0,
    0,
-   36,
-   84
+   38,
+   92
   ],
   "lai-chau/cay-sa-mu": [
-   38,
-   0,
    40,
-   70
+   0,
+   50,
+   88
   ],
   "lai-chau/thac-nuoc": [
-   80,
+   92,
    0,
-   52,
-   62
+   66,
+   78
   ],
   "lai-chau/che-co-thu": [
-   134,
+   160,
    0,
-   48,
-   58
+   60,
+   72
   ],
   "lai-chau/nha-lu": [
-   184,
+   222,
    0,
-   60,
-   46
+   76,
+   58
   ],
   "lai-chau/nha-may-che": [
-   246,
+   300,
    0,
-   60,
-   42
+   76,
+   52
   ],
   "lai-chau/nha-van-hoa": [
-   308,
+   378,
    0,
-   60,
-   40
+   76,
+   50
   ],
   "lai-chau/tuong-dai-lc": [
-   370,
    0,
-   60,
-   40
+   94,
+   76,
+   50
   ],
   "lai-chau/bg-nui-cao": [
-   0,
-   86,
-   100,
-   38
+   78,
+   94,
+   126,
+   48
   ],
   "lai-chau/ruong-bac-thang": [
-   102,
-   86,
-   64,
+   206,
+   94,
+   80,
+   46
+  ],
+  "lai-chau/bg-hem-nam-na": [
+   288,
+   94,
+   110,
+   44
+  ],
+  "lai-chau/nha-giay": [
+   400,
+   94,
+   76,
+   38
+  ],
+  "lai-chau/trai-bo": [
+   0,
+   146,
+   76,
+   36
+  ],
+  "lai-chau/vuon-sam": [
+   78,
+   146,
+   80,
    36
   ],
   "lai-chau/bg-ruong-xa": [
-   168,
-   86,
-   88,
-   34
-  ],
-  "lai-chau/bg-hem-nam-na": [
-   258,
-   86,
-   88,
-   34
+   160,
+   146,
+   96,
+   36
   ],
   "lai-chau/bg-rung-che": [
-   348,
-   86,
-   80,
+   258,
+   146,
+   94,
+   36
+  ],
+  "lai-chau/luoi-ca": [
+   354,
+   146,
+   54,
    32
   ],
   "lai-chau/bg-cao-nguyen": [
-   0,
-   126,
+   410,
+   146,
    92,
    32
   ],
-  "lai-chau/nha-giay": [
-   94,
-   126,
-   60,
+  "lai-chau/cau-treo": [
+   0,
+   184,
+   80,
    30
   ],
-  "lai-chau/luoi-ca": [
-   156,
-   126,
-   48,
+  "lai-chau/bg-ban-xa-lc": [
+   82,
+   184,
+   90,
    30
   ],
-  "lai-chau/trai-bo": [
-   206,
-   126,
-   60,
-   30
+  "lai-chau/trau-den": [
+   174,
+   184,
+   52,
+   28
   ],
-  "lai-chau/ca-suoi-nuong": [
-   268,
-   126,
+  "lai-chau/trang-suc-bac": [
+   228,
+   184,
    44,
    28
   ],
-  "lai-chau/vuon-sam": [
-   314,
-   126,
-   64,
+  "lai-chau/may-cay": [
+   274,
+   184,
+   52,
+   28
+  ],
+  "lai-chau/ca-suoi-nuong": [
+   328,
+   184,
+   44,
+   28
+  ],
+  "lai-chau/mang-chua": [
+   374,
+   184,
+   44,
+   28
+  ],
+  "lai-chau/bao-gao": [
+   420,
+   184,
+   50,
    28
   ],
   "lai-chau/coi-gia-gao": [
-   380,
-   126,
-   48,
+   0,
+   216,
+   50,
+   28
+  ],
+  "lai-chau/sap-sam": [
+   52,
+   216,
+   50,
+   28
+  ],
+  "lai-chau/dang-ong": [
+   104,
+   216,
+   50,
    28
   ],
   "lai-chau/bg-bien-may-lc": [
-   0,
-   160,
+   156,
+   216,
    100,
    28
   ],
-  "lai-chau/trau-den": [
-   102,
-   160,
+  "lai-chau/am-tra": [
+   258,
+   216,
+   50,
+   26
+  ],
+  "lai-chau/nam-huong": [
+   310,
+   216,
    48,
-   26
-  ],
-  "lai-chau/trang-suc-bac": [
-   152,
-   160,
-   40,
-   26
-  ],
-  "lai-chau/may-cay": [
-   194,
-   160,
-   48,
-   26
-  ],
-  "lai-chau/sap-sam": [
-   244,
-   160,
-   44,
-   26
-  ],
-  "lai-chau/mang-chua": [
-   290,
-   160,
-   36,
-   24
-  ],
-  "lai-chau/cau-treo": [
-   328,
-   160,
-   64,
-   24
-  ],
-  "lai-chau/bg-ban-xa-lc": [
-   394,
-   160,
-   72,
    24
   ],
   "lai-chau/bg-may-deo": [
-   0,
-   190,
+   360,
+   216,
    70,
    24
   ],
-  "lai-chau/am-tra": [
-   72,
-   190,
-   40,
-   22
-  ],
-  "lai-chau/bao-gao": [
-   114,
-   190,
-   40,
-   22
-  ],
-  "lai-chau/dang-ong": [
-   156,
-   190,
-   40,
-   22
-  ],
-  "lai-chau/nam-huong": [
-   198,
-   190,
-   40,
-   20
-  ],
   "lai-chau/bg-ho-thuy-dien": [
-   240,
-   190,
+   432,
+   216,
    58,
    20
   ]
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "lai-chau/bg-nui-cao",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-bien-may-lc",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-ruong-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-hem-nam-na",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-rung-che",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-cao-nguyen",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-ho-thuy-dien",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-ban-xa-lc",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lai-chau/bg-may-deo",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

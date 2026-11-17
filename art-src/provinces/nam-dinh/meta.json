@@ -4,204 +4,204 @@
   "nam-dinh/pho-minh": [
    0,
    0,
-   36,
-   80
+   42,
+   92
   ],
   "nam-dinh/cot-co": [
-   38,
+   44,
    0,
-   26,
-   80
+   30,
+   92
   ],
   "nam-dinh/tuong-thd": [
-   66,
+   76,
    0,
-   24,
-   72
+   30,
+   90
   ],
   "nam-dinh/hai-ly": [
-   92,
+   108,
    0,
-   42,
-   64
+   52,
+   80
   ],
   "nam-dinh/phu-nhai": [
-   136,
+   162,
    0,
-   56,
-   62
+   70,
+   76
   ],
   "nam-dinh/bui-chu": [
-   194,
+   234,
    0,
-   64,
-   56
+   80,
+   68
   ],
   "nam-dinh/rap-chieu-bong": [
-   260,
+   316,
    0,
-   56,
-   52
-  ],
-  "nam-dinh/den-tran": [
-   318,
-   0,
-   60,
-   40
+   70,
+   66
   ],
   "nam-dinh/thap-chim": [
-   380,
+   388,
    0,
-   44,
-   38
+   56,
+   48
   ],
-  "nam-dinh/choi-thinh-long": [
-   426,
+  "nam-dinh/den-tran": [
    0,
-   48,
-   36
+   94,
+   76,
+   48
   ],
   "nam-dinh/ga": [
-   0,
-   82,
-   64,
-   36
+   78,
+   94,
+   80,
+   44
   ],
   "nam-dinh/nha-may-det": [
-   66,
-   82,
-   60,
-   36
+   160,
+   94,
+   76,
+   44
   ],
   "nam-dinh/bg-nha-may-xa": [
-   128,
-   82,
-   80,
-   36
-  ],
-  "nam-dinh/xe-do": [
-   210,
-   82,
-   60,
-   34
+   238,
+   94,
+   100,
+   44
   ],
   "nam-dinh/kho-muoi": [
-   272,
-   82,
-   60,
-   34
-  ],
-  "nam-dinh/cay-canh": [
-   334,
-   82,
-   52,
-   32
-  ],
-  "nam-dinh/may-det": [
-   388,
-   82,
-   48,
-   32
+   340,
+   94,
+   76,
+   42
   ],
   "nam-dinh/cang-hai-thinh": [
-   438,
-   82,
-   64,
-   32
+   418,
+   94,
+   80,
+   40
+  ],
+  "nam-dinh/bg-thap-chuong": [
+   0,
+   144,
+   56,
+   38
+  ],
+  "nam-dinh/xe-do": [
+   58,
+   144,
+   66,
+   36
+  ],
+  "nam-dinh/choi-thinh-long": [
+   126,
+   144,
+   50,
+   36
+  ],
+  "nam-dinh/cay-canh": [
+   178,
+   144,
+   62,
+   36
+  ],
+  "nam-dinh/may-det": [
+   242,
+   144,
+   54,
+   36
   ],
   "nam-dinh/pho-bo": [
-   0,
-   120,
-   48,
+   298,
+   144,
+   56,
+   36
+  ],
+  "nam-dinh/sap-vai": [
+   356,
+   144,
+   56,
+   32
+  ],
+  "nam-dinh/xe-pho": [
+   414,
+   144,
+   54,
    32
   ],
   "nam-dinh/bg-rung-ngap-man": [
-   50,
-   120,
+   0,
+   184,
    82,
    32
   ],
-  "nam-dinh/bg-thap-chuong": [
-   134,
-   120,
-   44,
+  "nam-dinh/banh-nha-chung": [
+   84,
+   184,
+   50,
+   30
+  ],
+  "nam-dinh/bg-nha-tho-lang": [
+   136,
+   184,
+   86,
    30
   ],
   "nam-dinh/thuyen-ca": [
-   180,
-   120,
+   224,
+   184,
    42,
    28
   ],
   "nam-dinh/siu-chau": [
-   224,
-   120,
-   44,
-   28
-  ],
-  "nam-dinh/banh-nha-chung": [
-   270,
-   120,
-   44,
-   28
-  ],
-  "nam-dinh/sap-vai": [
-   316,
-   120,
-   48,
-   28
-  ],
-  "nam-dinh/xe-pho": [
-   366,
-   120,
+   268,
+   184,
    44,
    28
   ],
   "nam-dinh/nem-nam": [
-   412,
-   120,
-   44,
-   24
+   314,
+   184,
+   48,
+   26
   ],
   "nam-dinh/bg-bien-thuyen": [
-   0,
-   154,
+   364,
+   184,
    88,
    24
   ],
   "nam-dinh/bg-song-dao": [
-   90,
-   154,
+   0,
+   218,
    76,
    24
   ],
   "nam-dinh/bg-con-lu": [
-   168,
-   154,
+   78,
+   218,
    70,
    24
   ],
-  "nam-dinh/bg-nha-tho-lang": [
-   240,
-   154,
-   68,
-   24
-  ],
   "nam-dinh/ruong-muoi": [
-   310,
-   154,
+   150,
+   218,
    44,
    20
   ],
   "nam-dinh/bg-de-bien": [
-   356,
-   154,
+   196,
+   218,
    50,
    20
   ],
   "nam-dinh/bg-muoi-xa": [
-   408,
-   154,
+   248,
+   218,
    78,
    20
   ]
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "nam-dinh/bg-rung-ngap-man",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-nha-may-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-bien-thuyen",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-thap-chuong",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-song-dao",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-de-bien",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-muoi-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-con-lu",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nam-dinh/bg-nha-tho-lang",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

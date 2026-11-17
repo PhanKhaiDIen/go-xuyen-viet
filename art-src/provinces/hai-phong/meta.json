@@ -4,204 +4,204 @@
   "hai-phong/le-chan": [
    0,
    0,
-   32,
-   72
+   40,
+   90
   ],
   "hai-phong/can-cau": [
-   34,
+   42,
    0,
-   60,
-   64
+   76,
+   80
   ],
   "hai-phong/casino-do-son": [
-   96,
+   120,
    0,
-   62,
-   52
-  ],
-  "hai-phong/pho-phap": [
-   160,
-   0,
-   40,
-   48
+   78,
+   66
   ],
   "hai-phong/ga": [
-   202,
+   200,
    0,
-   64,
-   48
+   80,
+   60
   ],
   "hai-phong/du-hang": [
-   268,
+   282,
    0,
-   56,
-   46
-  ],
-  "hai-phong/choi-cuu-ho": [
-   326,
-   0,
-   30,
-   44
+   70,
+   58
   ],
   "hai-phong/phao-dai": [
-   358,
+   354,
    0,
-   60,
-   44
+   76,
+   54
   ],
   "hai-phong/bao-dai": [
-   420,
+   432,
    0,
-   60,
-   42
+   76,
+   52
   ],
   "hai-phong/cau-binh": [
    0,
-   74,
-   60,
-   42
+   92,
+   76,
+   52
   ],
   "hai-phong/xi-mang": [
-   62,
-   74,
-   52,
-   42
+   78,
+   92,
+   66,
+   52
   ],
   "hai-phong/bg-lan-ha": [
-   116,
-   74,
-   100,
-   42
+   146,
+   92,
+   126,
+   52
   ],
   "hai-phong/nha-hat": [
-   218,
-   74,
-   64,
-   40
+   274,
+   92,
+   80,
+   50
+  ],
+  "hai-phong/pho-phap": [
+   356,
+   92,
+   40,
+   48
   ],
   "hai-phong/tau-container": [
-   284,
-   74,
-   64,
-   38
+   398,
+   92,
+   80,
+   46
   ],
   "hai-phong/nha-tho": [
-   350,
-   74,
-   48,
-   36
+   0,
+   146,
+   60,
+   46
   ],
   "hai-phong/phuong": [
-   400,
-   74,
-   56,
+   62,
+   146,
+   70,
+   46
+  ],
+  "hai-phong/choi-cuu-ho": [
+   134,
+   146,
+   30,
+   44
+  ],
+  "hai-phong/bg-doi-do-son": [
+   166,
+   146,
+   110,
+   42
+  ],
+  "hai-phong/bg-can-cau-xa": [
+   278,
+   146,
+   100,
+   40
+  ],
+  "hai-phong/bg-hang-phuong": [
+   380,
+   146,
+   104,
+   40
+  ],
+  "hai-phong/bg-rung-cat-ba": [
+   0,
+   194,
+   110,
+   38
+  ],
+  "hai-phong/o-bien": [
+   112,
+   194,
+   52,
+   36
+  ],
+  "hai-phong/xe-container": [
+   166,
+   194,
+   76,
    36
   ],
   "hai-phong/banh-da-cua": [
-   458,
-   74,
+   244,
+   194,
    48,
    36
   ],
-  "hai-phong/o-bien": [
-   0,
-   118,
-   48,
-   34
-  ],
-  "hai-phong/bg-hang-phuong": [
-   50,
-   118,
-   88,
-   34
-  ],
-  "hai-phong/bg-doi-do-son": [
-   140,
-   118,
-   88,
-   34
+  "hai-phong/bg-do-thi": [
+   294,
+   194,
+   100,
+   36
   ],
   "hai-phong/bg-cau-bach-dang": [
-   230,
-   118,
-   100,
-   34
-  ],
-  "hai-phong/bg-can-cau-xa": [
-   332,
-   118,
-   80,
-   32
+   396,
+   194,
+   108,
+   36
   ],
   "hai-phong/bg-tau-xa": [
-   414,
-   118,
+   0,
+   234,
    90,
    32
   ],
+  "hai-phong/quan-oc": [
+   92,
+   234,
+   52,
+   30
+  ],
+  "hai-phong/ben-tau": [
+   146,
+   234,
+   80,
+   30
+  ],
   "hai-phong/banh-mi-que": [
-   0,
-   154,
+   228,
+   234,
    42,
    30
   ],
   "hai-phong/hai-san-kho": [
-   44,
-   154,
+   272,
+   234,
    42,
-   30
-  ],
-  "hai-phong/bg-rung-cat-ba": [
-   88,
-   154,
-   88,
    30
   ],
   "hai-phong/xich-lo": [
-   178,
-   154,
+   316,
+   234,
    42,
    28
   ],
-  "hai-phong/quan-oc": [
-   222,
-   154,
-   48,
-   28
-  ],
-  "hai-phong/xe-container": [
-   272,
-   154,
-   60,
-   28
-  ],
-  "hai-phong/bg-do-thi": [
-   334,
-   154,
-   80,
-   28
-  ],
-  "hai-phong/ben-tau": [
-   416,
-   154,
-   64,
-   24
-  ],
   "hai-phong/long-be": [
-   0,
-   186,
+   360,
+   234,
    46,
    24
   ],
   "hai-phong/thuyen-thung": [
-   48,
-   186,
+   408,
+   234,
    38,
    20
   ],
   "hai-phong/bg-bien": [
-   88,
-   186,
+   448,
+   234,
    60,
    20
   ]
@@ -271,7 +271,7 @@
    "key": "hai-phong/choi-cuu-ho",
    "name": "Chòi cứu hộ",
    "row": "front",
-   "pos": 8
+   "pos": 10
   },
   {
    "key": "hai-phong/ben-tau",
@@ -283,7 +283,7 @@
    "key": "hai-phong/phuong",
    "name": "Cây phượng đỏ",
    "row": "front",
-   "pos": 2
+   "pos": 11
   },
   {
    "key": "hai-phong/du-hang",
@@ -319,7 +319,7 @@
    "key": "hai-phong/xe-container",
    "name": "Xe đầu kéo container",
    "row": "front",
-   "pos": 10
+   "pos": 8
   },
   {
    "key": "hai-phong/xi-mang",
@@ -343,7 +343,7 @@
    "key": "hai-phong/hai-san-kho",
    "name": "Sạp hải sản khô",
    "row": "front",
-   "pos": 11
+   "pos": 2
   },
   {
    "key": "hai-phong/phao-dai",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "hai-phong/bg-lan-ha",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-can-cau-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-tau-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-hang-phuong",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-doi-do-son",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-do-thi",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-cau-bach-dang",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-rung-cat-ba",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-phong/bg-bien",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

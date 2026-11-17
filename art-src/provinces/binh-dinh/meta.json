@@ -4,205 +4,205 @@
   "binh-dinh/thap-doi": [
    0,
    0,
-   64,
-   64
+   80,
+   80
   ],
   "binh-dinh/choi-bai-choi": [
-   66,
+   82,
    0,
-   40,
-   52
+   50,
+   66
   ],
   "binh-dinh/banh-it": [
-   108,
+   134,
    0,
-   56,
-   50
+   70,
+   62
   ],
   "binh-dinh/cay-gao": [
-   166,
+   206,
    0,
-   52,
-   50
+   66,
+   62
   ],
   "binh-dinh/thap-duong-long": [
-   220,
+   274,
    0,
-   64,
-   46
+   80,
+   58
   ],
   "binh-dinh/vuon-dua-tam-quan": [
-   286,
+   356,
    0,
-   52,
-   46
+   66,
+   58
   ],
   "binh-dinh/cang-quy-nhon": [
-   340,
+   424,
    0,
-   64,
-   44
+   80,
+   54
   ],
   "binh-dinh/bg-nui-vung-chua": [
-   406,
    0,
-   92,
-   40
+   82,
+   116,
+   50
   ],
   "binh-dinh/lang-non-ngua": [
-   0,
-   66,
-   56,
-   36
+   118,
+   82,
+   70,
+   46
   ],
   "binh-dinh/tuong-quang-trung": [
-   58,
+   190,
+   82,
    66,
-   52,
-   36
-  ],
-  "binh-dinh/lo-ruou-bau-da": [
-   112,
-   66,
-   52,
-   32
-  ],
-  "binh-dinh/ngua-tay-son": [
-   166,
-   66,
-   40,
-   32
+   44
   ],
   "binh-dinh/ben-ca-no": [
-   208,
+   258,
+   82,
+   76,
+   40
+  ],
+  "binh-dinh/lo-ruou-bau-da": [
+   336,
+   82,
    66,
-   60,
+   38
+  ],
+  "binh-dinh/gia-vu-khi": [
+   404,
+   82,
+   46,
+   36
+  ],
+  "binh-dinh/lang-chai-nhon-ly": [
+   0,
+   134,
+   76,
+   36
+  ],
+  "binh-dinh/bg-nui-tay-son": [
+   78,
+   134,
+   126,
+   34
+  ],
+  "binh-dinh/ngua-tay-son": [
+   206,
+   134,
+   40,
    32
   ],
   "binh-dinh/bg-doi-dua-xa": [
-   270,
-   66,
+   248,
+   134,
    84,
    32
   ],
-  "binh-dinh/gia-vu-khi": [
-   356,
-   66,
-   36,
-   30
-  ],
-  "binh-dinh/lang-chai-nhon-ly": [
-   394,
-   66,
-   60,
-   30
+  "binh-dinh/bg-thanh-pho-qn": [
+   334,
+   134,
+   100,
+   28
   ],
   "binh-dinh/bg-ghenh-da-xa-bd": [
    0,
-   104,
+   172,
    80,
    28
   ],
-  "binh-dinh/bg-nui-tay-son": [
-   82,
-   104,
-   100,
-   26
-  ],
   "binh-dinh/ga-choi": [
-   184,
-   104,
+   82,
+   172,
    26,
    24
   ],
+  "binh-dinh/ruou-bau-da": [
+   110,
+   172,
+   36,
+   24
+  ],
+  "binh-dinh/the-bai-choi": [
+   148,
+   172,
+   32,
+   24
+  ],
+  "binh-dinh/banh-it-la-gai": [
+   182,
+   172,
+   40,
+   24
+  ],
   "binh-dinh/bg-dam-thi-nai": [
-   212,
-   104,
-   100,
+   224,
+   172,
+   106,
    24
   ],
   "binh-dinh/bg-ruong-bd": [
-   314,
-   104,
-   92,
+   332,
+   172,
+   96,
    24
   ],
   "binh-dinh/bg-may-bd": [
-   408,
-   104,
+   0,
+   202,
    88,
    24
   ],
-  "binh-dinh/ruou-bau-da": [
-   0,
-   134,
-   32,
-   22
-  ],
-  "binh-dinh/the-bai-choi": [
-   34,
-   134,
-   28,
-   22
-  ],
-  "binh-dinh/banh-it-la-gai": [
-   64,
-   134,
-   36,
-   22
-  ],
-  "binh-dinh/bg-thanh-pho-qn": [
-   102,
-   134,
-   80,
-   22
-  ],
   "binh-dinh/non-ngua": [
-   184,
-   134,
+   90,
+   202,
    32,
    20
   ],
   "binh-dinh/banh-hoi": [
-   218,
-   134,
+   124,
+   202,
    32,
    20
   ],
   "binh-dinh/cha-ram": [
-   252,
-   134,
+   158,
+   202,
    36,
    20
   ],
   "binh-dinh/dua-xiem": [
-   290,
-   134,
+   196,
+   202,
    30,
    20
   ],
   "binh-dinh/cau-tre": [
-   322,
-   134,
+   228,
+   202,
    46,
    20
   ],
+  "binh-dinh/bg-bien-quy-nhon": [
+   276,
+   202,
+   126,
+   20
+  ],
   "binh-dinh/cau-vuot-dam": [
-   370,
-   134,
-   64,
-   16
+   404,
+   202,
+   80,
+   18
   ],
   "binh-dinh/banh-trang-nuoc-dua": [
-   436,
-   134,
-   28,
-   16
-  ],
-  "binh-dinh/bg-bien-quy-nhon": [
    0,
-   158,
-   100,
+   228,
+   28,
    16
   ]
  },
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "binh-dinh/bg-bien-quy-nhon",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-nui-vung-chua",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-dam-thi-nai",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-ruong-bd",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-doi-dua-xa",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-thanh-pho-qn",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-ghenh-da-xa-bd",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-may-bd",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-dinh/bg-nui-tay-son",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

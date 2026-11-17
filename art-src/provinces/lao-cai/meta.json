@@ -4,206 +4,206 @@
   "lao-cai/dai-phat-fansipan": [
    0,
    0,
-   52,
-   68
+   66,
+   86
   ],
   "lao-cai/pomu": [
-   54,
+   68,
    0,
-   32,
-   68
+   38,
+   86
   ],
   "lao-cai/hoang-a-tuong": [
-   88,
+   108,
    0,
-   64,
-   54
+   80,
+   68
   ],
   "lao-cai/lo-thao-qua": [
-   154,
-   0,
-   56,
-   42
-  ],
-  "lao-cai/nha-dao-do": [
-   212,
-   0,
-   60,
-   42
-  ],
-  "lao-cai/cap-treo": [
-   274,
-   0,
-   52,
-   40
-  ],
-  "lao-cai/chop-fansipan": [
-   328,
-   0,
-   40,
-   38
-  ],
-  "lao-cai/do-quyen": [
-   370,
-   0,
-   48,
-   38
-  ],
-  "lao-cai/cho-bac-ha": [
-   420,
-   0,
-   64,
-   36
-  ],
-  "lao-cai/bg-hoang-lien-son": [
+   190,
    0,
    70,
+   52
+  ],
+  "lao-cai/nha-dao-do": [
+   262,
+   0,
+   76,
+   52
+  ],
+  "lao-cai/cap-treo": [
+   340,
+   0,
+   66,
+   50
+  ],
+  "lao-cai/chop-fansipan": [
+   408,
+   0,
+   50,
+   48
+  ],
+  "lao-cai/cho-bac-ha": [
+   0,
+   88,
+   80,
+   46
+  ],
+  "lao-cai/do-quyen": [
+   82,
+   88,
+   60,
+   46
+  ],
+  "lao-cai/bg-hoang-lien-son": [
+   144,
+   88,
+   126,
+   46
+  ],
+  "lao-cai/ga-nui": [
+   272,
+   88,
+   80,
+   42
+  ],
+  "lao-cai/bg-cap-xa": [
+   354,
+   88,
+   110,
+   40
+  ],
+  "lao-cai/mo-apatit": [
+   0,
+   136,
+   80,
+   38
+  ],
+  "lao-cai/tau-muong-hoa": [
+   82,
+   136,
+   80,
+   38
+  ],
+  "lao-cai/bg-thi-tran": [
+   164,
+   136,
    100,
    36
   ],
-  "lao-cai/ga-nui": [
-   102,
-   70,
-   64,
+  "lao-cai/bg-ruong-bac-thang-lc": [
+   266,
+   136,
+   116,
    34
   ],
   "lao-cai/ngua-bac-ha": [
-   168,
-   70,
+   384,
+   136,
    40,
    32
   ],
-  "lao-cai/bg-cap-xa": [
-   210,
-   70,
-   88,
-   32
-  ],
-  "lao-cai/mo-apatit": [
-   300,
-   70,
-   64,
-   30
-  ],
-  "lao-cai/tau-muong-hoa": [
-   366,
-   70,
-   64,
-   30
-  ],
-  "lao-cai/bg-thi-tran": [
-   432,
-   70,
-   80,
-   30
-  ],
   "lao-cai/man-bac-ha": [
-   0,
-   108,
+   426,
+   136,
    46,
    28
   ],
+  "lao-cai/vuon-dau": [
+   0,
+   176,
+   76,
+   28
+  ],
   "lao-cai/lau-ca-hoi": [
-   48,
-   108,
+   78,
+   176,
    42,
    28
   ],
   "lao-cai/gui-dao": [
-   92,
-   108,
+   122,
+   176,
    32,
-   28
-  ],
-  "lao-cai/bg-bien-may": [
-   126,
-   108,
-   100,
    28
   ],
   "lao-cai/khan-dao": [
-   228,
-   108,
-   40,
-   26
+   156,
+   176,
+   46,
+   28
   ],
   "lao-cai/tho-cam": [
-   270,
-   108,
-   36,
-   26
+   204,
+   176,
+   40,
+   28
   ],
-  "lao-cai/bg-ruong-bac-thang-lc": [
-   308,
-   108,
-   92,
-   26
+  "lao-cai/bg-bien-may": [
+   246,
+   176,
+   100,
+   28
   ],
   "lao-cai/bg-thung-lung-muong-hoa": [
-   402,
-   108,
+   348,
+   176,
+   98,
+   28
+  ],
+  "lao-cai/bg-rung-thong-lc": [
+   0,
+   206,
+   90,
+   28
+  ],
+  "lao-cai/bai-da-co": [
    92,
-   26
+   206,
+   54,
+   24
+  ],
+  "lao-cai/xoi-ngu-sac": [
+   148,
+   206,
+   48,
+   24
+  ],
+  "lao-cai/bo-thao-qua": [
+   198,
+   206,
+   46,
+   24
   ],
   "lao-cai/rau-cai-meo": [
-   0,
-   138,
-   44,
+   246,
+   206,
+   46,
    24
   ],
   "lao-cai/bep-nuong-sapa": [
-   46,
-   138,
+   294,
+   206,
    32,
    24
   ],
-  "lao-cai/bg-rung-thong-lc": [
-   80,
-   138,
-   72,
-   24
-  ],
-  "lao-cai/bai-da-co": [
-   154,
-   138,
-   48,
-   22
-  ],
-  "lao-cai/bo-thao-qua": [
-   204,
-   138,
-   40,
-   22
-  ],
-  "lao-cai/vuon-dau": [
-   246,
-   138,
-   60,
-   22
-  ],
   "lao-cai/bg-suong": [
-   308,
-   138,
-   92,
-   22
-  ],
-  "lao-cai/xoi-ngu-sac": [
-   402,
-   138,
-   40,
-   20
-  ],
-  "lao-cai/lon-cap-nach": [
-   444,
-   138,
-   40,
-   18
+   328,
+   206,
+   102,
+   24
   ],
   "lao-cai/bg-ban-cat-cat": [
    0,
-   164,
-   72,
-   18
+   236,
+   90,
+   22
+  ],
+  "lao-cai/lon-cap-nach": [
+   92,
+   236,
+   46,
+   20
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "lao-cai/bg-hoang-lien-son",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-ruong-bac-thang-lc",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-bien-may",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-cap-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-thung-lung-muong-hoa",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-thi-tran",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-rung-thong-lc",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-suong",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lao-cai/bg-ban-cat-cat",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

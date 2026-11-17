@@ -4,206 +4,206 @@
   "lam-dong/hang-nga": [
    0,
    0,
-   52,
-   78
+   62,
+   92
   ],
   "lam-dong/linh-phuoc": [
-   54,
+   64,
    0,
-   52,
-   60
+   66,
+   76
   ],
   "lam-dong/domaine-marie": [
-   108,
+   132,
    0,
-   60,
-   52
+   76,
+   66
   ],
   "lam-dong/su-pham": [
-   170,
+   210,
    0,
-   68,
-   50
+   86,
+   62
   ],
   "lam-dong/biet-thu-phap": [
-   240,
-   0,
-   56,
-   48
-  ],
-  "lam-dong/nha-tho-con-ga": [
    298,
    0,
-   52,
-   42
+   70,
+   58
+  ],
+  "lam-dong/nha-tho-con-ga": [
+   370,
+   0,
+   66,
+   54
   ],
   "lam-dong/truc-lam": [
-   352,
    0,
-   60,
-   40
+   94,
+   76,
+   50
   ],
   "lam-dong/hang-thong": [
-   414,
-   0,
-   48,
-   40
-  ],
-  "lam-dong/cap-treo": [
-   0,
-   80,
-   52,
-   38
+   78,
+   94,
+   60,
+   48
   ],
   "lam-dong/dinh-bao-dai": [
-   54,
+   140,
+   94,
    80,
-   64,
-   36
+   46
+  ],
+  "lam-dong/cap-treo": [
+   222,
+   94,
+   66,
+   46
   ],
   "lam-dong/bg-thanh-pho-da-lat": [
-   120,
-   80,
+   290,
+   94,
+   100,
+   42
+  ],
+  "lam-dong/quan-gac-go": [
+   392,
+   94,
+   56,
+   40
+  ],
+  "lam-dong/ga-da-lat": [
+   0,
+   146,
+   86,
+   40
+  ],
+  "lam-dong/xe-ngua": [
+   88,
+   146,
+   62,
+   36
+  ],
+  "lam-dong/bg-doi-thong-xa": [
+   152,
+   146,
+   110,
+   36
+  ],
+  "lam-dong/bg-thac-datanla": [
+   264,
+   146,
+   90,
+   36
+  ],
+  "lam-dong/nha-kinh-hoa": [
+   356,
+   146,
    80,
    34
   ],
-  "lam-dong/quan-gac-go": [
-   202,
-   80,
-   44,
-   32
-  ],
-  "lam-dong/ga-da-lat": [
-   248,
-   80,
-   68,
-   32
-  ],
-  "lam-dong/bg-thung-lung": [
-   318,
-   80,
-   92,
-   32
-  ],
-  "lam-dong/xe-ngua": [
-   412,
-   80,
-   52,
-   30
-  ],
-  "lam-dong/bg-thac-datanla": [
-   0,
-   120,
-   72,
-   30
-  ],
-  "lam-dong/nha-kinh-hoa": [
-   74,
-   120,
-   64,
-   28
-  ],
   "lam-dong/mai-anh-dao": [
-   140,
-   120,
-   36,
-   28
+   438,
+   146,
+   46,
+   34
   ],
   "lam-dong/doi-che-bao-loc": [
-   178,
-   120,
-   64,
-   28
-  ],
-  "lam-dong/xe-jeep": [
-   244,
-   120,
-   48,
-   28
+   0,
+   188,
+   80,
+   34
   ],
   "lam-dong/bg-langbiang": [
-   294,
-   120,
-   92,
-   28
+   82,
+   188,
+   116,
+   34
   ],
-  "lam-dong/bg-doi-thong-xa": [
-   388,
-   120,
-   88,
+  "lam-dong/bg-thung-lung": [
+   200,
+   188,
+   92,
+   32
+  ],
+  "lam-dong/xe-jeep": [
+   294,
+   188,
+   50,
    28
   ],
   "lam-dong/bg-doi-che-xa": [
-   0,
-   152,
-   88,
+   346,
+   188,
+   92,
    28
   ],
+  "lam-dong/atiso": [
+   440,
+   188,
+   36,
+   26
+  ],
   "lam-dong/xe-hoa": [
-   90,
-   152,
+   0,
+   224,
    38,
    24
   ],
   "lam-dong/thuyen-thien-nga": [
-   130,
-   152,
+   40,
+   224,
    36,
    24
   ],
   "lam-dong/banh-trang-nuong": [
-   168,
-   152,
+   78,
+   224,
    36,
    24
   ],
+  "lam-dong/dau-tay": [
+   116,
+   224,
+   52,
+   24
+  ],
   "lam-dong/bg-ho-xuan-huong": [
-   206,
-   152,
+   170,
+   224,
    76,
    24
   ],
   "lam-dong/bg-nha-kinh-xa": [
-   284,
-   152,
+   248,
+   224,
    76,
    24
   ],
   "lam-dong/bg-may-ld": [
-   362,
-   152,
+   326,
+   224,
    66,
    24
   ],
   "lam-dong/dau-nanh": [
-   430,
-   152,
+   394,
+   224,
    28,
-   20
-  ],
-  "lam-dong/ken-tam": [
-   460,
-   152,
-   36,
-   20
-  ],
-  "lam-dong/atiso": [
-   0,
-   182,
-   28,
-   20
-  ],
-  "lam-dong/dau-tay": [
-   30,
-   182,
-   44,
    20
   ],
   "lam-dong/ca-tam": [
-   76,
-   182,
-   44,
-   18
+   424,
+   224,
+   52,
+   20
+  ],
+  "lam-dong/ken-tam": [
+   0,
+   250,
+   36,
+   20
   ]
  },
  "buildings": [
@@ -235,7 +235,7 @@
    "key": "lam-dong/thuyen-thien-nga",
    "name": "Thuyền thiên nga",
    "row": "front",
-   "pos": 4
+   "pos": 2
   },
   {
    "key": "lam-dong/nha-kinh-hoa",
@@ -247,7 +247,7 @@
    "key": "lam-dong/ca-tam",
    "name": "Cá tầm",
    "row": "front",
-   "pos": 7
+   "pos": 9
   },
   {
    "key": "lam-dong/linh-phuoc",
@@ -283,7 +283,7 @@
    "key": "lam-dong/xe-ngua",
    "name": "Xe ngựa",
    "row": "front",
-   "pos": 2
+   "pos": 4
   },
   {
    "key": "lam-dong/nha-tho-con-ga",
@@ -295,7 +295,7 @@
    "key": "lam-dong/quan-gac-go",
    "name": "Quán cà phê gác gỗ",
    "row": "front",
-   "pos": 9
+   "pos": 7
   },
   {
    "key": "lam-dong/biet-thu-phap",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "lam-dong/bg-langbiang",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-ho-xuan-huong",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-doi-thong-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-nha-kinh-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-thanh-pho-da-lat",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-thung-lung",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-doi-che-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-may-ld",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lam-dong/bg-thac-datanla",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

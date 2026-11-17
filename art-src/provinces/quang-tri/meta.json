@@ -4,206 +4,206 @@
   "quang-tri/vuon-cao-su": [
    0,
    0,
-   48,
+   60,
+   56
+  ],
+  "quang-tri/cot-co-hien-luong": [
+   62,
+   0,
+   40,
+   54
+  ],
+  "quang-tri/cay-phi-lao": [
+   104,
+   0,
+   66,
+   54
+  ],
+  "quang-tri/cau-dakrong": [
+   172,
+   0,
+   80,
+   52
+  ],
+  "quang-tri/thanh-co-qt": [
+   254,
+   0,
+   76,
+   52
+  ],
+  "quang-tri/nha-tranh-van-kieu": [
+   332,
+   0,
+   70,
    46
   ],
   "quang-tri/nhan-dan-loa": [
-   50,
+   404,
    0,
    20,
    44
   ],
-  "quang-tri/cot-co-hien-luong": [
-   72,
-   0,
-   32,
-   42
-  ],
-  "quang-tri/cau-dakrong": [
-   106,
-   0,
-   64,
-   42
-  ],
-  "quang-tri/cay-phi-lao": [
-   172,
-   0,
-   52,
-   42
-  ],
-  "quang-tri/thanh-co-qt": [
-   226,
-   0,
-   60,
-   42
-  ],
-  "quang-tri/nha-tranh-van-kieu": [
-   288,
-   0,
-   56,
-   36
-  ],
   "quang-tri/dao-con-co": [
-   346,
+   426,
    0,
-   60,
-   34
+   76,
+   42
   ],
   "quang-tri/nha-may-go": [
-   408,
    0,
-   60,
-   30
+   58,
+   76,
+   38
   ],
   "quang-tri/xuong-ca-phe": [
-   0,
-   48,
-   56,
-   30
+   78,
+   58,
+   70,
+   38
+  ],
+  "quang-tri/cho-phien-qt": [
+   150,
+   58,
+   76,
+   36
+  ],
+  "quang-tri/doi-ca-phe": [
+   228,
+   58,
+   76,
+   36
   ],
   "quang-tri/bo-doi-xe": [
+   306,
    58,
-   48,
-   44,
+   50,
+   32
+  ],
+  "quang-tri/bg-nui-truong-son": [
+   358,
+   58,
+   126,
+   32
+  ],
+  "quang-tri/dia-dao": [
+   0,
+   98,
+   70,
+   30
+  ],
+  "quang-tri/chao-bot": [
+   72,
+   98,
+   46,
    28
   ],
   "quang-tri/cot-moc-km-qt": [
-   104,
-   48,
+   120,
+   98,
    22,
    28
   ],
-  "quang-tri/cho-phien-qt": [
-   128,
-   48,
-   60,
-   28
-  ],
-  "quang-tri/doi-ca-phe": [
-   190,
-   48,
-   60,
-   28
-  ],
   "quang-tri/bao-ca-phe": [
-   252,
-   48,
-   40,
-   26
+   144,
+   98,
+   46,
+   28
   ],
-  "quang-tri/bg-nui-truong-son": [
-   294,
-   48,
-   100,
-   26
-  ],
-  "quang-tri/chao-bot": [
-   396,
-   48,
-   40,
-   24
-  ],
-  "quang-tri/dia-dao": [
-   438,
-   48,
-   56,
-   24
+  "quang-tri/bg-doi-khe-sanh": [
+   192,
+   98,
+   116,
+   28
   ],
   "quang-tri/hoa-sim": [
-   0,
-   80,
-   36,
+   310,
+   98,
+   38,
    24
   ],
   "quang-tri/bg-song-thach-han": [
-   38,
-   80,
-   100,
+   350,
+   98,
+   104,
    24
   ],
   "quang-tri/bg-song-ben-hai": [
-   140,
-   80,
+   0,
+   130,
    82,
    24
   ],
-  "quang-tri/bg-doi-khe-sanh": [
-   224,
-   80,
-   92,
+  "quang-tri/bg-ruong-qt": [
+   84,
+   130,
+   114,
    24
   ],
   "quang-tri/bg-may-qt": [
-   318,
-   80,
-   92,
+   200,
+   130,
+   96,
    24
   ],
   "quang-tri/thuyen-ben-hai": [
-   412,
-   80,
+   298,
+   130,
    38,
    20
   ],
   "quang-tri/banh-bot-loc": [
-   452,
-   80,
+   338,
+   130,
    38,
    20
   ],
   "quang-tri/ca-phe-phin": [
-   0,
-   106,
+   378,
+   130,
    28,
    20
   ],
   "quang-tri/non-qt": [
-   30,
-   106,
+   408,
+   130,
    28,
    20
   ],
-  "quang-tri/bg-ruong-qt": [
-   60,
-   106,
-   92,
+  "quang-tri/bg-bien-cua-tung": [
+   0,
+   156,
+   110,
    20
   ],
-  "quang-tri/bg-bien-cua-tung": [
-   154,
-   106,
-   100,
+  "quang-tri/bg-cat-trang": [
+   112,
+   156,
+   110,
    18
   ],
   "quang-tri/mu-tai-beo": [
-   256,
-   106,
+   224,
+   156,
    22,
    16
   ],
   "quang-tri/den-hoa-dang": [
-   280,
-   106,
+   248,
+   156,
    40,
    16
   ],
-  "quang-tri/bg-cat-trang": [
-   322,
-   106,
-   88,
+  "quang-tri/bg-lang-qt": [
+   290,
+   156,
+   90,
    16
   ],
-  "quang-tri/bg-lang-qt": [
-   412,
-   106,
-   72,
-   14
-  ],
   "quang-tri/hien-luong": [
-   0,
-   128,
-   64,
-   10
+   382,
+   156,
+   80,
+   12
   ]
  },
  "buildings": [
@@ -259,7 +259,7 @@
    "key": "quang-tri/bo-doi-xe",
    "name": "Xe đạp thồ hàng",
    "row": "front",
-   "pos": 3
+   "pos": 8
   },
   {
    "key": "quang-tri/hien-luong",
@@ -271,7 +271,7 @@
    "key": "quang-tri/mu-tai-beo",
    "name": "Mũ tai bèo",
    "row": "front",
-   "pos": 8
+   "pos": 3
   },
   {
    "key": "quang-tri/vuon-cao-su",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "quang-tri/bg-song-thach-han",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-song-ben-hai",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-doi-khe-sanh",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-nui-truong-son",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-bien-cua-tung",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-ruong-qt",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-cat-trang",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-may-qt",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-tri/bg-lang-qt",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

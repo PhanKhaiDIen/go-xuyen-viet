@@ -4,206 +4,206 @@
   "ha-nam/khu-do-thi": [
    0,
    0,
-   52,
-   48
+   66,
+   60
   ],
   "ha-nam/lo-voi": [
-   54,
+   68,
    0,
-   52,
-   44
+   66,
+   54
   ],
   "ha-nam/xi-mang": [
-   108,
+   136,
    0,
-   52,
-   42
+   66,
+   52
   ],
   "ha-nam/mo-da": [
-   162,
+   204,
    0,
-   64,
-   40
-  ],
-  "ha-nam/trong-doi-tam": [
-   228,
-   0,
-   60,
-   40
+   80,
+   50
   ],
   "ha-nam/lua-nha-xa": [
-   290,
+   286,
    0,
-   60,
-   40
-  ],
-  "ha-nam/may-tre": [
-   352,
-   0,
-   56,
-   40
+   76,
+   50
   ],
   "ha-nam/den-tran-thuong": [
-   410,
+   364,
    0,
-   64,
-   40
+   80,
+   50
   ],
   "ha-nam/cot-kinh": [
    0,
-   50,
-   60,
-   38
+   62,
+   76,
+   48
+  ],
+  "ha-nam/trong-doi-tam": [
+   78,
+   62,
+   76,
+   48
+  ],
+  "ha-nam/may-tre": [
+   156,
+   62,
+   70,
+   48
   ],
   "ha-nam/ben-tam-chuc": [
+   228,
    62,
-   50,
-   54,
-   36
+   68,
+   46
   ],
   "ha-nam/vo-be": [
-   118,
-   50,
-   52,
-   34
+   298,
+   62,
+   66,
+   42
   ],
   "ha-nam/bg-kem-trong": [
-   172,
-   50,
-   88,
-   34
+   366,
+   62,
+   110,
+   42
+  ],
+  "ha-nam/ga-phu-ly": [
+   0,
+   112,
+   80,
+   40
+  ],
+  "ha-nam/bg-nui-tam-chuc": [
+   82,
+   112,
+   126,
+   40
   ],
   "ha-nam/xe-ben": [
-   262,
-   50,
-   56,
-   32
+   210,
+   112,
+   66,
+   36
+  ],
+  "ha-nam/lua-phoi": [
+   278,
+   112,
+   60,
+   36
+  ],
+  "ha-nam/nha-ba-kien": [
+   340,
+   112,
+   76,
+   36
+  ],
+  "ha-nam/leu-chi-pheo": [
+   418,
+   112,
+   60,
+   36
   ],
   "ha-nam/banh-cuon-cha": [
-   320,
-   50,
+   0,
+   154,
    44,
    32
   ],
-  "ha-nam/ga-phu-ly": [
-   366,
+  "ha-nam/bg-mo-da-xa": [
+   46,
+   154,
+   110,
+   32
+  ],
+  "ha-nam/che-chen": [
+   158,
+   154,
    50,
-   64,
-   32
-  ],
-  "ha-nam/bg-nui-tam-chuc": [
-   0,
-   90,
-   100,
-   32
-  ],
-  "ha-nam/nha-ba-kien": [
-   102,
-   90,
-   60,
    30
   ],
-  "ha-nam/leu-chi-pheo": [
-   164,
-   90,
-   48,
-   30
+  "ha-nam/ben-do": [
+   210,
+   154,
+   80,
+   28
   ],
-  "ha-nam/lua-phoi": [
-   214,
-   90,
+  "ha-nam/chuoi-ngu": [
+   292,
+   154,
+   46,
+   28
+  ],
+  "ha-nam/sap-trong": [
+   340,
+   154,
    48,
    28
   ],
-  "ha-nam/ro-ra": [
-   264,
-   90,
-   44,
-   26
+  "ha-nam/bg-ngu-dong-son": [
+   390,
+   154,
+   110,
+   28
   ],
-  "ha-nam/sap-trong": [
-   310,
-   90,
-   44,
-   26
-  ],
-  "ha-nam/che-chen": [
-   356,
-   90,
-   44,
-   26
-  ],
-  "ha-nam/bg-mo-da-xa": [
-   402,
-   90,
-   88,
-   26
-  ],
-  "ha-nam/chuoi-ngu": [
+  "ha-nam/bg-nui-xa": [
    0,
-   124,
-   40,
-   24
+   188,
+   126,
+   28
+  ],
+  "ha-nam/ro-ra": [
+   128,
+   188,
+   44,
+   26
   ],
   "ha-nam/ca-kho": [
-   42,
-   124,
-   44,
-   24
+   174,
+   188,
+   50,
+   26
   ],
   "ha-nam/ruou": [
-   88,
-   124,
+   226,
+   188,
    26,
    24
   ],
-  "ha-nam/ben-do": [
-   116,
-   124,
-   64,
-   22
+  "ha-nam/bg-song-day": [
+   254,
+   188,
+   126,
+   24
   ],
-  "ha-nam/bg-ngu-dong-son": [
-   182,
-   124,
-   88,
-   22
-  ],
-  "ha-nam/bg-nui-xa": [
-   272,
-   124,
-   100,
-   22
+  "ha-nam/bg-nha-may-xa": [
+   382,
+   188,
+   90,
+   24
   ],
   "ha-nam/thuyen-tam-chuc": [
-   374,
-   124,
+   0,
+   218,
    44,
    20
   ],
-  "ha-nam/bg-song-day": [
-   0,
-   150,
-   100,
-   20
-  ],
-  "ha-nam/bg-nha-may-xa": [
-   102,
-   150,
-   72,
+  "ha-nam/bg-ho-tam-chuc": [
+   46,
+   218,
+   112,
    20
   ],
   "ha-nam/bg-dong-chiem": [
-   176,
-   150,
+   160,
+   218,
    100,
    20
-  ],
-  "ha-nam/bg-ho-tam-chuc": [
-   278,
-   150,
-   100,
-   18
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "ha-nam/bg-nui-tam-chuc",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-ho-tam-chuc",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-ngu-dong-son",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-song-day",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-kem-trong",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-mo-da-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-nha-may-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-nui-xa",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-nam/bg-dong-chiem",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

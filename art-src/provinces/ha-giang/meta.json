@@ -4,206 +4,206 @@
   "ha-giang/lung-cu": [
    0,
    0,
-   36,
-   74
+   46,
+   92
   ],
   "ha-giang/cho-ngua": [
-   38,
+   48,
    0,
-   44,
-   60
+   54,
+   76
   ],
   "ha-giang/bg-nui-tai-meo": [
-   84,
+   104,
    0,
-   100,
-   42
+   126,
+   52
   ],
   "ha-giang/deo-ma-pi-leng": [
-   186,
+   232,
    0,
-   60,
-   40
+   76,
+   50
   ],
   "ha-giang/truong-vung-cao": [
-   248,
-   0,
-   60,
-   40
-  ],
-  "ha-giang/ruou-ngo": [
    310,
    0,
-   56,
-   38
+   76,
+   50
+  ],
+  "ha-giang/ruou-ngo": [
+   388,
+   0,
+   70,
+   48
   ],
   "ha-giang/homestay": [
-   368,
    0,
-   56,
-   38
+   94,
+   70,
+   48
   ],
   "ha-giang/kho-ngo": [
-   426,
+   72,
+   94,
+   56,
+   46
+  ],
+  "ha-giang/nha-trinh-tuong": [
+   130,
+   94,
+   76,
+   44
+  ],
+  "ha-giang/det-lanh": [
+   208,
+   94,
+   76,
+   42
+  ],
+  "ha-giang/vuong": [
+   286,
+   94,
+   80,
+   42
+  ],
+  "ha-giang/bg-deo-xa": [
+   368,
+   94,
+   98,
+   40
+  ],
+  "ha-giang/nui-doi-quan-ba": [
    0,
-   44,
+   144,
+   80,
+   38
+  ],
+  "ha-giang/khen": [
+   82,
+   144,
+   32,
    36
   ],
   "ha-giang/bg-nho-que": [
-   0,
-   76,
-   92,
-   36
-  ],
-  "ha-giang/bg-deo-xa": [
+   116,
+   144,
    94,
-   76,
-   88,
    36
   ],
-  "ha-giang/det-lanh": [
-   184,
-   76,
-   60,
-   34
-  ],
-  "ha-giang/vuong": [
-   246,
-   76,
-   64,
-   34
-  ],
-  "ha-giang/nha-trinh-tuong": [
-   312,
-   76,
-   60,
+  "ha-giang/bg-ban-xa": [
+   212,
+   144,
+   90,
    34
   ],
   "ha-giang/xe-may-co": [
-   374,
-   76,
-   48,
+   304,
+   144,
+   50,
    32
   ],
-  "ha-giang/khen": [
-   424,
-   76,
-   28,
+  "ha-giang/doi-tam-giac-mach": [
+   356,
+   144,
+   80,
    32
   ],
   "ha-giang/ngua-tho": [
-   454,
-   76,
+   438,
+   144,
    42,
    32
   ],
-  "ha-giang/bg-ruong-ngo": [
+  "ha-giang/vay-xoe": [
    0,
-   114,
+   184,
+   52,
+   32
+  ],
+  "ha-giang/cho-phien": [
+   54,
+   184,
+   60,
+   32
+  ],
+  "ha-giang/bg-ruong-ngo": [
+   116,
+   184,
    70,
    32
   ],
-  "ha-giang/nui-doi-quan-ba": [
-   72,
-   114,
-   64,
+  "ha-giang/thang-co": [
+   188,
+   184,
+   52,
    30
   ],
   "ha-giang/bo-vang": [
-   138,
-   114,
+   242,
+   184,
    44,
    28
   ],
   "ha-giang/banh-tam-giac": [
+   288,
    184,
-   114,
-   44,
+   46,
    28
   ],
   "ha-giang/gui-ngo": [
-   230,
-   114,
+   336,
+   184,
    26,
    28
   ],
-  "ha-giang/vay-xoe": [
-   258,
-   114,
-   44,
-   28
-  ],
-  "ha-giang/cho-phien": [
-   304,
-   114,
-   52,
-   28
-  ],
   "ha-giang/bg-may-nui": [
-   358,
-   114,
+   364,
+   184,
    84,
    28
   ],
-  "ha-giang/bg-ban-xa": [
+  "ha-giang/bg-nui-doi": [
    0,
-   148,
-   72,
-   28
-  ],
-  "ha-giang/doi-tam-giac-mach": [
-   74,
-   148,
-   64,
+   218,
+   100,
    26
   ],
-  "ha-giang/thang-co": [
-   140,
-   148,
-   44,
+  "ha-giang/bg-cot-co-xa": [
+   102,
+   218,
+   56,
    26
   ],
   "ha-giang/de-nui": [
-   186,
-   148,
+   160,
+   218,
    44,
    24
   ],
   "ha-giang/cu-ngo": [
-   232,
-   148,
+   206,
+   218,
    30,
    24
   ],
   "ha-giang/bg-hoa-xa": [
-   264,
-   148,
+   238,
+   218,
    74,
    24
   ],
-  "ha-giang/bg-nui-doi": [
-   340,
-   148,
-   80,
-   22
-  ],
   "ha-giang/rao-da": [
-   422,
-   148,
+   314,
+   218,
    52,
    20
   ],
-  "ha-giang/bg-cot-co-xa": [
-   0,
-   178,
-   44,
-   20
-  ],
   "ha-giang/pho-co-dong-van": [
-   46,
-   178,
-   64,
-   16
+   368,
+   218,
+   80,
+   18
   ]
  },
  "buildings": [
@@ -217,7 +217,7 @@
    "key": "ha-giang/deo-ma-pi-leng",
    "name": "Đèo Mã Pí Lèng",
    "row": "back",
-   "pos": 5
+   "pos": 3
   },
   {
    "key": "ha-giang/bo-vang",
@@ -229,13 +229,13 @@
    "key": "ha-giang/kho-ngo",
    "name": "Kho ngô trên sàn",
    "row": "back",
-   "pos": 7
+   "pos": 1
   },
   {
    "key": "ha-giang/banh-tam-giac",
    "name": "Bánh tam giác mạch",
    "row": "front",
-   "pos": 4
+   "pos": 9
   },
   {
    "key": "ha-giang/det-lanh",
@@ -265,7 +265,7 @@
    "key": "ha-giang/vuong",
    "name": "Dinh thự họ Vương",
    "row": "back",
-   "pos": 3
+   "pos": 5
   },
   {
    "key": "ha-giang/khen",
@@ -295,7 +295,7 @@
    "key": "ha-giang/de-nui",
    "name": "Đàn dê núi",
    "row": "front",
-   "pos": 9
+   "pos": 4
   },
   {
    "key": "ha-giang/cho-ngua",
@@ -313,7 +313,7 @@
    "key": "ha-giang/pho-co-dong-van",
    "name": "Phố cổ Đồng Văn",
    "row": "back",
-   "pos": 1
+   "pos": 7
   },
   {
    "key": "ha-giang/vay-xoe",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "ha-giang/bg-nui-tai-meo",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-nui-doi",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-nho-que",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-ruong-ngo",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-may-nui",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-ban-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-deo-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-cot-co-xa",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-giang/bg-hoa-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

@@ -4,206 +4,206 @@
   "binh-thuan/thap-nuoc-pt": [
    0,
    0,
-   36,
-   72
+   44,
+   90
   ],
   "binh-thuan/ke-ga": [
-   38,
+   46,
    0,
-   40,
-   70
+   50,
+   88
   ],
   "binh-thuan/po-sah-inu": [
-   80,
+   98,
    0,
-   60,
-   56
+   76,
+   70
   ],
   "binh-thuan/nha-dai-raglai": [
-   142,
+   176,
    0,
-   60,
-   42
+   76,
+   52
   ],
   "binh-thuan/tuong-phat-nam-ta-cu": [
-   204,
+   254,
    0,
-   64,
-   40
+   80,
+   50
   ],
   "binh-thuan/lo-say-ca": [
-   270,
+   336,
    0,
-   60,
-   38
+   76,
+   48
   ],
   "binh-thuan/suoi-tien": [
-   332,
+   414,
    0,
-   60,
-   36
+   76,
+   44
   ],
   "binh-thuan/tram-van-dieu": [
-   394,
    0,
-   56,
-   36
+   92,
+   70,
+   44
   ],
   "binh-thuan/nha-thung-nuoc-mam": [
-   452,
-   0,
-   60,
-   34
+   72,
+   92,
+   76,
+   42
   ],
   "binh-thuan/lang-chai-mui-ne": [
-   0,
-   74,
-   64,
-   30
+   150,
+   92,
+   80,
+   38
   ],
   "binh-thuan/bg-nui-ta-cu": [
-   66,
-   74,
+   232,
    92,
-   30
+   116,
+   36
+  ],
+  "binh-thuan/vuon-thanh-long": [
+   350,
+   92,
+   76,
+   34
+  ],
+  "binh-thuan/ho-bau-trang": [
+   428,
+   92,
+   80,
+   32
+  ],
+  "binh-thuan/bg-thanh-pho-pt": [
+   0,
+   138,
+   100,
+   32
   ],
   "binh-thuan/xe-cho-thanh-long": [
-   160,
-   74,
+   102,
+   138,
    44,
    28
   ],
   "binh-thuan/xe-jeep": [
-   206,
-   74,
-   48,
+   148,
+   138,
+   52,
    28
   ],
-  "binh-thuan/vuon-thanh-long": [
-   256,
-   74,
-   60,
+  "binh-thuan/bg-doi-cat-do": [
+   202,
+   138,
+   126,
    28
   ],
-  "binh-thuan/ho-bau-trang": [
-   318,
-   74,
-   64,
+  "binh-thuan/bg-ghenh-da-bt": [
+   330,
+   138,
+   96,
+   28
+  ],
+  "binh-thuan/dieu-luot-van": [
+   428,
+   138,
+   50,
    26
   ],
-  "binh-thuan/bg-thanh-pho-pt": [
-   384,
-   74,
+  "binh-thuan/lau-tha": [
+   0,
+   172,
+   50,
+   24
+  ],
+  "binh-thuan/doi-cat-mui-ne": [
+   52,
+   172,
    80,
-   26
+   24
   ],
   "binh-thuan/vong-dua": [
-   466,
-   74,
+   134,
+   172,
    40,
+   24
+  ],
+  "binh-thuan/nuoc-mam": [
+   176,
+   172,
+   40,
+   24
+  ],
+  "binh-thuan/bg-doi-cat-trang": [
+   218,
+   172,
+   116,
+   24
+  ],
+  "binh-thuan/bg-canh-dong-thanh-long": [
+   336,
+   172,
+   106,
    24
   ],
   "binh-thuan/bg-may-bt": [
    0,
-   106,
-   92,
+   198,
+   98,
    24
-  ],
-  "binh-thuan/bg-ghenh-da-bt": [
-   94,
-   106,
-   80,
-   24
-  ],
-  "binh-thuan/bg-doi-cat-do": [
-   176,
-   106,
-   100,
-   22
-  ],
-  "binh-thuan/bg-canh-dong-thanh-long": [
-   278,
-   106,
-   92,
-   22
-  ],
-  "binh-thuan/dieu-luot-van": [
-   372,
-   106,
-   40,
-   20
-  ],
-  "binh-thuan/lau-tha": [
-   414,
-   106,
-   40,
-   20
   ],
   "binh-thuan/goi-ca-mai": [
-   456,
-   106,
+   100,
+   198,
    34,
    20
   ],
   "binh-thuan/thung-da-ca": [
-   0,
-   132,
+   136,
+   198,
    32,
    20
   ],
   "binh-thuan/thanh-long": [
-   34,
-   132,
+   170,
+   198,
    28,
    20
   ],
-  "binh-thuan/nuoc-mam": [
-   64,
-   132,
-   32,
-   20
-  ],
-  "binh-thuan/bg-doi-cat-trang": [
-   98,
-   132,
-   92,
-   20
-  ],
-  "binh-thuan/doi-cat-mui-ne": [
-   192,
-   132,
-   64,
-   18
-  ],
   "binh-thuan/lau-dai-cat": [
-   258,
-   132,
-   32,
+   200,
+   198,
+   36,
+   20
+  ],
+  "binh-thuan/bg-dao-phu-quy": [
+   238,
+   198,
+   100,
+   20
+  ],
+  "binh-thuan/bg-bien-mui-ne": [
+   340,
+   198,
+   126,
    18
   ],
   "binh-thuan/van-truot-cat": [
-   292,
-   132,
-   36,
+   468,
+   198,
+   40,
    16
   ],
   "binh-thuan/rua-bien": [
-   330,
-   132,
+   0,
+   224,
    34,
    16
-  ],
-  "binh-thuan/bg-dao-phu-quy": [
-   366,
-   132,
-   80,
-   16
-  ],
-  "binh-thuan/bg-bien-mui-ne": [
-   0,
-   154,
-   100,
-   14
   ]
  },
  "buildings": [
@@ -223,7 +223,7 @@
    "key": "binh-thuan/lau-tha",
    "name": "Lẩu thả",
    "row": "front",
-   "pos": 6
+   "pos": 8
   },
   {
    "key": "binh-thuan/doi-cat-mui-ne",
@@ -271,7 +271,7 @@
    "key": "binh-thuan/rua-bien",
    "name": "Rùa biển",
    "row": "front",
-   "pos": 8
+   "pos": 6
   },
   {
    "key": "binh-thuan/tram-van-dieu",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "binh-thuan/bg-doi-cat-do",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-doi-cat-trang",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-bien-mui-ne",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-nui-ta-cu",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-dao-phu-quy",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-canh-dong-thanh-long",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-thanh-pho-pt",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-may-bt",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "binh-thuan/bg-ghenh-da-bt",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

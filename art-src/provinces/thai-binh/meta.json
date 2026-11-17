@@ -4,206 +4,206 @@
   "thai-binh/nha-tho": [
    0,
    0,
-   52,
-   54
+   66,
+   68
   ],
   "thai-binh/nha-may-dien": [
-   54,
+   68,
    0,
-   52,
-   46
-  ],
-  "thai-binh/bao-tang": [
-   108,
-   0,
-   64,
-   42
+   66,
+   58
   ],
   "thai-binh/lo-gach": [
-   174,
+   136,
    0,
-   52,
-   42
+   66,
+   54
+  ],
+  "thai-binh/bao-tang": [
+   204,
+   0,
+   80,
+   52
   ],
   "thai-binh/nha-van-hoa": [
-   228,
+   286,
    0,
-   64,
+   80,
+   52
+  ],
+  "thai-binh/loa-lang": [
+   368,
+   0,
+   30,
+   50
+  ],
+  "thai-binh/chua-keo": [
+   400,
+   0,
+   80,
+   46
+  ],
+  "thai-binh/tram-bom": [
+   0,
+   70,
+   70,
+   44
+  ],
+  "thai-binh/bg-phi-lao": [
+   72,
+   70,
+   98,
+   44
+  ],
+  "thai-binh/truong-lang": [
+   172,
+   70,
+   80,
    42
   ],
   "thai-binh/bu-nhin": [
-   294,
-   0,
-   32,
+   254,
+   70,
+   34,
    40
   ],
-  "thai-binh/loa-lang": [
-   328,
-   0,
-   24,
+  "thai-binh/lau-bach-thuan": [
+   290,
+   70,
+   70,
    40
   ],
-  "thai-binh/bg-phi-lao": [
-   354,
-   0,
-   88,
-   40
+  "thai-binh/den-mau": [
+   362,
+   70,
+   76,
+   38
   ],
-  "thai-binh/chua-keo": [
-   444,
+  "thai-binh/bg-dien-cao-the": [
    0,
-   64,
+   116,
+   76,
    38
   ],
   "thai-binh/choi-vit": [
-   0,
-   56,
+   78,
+   116,
    44,
    36
   ],
   "thai-binh/dong-rom": [
+   124,
+   116,
    46,
-   56,
-   44,
    36
   ],
-  "thai-binh/tram-bom": [
-   92,
-   56,
-   56,
-   34
+  "thai-binh/cho-que": [
+   172,
+   116,
+   80,
+   36
   ],
-  "thai-binh/truong-lang": [
-   150,
-   56,
-   64,
-   34
+  "thai-binh/may-gat": [
+   254,
+   116,
+   70,
+   36
+  ],
+  "thai-binh/kho-thoc": [
+   326,
+   116,
+   80,
+   32
   ],
   "thai-binh/canh-ca": [
-   216,
-   56,
+   408,
+   116,
    44,
    32
   ],
-  "thai-binh/lau-bach-thuan": [
-   262,
-   56,
-   56,
+  "thai-binh/det-chieu": [
+   0,
+   156,
+   66,
    32
   ],
   "thai-binh/bg-canh-co": [
-   320,
-   56,
+   68,
+   156,
    70,
    32
   ],
   "thai-binh/xe-lua": [
-   392,
+   140,
+   156,
+   50,
+   30
+  ],
+  "thai-binh/cang-ca": [
+   192,
+   156,
+   80,
+   30
+  ],
+  "thai-binh/may-cay": [
+   274,
+   156,
    56,
-   48,
-   30
+   28
   ],
-  "thai-binh/den-mau": [
-   442,
-   56,
-   60,
-   30
-  ],
-  "thai-binh/may-gat": [
-   0,
-   94,
-   56,
-   30
-  ],
-  "thai-binh/bg-dien-cao-the": [
-   58,
-   94,
-   60,
-   30
-  ],
-  "thai-binh/cho-que": [
-   120,
-   94,
-   64,
+  "thai-binh/banh-cay": [
+   332,
+   156,
+   50,
    28
   ],
   "thai-binh/bg-dong-rom-xa": [
-   186,
-   94,
-   80,
+   384,
+   156,
+   82,
    28
-  ],
-  "thai-binh/kho-thoc": [
-   268,
-   94,
-   64,
-   26
-  ],
-  "thai-binh/det-chieu": [
-   334,
-   94,
-   52,
-   26
-  ],
-  "thai-binh/banh-cay": [
-   388,
-   94,
-   44,
-   26
-  ],
-  "thai-binh/cang-ca": [
-   434,
-   94,
-   64,
-   24
   ],
   "thai-binh/bg-lua-chin": [
    0,
-   126,
+   190,
    70,
    24
   ],
   "thai-binh/bg-de": [
    72,
-   126,
+   190,
    62,
    24
   ],
-  "thai-binh/may-cay": [
+  "thai-binh/trau": [
    136,
-   126,
-   44,
+   190,
+   56,
    22
   ],
   "thai-binh/phoi-thoc": [
-   182,
-   126,
+   194,
+   190,
    42,
    20
   ],
   "thai-binh/bg-kenh": [
-   226,
-   126,
+   238,
+   190,
    68,
    20
   ],
   "thai-binh/bg-lua-xanh": [
-   296,
-   126,
+   308,
+   190,
    68,
    20
   ],
   "thai-binh/bg-bien-dong-chau": [
-   366,
-   126,
+   378,
+   190,
    64,
    20
-  ],
-  "thai-binh/trau": [
-   432,
-   126,
-   44,
-   18
   ]
  },
  "buildings": [
@@ -223,13 +223,13 @@
    "key": "thai-binh/bu-nhin",
    "name": "Bù nhìn rơm",
    "row": "front",
-   "pos": 6
+   "pos": 0
   },
   {
    "key": "thai-binh/den-mau",
    "name": "Đền Mẫu Thái Bình",
    "row": "back",
-   "pos": 7
+   "pos": 10
   },
   {
    "key": "thai-binh/phoi-thoc",
@@ -301,7 +301,7 @@
    "key": "thai-binh/cho-que",
    "name": "Chợ quê",
    "row": "back",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "thai-binh/det-chieu",
@@ -331,7 +331,7 @@
    "key": "thai-binh/banh-cay",
    "name": "Bánh cáy làng Nguyễn",
    "row": "front",
-   "pos": 0
+   "pos": 6
   },
   {
    "key": "thai-binh/nha-may-dien",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "thai-binh/bg-lua-chin",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-dong-rom-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-phi-lao",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-de",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-kenh",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-canh-co",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-dien-cao-the",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-lua-xanh",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-binh/bg-bien-dong-chau",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

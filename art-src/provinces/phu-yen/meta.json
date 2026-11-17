@@ -4,205 +4,205 @@
   "phu-yen/thap-nhan": [
    0,
    0,
-   44,
-   56
+   56,
+   70
   ],
   "phu-yen/mang-lang": [
-   46,
+   58,
    0,
-   52,
-   48
+   66,
+   60
   ],
   "phu-yen/ganh-da-dia": [
-   100,
+   126,
    0,
-   64,
-   38
+   80,
+   48
   ],
   "phu-yen/nha-go-ven-bien": [
-   166,
+   208,
    0,
-   60,
-   36
+   76,
+   44
   ],
   "phu-yen/nui-da-bia-anh": [
-   228,
-   0,
-   48,
-   36
-  ],
-  "phu-yen/tau-ca-ngu": [
-   278,
-   0,
-   64,
-   34
-  ],
-  "phu-yen/quan-la-ven-dam": [
-   344,
+   286,
    0,
    60,
-   30
+   44
+  ],
+  "phu-yen/tau-ca-ngu": [
+   348,
+   0,
+   80,
+   42
+  ],
+  "phu-yen/cho-ca-ngu": [
+   430,
+   0,
+   80,
+   36
+  ],
+  "phu-yen/quan-la-ven-dam": [
+   0,
+   72,
+   76,
+   36
   ],
   "phu-yen/bg-nui-da-bia-xa": [
-   406,
-   0,
+   78,
+   72,
+   100,
+   36
+  ],
+  "phu-yen/doi-hoa-vang": [
+   180,
+   72,
+   80,
+   34
+  ],
+  "phu-yen/canh-dong-tuy-hoa": [
+   262,
+   72,
    80,
    30
   ],
+  "phu-yen/be-ca-vinh": [
+   344,
+   72,
+   80,
+   28
+  ],
   "phu-yen/xe-may-cho-ca": [
-   0,
-   58,
+   426,
+   72,
    46,
    28
   ],
-  "phu-yen/cho-ca-ngu": [
-   48,
-   58,
-   64,
+  "phu-yen/bg-doi-co-xanh": [
+   0,
+   110,
+   116,
+   28
+  ],
+  "phu-yen/bg-vinh-xuan-dai": [
+   118,
+   110,
+   110,
    28
   ],
   "phu-yen/bg-ghenh-da-xa-py": [
-   114,
-   58,
+   230,
+   110,
    70,
    28
   ],
-  "phu-yen/doi-hoa-vang": [
-   186,
-   58,
-   64,
-   26
+  "phu-yen/choi-dam": [
+   302,
+   110,
+   56,
+   24
   ],
-  "phu-yen/be-ca-vinh": [
-   252,
-   58,
-   64,
+  "phu-yen/chao-hau": [
+   360,
+   110,
+   44,
    24
   ],
   "phu-yen/ca-ngu": [
-   318,
-   58,
+   406,
+   110,
    42,
    24
   ],
+  "phu-yen/cau-da-rang": [
+   0,
+   140,
+   80,
+   24
+  ],
   "phu-yen/banh-canh-he": [
-   362,
-   58,
+   82,
+   140,
    36,
    24
   ],
-  "phu-yen/canh-dong-tuy-hoa": [
-   400,
-   58,
-   64,
-   24
-  ],
   "phu-yen/mat-ca-ngu": [
-   466,
-   58,
+   120,
+   140,
    38,
    24
   ],
   "phu-yen/bg-dam-o-loan": [
-   0,
-   88,
+   160,
+   140,
    90,
    24
   ],
   "phu-yen/bg-song-da-rang": [
-   92,
+   252,
+   140,
    88,
-   88,
-   24
-  ],
-  "phu-yen/bg-vinh-xuan-dai": [
-   182,
-   88,
-   92,
    24
   ],
   "phu-yen/bg-may-py": [
-   276,
-   88,
+   342,
+   140,
    84,
    24
   ],
-  "phu-yen/bg-doi-co-xanh": [
-   362,
-   88,
-   92,
-   22
-  ],
-  "phu-yen/thuyen-dam": [
-   456,
-   88,
+  "phu-yen/da-luc-giac": [
+   428,
+   140,
    40,
    20
   ],
-  "phu-yen/choi-dam": [
-   0,
-   114,
-   44,
+  "phu-yen/thuyen-dam": [
+   470,
+   140,
+   40,
    20
   ],
-  "phu-yen/chao-hau": [
-   46,
-   114,
-   36,
+  "phu-yen/hoa-vang": [
+   0,
+   166,
+   40,
    20
   ],
   "phu-yen/so-huyet": [
-   84,
-   114,
+   42,
+   166,
    36,
    20
   ],
   "phu-yen/dan-da": [
-   122,
-   114,
+   80,
+   166,
    48,
    20
   ],
   "phu-yen/bg-bien-py": [
-   172,
-   114,
+   130,
+   166,
    88,
    20
   ],
-  "phu-yen/cau-da-rang": [
-   262,
-   114,
-   64,
-   18
-  ],
-  "phu-yen/da-luc-giac": [
-   328,
-   114,
-   32,
-   16
-  ],
-  "phu-yen/hoa-vang": [
-   362,
-   114,
-   32,
-   16
+  "phu-yen/bg-thanh-pho-tuy-hoa": [
+   220,
+   166,
+   100,
+   20
   ],
   "phu-yen/vo-oc": [
-   396,
-   114,
+   322,
+   166,
    28,
    16
   ],
   "phu-yen/sao-bien": [
-   426,
-   114,
+   352,
+   166,
    28,
-   16
-  ],
-  "phu-yen/bg-thanh-pho-tuy-hoa": [
-   0,
-   136,
-   80,
    16
   ]
  },
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "phu-yen/bg-bien-py",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-dam-o-loan",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-song-da-rang",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-nui-da-bia-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-doi-co-xanh",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-vinh-xuan-dai",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-thanh-pho-tuy-hoa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-may-py",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-yen/bg-ghenh-da-xa-py",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

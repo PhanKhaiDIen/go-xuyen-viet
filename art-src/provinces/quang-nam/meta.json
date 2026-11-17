@@ -4,205 +4,205 @@
   "quang-nam/my-son": [
    0,
    0,
-   52,
-   52
+   66,
+   66
   ],
   "quang-nam/xuong-moc-kim-bong": [
-   54,
+   68,
    0,
-   56,
-   42
-  ],
-  "quang-nam/tiem-den-long": [
-   112,
-   0,
-   56,
-   40
+   70,
+   52
   ],
   "quang-nam/hoi-quan": [
-   170,
+   140,
    0,
-   60,
-   40
+   76,
+   50
+  ],
+  "quang-nam/tiem-den-long": [
+   218,
+   0,
+   70,
+   48
   ],
   "quang-nam/chua-cau": [
-   232,
+   290,
    0,
-   64,
-   40
+   80,
+   48
   ],
   "quang-nam/tiem-may": [
-   298,
+   372,
    0,
-   52,
-   36
+   66,
+   46
   ],
   "quang-nam/nha-co-hoi-an": [
-   352,
    0,
-   60,
-   36
+   68,
+   76,
+   46
   ],
   "quang-nam/lo-cao-lau": [
-   414,
-   0,
-   52,
-   36
+   78,
+   68,
+   66,
+   46
   ],
   "quang-nam/rung-dua-bay-mau": [
-   0,
-   54,
-   56,
-   36
+   146,
+   68,
+   70,
+   44
   ],
   "quang-nam/gian-hoa-giay": [
-   58,
-   54,
-   52,
-   36
+   218,
+   68,
+   66,
+   44
   ],
   "quang-nam/quan-tre-bien": [
-   112,
-   54,
-   60,
+   286,
+   68,
+   76,
+   42
+  ],
+  "quang-nam/lang-rau-tra-que": [
+   364,
+   68,
+   80,
+   40
+  ],
+  "quang-nam/cau-den-long": [
+   0,
+   116,
+   80,
    34
   ],
   "quang-nam/xe-banh-mi": [
-   174,
-   54,
+   82,
+   116,
    38,
    32
   ],
-  "quang-nam/lang-rau-tra-que": [
-   214,
-   54,
-   64,
+  "quang-nam/bg-rung-dua-xa": [
+   122,
+   116,
+   104,
    32
   ],
   "quang-nam/bg-lang-gach-xa": [
-   280,
-   54,
-   72,
+   228,
+   116,
+   80,
+   32
+  ],
+  "quang-nam/bg-nui-my-son": [
+   310,
+   116,
+   116,
+   30
+  ],
+  "quang-nam/bg-pho-co-xa": [
+   0,
+   152,
+   110,
    30
   ],
   "quang-nam/xe-dap-hoa": [
-   354,
-   54,
+   112,
+   152,
    44,
    28
   ],
-  "quang-nam/cau-den-long": [
-   400,
-   54,
-   64,
+  "quang-nam/nuoc-mot": [
+   158,
+   152,
+   36,
    28
   ],
-  "quang-nam/bg-rung-dua-xa": [
-   0,
-   92,
-   88,
+  "quang-nam/bg-cu-lao-cham": [
+   196,
+   152,
+   116,
    28
+  ],
+  "quang-nam/tui-lua": [
+   314,
+   152,
+   36,
+   24
+  ],
+  "quang-nam/den-long-lua": [
+   352,
+   152,
+   36,
+   24
+  ],
+  "quang-nam/ghe-may": [
+   390,
+   152,
+   44,
+   24
   ],
   "quang-nam/thung-chai": [
-   90,
-   92,
+   436,
+   152,
    40,
    24
   ],
   "quang-nam/com-ga": [
-   132,
-   92,
+   0,
+   184,
    40,
    24
   ],
   "quang-nam/mi-quang": [
-   174,
-   92,
+   42,
+   184,
    34,
    24
   ],
   "quang-nam/ghe-mat": [
-   210,
-   92,
+   78,
+   184,
    50,
    24
   ],
   "quang-nam/bg-song-thu-bon": [
-   262,
-   92,
-   100,
+   130,
+   184,
+   106,
    24
   ],
-  "quang-nam/bg-nui-my-son": [
-   364,
-   92,
-   92,
-   24
-  ],
-  "quang-nam/bg-pho-co-xa": [
-   0,
-   122,
-   88,
+  "quang-nam/bg-ruong-hoi-an": [
+   238,
+   184,
+   116,
    24
   ],
   "quang-nam/bg-may-qn": [
-   90,
-   122,
+   356,
+   184,
    84,
    24
   ],
-  "quang-nam/nuoc-mot": [
-   176,
-   122,
-   28,
-   22
-  ],
-  "quang-nam/ghe-may": [
-   206,
-   122,
-   40,
-   22
-  ],
-  "quang-nam/bg-cu-lao-cham": [
-   248,
-   122,
-   92,
-   22
-  ],
-  "quang-nam/tui-lua": [
-   342,
-   122,
-   28,
-   20
-  ],
-  "quang-nam/den-long-lua": [
-   372,
-   122,
-   28,
-   20
-  ],
   "quang-nam/trai-dua-nuoc": [
-   402,
-   122,
+   442,
+   184,
    30,
    20
   ],
   "quang-nam/banh-dap": [
-   434,
-   122,
+   474,
+   184,
    34,
    20
   ],
   "quang-nam/bg-bien-cua-dai": [
    0,
-   148,
-   100,
-   20
-  ],
-  "quang-nam/bg-ruong-hoi-an": [
-   102,
-   148,
-   92,
+   210,
+   104,
    20
   ]
  },
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "quang-nam/bg-song-thu-bon",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-cu-lao-cham",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-rung-dua-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-nui-my-son",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-bien-cua-dai",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-pho-co-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-ruong-hoi-an",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-may-qn",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-nam/bg-lang-gach-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

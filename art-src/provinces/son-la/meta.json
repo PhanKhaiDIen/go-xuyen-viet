@@ -1,209 +1,209 @@
 {
  "img": "art/son-la.png",
  "frames": {
-  "son-la/nem-con": [
+  "son-la/doi-che-moc-chau": [
    0,
+   0,
+   80,
+   52
+  ],
+  "son-la/nem-con": [
+   82,
    0,
    20,
    48
   ],
-  "son-la/doi-che-moc-chau": [
-   22,
-   0,
-   64,
-   42
-  ],
   "son-la/con-nuoc": [
-   88,
-   0,
-   44,
-   38
-  ],
-  "son-la/bg-nui-sl": [
-   134,
-   0,
-   92,
-   38
-  ],
-  "son-la/rung-thong": [
-   228,
-   0,
-   52,
-   36
-  ],
-  "son-la/nha-tu-son-la": [
-   282,
-   0,
-   64,
-   36
-  ],
-  "son-la/dap-thuy-dien": [
-   348,
-   0,
-   64,
-   34
-  ],
-  "son-la/quan-ven-deo": [
-   414,
+   104,
    0,
    56,
-   34
+   48
+  ],
+  "son-la/nha-tu-son-la": [
+   162,
+   0,
+   80,
+   46
+  ],
+  "son-la/bg-nui-sl": [
+   244,
+   0,
+   116,
+   46
+  ],
+  "son-la/quan-ven-deo": [
+   362,
+   0,
+   70,
+   44
+  ],
+  "son-la/rung-thong": [
+   434,
+   0,
+   66,
+   44
+  ],
+  "son-la/dap-thuy-dien": [
+   0,
+   54,
+   80,
+   42
   ],
   "son-la/song-lung-khung-long": [
-   0,
-   50,
-   64,
-   32
+   82,
+   54,
+   80,
+   40
   ],
   "son-la/vuon-man": [
-   66,
-   50,
-   60,
-   32
-  ],
-  "son-la/bg-bien-may-ta-xua": [
-   128,
-   50,
-   92,
-   32
+   164,
+   54,
+   76,
+   40
   ],
   "son-la/cau-kinh-bach-long": [
-   222,
-   50,
-   64,
-   30
+   242,
+   54,
+   80,
+   38
   ],
   "son-la/trai-bo-sua": [
-   288,
-   50,
-   64,
-   30
-  ],
-  "son-la/bg-cao-nguyen-mc": [
-   354,
-   50,
-   100,
-   30
+   324,
+   54,
+   80,
+   38
   ],
   "son-la/bg-duong-day-dien": [
    0,
-   84,
-   88,
-   30
+   98,
+   110,
+   38
   ],
   "son-la/san-ca-phe": [
-   90,
-   84,
-   60,
-   28
+   112,
+   98,
+   76,
+   36
   ],
   "son-la/vuon-dao": [
-   152,
-   84,
-   56,
-   28
+   190,
+   98,
+   70,
+   36
+  ],
+  "son-la/bg-cao-nguyen-mc": [
+   262,
+   98,
+   122,
+   36
+  ],
+  "son-la/thit-trau-gac-bep": [
+   386,
+   98,
+   50,
+   32
   ],
   "son-la/bo-sua": [
-   210,
-   84,
+   438,
+   98,
+   54,
+   32
+  ],
+  "son-la/bg-bien-may-ta-xua": [
+   0,
+   138,
+   92,
+   32
+  ],
+  "son-la/bg-doi-che-xa": [
+   94,
+   138,
+   110,
+   32
+  ],
+  "son-la/doi-hoa-cai": [
+   206,
+   138,
+   80,
+   30
+  ],
+  "son-la/bao-ca-phe": [
+   288,
+   138,
    48,
    28
   ],
-  "son-la/thit-trau-gac-bep": [
-   260,
-   84,
-   40,
-   26
-  ],
   "son-la/bg-rung-man-xa": [
-   302,
-   84,
-   80,
-   26
+   338,
+   138,
+   88,
+   28
+  ],
+  "son-la/bg-ban-xa-sl": [
+   0,
+   172,
+   90,
+   28
   ],
   "son-la/man-hau": [
-   384,
-   84,
+   92,
+   172,
    34,
    24
   ],
-  "son-la/doi-hoa-cai": [
-   420,
-   84,
+  "son-la/thuyen-may": [
+   128,
+   172,
    64,
    24
   ],
-  "son-la/bao-ca-phe": [
-   0,
-   116,
-   40,
-   24
-  ],
   "son-la/xoi-nep-cam": [
-   42,
-   116,
+   194,
+   172,
    38,
    24
   ],
   "son-la/bg-ho-song-da": [
-   82,
-   116,
+   234,
+   172,
    76,
    24
   ],
-  "son-la/bg-doi-che-xa": [
-   160,
-   116,
-   88,
-   24
-  ],
   "son-la/bg-may-sl": [
-   250,
-   116,
-   92,
+   312,
+   172,
+   94,
    24
-  ],
-  "son-la/bg-ban-xa-sl": [
-   344,
-   116,
-   72,
-   22
-  ],
-  "son-la/thuyen-may": [
-   418,
-   116,
-   52,
-   20
   ],
   "son-la/pa-pinh-top": [
-   0,
-   142,
-   44,
-   18
+   408,
+   172,
+   56,
+   22
   ],
   "son-la/banh-sua": [
-   46,
-   142,
-   44,
-   18
+   0,
+   202,
+   56,
+   22
   ],
   "son-la/binh-sua": [
-   92,
-   142,
-   36,
-   18
+   58,
+   202,
+   46,
+   22
   ],
   "son-la/cau-pa-uon": [
-   130,
-   142,
-   64,
-   16
+   106,
+   202,
+   80,
+   20
   ],
   "son-la/lop-ca": [
-   196,
-   142,
-   36,
-   16
+   188,
+   202,
+   46,
+   20
   ]
  },
  "buildings": [
@@ -217,13 +217,13 @@
    "key": "son-la/cau-pa-uon",
    "name": "Cầu Pá Uôn",
    "row": "back",
-   "pos": 5
+   "pos": 2
   },
   {
    "key": "son-la/con-nuoc",
    "name": "Cọn nước",
    "row": "front",
-   "pos": 6
+   "pos": 3
   },
   {
    "key": "son-la/song-lung-khung-long",
@@ -247,7 +247,7 @@
    "key": "son-la/man-hau",
    "name": "Mận hậu",
    "row": "front",
-   "pos": 3
+   "pos": 6
   },
   {
    "key": "son-la/cau-kinh-bach-long",
@@ -289,7 +289,7 @@
    "key": "son-la/vuon-man",
    "name": "Vườn mận",
    "row": "back",
-   "pos": 2
+   "pos": 5
   },
   {
    "key": "son-la/bao-ca-phe",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "son-la/bg-cao-nguyen-mc",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-ho-song-da",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-bien-may-ta-xua",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-doi-che-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-nui-sl",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-rung-man-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-duong-day-dien",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-ban-xa-sl",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "son-la/bg-may-sl",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

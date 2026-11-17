@@ -1,209 +1,209 @@
 {
  "img": "art/phu-tho.png",
  "frames": {
-  "phu-tho/cong-den-hung": [
-   0,
-   0,
-   60,
-   50
-  ],
   "phu-tho/nha-may-giay": [
-   62,
    0,
-   64,
-   50
+   0,
+   80,
+   64
+  ],
+  "phu-tho/cong-den-hung": [
+   82,
+   0,
+   76,
+   62
   ],
   "phu-tho/hoa-chat": [
-   128,
+   160,
    0,
-   64,
-   46
-  ],
-  "phu-tho/den-thuong": [
-   194,
-   0,
-   64,
-   46
+   80,
+   58
   ],
   "phu-tho/lo-banh-chung": [
-   260,
+   242,
    0,
-   48,
-   44
+   58,
+   56
+  ],
+  "phu-tho/den-thuong": [
+   302,
+   0,
+   80,
+   56
   ],
   "phu-tho/trong-dong": [
-   310,
+   384,
    0,
-   52,
-   44
+   66,
+   54
   ],
   "phu-tho/doi-co": [
-   364,
    0,
-   52,
-   44
+   66,
+   66,
+   54
   ],
   "phu-tho/cay-thi": [
-   418,
-   0,
-   56,
-   40
-  ],
-  "phu-tho/vuon-buoi": [
-   0,
-   52,
-   60,
-   38
+   68,
+   66,
+   70,
+   50
   ],
   "phu-tho/bg-nghia-linh": [
-   62,
-   52,
-   92,
-   38
+   140,
+   66,
+   116,
+   48
+  ],
+  "phu-tho/vuon-buoi": [
+   258,
+   66,
+   76,
+   46
   ],
   "phu-tho/mieu-hat-xoan": [
-   156,
-   52,
-   60,
-   36
+   336,
+   66,
+   76,
+   44
   ],
   "phu-tho/nha-la-co": [
-   218,
-   52,
-   60,
-   36
+   414,
+   66,
+   76,
+   44
+  ],
+  "phu-tho/tram-bom": [
+   0,
+   122,
+   70,
+   38
   ],
   "phu-tho/kieu-ruoc": [
-   280,
-   52,
-   48,
-   32
+   72,
+   122,
+   56,
+   36
+  ],
+  "phu-tho/bg-doi-co-xa": [
+   130,
+   122,
+   110,
+   36
+  ],
+  "phu-tho/cho-muong": [
+   242,
+   122,
+   76,
+   34
   ],
   "phu-tho/ong-co": [
-   330,
-   52,
+   320,
+   122,
    34,
    32
   ],
-  "phu-tho/tram-bom": [
-   366,
-   52,
-   56,
-   30
-  ],
-  "phu-tho/bg-doi-co-xa": [
-   424,
-   52,
-   88,
+  "phu-tho/bg-rung-xuan-son": [
+   356,
+   122,
+   110,
    30
   ],
   "phu-tho/quat-co": [
-   0,
-   92,
-   28,
+   468,
+   122,
+   30,
    28
   ],
   "phu-tho/trong-xoan": [
-   30,
-   92,
-   40,
+   0,
+   162,
+   42,
    28
   ],
-  "phu-tho/cho-muong": [
-   72,
-   92,
-   60,
-   28
-  ],
-  "phu-tho/bg-vuon-buoi-xa": [
-   134,
-   92,
-   80,
+  "phu-tho/ganh-buoi": [
+   44,
+   162,
+   50,
    28
   ],
   "phu-tho/sap-buoi": [
-   216,
-   92,
-   44,
-   24
+   96,
+   162,
+   54,
+   28
   ],
-  "phu-tho/bg-rung-xuan-son": [
-   262,
-   92,
-   88,
-   24
-  ],
-  "phu-tho/ganh-buoi": [
-   352,
-   92,
-   40,
-   22
-  ],
-  "phu-tho/bg-ngai-ba-song": [
-   394,
-   92,
-   100,
-   22
-  ],
-  "phu-tho/trau-cau": [
-   0,
-   122,
-   32,
-   20
+  "phu-tho/bg-vuon-buoi-xa": [
+   152,
+   162,
+   82,
+   28
   ],
   "phu-tho/bg-viet-tri": [
-   34,
-   122,
-   88,
-   20
+   236,
+   162,
+   110,
+   26
   ],
   "phu-tho/bg-ong-khoi-xa": [
-   124,
-   122,
-   60,
-   20
+   348,
+   162,
+   76,
+   26
+  ],
+  "phu-tho/bg-ngai-ba-song": [
+   0,
+   192,
+   112,
+   24
+  ],
+  "phu-tho/bg-may-pt": [
+   114,
+   192,
+   116,
+   24
   ],
   "phu-tho/bg-ruong-pt": [
-   186,
-   122,
-   80,
+   232,
+   192,
+   100,
+   24
+  ],
+  "phu-tho/banh-chung": [
+   334,
+   192,
+   46,
+   22
+  ],
+  "phu-tho/thit-chua": [
+   382,
+   192,
+   46,
    20
   ],
   "phu-tho/non-co": [
-   268,
-   122,
-   32,
-   18
+   430,
+   192,
+   38,
+   20
   ],
   "phu-tho/ca-anh-vu": [
-   302,
-   122,
-   40,
-   18
+   0,
+   218,
+   46,
+   20
   ],
-  "phu-tho/banh-chung": [
-   344,
-   122,
-   36,
-   18
-  ],
-  "phu-tho/bg-may-pt": [
-   382,
-   122,
-   92,
-   18
-  ],
-  "phu-tho/thit-chua": [
-   476,
-   122,
-   36,
-   16
+  "phu-tho/trau-cau": [
+   48,
+   218,
+   34,
+   20
   ],
   "phu-tho/banh-giay": [
-   0,
-   144,
-   36,
-   14
+   84,
+   218,
+   46,
+   16
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "phu-tho/bg-nghia-linh",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-doi-co-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-ngai-ba-song",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-viet-tri",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-ong-khoi-xa",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-rung-xuan-son",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-may-pt",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-vuon-buoi-xa",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "phu-tho/bg-ruong-pt",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

@@ -58,7 +58,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 0,
    "h": 20,
    "w": 16
   },
@@ -68,7 +68,7 @@
    "sheet": "s1",
    "cell": 2,
    "row": "back",
-   "pos": 7,
+   "pos": 10,
    "h": 26,
    "w": 30
   },
@@ -188,7 +188,7 @@
    "sheet": "b",
    "cell": 1,
    "row": "back",
-   "pos": 10,
+   "pos": 7,
    "h": 20,
    "w": 32
   },
@@ -238,7 +238,7 @@
    "sheet": "b",
    "cell": 4,
    "row": "front",
-   "pos": 0,
+   "pos": 6,
    "h": 14,
    "w": 22
   },

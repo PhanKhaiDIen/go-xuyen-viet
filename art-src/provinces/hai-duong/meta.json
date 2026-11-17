@@ -4,206 +4,206 @@
   "hai-duong/thap-nuoc": [
    0,
    0,
-   32,
-   68
+   42,
+   86
   ],
   "hai-duong/xuong-banh": [
-   34,
+   44,
    0,
-   60,
-   48
-  ],
-  "hai-duong/con-son": [
-   96,
-   0,
-   64,
-   42
-  ],
-  "hai-duong/pha-lai": [
-   162,
-   0,
-   60,
-   42
+   76,
+   58
   ],
   "hai-duong/rung-thong": [
-   224,
+   122,
    0,
-   56,
-   42
+   70,
+   54
+  ],
+  "hai-duong/con-son": [
+   194,
+   0,
+   80,
+   52
+  ],
+  "hai-duong/pha-lai": [
+   276,
+   0,
+   76,
+   52
   ],
   "hai-duong/dao-co": [
-   282,
+   354,
    0,
-   60,
-   40
-  ],
-  "hai-duong/kiep-bac": [
-   344,
-   0,
-   64,
-   40
+   76,
+   50
   ],
   "hai-duong/gom-chu-dau": [
-   410,
+   432,
    0,
-   60,
-   38
+   76,
+   48
   ],
-  "hai-duong/bg-doi-an-phu": [
+  "hai-duong/kiep-bac": [
    0,
-   70,
    88,
-   38
-  ],
-  "hai-duong/bg-nui-con-son": [
-   90,
-   70,
-   100,
-   36
-  ],
-  "hai-duong/cong-mo-trach": [
-   192,
-   70,
-   52,
-   34
-  ],
-  "hai-duong/banh-da-ke-sat": [
-   246,
-   70,
-   48,
-   34
+   80,
+   48
   ],
   "hai-duong/cay-vai": [
-   296,
-   70,
-   52,
-   34
+   82,
+   88,
+   66,
+   44
+  ],
+  "hai-duong/bg-nui-con-son": [
+   150,
+   88,
+   126,
+   44
+  ],
+  "hai-duong/cong-mo-trach": [
+   278,
+   88,
+   66,
+   42
   ],
   "hai-duong/banh-dau-xanh": [
-   350,
-   70,
-   48,
-   34
+   346,
+   88,
+   60,
+   40
   ],
-  "hai-duong/can-vai": [
-   400,
-   70,
-   44,
-   32
+  "hai-duong/bg-doi-an-phu": [
+   408,
+   88,
+   96,
+   40
   ],
   "hai-duong/ben-kinh-thay": [
-   446,
-   70,
-   64,
-   32
-  ],
-  "hai-duong/bg-vuon-vai": [
    0,
-   110,
-   88,
-   32
+   138,
+   80,
+   38
   ],
   "hai-duong/ga": [
-   90,
-   110,
-   64,
-   30
+   82,
+   138,
+   80,
+   38
   ],
   "hai-duong/bg-pha-lai-xa": [
-   156,
-   110,
-   60,
-   30
+   164,
+   138,
+   76,
+   38
   ],
   "hai-duong/tuong-go": [
-   218,
-   110,
-   44,
-   28
+   242,
+   138,
+   56,
+   36
+  ],
+  "hai-duong/banh-da-ke-sat": [
+   300,
+   138,
+   50,
+   36
+  ],
+  "hai-duong/bg-vuon-vai": [
+   352,
+   138,
+   98,
+   36
   ],
   "hai-duong/bg-dao-co-xa": [
-   264,
-   110,
+   0,
+   178,
+   100,
+   34
+  ],
+  "hai-duong/van-mieu-mao-dien": [
+   102,
+   178,
    80,
+   32
+  ],
+  "hai-duong/can-vai": [
+   184,
+   178,
+   44,
+   32
+  ],
+  "hai-duong/gom-lam": [
+   230,
+   178,
+   48,
+   28
+  ],
+  "hai-duong/sap-vai": [
+   280,
+   178,
+   52,
+   28
+  ],
+  "hai-duong/cha-ruoi": [
+   334,
+   178,
+   50,
+   28
+  ],
+  "hai-duong/bg-cau-xa": [
+   386,
+   178,
+   108,
    28
   ],
   "hai-duong/bg-bai-ngo": [
-   346,
-   110,
+   0,
+   214,
    88,
    28
   ],
+  "hai-duong/bg-choi-vai": [
+   90,
+   214,
+   76,
+   28
+  ],
   "hai-duong/gieng": [
-   436,
-   110,
+   168,
+   214,
    26,
    26
   ],
-  "hai-duong/gom-lam": [
-   464,
-   110,
-   44,
-   26
-  ],
-  "hai-duong/van-mieu-mao-dien": [
-   0,
-   144,
-   64,
-   26
-  ],
   "hai-duong/banh-gai": [
-   66,
-   144,
-   44,
-   26
-  ],
-  "hai-duong/sap-vai": [
-   112,
-   144,
-   48,
-   26
-  ],
-  "hai-duong/cha-ruoi": [
-   162,
-   144,
-   44,
-   26
-  ],
-  "hai-duong/bg-cau-xa": [
-   208,
-   144,
-   100,
+   196,
+   214,
+   46,
    26
   ],
   "hai-duong/ruou-phu-loc": [
-   310,
-   144,
-   44,
+   244,
+   214,
+   48,
+   26
+  ],
+  "hai-duong/ban-co-tien": [
+   294,
+   214,
+   54,
    24
   ],
   "hai-duong/bg-song-thai-binh": [
-   356,
-   144,
+   350,
+   214,
    88,
    24
   ],
-  "hai-duong/ban-co-tien": [
-   446,
-   144,
-   48,
-   22
-  ],
-  "hai-duong/bg-choi-vai": [
-   0,
-   172,
-   60,
-   22
-  ],
   "hai-duong/cau-phu-luong": [
-   62,
-   172,
-   64,
-   8
+   0,
+   244,
+   80,
+   10
   ]
  },
  "buildings": [
@@ -211,7 +211,7 @@
    "key": "hai-duong/tuong-go",
    "name": "Tượng gỗ Đông Giao",
    "row": "front",
-   "pos": 5
+   "pos": 8
   },
   {
    "key": "hai-duong/con-son",
@@ -247,7 +247,7 @@
    "key": "hai-duong/can-vai",
    "name": "Cân đòn bán vải",
    "row": "front",
-   "pos": 7
+   "pos": 5
   },
   {
    "key": "hai-duong/gom-chu-dau",
@@ -271,7 +271,7 @@
    "key": "hai-duong/ruou-phu-loc",
    "name": "Rượu làng Phú Lộc",
    "row": "front",
-   "pos": 8
+   "pos": 7
   },
   {
    "key": "hai-duong/cong-mo-trach",
@@ -319,7 +319,7 @@
    "key": "hai-duong/ban-co-tien",
    "name": "Bàn cờ tiên Côn Sơn",
    "row": "front",
-   "pos": 10
+   "pos": 0
   },
   {
    "key": "hai-duong/ben-kinh-thay",
@@ -331,7 +331,7 @@
    "key": "hai-duong/banh-dau-xanh",
    "name": "Tiệm bánh đậu xanh",
    "row": "front",
-   "pos": 0
+   "pos": 10
   },
   {
    "key": "hai-duong/ga",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "hai-duong/bg-nui-con-son",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-dao-co-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-song-thai-binh",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-vuon-vai",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-pha-lai-xa",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-cau-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-doi-an-phu",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-bai-ngo",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hai-duong/bg-choi-vai",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }
