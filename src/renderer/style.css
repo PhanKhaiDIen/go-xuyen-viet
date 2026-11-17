@@ -21,7 +21,7 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body {
-  width: 680px; height: 164px; overflow: hidden;
+  width: 850px; height: 164px; overflow: hidden;
   background: transparent;
   font-family: 'Tiny5', ui-monospace, monospace; font-size: var(--f1); line-height: 1;
   -webkit-font-smoothing: none;
@@ -30,7 +30,7 @@ html, body {
 }
 button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
 .ic { width: 1em; height: 1em; display: inline-block; flex: none; image-rendering: pixelated; }
-#app { position: relative; width: 680px; height: 164px; }
+#app { position: relative; width: 850px; height: 164px; }
 
 /* ---------- khối dựng sẵn ---------- */
 .key {
@@ -116,8 +116,8 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 #hookWarn[hidden] { display: none; }
 
 /* ---------- Làng ---------- */
-#stage { position: absolute; left: 0; bottom: 0; width: 680px; height: 132px; }
-#village { width: 680px; height: 132px; image-rendering: pixelated; }
+#stage { position: absolute; left: 0; bottom: 0; width: 850px; height: 132px; }
+#village { width: 850px; height: 132px; image-rendering: pixelated; }
 #bubbles { position: absolute; inset: 0; pointer-events: none; }
 .bubble {
   position: absolute; transform: translate(-50%, -100%);

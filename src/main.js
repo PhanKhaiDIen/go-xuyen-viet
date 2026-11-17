@@ -6,7 +6,7 @@ const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell } = 
 const path = require('path');
 const fs = require('fs');
 
-const WIN_W = 680;
+const WIN_W = 850; // khớp W = 425 logic trong game.js (x2)
 const WIN_H = 164;
 
 let win = null;

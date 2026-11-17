@@ -4,12 +4,15 @@
   const PV = PROVINCES;
 
   // ---------------- HẰNG SỐ ----------------
-  const W = 340, H = 66, GY = 56;
+  // W = 425 (cửa sổ 850 px, người dùng 11/2026: "dài hơn 1 xíu, giữ chiều cao"); bố cục cũ thiết kế cho 340 nên
+  // các toạ độ cũ nhân WIDE. Phải khớp WIDE trong art-src/build_province.py và WIN_W trong main.js.
+  const W = 425, H = 66, GY = 56;
+  const WIDE = W / 340;
   // 25 ô xây mỗi tỉnh, 2 hàng: ô 0-11 hàng trước (nhà thấp), ô 12-24 hàng sau (công trình cao, đứng cao hơn BACK_DY)
   const SLOTS = 25;
   const BACK_DY = 5;
-  const SLOT_POS = [...Array(12)].map((_, i) => ({ x: 17 + i * 28, row: 'front' }))
-    .concat([...Array(13)].map((_, j) => ({ x: 14 + j * 26, row: 'back' })));
+  const SLOT_POS = [...Array(12)].map((_, i) => ({ x: Math.round((17 + i * 28) * WIDE), row: 'front' }))
+    .concat([...Array(13)].map((_, j) => ({ x: Math.round((14 + j * 26) * WIDE), row: 'back' })));
   const ROW_ORDER = { front: [5, 6, 4, 7, 3, 8, 2, 9, 1, 10, 0, 11], back: [18, 17, 19, 16, 20, 15, 21, 14, 22, 13, 23, 12, 24] };
   const slotX = (i) => SLOT_POS[i].x;
   const slotBase = (i) => (SLOT_POS[i].row === 'back' ? GY - BACK_DY : GY);
@@ -810,7 +813,7 @@
   const ctx = canvas.getContext('2d');
   ctx.setTransform(2, 0, 0, 2, 0, 0);
   ctx.imageSmoothingEnabled = false;
-  const TUFTS = [18, 47, 83, 121, 150, 188, 222, 259, 297, 324];
+  const TUFTS = [18, 47, 83, 121, 150, 188, 222, 259, 297, 324].map((x) => Math.round(x * WIDE));
 
   function drawGround() {
     const A = S.journey && ART.provinceArt(viewProv());
@@ -823,15 +826,15 @@
     // dải đất hàng sau
     R(ctx, 2, GY - BACK_DY, W - 4, BACK_DY, '#7cc75e');
     R(ctx, 2, GY - BACK_DY, W - 4, 1, '#94d870');
-    R(ctx, 5, GY, 330, 1, '#6fd055');
-    R(ctx, 3, GY + 1, 334, 2, '#4caa3c');
-    R(ctx, 4, GY + 3, 332, 4, '#8a5a36');
-    R(ctx, 8, GY + 7, 324, 2, '#6e4529');
-    R(ctx, 16, GY + 9, 308, 1, '#5a381f');
+    R(ctx, 5, GY, W - 10, 1, '#6fd055');
+    R(ctx, 3, GY + 1, W - 6, 2, '#4caa3c');
+    R(ctx, 4, GY + 3, W - 8, 4, '#8a5a36');
+    R(ctx, 8, GY + 7, W - 16, 2, '#6e4529');
+    R(ctx, 16, GY + 9, W - 32, 1, '#5a381f');
     for (const x of TUFTS) { R(ctx, x, GY - 1, 1, 1, '#6fd055'); R(ctx, x + 2, GY - 2, 1, 2, '#5cc048'); }
-    R(ctx, 60, GY + 4, 2, 1, '#a57449');
-    R(ctx, 170, GY + 5, 3, 1, '#a57449');
-    R(ctx, 260, GY + 4, 2, 1, '#a57449');
+    R(ctx, Math.round(60 * WIDE), GY + 4, 2, 1, '#a57449');
+    R(ctx, Math.round(W / 2), GY + 5, 3, 1, '#a57449');
+    R(ctx, Math.round(260 * WIDE), GY + 4, 2, 1, '#a57449');
   }
 
   // vỉa hè phố: hàng sau là sân lát đá, hàng trước vỉa hè gạch đỏ, dưới cùng lòng đường nhựa
