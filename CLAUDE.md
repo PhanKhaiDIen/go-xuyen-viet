@@ -25,12 +25,12 @@ không gửi dữ liệu đi đâu. Lưu tại `%APPDATA%\Lang Go\lang-go-save.j
 ## Kiến trúc
 
 ```
-src/main.js              Electron: cửa sổ trong suốt 680×164 luôn trên cùng, góc phải dưới; đếm phím toàn hệ
+src/main.js              Electron: cửa sổ trong suốt 850×164 luôn trên cùng, góc phải dưới; đếm phím toàn hệ
                          thống (uiohook-napi, gửi lô 50ms); khay hệ thống; lưu/đọc file save; kéo cửa sổ
 src/preload.js           cầu nối window.langgo (onKeys, loadState/saveState, setMouse, dragBy…)
 src/renderer/index.html  HUD (#hud) + canvas làng (#village) + toast + bảng Bộ sưu tập + hộp xác nhận
 src/renderer/style.css   giao diện HUD 28px, toast, bảng sưu tập
-src/renderer/game.js     logic: hằng số cân bằng ở đầu file (W=340 H=66 GY=56 logic, slot 33px), xây dựng,
+src/renderer/game.js     logic: hằng số cân bằng ở đầu file (W=425 H=66 GY=56 logic), xây dựng,
                          rương, độ hiếm, chuỗi ngày, cư dân, render 30fps, hitTest, lưu 10s/lần
 src/renderer/art.js      vẽ: ưu tiên sprite trong atlas (spr()), thiếu ảnh thì lùi về hình vẽ bằng code
 src/renderer/sprites.png atlas 2x (SINH TỪ art-src — đừng sửa tay)
@@ -38,7 +38,12 @@ src/renderer/sprites.js  window.SPRITES {img, frames {key: [x,y,w,h,(neo x)]}, v
 art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và build_atlas.py
 ```
 
-- Canvas thật 680×132, `ctx.setTransform(2,…)` → mọi toạ độ vẫn là logic 340×66; sprite lưu ở 2x.
+- Canvas thật 850×132, `ctx.setTransform(2,…)` → mọi toạ độ vẫn là logic 425×66; sprite lưu ở 2x.
+- KHỔ RỘNG 850 (người dùng 11/2026: công trình "hơi nhỏ" → "dài hơn 1 xíu và giữ chiều cao"): bố cục gốc thiết kế
+  cho 340, giờ nhân `WIDE` = 425/340. spec.json VẪN ghi w / h / x theo khung 340; `build_province.py` giãn chiều rộng
+  (+ x cảnh xa) theo `WIDE`, hàng sau cao thêm cùng tỉ lệ tối đa 46, hàng trước giữ trần cũ. Đổi khổ thì sửa đồng
+  bộ `W` (game.js), `WIDE` (build_province.py), `WIN_W` (main.js), 850px (style.css, index.html) rồi dựng lại mọi tỉnh.
+  60% công trình bị giới hạn bởi chiều RỘNG ô nên khổ rộng làm chúng to ra; tháp / tượng (giới hạn chiều cao) thì không.
 - Biểu tượng (toast, bộ sưu tập) dùng `prepIcon()` cũng 2x.
 - `?demo=200` giả lập 200 phím/giây; `window.__langgo` (keyIn, openChest, openCollection, state, rt, spawnChest) để thử.
 
@@ -76,7 +81,7 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 
 - Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~15.000 phím/tỉnh (`cost` = 300 + 25 × số nhà),
   thử Hà Nội trước rồi mới chạy loạt. Save v3 (`migrateRows` xếp save v2 vào 2 hàng).
-- Ô 0-11 hàng TRƯỚC (`x = 17 + 28i`, đáy GY, nhà thấp ≤ 26), ô 12-24 hàng SAU (`x = 14 + 26j`, đáy GY − `BACK_DY` 5,
+- Ô 0-11 hàng TRƯỚC (`x = (17 + 28i) × WIDE`, đáy GY, nhà thấp ≤ 26), ô 12-24 hàng SAU (`x = (14 + 26j) × WIDE`, đáy GY − `BACK_DY` 5,
   công trình cao ≤ 46). Vẽ: cảnh xa → hàng sau → hàng trước; hitTest hàng trước trước.
 - Mỗi tỉnh: `art-src/provinces/<id>/` gồm 4 prompt (a, b, c = công trình; d = cảnh xa), `gen-*/generated.png`
   (Codex, 3×3 ô, ảnh tham chiếu style = `art-src/gen-buildings/generated.png`) và `spec.json`:
