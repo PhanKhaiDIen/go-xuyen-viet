@@ -1,0 +1,426 @@
+{
+ "img": "art/da-nang.png",
+ "frames": {
+  "da-nang/linh-ung": [
+   0,
+   0,
+   36,
+   78
+  ],
+  "da-nang/vong-quay": [
+   38,
+   0,
+   60,
+   68
+  ],
+  "da-nang/thap-kinh": [
+   100,
+   0,
+   36,
+   52
+  ],
+  "da-nang/ca-chep-hoa-rong": [
+   138,
+   0,
+   32,
+   42
+  ],
+  "da-nang/ngu-hanh-son": [
+   172,
+   0,
+   60,
+   40
+  ],
+  "da-nang/cap-treo-ba-na": [
+   234,
+   0,
+   44,
+   38
+  ],
+  "da-nang/ba-na": [
+   280,
+   0,
+   52,
+   38
+  ],
+  "da-nang/bg-skyline-dn": [
+   334,
+   0,
+   92,
+   38
+  ],
+  "da-nang/bg-nui-ba-na": [
+   0,
+   80,
+   92,
+   38
+  ],
+  "da-nang/da-non-nuoc": [
+   94,
+   80,
+   60,
+   36
+  ],
+  "da-nang/bg-deo-hai-van": [
+   156,
+   80,
+   100,
+   36
+  ],
+  "da-nang/cau-day-vang": [
+   258,
+   80,
+   64,
+   34
+  ],
+  "da-nang/nha-hang-hai-san": [
+   324,
+   80,
+   60,
+   34
+  ],
+  "da-nang/nuoc-mia": [
+   386,
+   80,
+   38,
+   32
+  ],
+  "da-nang/cang-tau-khach": [
+   426,
+   80,
+   64,
+   32
+  ],
+  "da-nang/bg-son-tra": [
+   0,
+   120,
+   92,
+   32
+  ],
+  "da-nang/gian-phao-hoa": [
+   94,
+   120,
+   32,
+   30
+  ],
+  "da-nang/bun-cha-ca": [
+   128,
+   120,
+   40,
+   28
+  ],
+  "da-nang/van-luot-song": [
+   170,
+   120,
+   24,
+   26
+  ],
+  "da-nang/cau-vang": [
+   196,
+   120,
+   64,
+   26
+  ],
+  "da-nang/xe-buyt-2-tang": [
+   262,
+   120,
+   52,
+   24
+  ],
+  "da-nang/che-xoa-xoa": [
+   316,
+   120,
+   14,
+   24
+  ],
+  "da-nang/su-tu-da": [
+   332,
+   120,
+   20,
+   24
+  ],
+  "da-nang/phao-cuu-sinh": [
+   354,
+   120,
+   18,
+   24
+  ],
+  "da-nang/banh-trang-cuon": [
+   374,
+   120,
+   34,
+   24
+  ],
+  "da-nang/bg-song-han": [
+   410,
+   120,
+   90,
+   24
+  ],
+  "da-nang/bg-ngu-hanh-son-xa": [
+   0,
+   154,
+   80,
+   24
+  ],
+  "da-nang/bai-tam-my-khe": [
+   82,
+   154,
+   60,
+   22
+  ],
+  "da-nang/muc-mot-nang": [
+   144,
+   154,
+   40,
+   22
+  ],
+  "da-nang/tau-hoa": [
+   186,
+   154,
+   52,
+   22
+  ],
+  "da-nang/bg-may-dn": [
+   240,
+   154,
+   92,
+   20
+  ],
+  "da-nang/bg-dao-xa-dn": [
+   334,
+   154,
+   80,
+   20
+  ],
+  "da-nang/bg-bien-my-khe": [
+   0,
+   180,
+   100,
+   14
+  ],
+  "da-nang/cau-rong": [
+   102,
+   180,
+   64,
+   12
+  ]
+ },
+ "buildings": [
+  {
+   "key": "da-nang/ca-chep-hoa-rong",
+   "name": "Tượng cá chép hóa rồng",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "da-nang/vong-quay",
+   "name": "Vòng quay mặt trời",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "da-nang/xe-buyt-2-tang",
+   "name": "Xe buýt hai tầng",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "da-nang/cau-rong",
+   "name": "Cầu Rồng",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "da-nang/gian-phao-hoa",
+   "name": "Giàn pháo hoa",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "da-nang/cau-day-vang",
+   "name": "Cầu dây văng",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "da-nang/van-luot-song",
+   "name": "Ván lướt sóng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "da-nang/cap-treo-ba-na",
+   "name": "Cáp treo Bà Nà",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "da-nang/che-xoa-xoa",
+   "name": "Chè xoa xoa",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "da-nang/thap-kinh",
+   "name": "Tòa tháp kính",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "da-nang/su-tu-da",
+   "name": "Sư tử đá",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "da-nang/bai-tam-my-khe",
+   "name": "Bãi tắm Mỹ Khê",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "da-nang/bun-cha-ca",
+   "name": "Bún chả cá",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "da-nang/cau-vang",
+   "name": "Cầu Vàng",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "da-nang/muc-mot-nang",
+   "name": "Mực một nắng",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "da-nang/ngu-hanh-son",
+   "name": "Ngũ Hành Sơn",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "da-nang/nuoc-mia",
+   "name": "Xe nước mía",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "da-nang/da-non-nuoc",
+   "name": "Làng đá Non Nước",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "da-nang/phao-cuu-sinh",
+   "name": "Phao cứu sinh",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "da-nang/cang-tau-khach",
+   "name": "Cảng tàu khách",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "da-nang/banh-trang-cuon",
+   "name": "Bánh tráng cuốn thịt heo",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "da-nang/ba-na",
+   "name": "Làng Pháp Bà Nà",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "da-nang/tau-hoa",
+   "name": "Tàu qua đèo",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "da-nang/nha-hang-hai-san",
+   "name": "Nhà hàng hải sản",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "da-nang/linh-ung",
+   "name": "Tượng Phật Bà Sơn Trà",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "da-nang/bg-deo-hai-van",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-son-tra",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-bien-my-khe",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-song-han",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-skyline-dn",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-nui-ba-na",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-ngu-hanh-son-xa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-may-dn",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "da-nang/bg-dao-xa-dn",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "pavement",
+  "plaza": "#c7cdd1",
+  "plazaLt": "#dde2e5",
+  "plazaDk": "#aab2b8",
+  "brick": "#9a6b55",
+  "brickDk": "#76503f",
+  "road": "#3f4247"
+ }
+}

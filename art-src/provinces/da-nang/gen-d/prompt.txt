@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of DA NANG city (Dragon Bridge over the Han river, Golden Bridge held by giant stone hands at Ba Na Hills, Lady Buddha of Son Tra, Marble Mountains, My Khe beach), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: modern steel blue and sea turquoise, golden dragon yellow, with white marble and festive magenta accents.
+
+Row 1, left to right:
+1. The high green Hai Van pass mountains dropping into the sea (low: wider than tall).
+2. A long green peninsula hill by the sea (low: wider than tall).
+3. A wide turquoise sea with gentle waves (low: wider than tall).
+
+Row 2, left to right:
+4. A wide calm river with a far bridge (low: wider than tall).
+5. A modern city skyline of glass towers (low: wider than tall).
+6. High misty mountains with a thin cable car line (low: wider than tall).
+
+Row 3, left to right:
+7. Five small steep marble hills (low: wider than tall).
+8. Soft clouds (low: wider than tall).
+9. A far green island in the sea (low: wider than tall).

@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go phu-yen d",
+  "requestedSize": "1536x1024",
+  "promptSha256": "0e96110877c49f634003d55dfb315946c0b59fa22a60f30470063fe88a2545b1",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:30:51.869328+00:00",
+  "wallMs": 55513,
+  "threadId": "01a1e569-6749-7a73-ba36-d31a1bef0422",
+  "source": "CODEX_HOME/generated_images/01a1e569-6749-7a73-ba36-d31a1bef0422/exec-2ef87122-e36d-4374-965a-de4ebe69cbd1.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "aea5b1910b595e30bc1c09556d97338ec1619d5ad8ca9abfbf3326034bcbfece",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

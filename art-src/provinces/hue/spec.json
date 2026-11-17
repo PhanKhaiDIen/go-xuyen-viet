@@ -1,0 +1,362 @@
+{
+ "id": "hue",
+ "ground": {
+  "type": "pavement",
+  "plaza": "#c9c1ae",
+  "plazaLt": "#ddd5c3",
+  "plazaDk": "#ada590",
+  "brick": "#8d6f5a",
+  "brickDk": "#6b5343",
+  "road": "#47484c"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "den-long-hue",
+   "name": "Đèn lồng",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 16,
+   "w": 14
+  },
+  {
+   "id": "khai-dinh",
+   "name": "Lăng Khải Định",
+   "sheet": "r1",
+   "cell": 3,
+   "row": "back",
+   "pos": 5,
+   "h": 34,
+   "w": 28
+  },
+  {
+   "id": "xich-lo",
+   "name": "Xích lô",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "xuong-non",
+   "name": "Xưởng nón bài thơ",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 22,
+   "w": 28
+  },
+  {
+   "id": "banh-beo",
+   "name": "Bánh bèo",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 10,
+   "w": 20
+  },
+  {
+   "id": "thuyen-rong",
+   "name": "Thuyền rồng sông Hương",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 20,
+   "w": 32
+  },
+  {
+   "id": "me-xung",
+   "name": "Mè xửng",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "tram-sen",
+   "name": "Hồ sen Tịnh Tâm",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 18,
+   "w": 32
+  },
+  {
+   "id": "che-hue",
+   "name": "Chè Huế",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "truong-tien",
+   "name": "Cầu Trường Tiền",
+   "sheet": "r1",
+   "cell": 2,
+   "row": "back",
+   "pos": 3,
+   "h": 18,
+   "w": 32
+  },
+  {
+   "id": "hoa-dang-hue",
+   "name": "Hoa đăng",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 8,
+   "w": 22
+  },
+  {
+   "id": "truong-quoc-hoc",
+   "name": "Trường học đỏ",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "ao-dai-tim",
+   "name": "Áo dài tím",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 16,
+   "w": 14
+  },
+  {
+   "id": "cho-dong-ba",
+   "name": "Chợ Đông Ba",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "kim-thoi",
+   "name": "Đôn sứ",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 12,
+   "w": 14
+  },
+  {
+   "id": "vuon-thanh-tra",
+   "name": "Vườn thanh trà",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 26,
+   "w": 26
+  },
+  {
+   "id": "non-bai-tho",
+   "name": "Nón bài thơ",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "thien-mu",
+   "name": "Tháp Phước Duyên",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 44,
+   "w": 18
+  },
+  {
+   "id": "ca-tru",
+   "name": "Đàn tranh",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 10,
+   "w": 24
+  },
+  {
+   "id": "phuong-duc-dong",
+   "name": "Xưởng đúc đồng",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 22,
+   "w": 28
+  },
+  {
+   "id": "bun-bo",
+   "name": "Bún bò",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 14,
+   "w": 20
+  },
+  {
+   "id": "nha-vuon",
+   "name": "Nhà vườn Huế",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "guong-thuyen",
+   "name": "Đò sông Hương",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 10,
+   "w": 24
+  },
+  {
+   "id": "hang-thong",
+   "name": "Hàng thông",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 34,
+   "w": 22
+  },
+  {
+   "id": "ngo-mon",
+   "name": "Ngọ Môn",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 34,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "song-huong",
+   "sheet": "d",
+   "cell": 0,
+   "h": 12,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "nui-ngu-binh",
+   "sheet": "d",
+   "cell": 1,
+   "h": 20,
+   "w": 40,
+   "x": 58
+  },
+  {
+   "id": "kinh-thanh",
+   "sheet": "d",
+   "cell": 2,
+   "h": 16,
+   "w": 50,
+   "x": 95
+  },
+  {
+   "id": "hang-thong-xa",
+   "sheet": "d",
+   "cell": 3,
+   "h": 22,
+   "w": 40,
+   "x": 132
+  },
+  {
+   "id": "ruong-hue",
+   "sheet": "d",
+   "cell": 4,
+   "h": 12,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "dam-chuon",
+   "sheet": "d",
+   "cell": 5,
+   "h": 12,
+   "w": 46,
+   "x": 208
+  },
+  {
+   "id": "lang-ven-song",
+   "sheet": "d",
+   "cell": 6,
+   "h": 16,
+   "w": 40,
+   "x": 245
+  },
+  {
+   "id": "may-hue",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "nui-truong-son-hue",
+   "sheet": "d",
+   "cell": 8,
+   "h": 26,
+   "w": 50,
+   "x": 320
+  }
+ ]
+}

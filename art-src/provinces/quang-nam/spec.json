@@ -1,0 +1,362 @@
+{
+ "id": "quang-nam",
+ "ground": {
+  "type": "pavement",
+  "plaza": "#cdbf9f",
+  "plazaLt": "#e0d4b6",
+  "plazaDk": "#b3a483",
+  "brick": "#a5553a",
+  "brickDk": "#7e3e2a",
+  "road": "#5a4f45"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "xe-dap-hoa",
+   "name": "Xe đạp phố cổ",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "tiem-may",
+   "name": "Tiệm may đo",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 24,
+   "w": 26
+  },
+  {
+   "id": "xe-banh-mi",
+   "name": "Xe bánh mì",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 16,
+   "w": 22
+  },
+  {
+   "id": "quan-tre-bien",
+   "name": "Quán tre ven biển",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 20,
+   "w": 30
+  },
+  {
+   "id": "tui-lua",
+   "name": "Túi lụa",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 12,
+   "w": 14
+  },
+  {
+   "id": "tiem-den-long",
+   "name": "Tiệm đèn lồng",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 24,
+   "w": 28
+  },
+  {
+   "id": "nuoc-mot",
+   "name": "Nước mót",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 14,
+   "w": 14
+  },
+  {
+   "id": "lang-rau-tra-que",
+   "name": "Làng rau Trà Quế",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 16,
+   "w": 32
+  },
+  {
+   "id": "den-long-lua",
+   "name": "Đèn lồng lụa",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 16,
+   "w": 14
+  },
+  {
+   "id": "hoi-quan",
+   "name": "Hội quán Phúc Kiến",
+   "sheet": "r1",
+   "cell": 2,
+   "row": "back",
+   "pos": 3,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "ghe-may",
+   "name": "Ghế mây quán cà phê",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "xuong-moc-kim-bong",
+   "name": "Xưởng mộc Kim Bồng",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 22,
+   "w": 28
+  },
+  {
+   "id": "thung-chai",
+   "name": "Thuyền thúng",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 12,
+   "w": 22
+  },
+  {
+   "id": "nha-co-hoi-an",
+   "name": "Nhà cổ phố Hội",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 2,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "trai-dua-nuoc",
+   "name": "Trái dừa nước",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "lo-cao-lau",
+   "name": "Lò bánh cao lầu",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 22,
+   "w": 26
+  },
+  {
+   "id": "com-ga",
+   "name": "Cơm gà Hội An",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "rung-dua-bay-mau",
+   "name": "Rừng dừa Bảy Mẫu",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 30,
+   "w": 28
+  },
+  {
+   "id": "banh-dap",
+   "name": "Bánh đập",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 10,
+   "w": 20
+  },
+  {
+   "id": "xuong-dong-ghe",
+   "name": "Xưởng đóng ghe",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "mi-quang",
+   "name": "Mì Quảng",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "cau-den-long",
+   "name": "Cầu đèn lồng",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 16,
+   "w": 32
+  },
+  {
+   "id": "ghe-mat",
+   "name": "Thuyền có mắt",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 12,
+   "w": 26
+  },
+  {
+   "id": "gian-hoa-giay",
+   "name": "Giàn hoa giấy",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 28,
+   "w": 26
+  },
+  {
+   "id": "chua-cau",
+   "name": "Chùa Cầu",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 26,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "song-thu-bon",
+   "sheet": "d",
+   "cell": 0,
+   "h": 12,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "cu-lao-cham",
+   "sheet": "d",
+   "cell": 1,
+   "h": 16,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "rung-dua-xa",
+   "sheet": "d",
+   "cell": 2,
+   "h": 16,
+   "w": 44,
+   "x": 95
+  },
+  {
+   "id": "nui-my-son",
+   "sheet": "d",
+   "cell": 3,
+   "h": 26,
+   "w": 46,
+   "x": 132
+  },
+  {
+   "id": "bien-cua-dai",
+   "sheet": "d",
+   "cell": 4,
+   "h": 10,
+   "w": 50,
+   "x": 170
+  },
+  {
+   "id": "pho-co-xa",
+   "sheet": "d",
+   "cell": 5,
+   "h": 16,
+   "w": 44,
+   "x": 208
+  },
+  {
+   "id": "ruong-hoi-an",
+   "sheet": "d",
+   "cell": 6,
+   "h": 12,
+   "w": 46,
+   "x": 245
+  },
+  {
+   "id": "may-qn",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "lang-gach-xa",
+   "sheet": "d",
+   "cell": 8,
+   "h": 16,
+   "w": 36,
+   "x": 320
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "img": "art/ha-tinh.png",
+ "frames": {
+  "ha-tinh/nha-tho-giao-xu": [
+   0,
+   0,
+   48,
+   72
+  ],
+  "ha-tinh/cot-dien-gio": [
+   50,
+   0,
+   36,
+   58
+  ],
+  "ha-tinh/lo-thep": [
+   88,
+   0,
+   52,
+   38
+  ],
+  "ha-tinh/vuon-buoi-phuc-trach": [
+   142,
+   0,
+   60,
+   36
+  ],
+  "ha-tinh/cang-vung-ang": [
+   204,
+   0,
+   64,
+   36
+  ],
+  "ha-tinh/trai-huou": [
+   270,
+   0,
+   60,
+   32
+  ],
+  "ha-tinh/lo-cu-do": [
+   332,
+   0,
+   56,
+   32
+  ],
+  "ha-tinh/nha-ruong-ht": [
+   390,
+   0,
+   60,
+   30
+  ],
+  "ha-tinh/cot-moc-km": [
+   452,
+   0,
+   24,
+   28
+  ],
+  "ha-tinh/xe-tai": [
+   0,
+   74,
+   52,
+   28
+  ],
+  "ha-tinh/bg-cang-xa": [
+   54,
+   74,
+   88,
+   28
+  ],
+  "ha-tinh/ram-vuong": [
+   144,
+   74,
+   44,
+   26
+  ],
+  "ha-tinh/cho-que": [
+   190,
+   74,
+   60,
+   26
+  ],
+  "ha-tinh/nhung-huou": [
+   252,
+   74,
+   24,
+   24
+  ],
+  "ha-tinh/buoi": [
+   278,
+   74,
+   40,
+   24
+  ],
+  "ha-tinh/doi-sim": [
+   320,
+   74,
+   60,
+   24
+  ],
+  "ha-tinh/bg-nui-hong-linh": [
+   382,
+   74,
+   100,
+   24
+  ],
+  "ha-tinh/bg-may-ht": [
+   0,
+   104,
+   92,
+   24
+  ],
+  "ha-tinh/thuyen-thien-cam": [
+   94,
+   104,
+   36,
+   20
+  ],
+  "ha-tinh/lang-chai": [
+   132,
+   104,
+   60,
+   20
+  ],
+  "ha-tinh/sim": [
+   194,
+   104,
+   36,
+   20
+  ],
+  "ha-tinh/ca-kho": [
+   232,
+   104,
+   32,
+   20
+  ],
+  "ha-tinh/ruou-ke-go": [
+   266,
+   104,
+   32,
+   20
+  ],
+  "ha-tinh/thien-cam": [
+   300,
+   104,
+   64,
+   20
+  ],
+  "ha-tinh/muoi": [
+   366,
+   104,
+   36,
+   18
+  ],
+  "ha-tinh/keo-cu-do": [
+   404,
+   104,
+   40,
+   18
+  ],
+  "ha-tinh/bg-ruong-ht": [
+   0,
+   130,
+   92,
+   18
+  ],
+  "ha-tinh/bg-doi-cat": [
+   94,
+   130,
+   88,
+   18
+  ],
+  "ha-tinh/bg-ho-ke-go": [
+   184,
+   130,
+   88,
+   18
+  ],
+  "ha-tinh/ruong-muoi": [
+   274,
+   130,
+   64,
+   16
+  ],
+  "ha-tinh/bg-song-la": [
+   340,
+   130,
+   92,
+   16
+  ],
+  "ha-tinh/ghe-nhua": [
+   434,
+   130,
+   40,
+   14
+  ],
+  "ha-tinh/bg-lang-xa-ht": [
+   0,
+   150,
+   72,
+   14
+  ],
+  "ha-tinh/bg-bien-ht": [
+   74,
+   150,
+   100,
+   10
+  ]
+ },
+ "buildings": [
+  {
+   "key": "ha-tinh/thuyen-thien-cam",
+   "name": "Thuyền câu",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "ha-tinh/vuon-buoi-phuc-trach",
+   "name": "Vườn bưởi Phúc Trạch",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "ha-tinh/ghe-nhua",
+   "name": "Ghế nhựa quán cóc",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "ha-tinh/cot-dien-gio",
+   "name": "Cột gió ven biển",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "ha-tinh/muoi",
+   "name": "Gánh muối",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "ha-tinh/nha-ruong-ht",
+   "name": "Nhà rường gỗ",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "ha-tinh/cot-moc-km",
+   "name": "Cột mốc cây số",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "ha-tinh/lang-chai",
+   "name": "Làng chài",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "ha-tinh/nhung-huou",
+   "name": "Nhung hươu",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "ha-tinh/trai-huou",
+   "name": "Trại nuôi hươu",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "ha-tinh/sim",
+   "name": "Bụi sim",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "ha-tinh/ruong-muoi",
+   "name": "Ruộng muối",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "ha-tinh/ram-vuong",
+   "name": "Ram bánh mướt",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "ha-tinh/lo-cu-do",
+   "name": "Lò kẹo cu đơ",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "ha-tinh/ca-kho",
+   "name": "Niêu cá kho",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "ha-tinh/nha-tho-giao-xu",
+   "name": "Nhà thờ giáo xứ",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "ha-tinh/buoi",
+   "name": "Bưởi Phúc Trạch",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "ha-tinh/lo-thep",
+   "name": "Nhà máy thép",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "ha-tinh/ruou-ke-go",
+   "name": "Rượu Kẻ Gỗ",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "ha-tinh/doi-sim",
+   "name": "Đồi sim",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "ha-tinh/keo-cu-do",
+   "name": "Kẹo cu đơ",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "ha-tinh/cang-vung-ang",
+   "name": "Cảng nước sâu",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "ha-tinh/xe-tai",
+   "name": "Xe tải container",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "ha-tinh/cho-que",
+   "name": "Chợ quê",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "ha-tinh/thien-cam",
+   "name": "Biển Thiên Cầm",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "ha-tinh/bg-nui-hong-linh",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-bien-ht",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-cang-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-song-la",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-ruong-ht",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-doi-cat",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-ho-ke-go",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-may-ht",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "ha-tinh/bg-lang-xa-ht",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#bba887",
+  "pathDk": "#998767",
+  "grass": "#71b55a"
+ }
+}

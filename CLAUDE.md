@@ -90,7 +90,10 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   index 6 = biểu tượng xây cuối ở giữa; `front` 12; `backdrop` 9; `ground`) → `python -I -X utf8 art-src/make_prompts.py
   content_<vùng>` sinh a/b/c/d.txt + spec.json → chạy Codex (3 luồng song song, mỗi tỉnh 4 lượt, bỏ qua sheet đã có)
   → `build_province.py <tỉnh…>`. Nền: `pavement` (phố/cảng, đổi màu bằng plaza/brick/road), `village` (đường gạch
-  nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), mặc định cỏ.
+  nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), `beach` (bãi cát + mép sóng: sand/sandLt/sandDk/water/foam), mặc định cỏ.
+- MÁY NHÀ không có skill generate2dmedia: `run_*.sh` tự dùng `art-src/codex_image.py` (Codex CLI ở
+  `C:\Users\<user>\.codex-cli`). PHẢI chạy từ tab Terminal thường, không qua công cụ Bash/PowerShell của Claude (trong app
+  Codex không vẽ được). Gói ChatGPT Plus có hạn mức ảnh / 24 giờ (~30-40 tấm) → báo "HET HAN MUC" thì chờ.
 - QUY TẮC ĐA DẠNG (người dùng chê bản ĐBSH đầu "các hình vẽ rất giống nhau": 5-10/25 công trình là đền/chùa/đình
   mái ngói cam, cây đa / giếng / cổng làng lặp nhiều tỉnh, chung tông màu → vẽ lại cả 9 tỉnh):
   - TỐI ĐA 4 công trình tâm linh mỗi tỉnh, chỉ chọn cái có HÌNH DÁNG RIÊNG (tháp gạch, gác chuông, nhà thờ, vách đá…).

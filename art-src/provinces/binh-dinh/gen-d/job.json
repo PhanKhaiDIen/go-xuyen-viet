@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go binh-dinh d",
+  "requestedSize": "1536x1024",
+  "promptSha256": "bae2c713c44b8c32dc9b79e69ca81abf64746ad08014b321a11f78421bf86508",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:25:12.679874+00:00",
+  "wallMs": 70607,
+  "threadId": "01a1e564-396c-71f2-a7bf-fe9365868f25",
+  "source": "CODEX_HOME/generated_images/01a1e564-396c-71f2-a7bf-fe9365868f25/exec-8400e3e9-9291-4551-8692-6fdcff11ff02.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "0f04ee90b9b077091eb6b5dfd8e6cfd19856f40a75b32eff673852e834a63bb4",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

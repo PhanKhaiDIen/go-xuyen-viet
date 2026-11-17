@@ -1,0 +1,420 @@
+{
+ "img": "art/binh-dinh.png",
+ "frames": {
+  "binh-dinh/thap-doi": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "binh-dinh/choi-bai-choi": [
+   66,
+   0,
+   40,
+   52
+  ],
+  "binh-dinh/banh-it": [
+   108,
+   0,
+   56,
+   50
+  ],
+  "binh-dinh/cay-gao": [
+   166,
+   0,
+   52,
+   50
+  ],
+  "binh-dinh/vuon-dua-tam-quan": [
+   220,
+   0,
+   52,
+   46
+  ],
+  "binh-dinh/cang-quy-nhon": [
+   274,
+   0,
+   64,
+   44
+  ],
+  "binh-dinh/vo-duong": [
+   340,
+   0,
+   60,
+   42
+  ],
+  "binh-dinh/bg-nui-vung-chua": [
+   402,
+   0,
+   92,
+   40
+  ],
+  "binh-dinh/lo-banh-trang": [
+   0,
+   66,
+   56,
+   38
+  ],
+  "binh-dinh/lang-non-ngua": [
+   58,
+   66,
+   56,
+   36
+  ],
+  "binh-dinh/lo-ruou-bau-da": [
+   116,
+   66,
+   52,
+   32
+  ],
+  "binh-dinh/ngua-tay-son": [
+   170,
+   66,
+   40,
+   32
+  ],
+  "binh-dinh/ben-ca-no": [
+   212,
+   66,
+   60,
+   32
+  ],
+  "binh-dinh/bg-doi-dua-xa": [
+   274,
+   66,
+   84,
+   32
+  ],
+  "binh-dinh/gia-vu-khi": [
+   360,
+   66,
+   36,
+   30
+  ],
+  "binh-dinh/lang-chai-nhon-ly": [
+   398,
+   66,
+   60,
+   30
+  ],
+  "binh-dinh/bg-ghenh-da-xa-bd": [
+   0,
+   106,
+   80,
+   28
+  ],
+  "binh-dinh/bg-nui-tay-son": [
+   82,
+   106,
+   100,
+   26
+  ],
+  "binh-dinh/ga-choi": [
+   184,
+   106,
+   26,
+   24
+  ],
+  "binh-dinh/bg-dam-thi-nai": [
+   212,
+   106,
+   100,
+   24
+  ],
+  "binh-dinh/bg-ruong-bd": [
+   314,
+   106,
+   92,
+   24
+  ],
+  "binh-dinh/bg-may-bd": [
+   408,
+   106,
+   88,
+   24
+  ],
+  "binh-dinh/ruou-bau-da": [
+   0,
+   136,
+   32,
+   22
+  ],
+  "binh-dinh/the-bai-choi": [
+   34,
+   136,
+   28,
+   22
+  ],
+  "binh-dinh/banh-it-la-gai": [
+   64,
+   136,
+   36,
+   22
+  ],
+  "binh-dinh/bg-thanh-pho-qn": [
+   102,
+   136,
+   80,
+   22
+  ],
+  "binh-dinh/non-ngua": [
+   184,
+   136,
+   32,
+   20
+  ],
+  "binh-dinh/banh-hoi": [
+   218,
+   136,
+   32,
+   20
+  ],
+  "binh-dinh/cha-ram": [
+   252,
+   136,
+   36,
+   20
+  ],
+  "binh-dinh/dua-xiem": [
+   290,
+   136,
+   30,
+   20
+  ],
+  "binh-dinh/cau-tre": [
+   322,
+   136,
+   46,
+   20
+  ],
+  "binh-dinh/cau-vuot-dam": [
+   370,
+   136,
+   64,
+   16
+  ],
+  "binh-dinh/banh-trang-nuoc-dua": [
+   436,
+   136,
+   28,
+   16
+  ],
+  "binh-dinh/bg-bien-quy-nhon": [
+   0,
+   160,
+   100,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "binh-dinh/non-ngua",
+   "name": "Nón ngựa",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "binh-dinh/cang-quy-nhon",
+   "name": "Cảng Quy Nhơn",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "binh-dinh/banh-hoi",
+   "name": "Bánh hỏi lòng heo",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "binh-dinh/choi-bai-choi",
+   "name": "Chòi bài chòi",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "binh-dinh/cha-ram",
+   "name": "Chả ram tôm đất",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "binh-dinh/lo-ruou-bau-da",
+   "name": "Lò rượu Bàu Đá",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "binh-dinh/ga-choi",
+   "name": "Gà chọi",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "binh-dinh/cau-vuot-dam",
+   "name": "Cầu vượt đầm",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "binh-dinh/gia-vu-khi",
+   "name": "Giá binh khí",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "binh-dinh/lo-banh-trang",
+   "name": "Lò bánh tráng",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "binh-dinh/dua-xiem",
+   "name": "Dừa xiêm",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "binh-dinh/lang-non-ngua",
+   "name": "Làng nón ngựa",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "binh-dinh/banh-trang-nuoc-dua",
+   "name": "Bánh tráng nước dừa",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "binh-dinh/banh-it",
+   "name": "Tháp Bánh Ít",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "binh-dinh/ngua-tay-son",
+   "name": "Ngựa",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "binh-dinh/ben-ca-no",
+   "name": "Bến ca nô Kỳ Co",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "binh-dinh/ruou-bau-da",
+   "name": "Rượu Bàu Đá",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "binh-dinh/vo-duong",
+   "name": "Võ đường",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "binh-dinh/the-bai-choi",
+   "name": "Thẻ bài chòi",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "binh-dinh/lang-chai-nhon-ly",
+   "name": "Làng chài Nhơn Lý",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "binh-dinh/banh-it-la-gai",
+   "name": "Bánh ít lá gai",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "binh-dinh/vuon-dua-tam-quan",
+   "name": "Vườn dừa Tam Quan",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "binh-dinh/cau-tre",
+   "name": "Cầu tre",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "binh-dinh/cay-gao",
+   "name": "Cây gạo",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "binh-dinh/thap-doi",
+   "name": "Tháp Đôi",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "binh-dinh/bg-bien-quy-nhon",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-nui-vung-chua",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-dam-thi-nai",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-ruong-bd",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-doi-dua-xa",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-thanh-pho-qn",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-ghenh-da-xa-bd",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-may-bd",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-dinh/bg-nui-tay-son",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "paddy"
+ }
+}

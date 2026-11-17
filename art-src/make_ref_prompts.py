@@ -18,7 +18,7 @@ PER_SHEET = 4  # công cụ vẽ của Codex nhận tối đa 5 ảnh: 1 ảnh s
 
 # tên tiếng Anh của tỉnh cho prompt: lấy từ các file nội dung vùng, Hà Nội làm tay
 EN = {"ha-noi": "HANOI city"}
-for _m in ("content_dbsh", "content_db", "content_tb"):
+for _m in ("content_dbsh", "content_db", "content_tb", "content_btb", "content_ntb"):
     try:
         for _p in importlib.import_module(_m).PROVINCES:
             EN[_p["id"]] = _p["en"]

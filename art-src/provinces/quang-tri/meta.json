@@ -1,0 +1,420 @@
+{
+ "img": "art/quang-tri.png",
+ "frames": {
+  "quang-tri/vuon-cao-su": [
+   0,
+   0,
+   48,
+   46
+  ],
+  "quang-tri/nhan-dan-loa": [
+   50,
+   0,
+   20,
+   44
+  ],
+  "quang-tri/cot-co-hien-luong": [
+   72,
+   0,
+   32,
+   42
+  ],
+  "quang-tri/cay-phi-lao": [
+   106,
+   0,
+   52,
+   42
+  ],
+  "quang-tri/thanh-co-qt": [
+   160,
+   0,
+   60,
+   42
+  ],
+  "quang-tri/nha-tranh-van-kieu": [
+   222,
+   0,
+   56,
+   36
+  ],
+  "quang-tri/dao-con-co": [
+   280,
+   0,
+   60,
+   34
+  ],
+  "quang-tri/nha-may-go": [
+   342,
+   0,
+   60,
+   30
+  ],
+  "quang-tri/xuong-ca-phe": [
+   404,
+   0,
+   56,
+   30
+  ],
+  "quang-tri/nghia-trang-hoa": [
+   0,
+   48,
+   64,
+   30
+  ],
+  "quang-tri/bo-doi-xe": [
+   66,
+   48,
+   44,
+   28
+  ],
+  "quang-tri/cot-moc-km-qt": [
+   112,
+   48,
+   22,
+   28
+  ],
+  "quang-tri/cho-phien-qt": [
+   136,
+   48,
+   60,
+   28
+  ],
+  "quang-tri/doi-ca-phe": [
+   198,
+   48,
+   60,
+   28
+  ],
+  "quang-tri/bao-ca-phe": [
+   260,
+   48,
+   40,
+   26
+  ],
+  "quang-tri/bg-nui-truong-son": [
+   302,
+   48,
+   100,
+   26
+  ],
+  "quang-tri/chao-bot": [
+   404,
+   48,
+   40,
+   24
+  ],
+  "quang-tri/dia-dao": [
+   446,
+   48,
+   56,
+   24
+  ],
+  "quang-tri/hoa-sim": [
+   0,
+   80,
+   36,
+   24
+  ],
+  "quang-tri/bg-song-thach-han": [
+   38,
+   80,
+   100,
+   24
+  ],
+  "quang-tri/bg-song-ben-hai": [
+   140,
+   80,
+   82,
+   24
+  ],
+  "quang-tri/bg-doi-khe-sanh": [
+   224,
+   80,
+   92,
+   24
+  ],
+  "quang-tri/bg-may-qt": [
+   318,
+   80,
+   92,
+   24
+  ],
+  "quang-tri/thuyen-ben-hai": [
+   412,
+   80,
+   38,
+   20
+  ],
+  "quang-tri/banh-bot-loc": [
+   452,
+   80,
+   38,
+   20
+  ],
+  "quang-tri/ca-phe-phin": [
+   0,
+   106,
+   28,
+   20
+  ],
+  "quang-tri/non-qt": [
+   30,
+   106,
+   28,
+   20
+  ],
+  "quang-tri/bg-ruong-qt": [
+   60,
+   106,
+   92,
+   20
+  ],
+  "quang-tri/bg-bien-cua-tung": [
+   154,
+   106,
+   100,
+   18
+  ],
+  "quang-tri/mu-tai-beo": [
+   256,
+   106,
+   22,
+   16
+  ],
+  "quang-tri/den-hoa-dang": [
+   280,
+   106,
+   40,
+   16
+  ],
+  "quang-tri/bg-cat-trang": [
+   322,
+   106,
+   88,
+   16
+  ],
+  "quang-tri/bg-lang-qt": [
+   412,
+   106,
+   72,
+   14
+  ],
+  "quang-tri/hien-luong": [
+   0,
+   128,
+   64,
+   10
+  ]
+ },
+ "buildings": [
+  {
+   "key": "quang-tri/chao-bot",
+   "name": "Cháo bột",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "quang-tri/dia-dao",
+   "name": "Lối vào địa đạo",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "quang-tri/thuyen-ben-hai",
+   "name": "Đò ngang",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "quang-tri/nha-may-go",
+   "name": "Xưởng gỗ",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "quang-tri/banh-bot-loc",
+   "name": "Bánh bột lọc",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "quang-tri/xuong-ca-phe",
+   "name": "Xưởng rang cà phê",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "quang-tri/hoa-sim",
+   "name": "Hoa sim",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "quang-tri/dao-con-co",
+   "name": "Đảo nhỏ ngoài khơi",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "quang-tri/bo-doi-xe",
+   "name": "Xe đạp thồ hàng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "quang-tri/hien-luong",
+   "name": "Cầu Hiền Lương",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "quang-tri/mu-tai-beo",
+   "name": "Mũ tai bèo",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "quang-tri/vuon-cao-su",
+   "name": "Vườn cao su",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "quang-tri/den-hoa-dang",
+   "name": "Hoa đăng",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "quang-tri/cot-co-hien-luong",
+   "name": "Cột cờ bờ sông",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "quang-tri/cot-moc-km-qt",
+   "name": "Cột mốc",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "quang-tri/cho-phien-qt",
+   "name": "Chợ biên giới",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "quang-tri/bao-ca-phe",
+   "name": "Bao cà phê",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "quang-tri/nghia-trang-hoa",
+   "name": "Vườn hoa tưởng niệm",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "quang-tri/nhan-dan-loa",
+   "name": "Loa kẽm",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "quang-tri/nha-tranh-van-kieu",
+   "name": "Nhà sàn Vân Kiều",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "quang-tri/ca-phe-phin",
+   "name": "Cà phê phin",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "quang-tri/doi-ca-phe",
+   "name": "Đồi cà phê Khe Sanh",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "quang-tri/non-qt",
+   "name": "Nón lá",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "quang-tri/cay-phi-lao",
+   "name": "Rừng phi lao",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "quang-tri/thanh-co-qt",
+   "name": "Thành cổ Quảng Trị",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "quang-tri/bg-song-thach-han",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-song-ben-hai",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-doi-khe-sanh",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-nui-truong-son",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-bien-cua-tung",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-ruong-qt",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-cat-trang",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-may-qt",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-tri/bg-lang-qt",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "paddy"
+ }
+}

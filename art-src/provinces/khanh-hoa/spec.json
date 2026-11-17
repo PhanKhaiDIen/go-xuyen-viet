@@ -1,0 +1,361 @@
+{
+ "id": "khanh-hoa",
+ "ground": {
+  "type": "beach",
+  "sand": "#ecdcae",
+  "sandLt": "#f6ead0",
+  "sandDk": "#d6c08d",
+  "water": "#36b3c4",
+  "foam": "#d9f4f4"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "do-lan",
+   "name": "Đồ lặn",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "hon-chong",
+   "name": "Hòn Chồng",
+   "sheet": "r1",
+   "cell": 2,
+   "row": "back",
+   "pos": 5,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "san-ho",
+   "name": "San hô",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "cho-dam",
+   "name": "Chợ lớn hình hoa sen",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "phao-boi",
+   "name": "Phao bơi",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "cap-treo-bien",
+   "name": "Cáp treo vượt biển",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 44,
+   "w": 22
+  },
+  {
+   "id": "xe-dien",
+   "name": "Xe điện du lịch",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "vien-hai-duong",
+   "name": "Viện Hải dương học",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "nem-nuong",
+   "name": "Nem nướng Ninh Hòa",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "thap-tram-huong",
+   "name": "Tháp Trầm Hương",
+   "sheet": "r1",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 40,
+   "w": 24
+  },
+  {
+   "id": "kem-dua",
+   "name": "Kem dừa",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "tram-lan",
+   "name": "Trạm lặn biển",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 20,
+   "w": 30
+  },
+  {
+   "id": "tom-hum",
+   "name": "Tôm hùm",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 10,
+   "w": 22
+  },
+  {
+   "id": "nha-tho-nui",
+   "name": "Nhà thờ Núi",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 2,
+   "h": 40,
+   "w": 22
+  },
+  {
+   "id": "muc-nuong",
+   "name": "Mực nướng",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 10,
+   "w": 20
+  },
+  {
+   "id": "tam-bun",
+   "name": "Tắm bùn khoáng",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 18,
+   "w": 30
+  },
+  {
+   "id": "banh-can",
+   "name": "Bánh căn",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "nha-yen",
+   "name": "Nhà nuôi yến",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 32,
+   "w": 22
+  },
+  {
+   "id": "ngoc-trai",
+   "name": "Ngọc trai",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 8,
+   "w": 16
+  },
+  {
+   "id": "du-thuyen",
+   "name": "Du thuyền",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "yen-sao",
+   "name": "Yến sào",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "long-tom-hum",
+   "name": "Lồng bè tôm hùm",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 16,
+   "w": 32
+  },
+  {
+   "id": "cay-dua-nho",
+   "name": "Cây dừa",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 20,
+   "w": 14
+  },
+  {
+   "id": "vuon-xoai",
+   "name": "Vườn xoài Cam Lâm",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 26,
+   "w": 26
+  },
+  {
+   "id": "ponagar",
+   "name": "Tháp Bà Ponagar",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 34,
+   "w": 30
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "vinh-nha-trang",
+   "sheet": "d",
+   "cell": 0,
+   "h": 10,
+   "w": 50,
+   "x": 20
+  },
+  {
+   "id": "dao-hon-tre",
+   "sheet": "d",
+   "cell": 1,
+   "h": 22,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "nui-co-tien",
+   "sheet": "d",
+   "cell": 2,
+   "h": 24,
+   "w": 46,
+   "x": 95
+  },
+  {
+   "id": "song-cai",
+   "sheet": "d",
+   "cell": 3,
+   "h": 12,
+   "w": 46,
+   "x": 132
+  },
+  {
+   "id": "thanh-pho-nt",
+   "sheet": "d",
+   "cell": 4,
+   "h": 24,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "vinh-cam-ranh",
+   "sheet": "d",
+   "cell": 5,
+   "h": 12,
+   "w": 46,
+   "x": 208
+  },
+  {
+   "id": "dao-yen",
+   "sheet": "d",
+   "cell": 6,
+   "h": 18,
+   "w": 36,
+   "x": 245
+  },
+  {
+   "id": "may-kh",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "nui-kh",
+   "sheet": "d",
+   "cell": 8,
+   "h": 28,
+   "w": 50,
+   "x": 320
+  }
+ ]
+}

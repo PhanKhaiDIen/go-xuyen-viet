@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go quang-nam a",
+  "requestedSize": "1536x1024",
+  "promptSha256": "76e0f95548114eda9f7ace65c6032fdccfcee2eed8e71c0716f5d2594b3c41af",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:26:13.593077+00:00",
+  "wallMs": 69826,
+  "threadId": "01a1e565-2634-7d42-a9df-12a3a4848474",
+  "source": "CODEX_HOME/generated_images/01a1e565-2634-7d42-a9df-12a3a4848474/exec-cfa325bb-714d-476d-9679-bbea2ae7ce23.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "088bfd27183676379a3bd30b1091bc3d7943fde217f1bd2e32bade7ff5db0172",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

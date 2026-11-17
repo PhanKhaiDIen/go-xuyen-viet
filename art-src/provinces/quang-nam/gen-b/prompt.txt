@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of QUANG NAM province (Hoi An ancient town with mustard-yellow houses and silk lanterns, the Japanese Covered Bridge, Chinese assembly halls, Cam Thanh coconut basket boats, mi Quang, cao lau), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Hoi An mustard yellow walls and dark brown wood, silk lantern red and orange, with river teal and coconut green accents.
+
+Row 1, left to right:
+1. A woodcarving workshop with carved wooden panels, a carved dragon and wood shavings.
+2. A small kitchen with thick yellow noodles steaming in round bamboo baskets over a wood fire.
+3. A boatyard with a half-built wooden boat hull on wooden blocks.
+
+Row 2, left to right:
+4. A tall arch of bright pink bougainvillea over a yellow wall gate.
+5. A bowl of yellow turmeric noodles with shrimp, pork, peanuts and a sesame rice cracker on top (low: wider than tall).
+6. A plate of yellow turmeric chicken rice with shredded chicken and herbs (low: wider than tall).
+
+Row 3, left to right:
+7. A round woven bamboo basket boat with a paddle (low: wider than tall).
+8. A stand of three silk lanterns: red, yellow and orange.
+9. Colorful silk bags hanging on a small rack.

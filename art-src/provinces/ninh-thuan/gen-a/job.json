@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go ninh-thuan a",
+  "requestedSize": "1536x1024",
+  "promptSha256": "e24492bafbad35a7c0bfc71afaa1b87477aa035090dc24760ebc695a4d746a51",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:21:23.360717+00:00",
+  "wallMs": 76890,
+  "threadId": "01a1e560-b9b3-7071-ae65-9f9a135f89a4",
+  "source": "CODEX_HOME/generated_images/01a1e560-b9b3-7071-ae65-9f9a135f89a4/exec-aa5d8721-d5c9-44ef-91bf-74e1f78323ef.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "2589302df8ecd92bb74de57f592f75a51a73d1dd15e89d9130804a790fa7f934",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
