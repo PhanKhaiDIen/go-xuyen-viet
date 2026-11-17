@@ -22,21 +22,34 @@ Cập nhật 17/11/2026, chiều (máy văn phòng). Đọc thêm mục "NHÌN L
   thanh-hoa nghe-an ha-tinh quang-tri hue da-nang quang-nam quang-ngai binh-dinh phu-yen ninh-thuan binh-thuan.
 - Đã soát từng tấm vẽ so với ảnh thật: cả 37 nhận ra được. Đã xem `hue/review.png`: vị trí, cỡ ổn.
 
+## Cập nhật 17/11/2026, tối (máy nhà)
+
+- Đã gộp `main` (Tây Nguyên) vào nhánh: chỉ `art/index.js` xung đột → sinh lại bằng `build_province.py` (không tham số
+  = chỉ gộp meta), đã so: 39 tỉnh giống nhánh này, 5 tỉnh Tây Nguyên giống `main`.
+- `make_credits.py`: câu mở đầu tách 2 loại nguồn (Commons tự do / ảnh báo chỉ tham khảo). CREDITS 177 ảnh.
+- Đã xem trong game (`?xem`, cắt cận cảnh 37 địa danh): 13 địa danh hàng sau bị món hàng trước che (Cửa khẩu Hữu
+  Nghị chỉ lộ 4 px, Hòn Trống Mái 6 px, cầu kính Bạch Long, Tượng Phật nằm Tà Cú…) → đổi `pos` trong `spec.json` của
+  12 tỉnh: món hàng trước cao đổi với món thấp hơn; Lạng Sơn, Hòa Bình, Thanh Hóa, Huế đổi luôn ô hàng sau của địa
+  danh (không đụng ô giữa pos 6). Xem lại: cả 37 đều thấy rõ. Ảnh không đổi.
+  Cách đo: phần lộ ra = cao sprite + 5 (`BACK_DY`) − cao món hàng trước chồng lên; nên ≥ 12 px. Ba địa danh vốn thấp
+  (sprite cao 15: Núi đôi, Hữu Nghị, Hòn Trống Mái) lộ 10–11 px — chấp nhận. Áp cách đo này cho các vùng sau.
+- Mẹo soát khi pane trình duyệt bị ẩn: trang ngừng `requestAnimationFrame` → canvas trống. CSP chặn script nội tuyến,
+  phải đặt tạm file `src/renderer/__dbg.js` thay rAF bằng `setTimeout` (XOÁ sau khi soát).
+
 ## Chưa làm / chưa kiểm chứng
 
 1. **Người dùng mở PR** `art/dia-danh-nhan-dien` → `main` trên web.
-2. **Chưa xem trong game**: mở `?xem` (xem thử các tỉnh) hoặc `npm start`, đi qua 24 tỉnh, xem địa danh mới có bị
-   hàng trước che / quá nhỏ không.
+2. Chưa chạy app Electron thật (`npm start`).
 3. Hai chỗ chưa khớp hẳn (chấp nhận được, vẽ lại nếu người dùng chê):
    - Chùa Đồng Yên Tử (`quang-ninh/s1` ô 2) ra màu nâu xám, không ánh đồng.
    - Chính điện Lam Kinh (`thanh-hoa/s1` ô 2) chỉ 1 tầng mái (mô tả: 2 tầng).
    Vẽ lại: xoá `art-src/provinces/<tỉnh>/gen-s1/` rồi chạy lại lệnh Codex bên dưới cho tỉnh đó → build_province.
 4. Bỏ đập thủy điện Sơn La: không có ảnh đúng (báo chỉ có ảnh Hòa Bình / ảnh lễ). Sơn La giữ hình cũ.
-5. `art-src/CREDITS-ANH.md`: phần đầu vẫn nói "mọi ảnh giấy phép tự do", mâu thuẫn với 26 dòng ảnh ngoài → sửa câu
-   mở đầu (sinh bằng `make_credits.py`, sửa trong script).
-6. **Việc tiếp theo lớn**: 24 tỉnh phía Nam (Tây Nguyên, Đông Nam Bộ, Tây Nam Bộ) chưa có hình riêng. Đã có nhánh
-   `origin/art/vung-tay-nguyen` — xem `docs/tiep-tuc/vung-tay-nguyen.md` trên nhánh đó trước. Khi làm thì áp luôn
-   quy tắc "nhìn là biết tỉnh nào" (địa danh thật có ảnh ngay từ đầu).
+5. Sau khi merge: trên `main` chạy `make_wiki.py` gắn link wiki cho Bắc Trung Bộ, Nam Trung Bộ, Tây Nguyên (và tên
+   địa danh mới của nhánh này) — xem `docs/tiep-tuc/link-wiki-cong-trinh.md`.
+6. **Việc tiếp theo lớn**: 19 tỉnh phía Nam (Đông Nam Bộ 6, Tây Nam Bộ 13) chưa có hình riêng (Tây Nguyên đã xong,
+   PR #14). Tách nhánh mới từ `main` sau khi merge nhánh này. Áp luôn quy tắc "nhìn là biết tỉnh nào" (địa danh thật
+   có ảnh ngay từ đầu) và đo phần lộ ra như trên.
 
 ## Lưu ý khi làm ở máy nhà
 
