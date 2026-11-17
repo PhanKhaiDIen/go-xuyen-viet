@@ -139,6 +139,18 @@ ipcMain.on('set-mouse', (_e, interactive) => {
   else win.setIgnoreMouseEvents(true, { forward: true });
 });
 
+// Nút ẩn trên HUD: ẩn cửa sổ, vẫn đếm phím. Lần đầu mỗi phiên nhắc cách hiện lại qua khay.
+let hideHinted = false;
+ipcMain.on('hide-window', () => {
+  if (!win) return;
+  win.setIgnoreMouseEvents(true, { forward: true }); // hiện lại thì không chặn chuột vùng trong suốt
+  win.hide();
+  if (!hideHinted && tray) {
+    hideHinted = true;
+    tray.displayBalloon({ title: 'Làng Gõ đã ẩn', content: 'Vẫn đếm phím. Bấm biểu tượng Làng Gõ ở khay để hiện lại.' });
+  }
+});
+
 // Bấm công trình / món ăn → mở bài Wikipedia tiếng Việt trong trình duyệt mặc định.
 // Chỉ nhận TÊN BÀI rồi tự dựng URL vi.wikipedia.org, không mở link tuỳ ý từ renderer.
 ipcMain.on('open-wiki', (_e, title) => {
