@@ -1,0 +1,16 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55f-54de-7ab0-9249-48e2e102e075",
+ "source": "CODEX_HOME/generated_images/01a1e55f-54de-7ab0-9249-48e2e102e075/exec-b98a711f-3b8a-4e65-91f3-63cd90947d6d.png",
+ "references": [
+  "generated.png",
+  "bac-lieu-don-ca.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:19:50.854756+00:00",
+ "seconds": 86
+}

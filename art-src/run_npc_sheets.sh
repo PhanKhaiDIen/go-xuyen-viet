@@ -1,14 +1,13 @@
 #!/usr/bin/env bash
-# Vẽ các tấm NPC (art-src/npc/n*.txt) chưa có bằng Codex. Hỏi người dùng trước khi chạy.
-# bash art-src/run_npc_sheets.sh [n1 n2 ...]
+# Vẽ các tấm NPC (art-src/npc/*.txt) chưa có bằng Codex. Hỏi người dùng trước khi chạy.
+# bash art-src/run_npc_sheets.sh [tấm ...]
 set -u
-ART="$(cd "$(dirname "$0")" && pwd)"
-# route_media.py của skill generate2dmedia (máy văn phòng); máy khác tự lùi về codex_image.py (codex CLI)
-S="${ROUTE_MEDIA:-C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/route_media.py}"
-[ -f "$S" ] || S="$ART/codex_image.py"
+# Có skill generate2dmedia thì dùng route_media.py, không thì gọi thẳng Codex CLI (codex_imagegen.py).
+S="${ROUTE_MEDIA:-$HOME/.claude/skills/generate2dmedia/scripts/route_media.py}"
+[ -f "$S" ] || S="$(cd "$(dirname "$0")" && pwd)/codex_imagegen.py"
 CR=$(printf '\r')
 cd "$(dirname "$0")/npc" || exit 1
-if [ $# -eq 0 ]; then set -- $(ls n*.refs | sed 's/\.refs$//'); fi
+if [ $# -eq 0 ]; then set -- $(ls *.refs | sed 's/\.refs$//'); fi
 for k in "$@"; do
   [ -f "gen-$k/generated.png" ] && continue
   args=()
@@ -16,6 +15,10 @@ for k in "$@"; do
     line="${line%"$CR"}"
     [ -n "$line" ] && args+=(--reference "$line")
   done < "$k.refs"
-  python "$S" image --prompt-file "$k.txt" "${args[@]}" --size 1536x1024 --route codex-cli \
-    --out-dir "gen-$k" --purpose "Lang Go NPC $k" --timeout 1500 2>&1 | tail -1 | cut -c1-70
+  if [ "${S##*/}" = codex_imagegen.py ]; then
+    python -I -X utf8 "$S" --prompt-file "$k.txt" "${args[@]}" --out-dir "gen-$k" 2>&1 | tail -1 | cut -c1-90
+  else
+    python "$S" image --prompt-file "$k.txt" "${args[@]}" --size 1536x1024 --route codex-cli \
+      --out-dir "gen-$k" --purpose "Lang Go NPC $k" --timeout 1500 2>&1 | tail -1 | cut -c1-70
+  fi
 done

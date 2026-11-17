@@ -73,7 +73,11 @@
     onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
+    openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
+    searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
   };
+  // công trình / món ăn có bài Wikipedia tiếng Việt (art-src/make_wiki.py) → bấm để mở
+  const wikiOf = (b) => (window.WIKI || {})[b.type] || null;
 
   // ---------------- TIỆN ÍCH ----------------
   const $ = (id) => document.getElementById(id);
@@ -128,7 +132,7 @@
     const list = id ? ART.npcList(id) : [];
     rt.npcs = list.map((n, i) => {
       const [w, h] = ART.npcSize(n.key);
-      const home = Math.round(W * (list.length === 1 ? 0.5 : 0.22 + 0.56 * i / (list.length - 1)));
+      const home = Math.round(W * (list.length === 1 ? 0.5 : 0.1 + 0.8 * i / (list.length - 1)));
       return { ...n, w, h, x: home, home, target: home, dir: i % 2 ? -1 : 1, state: 'idle', phase: rand(0, 10), pauseUntil: 0 };
     });
   }
@@ -392,8 +396,17 @@
     for (let x = lx + 6; x < lx + len; x += 9) R(ctx, x, GY - 3, 4, 2, '#222');
   }
 
+  // người dùng 16/11/2026: "4 npc, 3 thợ xây" → cư dân (thợ xây) tối đa 3, mỗi tỉnh thêm 4 NPC bản địa
+  const MAX_VILL = 3;
+  function trimVillagers() {
+    if (S.villagers.length <= MAX_VILL) return;
+    // giữ người có mũ trước, rồi theo thứ tự đến làng
+    const keep = [...S.villagers].sort((a, b) => (b.hat ? 1 : 0) - (a.hat ? 1 : 0)).slice(0, MAX_VILL);
+    S.villagers = S.villagers.filter((v) => keep.includes(v));
+    dirty = true;
+  }
   function checkVillagers() {
-    const want = Math.min(9, 2 + Math.floor(S.buildings.length / 3));
+    const want = Math.min(MAX_VILL, 2 + Math.floor(S.buildings.length / 10));
     while (S.villagers.length < want) {
       const v = newVillager(S.villagers.map((x) => x.name));
       S.villagers.push(v);
@@ -1042,10 +1055,12 @@
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
-    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc') ? 'pointer' : 'default';
+    canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'villager' || hit.type === 'npc' || searchQuery(hit)) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
-      showTooltip((viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`, hit.x, hit.base - hit.h - 2);
+      const label = (viewing() || ART.provinceArt(S.journey.cur)) && !S.journey.done ? def.name : `${def.name} · cấp ${hit.b.lvl}`;
+      const hint = wikiOf(hit.b) ? ' · bấm xem Wikipedia' : searchQuery(hit) ? ' · bấm xem ảnh' : '';
+      showTooltip(label + hint, hit.x, hit.base - hit.h - 2);
     } else if (hit && hit.type === 'site') {
       const site = currentSite();
       const left = Math.max(0, cost() - S.progress);
@@ -1061,10 +1076,22 @@
     $('tooltip').hidden = true;
   });
 
+  // Bấm công trình đã xây của tỉnh → tìm "<tên> <tỉnh>" ở tab Hình ảnh của Google (trình duyệt mặc định).
+  // Nhà chung (không có "/" trong key) không có tên riêng nên bỏ qua.
+  function searchQuery(hit) {
+    if (!hit || hit.type !== 'building' || !hit.b.type.includes('/')) return null;
+    const prov = provName(hit.b.type.split('/')[0]);
+    const name = BUILDINGS[hit.b.type].name;
+    return name.includes(prov) ? name : `${name} ${prov}`;
+  }
+
   canvas.addEventListener('click', (e) => {
     const hit = hitTest(e.clientX, e.clientY);
     if (!hit) return;
     if (hit.type === 'chest') { openChest(hit.i); $('tooltip').hidden = true; }
+    // có bài Wikipedia thì mở Wikipedia, chưa có thì tìm ảnh Google ("Wiki, không có thì Google")
+    if (hit.type === 'building' && wikiOf(hit.b)) { api.openWiki(wikiOf(hit.b)); $('tooltip').hidden = true; }
+    else if (searchQuery(hit)) { api.searchImages(searchQuery(hit)); $('tooltip').hidden = true; }
     if (hit.type === 'npc') {
       const n = hit.n;
       n.line = ((n.line == null ? -1 : n.line) + 1) % n.lines.length;
@@ -1283,6 +1310,7 @@
       S = Object.assign(freshState(), loaded);
       S.journey = Object.assign(freshJourney(), loaded.journey || {});
       if (loaded.v < 3) migrateRows();
+      trimVillagers();
       S.v = 3;
     }
     rollDay();

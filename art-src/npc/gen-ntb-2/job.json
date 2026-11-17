@@ -1,0 +1,18 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55a-59e5-76e3-bcc1-aa1471e16b23",
+ "source": "CODEX_HOME/generated_images/01a1e55a-59e5-76e3-bcc1-aa1471e16b23/exec-ce80bc0e-7985-44a1-98b0-d8f5e0781900.png",
+ "references": [
+  "generated.png",
+  "quang-nam-hoa-dang.jpg",
+  "quang-nam-long-den.jpg",
+  "quang-nam-bai-choi.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:14:26.043717+00:00",
+ "seconds": 63
+}

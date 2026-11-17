@@ -1,0 +1,19 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e556-1812-7793-8731-0f1756bf2fbb",
+ "source": "CODEX_HOME/generated_images/01a1e556-1812-7793-8731-0f1756bf2fbb/exec-bef35d24-c52e-44a3-948a-0d177d77d3b2.png",
+ "references": [
+  "generated.png",
+  "ha-noi-com-vong.jpg",
+  "ha-noi-gom-bat-trang.jpg",
+  "bac-ninh-tranh-dong-ho.jpg",
+  "bac-ninh-banh-phu-the.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:09:46.892890+00:00",
+ "seconds": 77
+}

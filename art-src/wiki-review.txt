@@ -1,0 +1,625 @@
+?  bac-giang/chum-gom                 Chum gốm Thổ Hà
+?  bac-giang/nha-co-tho-ha            Nhà cổ gạch
+=  bac-giang/ruou-lang-van            Rượu làng Vân  →  Rượu làng Vân
+?  bac-giang/cho-vai                  Chợ vải
+?  bac-giang/mi-chu                   Mì Chũ
+?  bac-giang/lo-say-vai               Lò sấy vải
+?  bac-giang/thuyen-nan               Thuyền nan sông Cầu
+?  bac-giang/banh-da-ke               Xưởng bánh đa
+?  bac-giang/banh-da                  Chồng bánh đa Kế
+=  bac-giang/doi-vai                  Đồi vải thiều  →  Vải thiều
+x  bac-giang/coi-xay-thoc             Cối xay thóc
+?  bac-giang/ben-do-song-cau          Bến đò sông Cầu
+=  bac-giang/ga-doi                   Gà đồi Yên Thế  →  Gà đồi Yên Thế
+=  bac-giang/vinh-nghiem              Chùa Vĩnh Nghiêm  →  Chùa Vĩnh Nghiêm (Bắc Ninh)
+?  bac-giang/ganh-vai                 Gánh vải
+?  bac-giang/kho-lanh                 Kho lạnh nông sản
+?  bac-giang/can-vai                  Cân vải
+=  bac-giang/lo-gom-tho-ha            Lò gốm Thổ Hà  →  Thổ Hà
+?  bac-giang/ngan                     Đàn ngan
+?  bac-giang/cay-vai-co               Cây vải cổ thụ
+?  bac-giang/sot-vai                  Sọt vải thiều
+?  bac-giang/nha-may-dam              Nhà máy đạm
+?  bac-giang/nong-vai-say             Nong vải sấy
+?  bac-giang/cau-song-thuong          Cầu sông Thương
+=  bac-giang/cong-tho-ha              Cổng làng Thổ Hà  →  Thổ Hà
+=  bac-kan/vit-bau                    Vịt bầu  →  Vịt bầu
+?  bac-kan/lo-say-hong                Lò sấy hồng
+?  bac-kan/bo-cui                     Bó củi
+?  bac-kan/mo-chi-kem                 Mỏ chì kẽm
+?  bac-kan/khung-cui                  Khung cửi Tày
+?  bac-kan/tram-kiem-lam              Trạm kiểm lâm
+?  bac-kan/chuoi-rung                 Cây chuối rừng
+?  bac-kan/cau-treo                   Cầu treo bản
+?  bac-kan/banh-coong-phu             Bánh coóng phù
+?  bac-kan/thuy-dien-nho              Thủy điện nhỏ
+?  bac-kan/ong-buong                  Ống bương lấy nước
+?  bac-kan/cay-nghien                 Cây nghiến cổ thụ
+?  bac-kan/ca-nuong                   Cá nướng hồ
+=  bac-kan/dong-puong                 Động Puông  →  Động Puông
+?  bac-kan/mang-rung                  Sạp măng rừng
+=  bac-kan/xuong-mien                 Xưởng miến dong  →  Miến
+?  bac-kan/sap-hong                   Sạp hồng
+?  bac-kan/mieu-dao                   Miếu trên đảo nhỏ
+?  bac-kan/be-ca                      Lồng cá trên hồ
+?  bac-kan/doi-hong                   Đồi hồng không hạt
+x  bac-kan/thuyen-doc-moc             Thuyền độc mộc
+=  bac-kan/nha-san-tay                Nhà sàn Tày  →  Nhà sàn
+=  bac-kan/me-mien                    Mẻ miến phơi  →  Miến
+?  bac-kan/choi-lua-rung              Chòi canh lửa rừng
+=  bac-kan/ba-be                      Hồ Ba Bể  →  Hồ Ba Bể
+?  bac-ninh/gom-phu-lang              Gốm Phù Lãng
+?  bac-ninh/lo-bac-thang              Lò gốm Phù Lãng
+?  bac-ninh/xe-tranh                  Xe đạp chở tranh
+=  bac-ninh/but-thap                  Chùa Bút Tháp  →  Chùa Bút Tháp
+?  bac-ninh/go-dong-ky                Đồ gỗ Đồng Kỵ
+=  bac-ninh/hoa-phong                 Tháp Hòa Phong – chùa Dâu  →  Chùa Dâu
+?  bac-ninh/non-quai-thao             Sạp nón quai thao
+?  bac-ninh/xuong-dong-ho             Xưởng in tranh Đông Hồ
+?  bac-ninh/nem-bui                   Quán nem Bùi
+?  bac-ninh/dinh-bang                 Đình Đình Bảng
+?  bac-ninh/sap-tranh                 Sạp tranh Đông Hồ
+?  bac-ninh/du-hoi-lim                Cây đu hội Lim
+=  bac-ninh/banh-phu-the              Bánh phu thê Đình Bảng  →  Bánh phu thê
+?  bac-ninh/tt-van-hoa                Trung tâm văn hóa Kinh Bắc
+?  bac-ninh/lo-ren                    Lò rèn Đa Hội
+?  bac-ninh/giay-do                   Giấy dó Phong Khê
+?  bac-ninh/trau-cau                  Mâm trầu cau
+?  bac-ninh/cong-thanh                Cổng thành cổ Bắc Ninh
+?  bac-ninh/xe-thep                   Xe máy chở thép
+?  bac-ninh/nha-co-diem               Nhà cổ làng Diềm
+?  bac-ninh/thuyen-quan-ho            Thuyền hát quan họ
+?  bac-ninh/nha-may                   Khu công nghiệp điện tử
+?  bac-ninh/dong-dai-bai              Đồ đồng Đại Bái
+?  bac-ninh/do-thi                    Tòa nhà đô thị mới
+=  bac-ninh/den-do                    Đền Đô – Lý Bát Đế  →  Đền Đô
+?  cao-bang/ap-chao                   Bánh áp chao
+?  cao-bang/dan-truc                  Xưởng đan trúc
+?  cao-bang/rao-truc                  Hàng rào trúc
+=  cao-bang/mat-than                  Núi Mắt Thần  →  Núi Thủng
+x  cao-bang/dan-tinh                  Đàn tính
+?  cao-bang/cau-da                    Cầu đá suối
+?  cao-bang/cot-moc-da                Đá hộc ven suối
+?  cao-bang/don-bien-phong            Đồn biên phòng
+=  cao-bang/banh-cuon-trung           Bánh cuốn trứng  →  Bánh cuốn
+?  cao-bang/cho-phien-cb              Chợ phiên
+?  cao-bang/gui-hat-de                Gùi hạt dẻ
+?  cao-bang/rung-truc                 Rừng trúc
+?  cao-bang/vit-quay                  Vịt quay
+?  cao-bang/lang-huong                Làng hương
+?  cao-bang/long-ga                   Lồng gà tre
+?  cao-bang/lo-vit-quay               Lò vịt quay
+?  cao-bang/hat-de                    Sạp hạt dẻ Trùng Khánh
+?  cao-bang/lo-ren                    Lò rèn Phúc Sen
+?  cao-bang/cuoc-xeng                 Nông cụ rèn
+?  cao-bang/nha-xay-lua               Nhà xay lúa
+?  cao-bang/be-tre                    Bè tre
+?  cao-bang/nha-dat-nung              Nhà đất người Nùng
+?  cao-bang/bep-cui                   Bếp củi
+x  cao-bang/cay-gao                   Cây gạo
+=  cao-bang/ban-gioc                  Thác Bản Giốc  →  Thác Bản Giốc
+x  dien-bien/ga-den                   Gà đen
+?  dien-bien/bao-tang-dbp             Bảo tàng Chiến thắng Điện Biên Phủ
+?  dien-bien/khan-pieu                Khăn piêu
+=  dien-bien/ruong-muong-thanh        Cánh đồng Mường Thanh  →  Đồng bằng Mường Thanh
+?  dien-bien/mu-coi                   Sạp mũ cối
+?  dien-bien/lan-trai                 Lán trại bộ đội
+?  dien-bien/quang-ganh               Quang gánh dân công
+?  dien-bien/thap-dieu-khien          Đài kiểm soát sân bay
+?  dien-bien/gao-dien-bien            Gạo Điện Biên
+?  dien-bien/cau-muong-thanh          Cầu Mường Thanh
+=  dien-bien/mac-khen                 Mắc khén  →  Hoàng mộc hôi
+?  dien-bien/hang-dong                Cửa hang
+=  dien-bien/com-lam                  Cơm lam  →  Cơm lam
+?  dien-bien/san-phoi-lua             Sân phơi lúa
+?  dien-bien/thit-nuong               Thịt nướng mắc khén
+?  dien-bien/nha-may-xi-mang          Nhà máy xi măng
+?  dien-bien/phao-co                  Pháo cổ
+?  dien-bien/ham-de-castries          Hầm Đờ Cát
+?  dien-bien/hang-rao-thep-gai        Hàng rào thép gai
+?  dien-bien/vuon-mac-ca              Vườn mắc ca
+?  dien-bien/xe-dap-tho               Xe đạp thồ
+?  dien-bien/cay-hoa-ban              Cây hoa ban
+?  dien-bien/khung-cui-thai           Khung cửi Thái
+?  dien-bien/doi-xe-tang              Đồi xe tăng
+=  dien-bien/tuong-dai-dbp            Tượng đài Chiến thắng Điện Biên Phủ  →  Tượng đài chiến thắng Điện Biên Phủ
+?  ha-giang/rao-da                    Hàng rào đá
+=  ha-giang/deo-ma-pi-leng            Đèo Mã Pí Lèng  →  Đèo Mã Pí Lèng
+?  ha-giang/bo-vang                   Bò vàng H'Mông
+?  ha-giang/kho-ngo                   Kho ngô trên sàn
+?  ha-giang/banh-tam-giac             Bánh tam giác mạch
+?  ha-giang/det-lanh                  Xưởng dệt lanh
+?  ha-giang/gui-ngo                   Gùi ngô
+?  ha-giang/truong-vung-cao           Trường vùng cao
+?  ha-giang/xe-may-co                 Xe máy chở cỏ
+=  ha-giang/vuong                     Dinh thự họ Vương  →  Dinh thự họ Vương
+?  ha-giang/khen                      Khèn H'Mông
+?  ha-giang/doi-tam-giac-mach         Đồi hoa tam giác mạch
+=  ha-giang/thang-co                  Chảo thắng cố  →  Thắng cố
+?  ha-giang/ruou-ngo                  Lò rượu ngô
+?  ha-giang/de-nui                    Đàn dê núi
+?  ha-giang/cho-ngua                  Chòi ngắm cảnh đèo
+x  ha-giang/ngua-tho                  Ngựa thồ
+=  ha-giang/pho-co-dong-van           Phố cổ Đồng Văn  →  Phố cổ Đồng Văn
+?  ha-giang/vay-xoe                   Váy xòe phơi
+?  ha-giang/homestay                  Homestay đá
+?  ha-giang/cho-phien                 Sạp chợ phiên
+?  ha-giang/nha-trinh-tuong           Nhà trình tường H'Mông
+?  ha-giang/cu-ngo                    Cối xay ngô đá
+?  ha-giang/man-trang                 Cây mận trắng
+=  ha-giang/lung-cu                   Cột cờ Lũng Cú  →  Cột cờ Lũng Cú
+?  ha-nam/xe-ben                      Xe ben chở đá
+?  ha-nam/lo-voi                      Lò vôi thủ công
+?  ha-nam/lua-phoi                    Lụa Nha Xá phơi
+?  ha-nam/ben-do                      Bến đò sông Đáy
+?  ha-nam/thuyen-tam-chuc             Thuyền hồ Tam Chúc
+?  ha-nam/nha-ba-kien                 Nhà Bá Kiến
+?  ha-nam/ro-ra                       Mây tre đan
+?  ha-nam/cot-kinh                    Vườn cột kinh đá
+=  ha-nam/chuoi-ngu                   Chuối ngự Đại Hoàng  →  Chuối ngự
+?  ha-nam/khu-do-thi                  Khu đô thị mới Phủ Lý
+?  ha-nam/sap-trong                   Sạp trống nhỏ
+=  ha-nam/ben-tam-chuc                Bến thuyền Tam Chúc  →  Khu du lịch Tam Chúc
+=  ha-nam/banh-cuon-cha               Bánh cuốn chả Phủ Lý  →  Bánh cuốn
+?  ha-nam/mo-da                       Mỏ đá vôi
+?  ha-nam/che-chen                    Quán chè chén
+?  ha-nam/trong-doi-tam               Xưởng trống Đọi Tam
+?  ha-nam/ca-kho                      Cá kho làng Vũ Đại
+?  ha-nam/xi-mang                     Nhà máy xi măng Bút Sơn
+?  ha-nam/vo-be                       Vó bè kéo cá
+?  ha-nam/lua-nha-xa                  Làng lụa Nha Xá
+?  ha-nam/leu-chi-pheo                Lều Chí Phèo
+=  ha-nam/ga-phu-ly                   Ga Phủ Lý  →  Ga Phủ Lý
+?  ha-nam/ruou                        Rượu Chí Phèo
+?  ha-nam/may-tre                     Làng mây tre Ngọc Động
+=  ha-nam/den-tran-thuong             Đền Trần Thương  →  Đền Trần Thương
+?  ha-noi/nha-ong                     Nhà ống phố cổ
+=  ha-noi/ga-ha-noi                   Ga Hà Nội  →  Ga Hà Nội
+=  ha-noi/pho                         Quán phở  →  Phở
+=  ha-noi/buu-dien                    Bưu điện Bờ Hồ  →  Bưu điện Hà Nội
+?  ha-noi/xe-hoa                      Xe đạp bán hoa
+?  ha-noi/mua-roi                     Nhà hát múa rối nước
+=  ha-noi/ca-phe-trung                Cà phê trứng  →  Cà phê trứng
+=  ha-noi/tran-quoc                   Chùa Trấn Quốc  →  Chùa Trấn Quốc
+=  ha-noi/hang-ma                     Phố Hàng Mã  →  Phố Hàng Mã
+=  ha-noi/khue-van-cac                Khuê Văn Các  →  Văn Miếu – Quốc Tử Giám
+=  ha-noi/bia-hoi                     Bia hơi vỉa hè  →  Bia tươi
+=  ha-noi/nha-hat-lon                 Nhà hát Lớn  →  Nhà hát Lớn Hà Nội
+?  ha-noi/nha-ong-hoa                 Nhà ống hoa giấy
+=  ha-noi/keangnam                    Keangnam Landmark 72  →  Landmark 72
+x  ha-noi/mau-dich                    Cửa hàng mậu dịch
+=  ha-noi/doan-mon                    Đoan Môn – Hoàng thành  →  Đoan Môn
+=  ha-noi/bun-cha                     Bún chả than hoa  →  Bún chả
+=  ha-noi/nha-tho-lon                 Nhà thờ Lớn  →  Nhà thờ Lớn Hà Nội
+?  ha-noi/ma-may                      Nhà cổ Mã Mây
+=  ha-noi/mot-cot                     Chùa Một Cột  →  Chùa Một Cột
+?  ha-noi/cay-bang                    Cây bàng mùa đỏ lá
+=  ha-noi/cot-co                      Cột cờ Hà Nội  →  Cột cờ Hà Nội
+?  ha-noi/tau-dien                    Tàu điện Hà Nội xưa
+=  ha-noi/the-huc                     Cầu Thê Húc – Đền Ngọc Sơn  →  Đền Ngọc Sơn
+=  ha-noi/thap-rua                    Tháp Rùa – Hồ Gươm  →  Tháp Rùa
+?  hai-duong/tuong-go                 Tượng gỗ Đông Giao
+=  hai-duong/con-son                  Chùa Côn Sơn  →  Chùa Côn Sơn
+?  hai-duong/gieng                    Giếng làng Mộ Trạch
+=  hai-duong/cau-phu-luong            Cầu Phú Lương  →  Cầu Phú Lương
+?  hai-duong/gom-lam                  Gốm men lam Chu Đậu
+=  hai-duong/van-mieu-mao-dien        Văn miếu Mao Điền  →  Văn miếu Mao Điền
+?  hai-duong/can-vai                  Cân đòn bán vải
+=  hai-duong/gom-chu-dau              Lò gốm Chu Đậu  →  Gốm Chu Đậu – Mỹ Xá
+=  hai-duong/banh-gai                 Bánh gai Ninh Giang  →  Bánh gai
+=  hai-duong/pha-lai                  Nhà máy nhiệt điện Phả Lại  →  Công ty Cổ phần Nhiệt điện Phả Lại
+?  hai-duong/ruou-phu-loc             Rượu làng Phú Lộc
+?  hai-duong/cong-mo-trach            Cổng làng Mộ Trạch
+?  hai-duong/sap-vai                  Sạp vải thiều
+?  hai-duong/rung-thong               Rừng thông Côn Sơn
+?  hai-duong/banh-da-ke-sat           Bánh đa Kẻ Sặt
+?  hai-duong/dao-co                   Đảo cò Chi Lăng Nam
+?  hai-duong/cay-vai                  Cây vải thiều Thanh Hà
+?  hai-duong/thap-nuoc                Tháp nước Hải Dương
+?  hai-duong/ban-co-tien              Bàn cờ tiên Côn Sơn
+?  hai-duong/ben-kinh-thay            Bến sông Kinh Thầy
+=  hai-duong/banh-dau-xanh            Tiệm bánh đậu xanh  →  Bánh đậu xanh
+=  hai-duong/ga                       Ga Hải Dương  →  Ga Hải Dương
+=  hai-duong/cha-ruoi                 Chả rươi Tứ Kỳ  →  Chả rươi
+=  hai-duong/xuong-banh               Xưởng bánh đậu xanh  →  Bánh đậu xanh
+=  hai-duong/kiep-bac                 Đền Kiếp Bạc  →  Đền Kiếp Bạc
+x  hai-phong/xich-lo                  Xích lô
+?  hai-phong/casino-do-son            Casino Đồ Sơn
+x  hai-phong/thuyen-thung             Thuyền thúng
+x  hai-phong/tau-container            Tàu container
+?  hai-phong/pho-phap                 Nhà phố Pháp cổ
+?  hai-phong/le-chan                  Tượng đài Lê Chân
+?  hai-phong/o-bien                   Ô dù bãi biển Đồ Sơn
+?  hai-phong/bao-dai                  Biệt thự Bảo Đại Đồ Sơn
+?  hai-phong/quan-oc                  Quán ốc
+=  hai-phong/nha-tho                  Nhà thờ Lớn Hải Phòng  →  Nhà thờ chính tòa Hải Phòng
+?  hai-phong/choi-cuu-ho              Chòi cứu hộ
+?  hai-phong/ben-tau                  Bến tàu đi Cát Bà
+?  hai-phong/phuong                   Cây phượng đỏ
+?  hai-phong/du-hang                  Chùa Dư Hàng
+?  hai-phong/long-be                  Lồng bè Cát Bà
+=  hai-phong/cau-binh                 Cầu Bính  →  Cầu Bính
+=  hai-phong/banh-mi-que              Xe bánh mì que  →  Bánh mì que
+=  hai-phong/ga                       Ga Hải Phòng  →  Ga Hải Phòng
+?  hai-phong/xe-container             Xe đầu kéo container
+?  hai-phong/xi-mang                  Nhà máy xi măng cũ
+=  hai-phong/banh-da-cua              Quán bánh đa cua  →  Bánh đa cua
+?  hai-phong/can-cau                  Cần cẩu cảng Hải Phòng
+?  hai-phong/hai-san-kho              Sạp hải sản khô
+?  hai-phong/phao-dai                 Pháo đài Thần Công Cát Bà
+=  hai-phong/nha-hat                  Nhà hát Lớn Hải Phòng  →  Nhà hát Lớn Hải Phòng
+x  hoa-binh/dieu-cay                  Điếu cày
+?  hoa-binh/tuong-bac-ho              Tượng Bác Hồ trên đập
+?  hoa-binh/vay-muong                 Váy Mường phơi
+?  hoa-binh/ruong-mia                 Ruộng mía tím
+=  hoa-binh/lon-man                   Lợn mán  →  Heo mọi
+?  hoa-binh/xuong-tho-cam             Xưởng dệt thổ cẩm
+?  hoa-binh/gui-muong                 Gùi Mường
+?  hoa-binh/homestay-mai-chau         Nhà sàn homestay
+?  hoa-binh/bo-mia                    Bó mía tím
+=  hoa-binh/nha-may-thuy-dien         Nhà máy thủy điện Hòa Bình  →  Nhà máy Thủy điện Hòa Bình
+?  hoa-binh/xe-dap-homestay           Xe đạp du lịch
+?  hoa-binh/ben-thuyen-ho             Bến thuyền lòng hồ
+?  hoa-binh/sap-cam                   Sạp cam Cao Phong
+=  hoa-binh/nha-san-muong             Nhà sàn Mường  →  Nhà sàn
+?  hoa-binh/cho-xoi                   Chõ đồ xôi
+=  hoa-binh/deo-thung-khe             Đèo đá trắng  →  Đèo Thung Khe
+?  hoa-binh/cong-chieng               Cồng chiêng Mường
+?  hoa-binh/vuon-cam                  Vườn cam Cao Phong
+?  hoa-binh/mam-co-la                 Mâm cỗ lá
+=  hoa-binh/lo-ruou-can               Lò ủ rượu cần  →  Rượu cần
+=  hoa-binh/binh-ruou-can             Bình rượu cần  →  Rượu cần
+?  hoa-binh/nha-may-duong             Nhà máy đường
+?  hoa-binh/den-long-tre              Đèn lồng tre
+?  hoa-binh/rung-vau                  Rừng vầu
+=  hoa-binh/thac-bo                   Động Thác Bờ  →  Động Thác Bờ
+=  hung-yen/chum-tuong                Chum tương Bần  →  Tương Bần
+?  hung-yen/den-da-hoa                Đền Đa Hòa
+?  hung-yen/huong-tram                Làng hương
+?  hung-yen/nha-kinh-van-giang        Nhà kính hoa cây cảnh Văn Giang
+=  hung-yen/ga-dong-tao               Gà Đông Tảo  →  Gà Đông Tảo
+=  hung-yen/van-mieu                  Văn miếu Xích Đằng  →  Văn miếu Xích Đằng
+?  hung-yen/ba-gac                    Xe ba gác chở cây cảnh
+=  hung-yen/cho-pho-hien              Chợ Phố Hiến xưa  →  Quần thể di tích Phố Hiến
+?  hung-yen/che-sen                   Chè sen long nhãn
+?  hung-yen/choi-vuon-nhan            Vườn nhãn có chòi canh
+?  hung-yen/kieu-ruoc                 Kiệu rước hội Phố Hiến
+?  hung-yen/thuyen-buon               Thuyền buồm buôn cổ
+?  hung-yen/long-nhan                 Nong phơi long nhãn
+=  hung-yen/thuong-diem               Thương điếm Hà Lan Phố Hiến  →  Quần thể di tích Phố Hiến
+?  hung-yen/quat-van-giang            Chậu quất Văn Giang
+=  hung-yen/xuong-tuong               Xưởng tương Bần  →  Tương Bần
+?  hung-yen/sap-nhan                  Sạp nhãn lồng
+=  hung-yen/cau-yen-lenh              Cầu Yên Lệnh  →  Cầu Yên Lệnh
+?  hung-yen/dao-van-giang             Chậu đào Văn Giang
+?  hung-yen/lau-bat-giac              Lầu Bát giác hồ Bán Nguyệt
+?  hung-yen/cay-nhan                  Cây nhãn lồng
+?  hung-yen/ecopark                   Tòa nhà Ecopark
+?  hung-yen/thuyen-nhan               Thuyền chở nhãn
+?  hung-yen/nha-co-nom                Nhà cổ làng Nôm
+=  hung-yen/chua-chuong               Chùa Chuông  →  Chùa Chuông
+?  lai-chau/trau-den                  Trâu đen
+=  lai-chau/ruong-bac-thang           Ruộng bậc thang  →  Ruộng bậc thang
+?  lai-chau/trang-suc-bac             Trang sức bạc
+?  lai-chau/nha-giay                  Nhà người Giáy
+=  lai-chau/am-tra                    Ấm chè Shan  →  Chè Shan tuyết
+?  lai-chau/nha-van-hoa               Nhà văn hóa bản
+?  lai-chau/may-cay                   Máy cày tay
+?  lai-chau/nha-may-che               Xưởng chè
+?  lai-chau/ca-suoi-nuong             Cá suối nướng
+?  lai-chau/thac-nuoc                 Thác nước vách đá
+?  lai-chau/luoi-ca                   Lưới đánh cá
+?  lai-chau/cot-phat-song             Trạm phát sóng
+=  lai-chau/nam-huong                 Nấm hương  →  Nấm hương
+?  lai-chau/che-co-thu                Cây chè Shan cổ thụ
+=  lai-chau/mang-chua                 Măng chua  →  Măng chua
+?  lai-chau/trai-bo                   Chuồng bò cao nguyên
+?  lai-chau/bao-gao                   Gạo Séng Cù
+?  lai-chau/vuon-sam                  Vườn sâm
+?  lai-chau/coi-gia-gao               Cối giã gạo chân
+?  lai-chau/cay-sa-mu                 Cây sa mu
+?  lai-chau/sap-sam                   Sạp sâm
+?  lai-chau/nha-lu                    Nhà người Lự
+?  lai-chau/dang-ong                  Đõ ong
+?  lai-chau/cau-treo                  Cầu treo bản
+?  lai-chau/tuong-dai-lc              Tượng đài quảng trường Lai Châu
+?  lang-son/na-chi-lang               Sạp na Chi Lăng
+?  lang-son/lo-tinh-dau-hoi           Lò cất tinh dầu hồi
+=  lang-son/ruou-mau-son              Rượu Mẫu Sơn  →  Rượu Mẫu Sơn
+?  lang-son/nha-pho                   Nhà phố ống
+?  lang-son/thung-hang                Chồng thùng hàng
+?  lang-son/khach-san-bien-gioi       Khách sạn biên giới
+?  lang-son/can-hang                  Cân hàng
+?  lang-son/thong-mau-son             Rừng thông Mẫu Sơn
+?  lang-son/xe-ba-gac                 Xe ba gác chở hàng
+?  lang-son/tram-kiem-soat            Trạm kiểm soát biên giới
+=  lang-son/bao-hoi                   Bao hồi khô  →  Đại hồi
+=  lang-son/cho-dem                   Chợ đêm  →  Chợ đêm
+?  lang-son/pho-chua                  Phở chua
+?  lang-son/cay-hoi                   Rừng hồi
+?  lang-son/ao-cham                   Áo chàm Nùng
+?  lang-son/ben-xe                    Bến xe khách
+=  lang-son/khau-nhuc                 Khâu nhục  →  Khâu nhục
+?  lang-son/cho-trung-tam             Chợ trung tâm
+?  lang-son/xe-container              Đầu kéo container
+?  lang-son/dao-phai                  Cây đào phai
+=  lang-son/lon-quay                  Lợn quay mắc mật  →  Lợn quay
+?  lang-son/kho-hang                  Kho hàng cửa khẩu
+=  lang-son/hat-de-ls                 Lò bánh khảo  →  Bánh khảo
+?  lang-son/biet-thu-mau-son          Biệt thự đá trên núi
+?  lang-son/cot-co-ls                 Cột cờ Lạng Sơn
+=  lao-cai/bai-da-co                  Bãi đá cổ  →  Bãi đá cổ Sa Pa
+?  lao-cai/mo-apatit                  Mỏ apatit
+?  lao-cai/xoi-ngu-sac                Xôi ngũ sắc
+=  lao-cai/chop-fansipan              Chóp Fansipan  →  Fansipan
+?  lao-cai/man-bac-ha                 Sạp mận Bắc Hà
+?  lao-cai/lo-thao-qua                Lò sấy thảo quả
+=  lao-cai/lon-cap-nach               Lợn cắp nách  →  Lợn cắp nách
+?  lao-cai/tau-muong-hoa              Tàu hỏa leo núi
+?  lao-cai/bo-thao-qua                Bó thảo quả
+?  lao-cai/nha-dao-do                 Nhà gỗ người Dao đỏ
+=  lao-cai/rau-cai-meo                Rau cải mèo  →  Cải mèo
+?  lao-cai/vuon-dau                   Vườn dâu tây
+?  lao-cai/lau-ca-hoi                 Lẩu cá hồi
+?  lao-cai/khach-san-sapa             Khách sạn phố núi
+?  lao-cai/gui-dao                    Gùi người Dao
+?  lao-cai/cho-bac-ha                 Lán chợ phiên
+?  lao-cai/khan-dao                   Khăn Dao đỏ
+?  lao-cai/cap-treo                   Cáp treo lên đỉnh núi
+?  lao-cai/bep-nuong-sapa             Bếp nướng trứng
+?  lao-cai/do-quyen                   Cây đỗ quyên
+x  lao-cai/ngua-bac-ha                Ngựa Bắc Hà
+?  lao-cai/ga-nui                     Ga tàu núi
+?  lao-cai/tho-cam                    Túi thổ cẩm
+?  lao-cai/pomu                       Cây pơ mu
+=  lao-cai/hoang-a-tuong              Dinh Hoàng A Tưởng  →  Dinh Hoàng A Tưởng
+?  nam-dinh/xe-do                     Xe đò cổ
+=  nam-dinh/pho-minh                  Tháp Phổ Minh  →  Chùa Phổ Minh (Nam Định)
+?  nam-dinh/choi-thinh-long           Chòi biển Thịnh Long
+?  nam-dinh/tuong-thd                 Tượng đài Trần Hưng Đạo
+?  nam-dinh/cay-canh                  Cây cảnh Vị Khê
+=  nam-dinh/phu-nhai                  Nhà thờ Phú Nhai  →  Vương cung thánh đường Phú Nhai
+x  nam-dinh/thuyen-ca                 Thuyền đánh cá
+?  nam-dinh/hai-ly                    Nhà thờ đổ Hải Lý
+?  nam-dinh/nem-nam                   Nem nắm Giao Thủy
+?  nam-dinh/cot-co                    Cột cờ Nam Định
+?  nam-dinh/ruong-muoi                Đồng muối Bạch Long
+=  nam-dinh/thap-chim                 Trạm ngắm chim Xuân Thủy  →  Vườn quốc gia Xuân Thủy
+?  nam-dinh/siu-chau                  Kẹo sìu châu
+?  nam-dinh/rap-chieu-bong            Rạp chiếu bóng cũ
+?  nam-dinh/may-det                   Máy dệt cổ
+?  nam-dinh/kho-muoi                  Kho muối Bạch Long
+?  nam-dinh/banh-nha-chung            Bánh nhà chung
+=  nam-dinh/ga                        Ga Nam Định  →  Ga Nam Định
+?  nam-dinh/sap-vai                   Sạp vải chợ Rồng
+?  nam-dinh/cang-hai-thinh            Cảng cá Hải Thịnh
+=  nam-dinh/pho-bo                    Quán phở bò Nam Định  →  Phở
+=  nam-dinh/nha-may-det               Nhà máy dệt Nam Định  →  Nhà máy Dệt Nam Định
+=  nam-dinh/xe-pho                    Gánh phở rong  →  Phở
+?  nam-dinh/biet-thu                  Biệt thự Pháp Nam Định
+=  nam-dinh/bui-chu                   Nhà thờ Bùi Chu  →  Nhà thờ chính tòa Bùi Chu
+?  ninh-binh/nha-da                   Nhà đá cổ Kim Sơn
+=  ninh-binh/bai-dinh-thap            Tháp Bái Đính  →  Chùa Bái Đính
+?  ninh-binh/da-ninh-van              Xưởng đá Ninh Vân
+=  ninh-binh/phat-diem                Nhà thờ đá Phát Diệm  →  Nhà thờ chính tòa Phát Diệm
+?  ninh-binh/xe-dien                  Xe điện du lịch
+=  ninh-binh/hang-thuyen              Hang Tràng An  →  Quần thể danh thắng Tràng An
+x  ninh-binh/cay-gao                  Cây gạo
+?  ninh-binh/lang-kong                Làng thổ dân Kong
+=  ninh-binh/com-chay                 Nong cơm cháy  →  Cơm cháy
+=  ninh-binh/bich-dong                Chùa Bích Động  →  Chùa Bích Động
+?  ninh-binh/non-la                   Sạp nón lá thêu
+?  ninh-binh/van-long                 Bến xuồng Vân Long
+?  ninh-binh/de-nui                   Quán dê núi
+=  ninh-binh/den-dinh                 Đền vua Đinh Tiên Hoàng  →  Đền thờ Vua Đinh Tiên Hoàng
+?  ninh-binh/be-tre                   Bè tre
+=  ninh-binh/thung-nham               Vườn chim Thung Nham  →  Khu du lịch sinh thái Thung Nham
+=  ninh-binh/ben-thuyen               Bến thuyền Tràng An  →  Khu du lịch sinh thái Tràng An
+=  ninh-binh/cong-hoa-lu              Cổng thành Hoa Lư  →  Cố đô Hoa Lư
+?  ninh-binh/sen                      Đầm sen Tràng An
+?  ninh-binh/xi-mang                  Nhà máy xi măng Tam Điệp
+?  ninh-binh/thuyen-tam-coc           Thuyền chèo chân Tam Cốc
+=  ninh-binh/ga                       Ga Ninh Bình  →  Ga Ninh Bình
+?  ninh-binh/de-tren-da               Dê núi trên mỏm đá
+=  ninh-binh/dong-thien-ha            Cửa động Thiên Hà  →  Động Thiên Hà
+=  ninh-binh/hang-mua                 Hang Múa  →  Hang Múa
+?  phu-tho/quat-co                    Quạt lá cọ
+=  phu-tho/lo-banh-chung              Lò bánh chưng  →  Bánh chưng
+?  phu-tho/trong-xoan                 Trống phách hát Xoan
+?  phu-tho/hoa-chat                   Nhà máy hóa chất
+=  phu-tho/thit-chua                  Thịt chua  →  Thịt chua
+?  phu-tho/mieu-hat-xoan              Miếu hát Xoan
+?  phu-tho/ganh-buoi                  Gánh bưởi
+?  phu-tho/trong-dong                 Trống đồng lớn
+?  phu-tho/non-co                     Nón lá cọ
+=  phu-tho/vuon-buoi                  Vườn bưởi Đoan Hùng  →  Bưởi Đoan Hùng
+=  phu-tho/ca-anh-vu                  Cá anh vũ  →  Cá anh vũ
+=  phu-tho/tram-bom                   Trạm bơm  →  Trạm bơm
+=  phu-tho/sap-buoi                   Sạp bưởi  →  Bưởi Đoan Hùng
+?  phu-tho/doi-co                     Đồi cọ
+=  phu-tho/trau-cau                   Trầu cau  →  Ăn trầu
+?  phu-tho/cho-muong                  Chợ phiên Mường
+=  phu-tho/banh-giay                  Bánh giầy  →  Bánh giầy
+?  phu-tho/nha-la-co                  Nhà lợp lá cọ
+?  phu-tho/kieu-ruoc                  Kiệu rước
+?  phu-tho/thanh-pho-ngai-ba-song     Tòa nhà thành phố
+=  phu-tho/banh-chung                 Bánh chưng  →  Bánh chưng
+?  phu-tho/nha-may-giay               Nhà máy giấy
+?  phu-tho/ong-co                     Cây cọ non
+?  phu-tho/cay-thi                    Cây thị cổ
+=  phu-tho/den-thuong                 Đền Thượng – Đền Hùng  →  Đền Hùng
+?  quang-ninh/kayak                   Thuyền kayak
+=  quang-ninh/yen-tu                  Vườn tháp Yên Tử  →  Yên Tử
+?  quang-ninh/o-bien                  Ô bãi biển
+?  quang-ninh/cang-tau                Cảng tàu du lịch
+x  quang-ninh/thuyen-thung            Thuyền thúng
+?  quang-ninh/sun-wheel               Vòng quay Mặt Trời
+?  quang-ninh/hai-san                 Sạp hải sản
+=  quang-ninh/hai-dang                Ngọn hải đăng đảo  →  Hải đăng
+=  quang-ninh/sa-sung                 Sá sùng phơi  →  Sá sùng
+=  quang-ninh/bai-chay                Cầu Bãi Cháy  →  Cầu Bãi Cháy
+?  quang-ninh/xe-dien                 Xe điện du lịch
+?  quang-ninh/trai-ngoc               Trại ngọc trai
+?  quang-ninh/ngoc-trai               Hộp ngọc trai
+?  quang-ninh/khach-san-bien          Khách sạn biển
+=  quang-ninh/banh-gat-gu             Bánh gật gù  →  Bánh gật gù
+?  quang-ninh/tau-ngu-dem             Tàu ngủ đêm
+?  quang-ninh/xe-goong                Xe goòng than
+=  quang-ninh/bao-tang-qn             Bảo tàng Quảng Ninh  →  Bảo tàng Quảng Ninh
+?  quang-ninh/mu-tho-mo               Mũ thợ mỏ
+=  quang-ninh/resort                  Khu nghỉ dưỡng  →  Khu nghỉ mát
+=  quang-ninh/cha-muc                 Chả mực  →  Chả mực
+x  quang-ninh/mo-than                 Mỏ than
+?  quang-ninh/phao-bien               Phao cá
+=  quang-ninh/nha-may-nhiet-dien      Nhà máy nhiệt điện  →  Nhà máy nhiệt điện
+?  quang-ninh/cua-van                 Làng chài Cửa Vạn
+x  son-la/nem-con                     Ném còn
+=  son-la/cau-pa-uon                  Cầu Pá Uôn  →  Cầu Pá Uôn
+x  son-la/con-nuoc                    Cọn nước
+?  son-la/song-lung-khung-long        Sống lưng khủng long
+=  son-la/thit-trau-gac-bep           Thịt trâu gác bếp  →  Thịt gác bếp
+?  son-la/san-ca-phe                  Sân phơi cà phê
+=  son-la/man-hau                     Mận hậu  →  Mận hậu
+?  son-la/cot-dien-cao-the            Cột điện cao thế
+=  son-la/pa-pinh-top                 Pa pỉnh tộp  →  Pa pỉnh tộp
+=  son-la/dap-thuy-dien               Đập thủy điện  →  Nhà máy thủy điện Sơn La
+?  son-la/thuyen-may                  Thuyền máy lòng hồ
+?  son-la/doi-hoa-cai                 Đồi hoa cải
+?  son-la/banh-sua                    Bánh sữa
+?  son-la/vuon-man                    Vườn mận
+?  son-la/bao-ca-phe                  Bao cà phê
+?  son-la/vuon-dao                    Vườn đào
+=  son-la/binh-sua                    Sữa tươi  →  Sữa tươi
+?  son-la/doi-che-moc-chau            Đồi chè Mộc Châu
+?  son-la/lop-ca                      Lờ bắt cá
+?  son-la/quan-ven-deo                Quán ven đèo
+x  son-la/bo-sua                      Bò sữa
+?  son-la/trai-bo-sua                 Trại bò sữa
+=  son-la/xoi-nep-cam                 Xôi nếp cẩm  →  Gạo nếp cẩm
+?  son-la/rung-thong                  Rừng thông
+=  son-la/nha-tu-son-la               Nhà tù Sơn La  →  Nhà tù Sơn La
+?  thai-binh/xe-lua                   Xe đạp chở lúa
+?  thai-binh/kho-thoc                 Kho thóc hợp tác xã
+?  thai-binh/bu-nhin                  Bù nhìn rơm
+?  thai-binh/den-mau                  Đền Mẫu Thái Bình
+?  thai-binh/phoi-thoc                Sân phơi thóc
+?  thai-binh/bao-tang                 Bảo tàng Thái Bình
+?  thai-binh/choi-vit                 Chòi canh vịt
+?  thai-binh/tram-bom                 Trạm bơm thủy lợi
+x  thai-binh/may-cay                  Máy cày
+?  thai-binh/cang-ca                  Cảng cá Diêm Điền
+?  thai-binh/canh-ca                  Quán canh cá Quỳnh Côi
+?  thai-binh/lo-gach                  Lò gạch thủ công
+?  thai-binh/dong-rom                 Đống rơm
+=  thai-binh/nha-tho                  Nhà thờ chính tòa Thái Bình  →  Nhà thờ chính tòa Thái Bình
+?  thai-binh/trau                     Trâu cày
+?  thai-binh/cho-que                  Chợ quê
+?  thai-binh/det-chieu                Khung dệt chiếu cói
+?  thai-binh/nha-van-hoa              Nhà văn hóa Lao động
+?  thai-binh/loa-lang                 Loa phát thanh làng
+?  thai-binh/lau-bach-thuan           Làng vườn Bách Thuận
+=  thai-binh/banh-cay                 Bánh cáy làng Nguyễn  →  Bánh cáy
+?  thai-binh/nha-may-dien             Nhà máy điện Thái Bình
+x  thai-binh/may-gat                  Máy gặt đập liên hợp
+?  thai-binh/truong-lang              Trường làng xưa
+=  thai-binh/chua-keo                 Chùa Keo  →  Chùa Keo Thái Bình
+=  thai-nguyen/banh-chung-bo-dau      Bánh chưng Bờ Đậu  →  Bánh chưng
+?  thai-nguyen/quan-che               Quán chè đỉnh đồi
+?  thai-nguyen/thep-cuon              Thép cuộn
+?  thai-nguyen/xuong-can-thep         Xưởng cán thép
+?  thai-nguyen/xe-dap-sv              Xe đạp sinh viên
+=  thai-nguyen/thap-nuoc              Tháp nước gạch cũ  →  Tháp nước
+x  thai-nguyen/phoi-thep              Phôi thép
+?  thai-nguyen/nha-may-che            Nhà máy chè
+?  thai-nguyen/am-tra                 Bộ ấm trà
+?  thai-nguyen/giang-duong            Giảng đường đại học
+=  thai-nguyen/sap-che                Sạp chè đóng gói  →  Trà Tân Cương
+?  thai-nguyen/che-co-thu             Cây chè cổ thụ
+?  thai-nguyen/chao-sao               Chảo sao chè
+?  thai-nguyen/xuong-sao-che          Xưởng sao chè
+?  thai-nguyen/ke-sach                Kệ sách cũ
+=  thai-nguyen/san-van-dong           Sân vận động  →  Sân vận động
+?  thai-nguyen/nong-che               Nong chè phơi
+=  thai-nguyen/khu-cong-nghiep        Khu công nghiệp  →  Khu công nghiệp
+?  thai-nguyen/ong-mat                Thùng ong
+?  thai-nguyen/ong-khoi               Ống khói nhà máy
+?  thai-nguyen/gui-hai-che            Gùi hái chè
+=  thai-nguyen/lo-cao                 Lò cao gang thép  →  Lò cao
+?  thai-nguyen/non-hai-che            Nón hái chè
+=  thai-nguyen/ky-tuc-xa              Ký túc xá  →  Ký túc xá
+=  thai-nguyen/doi-che                Đồi chè Tân Cương  →  Trà Tân Cương
+?  tuyen-quang/xe-dap-tho             Xe đạp thồ
+?  tuyen-quang/cay-da-tan-trao        Cây đa Tân Trào
+?  tuyen-quang/loa                    Loa phát thanh
+?  tuyen-quang/san-khau-den           Sân khấu rước đèn
+?  tuyen-quang/ca-dang                Cá đắng nướng
+?  tuyen-quang/suoi-khoang            Suối khoáng nóng
+?  tuyen-quang/dong-rom               Đống rơm
+?  tuyen-quang/cho-cam                Lán chợ cam
+=  tuyen-quang/banh-gai               Bánh gai  →  Bánh gai
+=  tuyen-quang/vuon-cam               Vườn cam sành  →  Cam sành
+?  tuyen-quang/be-nua                 Bè nứa
+?  tuyen-quang/truong-lang            Trường làng
+?  tuyen-quang/thuyen-na-hang         Thuyền hồ Na Hang
+?  tuyen-quang/kho-quan-luong         Kho lương thảo
+?  tuyen-quang/den-ca-chep            Đèn cá chép
+=  tuyen-quang/bep-hoang-cam          Bếp Hoàng Cầm  →  Bếp Hoàng Cầm
+?  tuyen-quang/den-ong-sao            Đèn ông sao
+?  tuyen-quang/den-trung-thu          Đèn trung thu khổng lồ
+?  tuyen-quang/gio-cam                Thúng cam
+?  tuyen-quang/rung-lim               Rừng lim
+=  tuyen-quang/sap-cam                Sạp cam sành  →  Cam sành
+?  tuyen-quang/lan-tre                Lán tre trong rừng
+?  tuyen-quang/ga-ri                  Đàn gà ri
+?  tuyen-quang/cau-tre-suoi           Cầu tre qua suối
+?  tuyen-quang/dinh-tan-trao          Đình Tân Trào
+?  vinh-phuc/chum-gom                 Chum vại Hương Canh
+=  vinh-phuc/ben-dai-lai              Bến du thuyền Đại Lải  →  Hồ Đại Lải
+?  vinh-phuc/xe-su-su                 Xe máy chở su su
+=  vinh-phuc/tay-thien                Thiền viện Tây Thiên  →  Thiền viện Trúc Lâm Tây Thiên
+?  vinh-phuc/nha-san-diu              Nhà người Sán Dìu
+?  vinh-phuc/thac-bac                 Thác Bạc
+?  vinh-phuc/thong                    Cây thông Tam Đảo
+?  vinh-phuc/den-mau                  Đền Mẫu Tây Thiên
+?  vinh-phuc/ca-phe-may               Cà phê ngắm mây
+x  vinh-phuc/cap-treo                 Cáp treo Tây Thiên
+?  vinh-phuc/cam-tu-cau               Vườn cẩm tú cầu
+?  vinh-phuc/lo-gom                   Lò gốm Hương Canh
+?  vinh-phuc/nha-nghi                 Nhà nghỉ phố núi
+?  vinh-phuc/thap-chuong-tay-thien    Tháp chuông Tây Thiên
+?  vinh-phuc/com-lam                  Bếp cơm lam
+?  vinh-phuc/nha-may-oto              Nhà máy ô tô
+=  vinh-phuc/su-su                    Sạp su su Tam Đảo  →  Su su
+?  vinh-phuc/biet-thu                 Biệt thự Pháp Tam Đảo
+?  vinh-phuc/ong-nhom                 Ống nhòm ngắm cảnh
+?  vinh-phuc/kiem-lam                 Trạm kiểm lâm Tam Đảo
+?  vinh-phuc/nuong-dem                Quầy nướng đêm Tam Đảo
+?  vinh-phuc/chua-thuong              Chùa Thượng Tây Thiên
+?  vinh-phuc/thien-nga                Thuyền thiên nga Đại Lải
+?  vinh-phuc/vong-canh                Đài ngắm cảnh gỗ
+=  vinh-phuc/binh-son                 Tháp Bình Sơn  →  Tháp Bình Sơn
+?  yen-bai/ruong-ma                   Ruộng mạ
+?  yen-bai/choi-canh-lua              Chòi canh lúa
+=  yen-bai/tao-meo                    Sạp táo mèo  →  Táo mèo
+?  yen-bai/du-luon                    Điểm bay dù lượn
+?  yen-bai/gui-lua                    Gùi lúa chín
+x  yen-bai/con-nuoc                   Cọn nước
+=  yen-bai/mat-ong                    Mật ong rừng  →  Mật ong
+?  yen-bai/nha-van-hoa-thai           Sân xòe
+?  yen-bai/trau-dam                   Trâu đầm
+=  yen-bai/ben-thac-ba                Bến thuyền hồ  →  Hồ Thác Bà
+?  yen-bai/lua-phoi                   Lúa phơi
+?  yen-bai/cay-pomu-yb                Cây táo mèo
+?  yen-bai/khan-pieu                  Khăn piêu
+?  yen-bai/doi-que                    Đồi quế
+?  yen-bai/con-dao-cat                Liềm gặt
+=  yen-bai/kho-lua                    Kho lúa  →  Kho thóc
+?  yen-bai/bo-que                     Bó quế
+=  yen-bai/lo-say-que                 Lò sấy quế  →  Quế
+?  yen-bai/ca-suoi                    Giỏ cá suối
+=  yen-bai/deo-khau-pha               Đèo Khau Phạ  →  Đèo Khau Phạ
+?  yen-bai/com-tu-le                  Xôi Tú Lệ
+=  yen-bai/nha-san-thai               Nhà sàn Thái  →  Nhà sàn
+?  yen-bai/non-thai                   Nón Thái
+=  yen-bai/dap-thac-ba                Đập thủy điện  →  Thủy điện Thác Bà
+=  yen-bai/ruong-bac-thang            Ruộng bậc thang Mù Cang Chải  →  Ruộng bậc thang Mù Cang Chải

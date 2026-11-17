@@ -1,0 +1,16 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e557-3fd9-7293-a10d-ac01f23fa503",
+ "source": "CODEX_HOME/generated_images/01a1e557-3fd9-7293-a10d-ac01f23fa503/exec-13029b44-0a0a-4605-ba0a-221b9d2028b5.png",
+ "references": [
+  "generated.png",
+  "ninh-binh-coi-kim-son.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:11:02.731845+00:00",
+ "seconds": 97
+}

@@ -1,0 +1,18 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55c-383c-7730-a206-158814b42628",
+ "source": "CODEX_HOME/generated_images/01a1e55c-383c-7730-a206-158814b42628/exec-58b83917-23aa-4445-9280-0d402b57aaac.png",
+ "references": [
+  "generated.png",
+  "binh-thuan-kate.jpg",
+  "binh-thuan-thanh-long.jpg",
+  "binh-thuan-luot-van.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:16:28.412027+00:00",
+ "seconds": 60
+}

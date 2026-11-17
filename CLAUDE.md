@@ -59,6 +59,12 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
   công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
 - Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
+- BẤM CÔNG TRÌNH ĐÃ XÂY (người dùng chọn "Wiki, không có thì Google"): chỉ công trình riêng của tỉnh (key `<tỉnh>/<id>`).
+  Có bài trong `window.WIKI` (`src/renderer/wiki.js`, SINH bởi `art-src/make_wiki.py` — chỉ kiến trúc / món ăn, bài
+  CÓ THẬT trên vi.wikipedia; sửa `TITLE` / `SKIP` trong script rồi chạy lại, soát `art-src/wiki-review.txt`) →
+  `api.openWiki(tên bài)` → IPC `open-wiki`; chưa có → `searchQuery` = "<tên> <tỉnh>" → `api.searchImages` → IPC
+  `search-images` (tab Hình ảnh Google). main.js chỉ nhận chuỗi tên rồi tự dựng URL + `shell.openExternal`; trình duyệt:
+  `window.open`. Tooltip "· bấm xem Wikipedia" / "· bấm xem ảnh"; nhà chung không mở gì.
 - XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): nút ống nhòm `#btnPreview` trên HUD, nút trong bảng Hành trình,
   menu khay "Xem thử các tỉnh" (IPC `open-preview`)
   hoặc `?xem` trên trình duyệt → `openPreviewList` (63 tỉnh, xanh = đã có hình riêng) → `startPreview(id)`.
@@ -120,6 +126,20 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `art-src/npc/review.png`. Game: `syncNpcs()` dựng `rt.npcs` theo `viewProv()` (cả ghé thăm / xem thử; trên tàu thì
   không), chỉ runtime; NPC cao ≥ 15 (`walk`) đi dạo ±18 px quanh chỗ đứng, NPC ngồi chỉ nhấp nhô / quay mặt;
   bấm vào → nói lần lượt từng câu.
+- 4 NPC + 3 THỢ XÂY (người dùng 16/11/2026: "thay vì 2 npc và 7 thợ xây thì làm 4 npc 3 thợ xây"): `MAX_VILL = 3`
+  (save cũ cắt còn 3, ưu tiên người có mũ); mỗi tỉnh 4 NPC = `npc_dbsh` (2) + `npc_dbsh2` (2) cho ĐBSH, các vùng khác
+  `npc_db` (Đông Bắc), `npc_tb`, `npc_btb`, `npc_ntb`, `npc_tn`, `npc_dnb`, `npc_tnb` — mỗi file 4/tỉnh, nội dung do
+  agent tìm ảnh Commons và soát bằng mắt (ô ảnh "None" = đồ thường ngày). `make_npc.py` chỉ xếp tấm cho NPC CHƯA có
+  trong `art-src/npc/sheets.json` (tấm mới `<vùng>-<k>`), nên chạy lại an toàn; `.refs` không vào git → tấm chưa vẽ
+  thì xoá khỏi sheets.json rồi chạy lại make_npc trên máy mới. ĐÃ VẼ ĐỦ 252 NPC / 63 tỉnh (63 tấm, 17/11/2026).
+  Dựng atlas: `python -I -X utf8 art-src/build_npc.py npc_dbsh npc_dbsh2 npc_db npc_tb npc_btb npc_ntb npc_tn npc_dnb
+  npc_tnb`. Không chạy make_npc song song (cùng ghi sheets.json). Mô tả đừng nhắc người thứ hai (vd "nắm tay bé gái")
+  — Codex sẽ vẽ thêm người vào ô.
+- CODEX TRÊN MÁY KHÔNG CÓ SKILL generate2dmedia: `run_npc_sheets.sh` tự dùng `art-src/codex_imagegen.py` (`codex exec`
+  chỉ đọc + image_gen, chép ảnh từ `~/.codex/generated_images/<thread>`). Codex cài bằng npm trong terminal của app
+  Claude (MSIX) nằm ở vùng ảo hoá `E:\WpSystem\…` → lỗi "failed to spawn code-mode host … cannot find the path": chép
+  `…/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/{bin,codex-path,codex-resources/*.exe}` ra thư mục thường
+  rồi đặt `CODEX_BIN=<đó>/bin/codex.exe`. Lỗi "refresh token was already used" → người dùng tự `codex logout` + `codex login`.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)
