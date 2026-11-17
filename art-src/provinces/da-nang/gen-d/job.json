@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go da-nang d",
+  "requestedSize": "1536x1024",
+  "promptSha256": "cb7cd4e7160a8ac49c47b0263230c07f1fb5964eb336b8cb1616f14e3a055f6a",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:25:16.677408+00:00",
+  "wallMs": 56667,
+  "threadId": "01a1e564-4a52-7ec0-927f-27cb55ac9c12",
+  "source": "CODEX_HOME/generated_images/01a1e564-4a52-7ec0-927f-27cb55ac9c12/exec-150a033c-8eb8-4b0d-a299-97770e764c49.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "3cce114475452f4253323232639d65f477bc3005c3eb9eb839c0d9d690480c2a",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
