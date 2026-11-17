@@ -211,7 +211,7 @@
    "key": "quang-ninh/kayak",
    "name": "Thuyền kayak",
    "row": "front",
-   "pos": 5
+   "pos": 1
   },
   {
    "key": "quang-ninh/yen-tu",
@@ -283,7 +283,7 @@
    "key": "quang-ninh/ngoc-trai",
    "name": "Hộp ngọc trai",
    "row": "front",
-   "pos": 2
+   "pos": 11
   },
   {
    "key": "quang-ninh/hon-ga-choi",
@@ -307,7 +307,7 @@
    "key": "quang-ninh/xe-goong",
    "name": "Xe goòng than",
    "row": "front",
-   "pos": 1
+   "pos": 5
   },
   {
    "key": "quang-ninh/bao-tang-qn",
@@ -343,7 +343,7 @@
    "key": "quang-ninh/phao-bien",
    "name": "Phao cá",
    "row": "front",
-   "pos": 11
+   "pos": 2
   },
   {
    "key": "quang-ninh/nha-may-nhiet-dien",

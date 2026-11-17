@@ -211,7 +211,7 @@
    "key": "phu-yen/da-luc-giac",
    "name": "Cột đá lục giác",
    "row": "front",
-   "pos": 5
+   "pos": 9
   },
   {
    "key": "phu-yen/doi-hoa-vang",
@@ -295,7 +295,7 @@
    "key": "phu-yen/xe-may-cho-ca",
    "name": "Xe máy chở cá",
    "row": "front",
-   "pos": 9
+   "pos": 5
   },
   {
    "key": "phu-yen/nui-da-bia-anh",

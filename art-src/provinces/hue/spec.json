@@ -128,7 +128,7 @@
    "sheet": "b",
    "cell": 7,
    "row": "front",
-   "pos": 3,
+   "pos": 1,
    "h": 12,
    "w": 20
   },
@@ -208,7 +208,7 @@
    "sheet": "b",
    "cell": 5,
    "row": "front",
-   "pos": 1,
+   "pos": 3,
    "h": 10,
    "w": 16
   },

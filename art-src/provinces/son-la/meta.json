@@ -211,7 +211,7 @@
    "key": "son-la/nem-con",
    "name": "Ném còn",
    "row": "front",
-   "pos": 5
+   "pos": 8
   },
   {
    "key": "son-la/cau-pa-uon",
@@ -247,7 +247,7 @@
    "key": "son-la/man-hau",
    "name": "Mận hậu",
    "row": "front",
-   "pos": 7
+   "pos": 3
   },
   {
    "key": "son-la/cau-kinh-bach-long",
@@ -259,7 +259,7 @@
    "key": "son-la/pa-pinh-top",
    "name": "Pa pỉnh tộp",
    "row": "front",
-   "pos": 3
+   "pos": 10
   },
   {
    "key": "son-la/dap-thuy-dien",
@@ -271,7 +271,7 @@
    "key": "son-la/thuyen-may",
    "name": "Thuyền máy lòng hồ",
    "row": "front",
-   "pos": 8
+   "pos": 5
   },
   {
    "key": "son-la/doi-hoa-cai",
@@ -319,7 +319,7 @@
    "key": "son-la/lop-ca",
    "name": "Lờ bắt cá",
    "row": "front",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "son-la/quan-ven-deo",

@@ -271,7 +271,7 @@
    "key": "nam-dinh/ruong-muoi",
    "name": "Đồng muối Bạch Long",
    "row": "front",
-   "pos": 8
+   "pos": 11
   },
   {
    "key": "nam-dinh/thap-chim",
@@ -343,7 +343,7 @@
    "key": "nam-dinh/xe-pho",
    "name": "Gánh phở rong",
    "row": "front",
-   "pos": 11
+   "pos": 8
   },
   {
    "key": "nam-dinh/den-tran",

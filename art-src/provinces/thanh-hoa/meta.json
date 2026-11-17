@@ -229,7 +229,7 @@
    "key": "thanh-hoa/ruong-coi",
    "name": "Ruộng cói",
    "row": "back",
-   "pos": 7
+   "pos": 3
   },
   {
    "key": "thanh-hoa/thuyen-thung-sam-son",
@@ -265,13 +265,13 @@
    "key": "thanh-hoa/hon-trong-mai",
    "name": "Hòn Trống Mái",
    "row": "back",
-   "pos": 3
+   "pos": 7
   },
   {
    "key": "thanh-hoa/voi-da",
    "name": "Voi đá",
    "row": "front",
-   "pos": 8
+   "pos": 1
   },
   {
    "key": "thanh-hoa/cang-ca",
@@ -307,7 +307,7 @@
    "key": "thanh-hoa/chieu-coi",
    "name": "Chiếu cói",
    "row": "front",
-   "pos": 1
+   "pos": 8
   },
   {
    "key": "thanh-hoa/xuong-coi",

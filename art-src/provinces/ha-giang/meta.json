@@ -211,7 +211,7 @@
    "key": "ha-giang/rao-da",
    "name": "Hàng rào đá",
    "row": "front",
-   "pos": 5
+   "pos": 11
   },
   {
    "key": "ha-giang/deo-ma-pi-leng",
@@ -343,7 +343,7 @@
    "key": "ha-giang/cu-ngo",
    "name": "Cối xay ngô đá",
    "row": "front",
-   "pos": 11
+   "pos": 5
   },
   {
    "key": "ha-giang/nui-doi-quan-ba",

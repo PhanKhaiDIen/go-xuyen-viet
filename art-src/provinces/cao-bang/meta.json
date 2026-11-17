@@ -235,7 +235,7 @@
    "key": "cao-bang/dan-tinh",
    "name": "Đàn tính",
    "row": "front",
-   "pos": 4
+   "pos": 8
   },
   {
    "key": "cao-bang/cau-da",
@@ -271,7 +271,7 @@
    "key": "cao-bang/gui-hat-de",
    "name": "Gùi hạt dẻ",
    "row": "front",
-   "pos": 8
+   "pos": 4
   },
   {
    "key": "cao-bang/rung-truc",

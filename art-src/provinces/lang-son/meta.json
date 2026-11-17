@@ -265,7 +265,7 @@
    "key": "lang-son/cua-khau-huu-nghi",
    "name": "Cửa khẩu Hữu Nghị",
    "row": "back",
-   "pos": 3
+   "pos": 12
   },
   {
    "key": "lang-son/bao-hoi",
@@ -349,7 +349,7 @@
    "key": "lang-son/biet-thu-mau-son",
    "name": "Biệt thự đá trên núi",
    "row": "back",
-   "pos": 12
+   "pos": 3
   },
   {
    "key": "lang-son/cot-co-ls",

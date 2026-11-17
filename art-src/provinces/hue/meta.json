@@ -259,7 +259,7 @@
    "key": "hue/che-hue",
    "name": "Chè Huế",
    "row": "front",
-   "pos": 3
+   "pos": 1
   },
   {
    "key": "hue/truong-tien",
@@ -307,7 +307,7 @@
    "key": "hue/non-bai-tho",
    "name": "Nón bài thơ",
    "row": "front",
-   "pos": 1
+   "pos": 3
   },
   {
    "key": "hue/thien-mu",
