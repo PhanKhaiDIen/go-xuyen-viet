@@ -59,6 +59,12 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
   công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
 - Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
+- BẤM CÔNG TRÌNH ĐÃ XÂY (người dùng chọn "Wiki, không có thì Google"): chỉ công trình riêng của tỉnh (key `<tỉnh>/<id>`).
+  Có bài trong `window.WIKI` (`src/renderer/wiki.js`, SINH bởi `art-src/make_wiki.py` — chỉ kiến trúc / món ăn, bài
+  CÓ THẬT trên vi.wikipedia; sửa `TITLE` / `SKIP` trong script rồi chạy lại, soát `art-src/wiki-review.txt`) →
+  `api.openWiki(tên bài)` → IPC `open-wiki`; chưa có → `searchQuery` = "<tên> <tỉnh>" → `api.searchImages` → IPC
+  `search-images` (tab Hình ảnh Google). main.js chỉ nhận chuỗi tên rồi tự dựng URL + `shell.openExternal`; trình duyệt:
+  `window.open`. Tooltip "· bấm xem Wikipedia" / "· bấm xem ảnh"; nhà chung không mở gì.
 - XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): nút ống nhòm `#btnPreview` trên HUD, nút trong bảng Hành trình,
   menu khay "Xem thử các tỉnh" (IPC `open-preview`)
   hoặc `?xem` trên trình duyệt → `openPreviewList` (63 tỉnh, xanh = đã có hình riêng) → `startPreview(id)`.
