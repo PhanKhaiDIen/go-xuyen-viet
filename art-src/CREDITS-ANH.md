@@ -26,6 +26,8 @@ bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy
 
 - `thap-doi`: [Tháp Đôi, Quy Nhơn - 43083336701.jpg](https://commons.wikimedia.org/wiki/File:Th%C3%A1p_%C4%90%C3%B4i,_Quy_Nh%C6%A1n_-_43083336701.jpg) — Minh Khiem — CC0
 - `banh-it`: [Thap Banh It, Nhon Hoa 01.jpg](https://commons.wikimedia.org/wiki/File:Thap_Banh_It,_Nhon_Hoa_01.jpg) — Ms Sarah Welch — CC0
+- `tuong-quang-trung`: [https://image.sggp.org.vn/w1000/Uploaded/2026/unvjvhp/2023_01_26/z4062517917393-0d8b95c3163cca73995132164fce5d57-3498.jpg.webp](https://www.sggp.org.vn/dong-nguoi-dong-nghet-den-tham-quan-bao-tang-vua-quang-trung-nguyen-hue-dip-dau-xuan-post676754.html) — sggp.org.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `thap-duong-long`: [https://cdn.baovanhoa.vn/w1920/uploaded/images/2026/10/17/01a14835-d7a1-70b8-9ad6-6f013bdeefca.jpg](https://baovanhoa.vn/van-hoa/hon-93-ti-dong-tu-bo-ton-tao-di-tich-quoc-dac-biet-thap-duong-long-115688.html) — baovanhoa.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## binh-thuan
 
@@ -33,10 +35,13 @@ bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy
 - `po-sah-inu`: [Thap Po Sah Inu temples complex, Phu Hai, Vietnam (38690812995).jpg](https://commons.wikimedia.org/wiki/File:Thap_Po_Sah_Inu_temples_complex,_Phu_Hai,_Vietnam_(38690812995).jpg) — Vinnie Cartabiano — CC BY 2.0
 - `thap-nuoc-pt`: [Phan Thiết Water Tower - Bình Thuận Jan 1970 & Mar 1971 - Photo by Robert C Dash (9941844523).jpg](https://commons.wikimedia.org/wiki/File:Phan_Thi%E1%BA%BFt_Water_Tower_-_B%C3%ACnh_Thu%E1%BA%ADn_Jan_1970_%26_Mar_1971_-_Photo_by_Robert_C_Dash_(9941844523).jpg) — tommy japan from japan — CC BY 2.0
 - `doi-cat-mui-ne`: [Vietnam, Mui Ne sand dune.jpg](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_sand_dune.jpg) — Vyacheslav Argenberg — CC BY 4.0
+- `tuong-phat-nam-ta-cu`: [https://cdn2.tuoitre.vn/plo/image/Uploaded/phuongnam/2022_08_13/tacu-5285.jpg](https://plo.vn/ton-vinh-nhung-nguoi-hop-suc-xay-tuong-phat-dai-49m-tren-nui-ta-cu-post693741.html) — plo.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## cao-bang
 
 - `ban-gioc`: [Ban Gioc - Detian Falls2.jpg](https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg) — jankgo — CC BY 2.0
+- `chua-truc-lam-ban-gioc`: [Flickr. Chùa Phật Tích Trúc Lâm, Bản Giốc, 02-04-2015 (1).jpg](https://commons.wikimedia.org/wiki/File:Flickr._Ch%C3%B9a_Ph%E1%BA%ADt_T%C3%ADch_Tr%C3%BAc_L%C3%A2m,_B%E1%BA%A3n_Gi%E1%BB%91c,_02-04-2015_(1).jpg) — Phạm Quang Sơn — CC BY-SA 2.0
+- `nui-mat-than`: [Núi Mắt Thần.jpg](https://commons.wikimedia.org/wiki/File:N%C3%BAi_M%E1%BA%AFt_Th%E1%BA%A7n.jpg) — Nông Minh Tuấn — CC0
 
 ## da-nang
 
@@ -46,6 +51,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `cau-vang`: [Golden Bridge at Ba Na Hills 20250718.jpg](https://commons.wikimedia.org/wiki/File:Golden_Bridge_at_Ba_Na_Hills_20250718.jpg) — DvTor8303 — CC0
 - `linh-ung`: [Son-Tra-Peninsula Da-Nang Vietnam Statue-of-the-Bodhisattva-of-Mercy-01.jpg](https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg) — CEphoto, Uwe Aranas — CC BY-SA 3.0
 - `ngu-hanh-son`: [Da Nang Marble Mountains 2020 IMG 4008.jpg](https://commons.wikimedia.org/wiki/File:Da_Nang_Marble_Mountains_2020_IMG_4008.jpg) — Kuroczynski — CC BY-SA 4.0
+- `nha-tho-con-ga`: [https://static.vinwonders.com/2022/06/nha-tho-chinh-toa-da-nang-2.jpg](https://vinwonders.com/vi/wonderpedia/news/nha-tho-chinh-toa-da-nang/) — vinwonders.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## dien-bien
 
@@ -59,6 +65,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `lung-cu`: [Lung Cu flag tower of Ha Giang in 2014 01.jpg](https://commons.wikimedia.org/wiki/File:Lung_Cu_flag_tower_of_Ha_Giang_in_2014_01.jpg) — Vuong Tri Binh — CC BY-SA 4.0
 - `vuong`: [Dinh thự vua Mèo họ Vương - Vuong’s Palace, Đồng Văn.jpg](https://commons.wikimedia.org/wiki/File:Dinh_th%E1%BB%B1_vua_M%C3%A8o_h%E1%BB%8D_V%C6%B0%C6%A1ng_-_Vuong%E2%80%99s_Palace,_%C4%90%E1%BB%93ng_V%C4%83n.jpg) — Khánh Hmoong — CC BY 2.0
 - `pho-co-dong-van`: [Tt. Đồng Văn, Đồng Văn, Hà Giang, Vietnam - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Tt._%C4%90%E1%BB%93ng_V%C4%83n,_%C4%90%E1%BB%93ng_V%C4%83n,_H%C3%A0_Giang,_Vietnam_-_panoramio.jpg) — trungydang — CC BY 3.0
+- `nui-doi-quan-ba`: [https://mia.vn/media/uploads/blog-du-lich/nui-doi-quan-ba-chiem-nguong-toa-thien-nhien-quyen-ru-noi-dia-dau-to-quoc-1642420030.jpg](https://mia.vn/cam-nang-du-lich/nui-doi-quan-ba-chiem-nguong-toa-thien-nhien-quyen-ru-noi-dia-dau-to-quoc-3441) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## ha-nam
 
@@ -79,10 +86,13 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `mua-roi`: [Hanoi Vietnam Thang-Long-Water-Puppet-Theatre-01.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Thang-Long-Water-Puppet-Theatre-01.jpg) — CEphoto, Uwe Aranas — CC BY-SA 3.0
 - `ga-ha-noi`: [Hanoi Railway Station 20130725.jpg](https://commons.wikimedia.org/wiki/File:Hanoi_Railway_Station_20130725.jpg) — Alancrh — CC BY-SA 4.0
 - `tran-quoc`: [Chùa Trấn Quốc, Hà Nội.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c,_H%C3%A0_N%E1%BB%99i.jpg) — Thang Nguyen — CC BY-SA 2.0
+- `lang-bac`: [Ho chi minh mausoleum.jpg](https://commons.wikimedia.org/wiki/File:Ho_chi_minh_mausoleum.jpg) — Gregor Dodson — CC BY-SA 2.0
+- `cau-long-bien`: [Long Bien Bridge 3796092037 9c2b2a236a.jpg](https://commons.wikimedia.org/wiki/File:Long_Bien_Bridge_3796092037_9c2b2a236a.jpg) — Tuabiht Rellahcs — CC BY 2.0
 
 ## ha-tinh
 
 - `thien-cam`: [Thiencam4.jpg](https://commons.wikimedia.org/wiki/File:Thiencam4.jpg) — vi:User:P~viwiki — CC BY-SA 3.0
+- `nga-ba-dong-loc`: [https://static.vinwonders.com/production/cong-vao-di-tich-nga-ba-dong-loc.jpg](https://vinwonders.com/?p=168908) — vinwonders.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## hai-duong
 
@@ -110,6 +120,7 @@ derivative work: Phó Nháy (talk) — CC BY-SA 3.0
 - `nha-may-thuy-dien`: [Hoa Binh Dam Power Plant.JPG](https://commons.wikimedia.org/wiki/File:Hoa_Binh_Dam_Power_Plant.JPG) — Fargo888 — CC BY-SA 3.0
 - `tuong-bac-ho`: [Hoa Binh Dam - Ho Chi Minh statue.jpg](https://commons.wikimedia.org/wiki/File:Hoa_Binh_Dam_-_Ho_Chi_Minh_statue.jpg) — Solinor Melcent — CC BY-SA 4.0
 - `thac-bo`: [DongThacBo.jpg](https://commons.wikimedia.org/wiki/File:DongThacBo.jpg) — Hoangvantoanajc — CC0
+- `nha-san-mai-chau`: [https://imgcdn.tapchicongthuong.vn/tcct-media/23/7/19/ban-lac-4.jpg](https://tapchicongthuong.vn/ban-lac-hoa-binh--noi-luu-giu-nhung-mien-nho-107810.htm) — tapchicongthuong.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## hue
 
@@ -119,6 +130,11 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `thien-mu`: [Phước Duyên Tower, Thiên Mụ Pagoda, Huế.jpg](https://commons.wikimedia.org/wiki/File:Ph%C6%B0%E1%BB%9Bc_Duy%C3%AAn_Tower,_Thi%C3%AAn_M%E1%BB%A5_Pagoda,_Hu%E1%BA%BF.jpg) — Jean-Etienne Minh-Duy Poirrier from Bruxelles, Belgium — CC BY-SA 2.0
 - `truong-tien`: [2024-07 Cầu Trường Tiền - Truong Tien Bridge - Huế - img 06.jpg](https://commons.wikimedia.org/wiki/File:2024-07_C%E1%BA%A7u_Tr%C6%B0%E1%BB%9Dng_Ti%E1%BB%81n_-_Truong_Tien_Bridge_-_Hu%E1%BA%BF_-_img_06.jpg) — Chainwit. — CC BY 4.0
 - `khai-dinh`: [Huế (2024) - Mausoleum of Emperor Khải Định - exterior - img 01.jpg](https://commons.wikimedia.org/wiki/File:Hu%E1%BA%BF_(2024)_-_Mausoleum_of_Emperor_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_exterior_-_img_01.jpg) — Chainwit. — CC BY 4.0
+- `ky-dai`: [https://static.vinwonders.com/production/ky-dai-2.jpeg](https://vinwonders.com/vi/wonderpedia/news/ky-dai-hue/) — vinwonders.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `dien-thai-hoa`: [https://cdn-i.vtcnews.vn/resize/1200x900//upload/2024/11/23/screen-shot-2024-11-23-at-120704-pm-12103543.png](https://vtcnews.vn/choang-ngop-dien-mao-moi-noi-13-vua-trieu-nguyen-dang-quang-ar909171.html) — vtcnews.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `lang-tu-duc`: [https://khamphahue.com.vn/Portals/0/Medias/Nam2023/T5/Khamphahue_TombofTuDuc.jpg](https://khamphahue.com.vn/en-us/Discover-Hue/Detail/tid/Tomb-of-Tu-Duc-Khiem-Mausoleum.html/pid/15500/cid/482) — khamphahue.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `lang-minh-mang`: [https://mia.vn/media/uploads/blog-du-lich/lang-minh-ma-ng-vo-i-ne-t-de-p-truye-n-tho-ng-da-m-da-ma-u-sa-c-nho-gia-o-1638511207.jpg](https://mia.vn/cam-nang-du-lich/lang-minh-mang-voi-net-dep-truyen-thong-dam-da-mau-sac-nho-giao-2444) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cau-ngoi-thanh-toan`: [https://static.vinwonders.com/production/cau-ngoi-thanh-toan-1.jpg](https://vinwonders.com/vi/wonderpedia/news/cau-ngoi-thanh-toan/) — vinwonders.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## hung-yen
 
@@ -140,11 +156,13 @@ Feel free to use any of my images, but please mention me as the author an — CC
 ## lang-son
 
 - `cot-co-ls`: [Cột cờ Lạng Sơn.jpg](https://commons.wikimedia.org/wiki/File:C%E1%BB%99t_c%E1%BB%9D_L%E1%BA%A1ng_S%C6%A1n.jpg) — Minh Chu — CC BY-SA 2.0
+- `cua-khau-huu-nghi`: [https://cdn.tienphong.vn/images/v90nSjib2uhxOKjHJ8GysTiI970ZsC42pRX03d2m445xTvhaFZhuEuyGbFNmGgk9/tp_2.jpg.avif](https://cafef.vn/du-an-len-doi-cua-khau-huu-nghi-dang-thi-cong-ra-sao-188260918163306785.chn) — cafef.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## lao-cai
 
 - `hoang-a-tuong`: [Hoang A Tuong Palace - Bac Ha - Lao Cai Province - Vietnam - 04 (48195125621).jpg](https://commons.wikimedia.org/wiki/File:Hoang_A_Tuong_Palace_-_Bac_Ha_-_Lao_Cai_Province_-_Vietnam_-_04_(48195125621).jpg) — Adam Jones from Kelowna, BC, Canada — CC BY-SA 2.0
 - `chop-fansipan`: [Fansipan Summit Mark.jpg](https://commons.wikimedia.org/wiki/File:Fansipan_Summit_Mark.jpg) — MinhVN123 — CC BY-SA 4.0
+- `dai-phat-fansipan`: [https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunParadiseLandSaPa/google-doc/post_id_25752/AD_4nXeDtteAJhMRaZqqRk85DjjBmuraI2EGemOWtXb6GqBluNfH7CljNr7oxI6Eun-au1FeBwdlL9O1nGhB1VGb89kAXSJb2PcDJ6QnsTDrHqFruPlcvLj74eVLxVzTQ10WMZ96UJWR31GDbh6HifbdlqpZleZyML5c8mA_dAyDFSUw_ezCTzk8%3Ds2048.webp](https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/chiem-bai-va-kham-pha-dai-tuong-phat-a-di-da-fansipan-25752) — sunparadiseland.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## nam-dinh
 
@@ -154,10 +172,13 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `pho-minh`: [Pho Minh Pagoda during festival - Tháp Phổ Minh mùa lễ hội 001.jpg](https://commons.wikimedia.org/wiki/File:Pho_Minh_Pagoda_during_festival_-_Th%C3%A1p_Ph%E1%BB%95_Minh_m%C3%B9a_l%E1%BB%85_h%E1%BB%99i_001.jpg) — I Love Triệu Đà — CC BY-SA 4.0
 - `hai-ly`: [Nhà thờ đổ Hải Lý, 01.JPG](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_%C4%91%E1%BB%95_H%E1%BA%A3i_L%C3%BD,_01.JPG) — Greenknight dv — CC BY-SA 4.0
 - `bui-chu`: [Cathedrale Bui Chu, Nam Dinh.jpg](https://commons.wikimedia.org/wiki/File:Cathedrale_Bui_Chu,_Nam_Dinh.jpg) — Hoangvantoanajc — CC BY-SA 3.0
+- `den-tran`: [Den Tran Nam Dinh.jpg](https://commons.wikimedia.org/wiki/File:Den_Tran_Nam_Dinh.jpg) — Hoangvantoanajc — CC0
 
 ## nghe-an
 
 - `kim-lien`: [Kim Lien Monuments Park.JPG](https://commons.wikimedia.org/wiki/File:Kim_Lien_Monuments_Park.JPG) — Liftold at Vietnamese Wikipedia — CC BY-SA 3.0
+- `quang-truong-hcm-vinh`: [https://cdn.baovanhoa.vn/w1920/uploaded/images/2026/10/15/01a13eeb-f447-7796-8212-f4978d509c21.jpg](https://baovanhoa.vn/van-hoa/khanh-thanh-phong-trung-bay-bo-sung-ve-quang-truong-ho-chi-minh-45117.html) — baovanhoa.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `thanh-co-vinh`: [https://i2-vnexpress.vnecdn.net/2015/11/07/IMG-8325-1446861611.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=_eX97wbL_5qRfsb_Fj1s-g](https://vnexpress.net/tan-tich-thanh-co-vinh-3304878.html) — vnexpress.net — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## ninh-binh
 
@@ -171,16 +192,19 @@ Feel free to use any of my images, but please mention me as the author an — CC
 ## ninh-thuan
 
 - `po-klong`: [Po Klong Garai 00.jpg](https://commons.wikimedia.org/wiki/File:Po_Klong_Garai_00.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+- `thap-po-rome`: [https://dbnd.1cdn.vn/thumbs/1200x630/2021/10/06/bbf5eec36d19505e600732f6455b2c61ee9b7c532cc55d98a1ea07cb87f48ce6da8cb3763362c295ed-_20211006094746hinhanh-1648704809676.jpg](https://daibieunhandan.vn/den-ninh-thuan-khong-nen-bo-qua-thap-po-rome-10274368.html) — daibieunhandan.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## phu-tho
 
 - `den-thuong`: [Thuong temple.JPG](https://commons.wikimedia.org/wiki/File:Thuong_temple.JPG) — Viethavvh at vi.wikipedia — Public domain
+- `cong-den-hung`: [Đền Hùng.JPG](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng.JPG) — Hoangvantoanajc — CC BY-SA 3.0
 
 ## phu-yen
 
 - `ganh-da-dia`: [Gành Đá Đĩa - Phú Yên.jpg](https://commons.wikimedia.org/wiki/File:G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a_-_Ph%C3%BA_Y%C3%AAn.jpg) — Đông Hồ — CC BY-SA 2.0
 - `mang-lang`: [Nhà thờ Mằng Lăng - Phú Yên.jpg](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_M%E1%BA%B1ng_L%C4%83ng_-_Ph%C3%BA_Y%C3%AAn.jpg) — Đông Hồ — CC BY-SA 2.0
 - `thap-nhan`: [Thap Nhan Hindu temple, Tuy Hoa, Phu Yen province, Vietnam 36.jpg](https://commons.wikimedia.org/wiki/File:Thap_Nhan_Hindu_temple,_Tuy_Hoa,_Phu_Yen_province,_Vietnam_36.jpg) — Ms Sarah Welch — CC0
+- `nui-da-bia-anh`: [https://mia.vn/media/uploads/blog-du-lich/ve-dep-oai-ve-cua-nui-da-bia-giua-dat-troi-phu-yen-bao-la-rong-lon-1637713727.jpg](https://mia.vn/cam-nang-du-lich/ve-dep-oai-ve-cua-nui-da-bia-giua-dat-troi-phu-yen-bao-la-rong-lon-2207) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## quang-binh
 
@@ -193,6 +217,12 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `chua-cau`: [Hội An, Chùa Cầu, 2020-01 CN-01.jpg](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-01.jpg) — Steffen Schmitz (more photos) — CC BY-SA 4.0
 - `nha-co-hoi-an`: [Tiệm153+xeĐạp&cây.jpg](https://commons.wikimedia.org/wiki/File:Ti%E1%BB%87m153%2Bxe%C4%90%E1%BA%A1p%26c%C3%A2y.jpg) — Thong Vo, Titi Wanderer — CC0
 - `hoi-quan`: [Fujian Assembly Hall, Hoi An 20190920.jpg](https://commons.wikimedia.org/wiki/File:Fujian_Assembly_Hall,_Hoi_An_20190920.jpg) — Suicasmo — CC BY-SA 4.0
+- `my-son`: [https://mia.vn/media/uploads/blog-du-lich/thanh-dia-my-son-tham-quan-thanh-dia-lich-su-cua-vuong-quoc-cham-pa-gan-hoi-an-1618928638.jpg](https://mia.vn/cam-nang-du-lich/thanh-dia-my-son-tham-quan-thanh-dia-lich-su-cua-vuong-quoc-cham-pa-gan-hoi-an-273) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+
+## quang-ngai
+
+- `chua-hang-ly-son`: [https://mia.vn/media/uploads/blog-du-lich/chua-hang-ly-son-ngoi-chua-da-troi-sinh-giua-long-nui-lua-1758069842.jpg](https://mia.vn/cam-nang-du-lich/chua-hang-ly-son-19303) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `son-my`: [https://image.sggp.org.vn/1200x630/Uploaded/2026/bpqbzivo/2023_09_08/son-my-55-nam-5-7217-8658.jpg.webp](https://www.sggp.org.vn/quang-ngai-ton-tao-di-tich-quoc-gia-khu-chung-tich-son-my-post704799.html) — sggp.org.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## quang-ninh
 
@@ -201,17 +231,21 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `bao-tang-qn`: [Quang Ninh Museum facade 1.jpg](https://commons.wikimedia.org/wiki/File:Quang_Ninh_Museum_facade_1.jpg) — Hoangkid — CC BY-SA 4.0
 - `sun-wheel`: [Sun Wheel-Halong Vietnam-Andres Larin.jpg](https://commons.wikimedia.org/wiki/File:Sun_Wheel-Halong_Vietnam-Andres_Larin.jpg) — Saaremees — CC BY-SA 4.0
 - `yen-tu`: [Vườn tháp Huệ Quang, chùa Đồng, Yên Tử.jpg](https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_th%C3%A1p_Hu%E1%BB%87_Quang,_ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD.jpg) — Thang Nguyen from Nottingham, United Kingdom — CC BY-SA 2.0
+- `hon-ga-choi`: [Ha Long bay The Kissing Rocks.jpg](https://commons.wikimedia.org/wiki/File:Ha_Long_bay_The_Kissing_Rocks.jpg) — Nguyễn Thanh Quang — CC BY-SA 3.0
+- `chua-dong-yen-tu`: [Chùa Đồng, Yên Tử 3.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD_3.jpg) — Imgcloud — CC BY-SA 4.0
 
 ## quang-tri
 
 - `thanh-co-qt`: [Thành cổ Quảng Trị 4.jpg](https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B_4.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
 - `hien-luong`: [Cầu Hiền Lương (nhìn từ bờ Nam).JPG](https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Hi%E1%BB%81n_L%C6%B0%C6%A1ng_(nh%C3%ACn_t%E1%BB%AB_b%E1%BB%9D_Nam).JPG) — Bút Chiến at Vietnamese Wikipedia — CC BY-SA 3.0
+- `cau-dakrong`: [https://image.voh.com.vn/voh/image/2024/05/29/cau-treo-dakrong-co-luu-luong-xe-tai-tang-dot-bien-151722.jpg?w=600](https://voh.com.vn/giao-thong/quang-tri-de-nghi-xay-cau-be-tong-de-dam-bao-an-toan-cho-cau-treo-dakrong-529873.html) — voh.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## son-la
 
 - `doi-che-moc-chau`: [Moc-chau-tea-doi-2094890 960 720.jpg](https://commons.wikimedia.org/wiki/File:Moc-chau-tea-doi-2094890_960_720.jpg) — ToanNguyen — CC0
 - `nha-tu-son-la`: [Nhatusonla.jpg](https://commons.wikimedia.org/wiki/File:Nhatusonla.jpg) — Thái Nhi at vi.wikipedia — Public domain
 - `cau-pa-uon`: [Cầu Pá Uôn, Sơn La Province.jpg](https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_P%C3%A1_U%C3%B4n,_S%C6%A1n_La_Province.jpg) — chieutimviet — CC BY 3.0
+- `cau-kinh-bach-long`: [https://iv1.vnecdn.net/dulich/images/web/2022/02/13/ba-cay-cau-kinh-o-viet-nam-1644728248.jpg?w=0&h=0&q=100&dpr=1&fit=crop&s=PamlBxtbViSx6OgGAKbUKA](https://vnexpress.net/ba-cau-kinh-o-viet-nam-4426926.html) — vnexpress.net — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## thai-binh
 
@@ -221,10 +255,18 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `den-mau`: [Mother Goddess temple in Thai Binh, 2018.jpg](https://commons.wikimedia.org/wiki/File:Mother_Goddess_temple_in_Thai_Binh,_2018.jpg) — Kien1980v at Vietnamese Wikipedia — Public domain
 - `nha-van-hoa`: [Nha Van Hoa Lao Dong Thai Binh.jpg](https://commons.wikimedia.org/wiki/File:Nha_Van_Hoa_Lao_Dong_Thai_Binh.jpg) — Daaé — Public domain
 
+## thai-nguyen
+
+- `bao-tang-dan-toc`: [Bảo tàng Văn hóa các Dân tộc Việt Nam.jpg](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_V%C4%83n_h%C3%B3a_c%C3%A1c_D%C3%A2n_t%E1%BB%99c_Vi%E1%BB%87t_Nam.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+- `atk-dinh-hoa`: [ATK DH Thai Nguyen.JPG](https://commons.wikimedia.org/wiki/File:ATK_DH_Thai_Nguyen.JPG) — Minhminh284 — CC BY-SA 3.0
+- `doi-che-tan-cuong`: [Tea hill in Thai Nguyen.jpg](https://commons.wikimedia.org/wiki/File:Tea_hill_in_Thai_Nguyen.jpg) — Bacthai20 — CC0
+
 ## thanh-hoa
 
 - `thanh-nha-ho`: [Tay Do castle North gate.JPG](https://commons.wikimedia.org/wiki/File:Tay_Do_castle_North_gate.JPG) — vi:Thành viên:Silviculture — Public domain
 - `ham-rong`: [Ham Rong Bridge.jpg](https://commons.wikimedia.org/wiki/File:Ham_Rong_Bridge.jpg) — Rolers.FTU — CC BY-SA 3.0
+- `hon-trong-mai`: [https://cdn2.tuoitre.vn/plo/image/Uploaded/cuongtrung/2023_03_20/hon-trong-mai-thanh-hoa-sam-son16-2978.jpg](https://plo.vn/can-canh-hon-trong-mai-ngan-nam-o-thanh-pho-bien-sam-son-post724716.html) — plo.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `lam-kinh`: [https://media.thuonghieucongluan.vn/resize_1200x630/uploads/2026/03/08/thai-mieu-1772953152.jpg](https://thuonghieucongluan.com.vn/lam-kinh-noi-lich-su-trieu-hau-le-van-con-vang-vong-a308213.html) — thuonghieucongluan.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## tuyen-quang
 
@@ -239,3 +281,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `cap-treo`: [Cáp treo Tây Thiên - panoramio.jpg](https://commons.wikimedia.org/wiki/File:C%C3%A1p_treo_T%C3%A2y_Thi%C3%AAn_-_panoramio.jpg) — Nguyen Tam — CC BY-SA 3.0
 - `thap-chuong-tay-thien`: [Tháp chuông - Tây Thiên - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Th%C3%A1p_chu%C3%B4ng_-_T%C3%A2y_Thi%C3%AAn_-_panoramio.jpg) — Nguyen Tam — CC BY-SA 3.0
 - `chua-thuong`: [Tây Thiên - Chùa Thượng - panoramio.jpg](https://commons.wikimedia.org/wiki/File:T%C3%A2y_Thi%C3%AAn_-_Ch%C3%B9a_Th%C6%B0%E1%BB%A3ng_-_panoramio.jpg) — Nguyen Tam — CC BY-SA 3.0
+
+## yen-bai
+
+- `ruong-mu-cang-chai`: [https://mia.vn/media/uploads/blog-du-lich/ruc-ro-mua-vang-noi-ruong-bac-thang-la-pan-tan-1646123692.jpg](https://mia.vn/cam-nang-du-lich/ruc-ro-mua-vang-noi-ruong-bac-thang-la-pan-tan-4149) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành

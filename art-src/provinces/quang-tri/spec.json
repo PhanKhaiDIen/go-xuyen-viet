@@ -25,6 +25,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -199,13 +203,13 @@
    "w": 20
   },
   {
-   "id": "nghia-trang-hoa",
-   "name": "Vườn hoa tưởng niệm",
-   "sheet": "a",
-   "cell": 1,
+   "id": "cau-dakrong",
+   "name": "Cầu treo Đakrông",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 1,
-   "h": 16,
+   "h": 28,
    "w": 32
   },
   {

@@ -25,6 +25,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -59,10 +63,10 @@
    "w": 26
   },
   {
-   "id": "mat-than",
+   "id": "nui-mat-than",
    "name": "Núi Mắt Thần",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 7,
    "h": 34,
@@ -99,14 +103,14 @@
    "w": 22
   },
   {
-   "id": "don-bien-phong",
-   "name": "Đồn biên phòng",
-   "sheet": "a",
-   "cell": 8,
+   "id": "chua-truc-lam-ban-gioc",
+   "name": "Chùa Phật Tích Trúc Lâm Bản Giốc",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 8,
-   "h": 24,
-   "w": 30
+   "h": 28,
+   "w": 32
   },
   {
    "id": "banh-cuon-trung",

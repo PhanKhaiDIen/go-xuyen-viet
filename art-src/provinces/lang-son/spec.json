@@ -31,6 +31,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -125,13 +129,13 @@
    "w": 26
   },
   {
-   "id": "tram-kiem-soat",
-   "name": "Trạm kiểm soát biên giới",
-   "sheet": "a",
-   "cell": 3,
+   "id": "cua-khau-huu-nghi",
+   "name": "Cửa khẩu Hữu Nghị",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 3,
-   "h": 24,
+   "h": 26,
    "w": 32
   },
   {
