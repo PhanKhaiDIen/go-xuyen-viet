@@ -102,7 +102,9 @@ def haze(col, hexcol, mix):
 def build(pid):
     d = PROV_DIR / pid
     spec = json.loads((d / "spec.json").read_text(encoding="utf-8"))
-    sheets = {k: cells_of(d / f"gen-{k}" / "generated.png", *rc) for k, rc in spec["sheets"].items()}
+    # chỉ nạp tấm được dùng: tấm mà mọi ô đã chuyển sang tấm vẽ theo ảnh (r*) thì không cần vẽ (vd tp-hcm/a)
+    used = {x["sheet"] for x in spec["buildings"] + spec.get("backdrop", [])}
+    sheets = {k: cells_of(d / f"gen-{k}" / "generated.png", *rc) for k, rc in spec["sheets"].items() if k in used}
     sprites = {}
     buildings, backdrop = [], []
     for b in spec["buildings"]:
