@@ -1,0 +1,423 @@
+{
+ "img": "art/kon-tum.png",
+ "frames": {
+  "kon-tum/nha-tho-go": [
+   0,
+   0,
+   60,
+   66
+  ],
+  "kon-tum/cot-moc": [
+   62,
+   0,
+   36,
+   56
+  ],
+  "kon-tum/nha-rong": [
+   100,
+   0,
+   52,
+   54
+  ],
+  "kon-tum/cho-phien-kt": [
+   154,
+   0,
+   60,
+   44
+  ],
+  "kon-tum/tram-kiem-lam": [
+   216,
+   0,
+   52,
+   40
+  ],
+  "kon-tum/nguc-kon-tum": [
+   270,
+   0,
+   64,
+   38
+  ],
+  "kon-tum/nha-san-bahnar": [
+   336,
+   0,
+   60,
+   38
+  ],
+  "kon-tum/bg-nui-chu-mom-ray": [
+   398,
+   0,
+   92,
+   38
+  ],
+  "kon-tum/thong-mang-den": [
+   0,
+   68,
+   48,
+   36
+  ],
+  "kon-tum/cot-gong": [
+   50,
+   68,
+   24,
+   36
+  ],
+  "kon-tum/bg-nui-ngoc-linh": [
+   76,
+   68,
+   92,
+   36
+  ],
+  "kon-tum/bg-rung-thong-xa": [
+   170,
+   68,
+   88,
+   34
+  ],
+  "kon-tum/bg-thi-xa-kt": [
+   260,
+   68,
+   80,
+   32
+  ],
+  "kon-tum/bg-lang-xa": [
+   342,
+   68,
+   80,
+   32
+  ],
+  "kon-tum/ben-dak-bla": [
+   424,
+   68,
+   64,
+   30
+  ],
+  "kon-tum/vuon-sam": [
+   0,
+   106,
+   60,
+   30
+  ],
+  "kon-tum/bg-doi-tranh": [
+   62,
+   106,
+   92,
+   30
+  ],
+  "kon-tum/lua-ray": [
+   156,
+   106,
+   60,
+   28
+  ],
+  "kon-tum/khung-det": [
+   218,
+   106,
+   44,
+   28
+  ],
+  "kon-tum/cau-treo-go": [
+   264,
+   106,
+   64,
+   26
+  ],
+  "kon-tum/xe-ba-gac": [
+   330,
+   106,
+   44,
+   26
+  ],
+  "kon-tum/gui": [
+   376,
+   106,
+   28,
+   26
+  ],
+  "kon-tum/sam-ngoc-linh": [
+   406,
+   106,
+   32,
+   24
+  ],
+  "kon-tum/dan-trung": [
+   440,
+   106,
+   40,
+   24
+  ],
+  "kon-tum/goi-la": [
+   0,
+   138,
+   40,
+   24
+  ],
+  "kon-tum/thuy-dien-kt": [
+   42,
+   138,
+   64,
+   24
+  ],
+  "kon-tum/bg-song-dak-bla": [
+   108,
+   138,
+   78,
+   24
+  ],
+  "kon-tum/bg-ho-mang-den": [
+   188,
+   138,
+   70,
+   24
+  ],
+  "kon-tum/bg-may-kt": [
+   260,
+   138,
+   56,
+   24
+  ],
+  "kon-tum/com-lam-kt": [
+   318,
+   138,
+   32,
+   22
+  ],
+  "kon-tum/ca-suoi": [
+   352,
+   138,
+   34,
+   20
+  ],
+  "kon-tum/chum-mang": [
+   388,
+   138,
+   32,
+   20
+  ],
+  "kon-tum/coi-gia-nuoc": [
+   422,
+   138,
+   36,
+   20
+  ],
+  "kon-tum/ro-mang": [
+   460,
+   138,
+   26,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "kon-tum/com-lam-kt",
+   "name": "Cơm lam",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "kon-tum/thong-mang-den",
+   "name": "Rừng thông Măng Đen",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "kon-tum/cot-gong",
+   "name": "Cột đâm trâu",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "kon-tum/nguc-kon-tum",
+   "name": "Ngục Kon Tum",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "kon-tum/ca-suoi",
+   "name": "Cá suối nướng",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "kon-tum/cau-treo-go",
+   "name": "Cầu treo gỗ",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "kon-tum/chum-mang",
+   "name": "Chum măng chua",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "kon-tum/lua-ray",
+   "name": "Ruộng lúa rẫy",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "kon-tum/sam-ngoc-linh",
+   "name": "Củ sâm",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "kon-tum/nha-san-bahnar",
+   "name": "Nhà sàn Ba Na",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "kon-tum/xe-ba-gac",
+   "name": "Xe máy chở củi",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "kon-tum/cho-phien-kt",
+   "name": "Chợ phiên",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "kon-tum/khung-det",
+   "name": "Khung dệt thổ cẩm",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "kon-tum/nha-rong",
+   "name": "Nhà rông Kon Klor",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "kon-tum/dan-trung",
+   "name": "Đàn t'rưng",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "kon-tum/ben-dak-bla",
+   "name": "Bến sông Đắk Bla",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "kon-tum/gui",
+   "name": "Gùi tre",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "kon-tum/vuon-sam",
+   "name": "Vườn sâm Ngọc Linh",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "kon-tum/coi-gia-nuoc",
+   "name": "Bập bênh tre",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "kon-tum/tram-kiem-lam",
+   "name": "Trạm kiểm lâm",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "kon-tum/goi-la",
+   "name": "Gỏi lá",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "kon-tum/thuy-dien-kt",
+   "name": "Thủy điện",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "kon-tum/ro-mang",
+   "name": "Rổ măng rừng",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "kon-tum/cot-moc",
+   "name": "Cột mốc ngã ba biên giới",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "kon-tum/nha-tho-go",
+   "name": "Nhà thờ gỗ Kon Tum",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "kon-tum/bg-nui-ngoc-linh",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-song-dak-bla",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-rung-thong-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-ho-mang-den",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-doi-tranh",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-thi-xa-kt",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-nui-chu-mom-ray",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-may-kt",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kon-tum/bg-lang-xa",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#a5876a",
+  "pathDk": "#84694f",
+  "grass": "#5fa451"
+ }
+}
