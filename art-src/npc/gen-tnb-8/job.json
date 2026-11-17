@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e562-7a4f-7131-98f5-6a5ac14d579d",
+ "source": "CODEX_HOME/generated_images/01a1e562-7a4f-7131-98f5-6a5ac14d579d/exec-46ef9e46-3e94-41f9-90ef-718399da18ea.png",
+ "references": [
+  "generated.png",
+  "kien-giang-cho-phu-quoc.jpg",
+  "kien-giang-nuoc-mam.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:23:18.046311+00:00",
+ "seconds": 82
+}

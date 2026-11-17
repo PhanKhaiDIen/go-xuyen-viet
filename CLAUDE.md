@@ -59,6 +59,12 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
   công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
 - Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
+- BẤM CÔNG TRÌNH ĐÃ XÂY (người dùng chọn "Wiki, không có thì Google"): chỉ công trình riêng của tỉnh (key `<tỉnh>/<id>`).
+  Có bài trong `window.WIKI` (`src/renderer/wiki.js`, SINH bởi `art-src/make_wiki.py` — chỉ kiến trúc / món ăn, bài
+  CÓ THẬT trên vi.wikipedia; sửa `TITLE` / `SKIP` trong script rồi chạy lại, soát `art-src/wiki-review.txt`) →
+  `api.openWiki(tên bài)` → IPC `open-wiki`; chưa có → `searchQuery` = "<tên> <tỉnh>" → `api.searchImages` → IPC
+  `search-images` (tab Hình ảnh Google). main.js chỉ nhận chuỗi tên rồi tự dựng URL + `shell.openExternal`; trình duyệt:
+  `window.open`. Tooltip "· bấm xem Wikipedia" / "· bấm xem ảnh"; nhà chung không mở gì.
 - XEM THỬ CÁC TỈNH (người dùng muốn "test xem toàn bộ các tỉnh"): nút ống nhòm `#btnPreview` trên HUD, nút trong bảng Hành trình,
   menu khay "Xem thử các tỉnh" (IPC `open-preview`)
   hoặc `?xem` trên trình duyệt → `openPreviewList` (63 tỉnh, xanh = đã có hình riêng) → `startPreview(id)`.
@@ -84,7 +90,10 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   index 6 = biểu tượng xây cuối ở giữa; `front` 12; `backdrop` 9; `ground`) → `python -I -X utf8 art-src/make_prompts.py
   content_<vùng>` sinh a/b/c/d.txt + spec.json → chạy Codex (3 luồng song song, mỗi tỉnh 4 lượt, bỏ qua sheet đã có)
   → `build_province.py <tỉnh…>`. Nền: `pavement` (phố/cảng, đổi màu bằng plaza/brick/road), `village` (đường gạch
-  nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), mặc định cỏ.
+  nghiêng: path/pathDk/grass), `paddy` (đê + ruộng lúa), `river` (kè đá + sông gợn sóng: water/ripple), `beach` (bãi cát + mép sóng: sand/sandLt/sandDk/water/foam), mặc định cỏ.
+- MÁY NHÀ không có skill generate2dmedia: `run_*.sh` tự dùng `art-src/codex_image.py` (Codex CLI ở
+  `C:\Users\<user>\.codex-cli`). PHẢI chạy từ tab Terminal thường, không qua công cụ Bash/PowerShell của Claude (trong app
+  Codex không vẽ được). Gói ChatGPT Plus có hạn mức ảnh / 24 giờ (~30-40 tấm) → báo "HET HAN MUC" thì chờ.
 - QUY TẮC ĐA DẠNG (người dùng chê bản ĐBSH đầu "các hình vẽ rất giống nhau": 5-10/25 công trình là đền/chùa/đình
   mái ngói cam, cây đa / giếng / cổng làng lặp nhiều tỉnh, chung tông màu → vẽ lại cả 9 tỉnh):
   - TỐI ĐA 4 công trình tâm linh mỗi tỉnh, chỉ chọn cái có HÌNH DÁNG RIÊNG (tháp gạch, gác chuông, nhà thờ, vách đá…).
@@ -117,6 +126,20 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `art-src/npc/review.png`. Game: `syncNpcs()` dựng `rt.npcs` theo `viewProv()` (cả ghé thăm / xem thử; trên tàu thì
   không), chỉ runtime; NPC cao ≥ 15 (`walk`) đi dạo ±18 px quanh chỗ đứng, NPC ngồi chỉ nhấp nhô / quay mặt;
   bấm vào → nói lần lượt từng câu.
+- 4 NPC + 3 THỢ XÂY (người dùng 16/11/2026: "thay vì 2 npc và 7 thợ xây thì làm 4 npc 3 thợ xây"): `MAX_VILL = 3`
+  (save cũ cắt còn 3, ưu tiên người có mũ); mỗi tỉnh 4 NPC = `npc_dbsh` (2) + `npc_dbsh2` (2) cho ĐBSH, các vùng khác
+  `npc_db` (Đông Bắc), `npc_tb`, `npc_btb`, `npc_ntb`, `npc_tn`, `npc_dnb`, `npc_tnb` — mỗi file 4/tỉnh, nội dung do
+  agent tìm ảnh Commons và soát bằng mắt (ô ảnh "None" = đồ thường ngày). `make_npc.py` chỉ xếp tấm cho NPC CHƯA có
+  trong `art-src/npc/sheets.json` (tấm mới `<vùng>-<k>`), nên chạy lại an toàn; `.refs` không vào git → tấm chưa vẽ
+  thì xoá khỏi sheets.json rồi chạy lại make_npc trên máy mới. ĐÃ VẼ ĐỦ 252 NPC / 63 tỉnh (63 tấm, 17/11/2026).
+  Dựng atlas: `python -I -X utf8 art-src/build_npc.py npc_dbsh npc_dbsh2 npc_db npc_tb npc_btb npc_ntb npc_tn npc_dnb
+  npc_tnb`. Không chạy make_npc song song (cùng ghi sheets.json). Mô tả đừng nhắc người thứ hai (vd "nắm tay bé gái")
+  — Codex sẽ vẽ thêm người vào ô.
+- CODEX TRÊN MÁY KHÔNG CÓ SKILL generate2dmedia: `run_npc_sheets.sh` tự dùng `art-src/codex_imagegen.py` (`codex exec`
+  chỉ đọc + image_gen, chép ảnh từ `~/.codex/generated_images/<thread>`). Codex cài bằng npm trong terminal của app
+  Claude (MSIX) nằm ở vùng ảo hoá `E:\WpSystem\…` → lỗi "failed to spawn code-mode host … cannot find the path": chép
+  `…/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/{bin,codex-path,codex-resources/*.exe}` ra thư mục thường
+  rồi đặt `CODEX_BIN=<đó>/bin/codex.exe`. Lỗi "refresh token was already used" → người dùng tự `codex logout` + `codex login`.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
 
 ## Art (sprite do Codex vẽ)

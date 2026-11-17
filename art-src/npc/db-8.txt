@@ -1,0 +1,15 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A character sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE: draw every character in exactly the same art style and the same cute chibi proportions as the villager in image 1 (big round head about 40% of the body height, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its green shirt or hats.
+
+Every cell: ONE Vietnamese local character seen from the side for a 2D side-scrolling game, FACING RIGHT, full body with feet (or seat / boat bottom) on the bottom edge of its cell, horizontally centered, the person about 300 px tall, with at least 30 px of magenta margin on the left, right and top. Any animal or object they hold is drawn at true scale next to them. No ground strip, no water, no background, no other people, no lettering.
+
+Row 1, left to right:
+1. (everyday clothes, no photo) a woman in a conical hat, long-sleeved shirt and gloves, with a woven basket on her hip, picking tea leaves.
+2. (everyday clothes, no photo) a man in a plain shirt sitting by a big metal pan over a stove, stirring tea leaves with his hands.
+
+Row 2, left to right:
+3. (everyday clothes, no photo) a young factory worker in a light blue uniform, white cap and face mask, holding a smartphone circuit board.
+4. (everyday clothes, no photo) a steel worker in a silver heat-proof coat and helmet with a face visor, holding a long iron rod.

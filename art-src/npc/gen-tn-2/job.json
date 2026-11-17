@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55d-06ff-7d50-a9fb-f9ca1faaf0ae",
+ "source": "CODEX_HOME/generated_images/01a1e55d-06ff-7d50-a9fb-f9ca1faaf0ae/exec-557eede2-b52b-4bef-b908-b10dc6a60032.png",
+ "references": [
+  "generated.png",
+  "gia-lai-dan-gia-rai.jpg",
+  "gia-lai-nong-dan-gia-rai.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:17:21.411530+00:00",
+ "seconds": 80
+}

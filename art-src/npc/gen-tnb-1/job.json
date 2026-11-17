@@ -1,0 +1,16 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55e-69e8-79f2-8de5-44fc47b9bf0a",
+ "source": "CODEX_HOME/generated_images/01a1e55e-69e8-79f2-8de5-44fc47b9bf0a/exec-921d9d17-f9b9-4e5e-b005-bdab1d370129.png",
+ "references": [
+  "generated.png",
+  "long-an-chan-vit.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:18:51.691026+00:00",
+ "seconds": 59
+}

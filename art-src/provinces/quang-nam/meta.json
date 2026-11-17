@@ -1,0 +1,426 @@
+{
+ "img": "art/quang-nam.png",
+ "frames": {
+  "quang-nam/xuong-moc-kim-bong": [
+   0,
+   0,
+   56,
+   42
+  ],
+  "quang-nam/tiem-den-long": [
+   58,
+   0,
+   56,
+   40
+  ],
+  "quang-nam/hoi-quan": [
+   116,
+   0,
+   60,
+   40
+  ],
+  "quang-nam/chua-cau": [
+   178,
+   0,
+   64,
+   40
+  ],
+  "quang-nam/xuong-dong-ghe": [
+   244,
+   0,
+   60,
+   38
+  ],
+  "quang-nam/tiem-may": [
+   306,
+   0,
+   52,
+   36
+  ],
+  "quang-nam/nha-co-hoi-an": [
+   360,
+   0,
+   60,
+   36
+  ],
+  "quang-nam/lo-cao-lau": [
+   422,
+   0,
+   52,
+   36
+  ],
+  "quang-nam/rung-dua-bay-mau": [
+   0,
+   44,
+   56,
+   36
+  ],
+  "quang-nam/gian-hoa-giay": [
+   58,
+   44,
+   52,
+   36
+  ],
+  "quang-nam/quan-tre-bien": [
+   112,
+   44,
+   60,
+   34
+  ],
+  "quang-nam/xe-banh-mi": [
+   174,
+   44,
+   38,
+   32
+  ],
+  "quang-nam/lang-rau-tra-que": [
+   214,
+   44,
+   64,
+   32
+  ],
+  "quang-nam/bg-lang-gach-xa": [
+   280,
+   44,
+   72,
+   30
+  ],
+  "quang-nam/xe-dap-hoa": [
+   354,
+   44,
+   44,
+   28
+  ],
+  "quang-nam/cau-den-long": [
+   400,
+   44,
+   64,
+   28
+  ],
+  "quang-nam/bg-rung-dua-xa": [
+   0,
+   82,
+   88,
+   28
+  ],
+  "quang-nam/thung-chai": [
+   90,
+   82,
+   40,
+   24
+  ],
+  "quang-nam/com-ga": [
+   132,
+   82,
+   40,
+   24
+  ],
+  "quang-nam/mi-quang": [
+   174,
+   82,
+   34,
+   24
+  ],
+  "quang-nam/ghe-mat": [
+   210,
+   82,
+   50,
+   24
+  ],
+  "quang-nam/bg-song-thu-bon": [
+   262,
+   82,
+   100,
+   24
+  ],
+  "quang-nam/bg-nui-my-son": [
+   364,
+   82,
+   92,
+   24
+  ],
+  "quang-nam/bg-pho-co-xa": [
+   0,
+   112,
+   88,
+   24
+  ],
+  "quang-nam/bg-may-qn": [
+   90,
+   112,
+   84,
+   24
+  ],
+  "quang-nam/nuoc-mot": [
+   176,
+   112,
+   28,
+   22
+  ],
+  "quang-nam/ghe-may": [
+   206,
+   112,
+   40,
+   22
+  ],
+  "quang-nam/bg-cu-lao-cham": [
+   248,
+   112,
+   92,
+   22
+  ],
+  "quang-nam/tui-lua": [
+   342,
+   112,
+   28,
+   20
+  ],
+  "quang-nam/den-long-lua": [
+   372,
+   112,
+   28,
+   20
+  ],
+  "quang-nam/trai-dua-nuoc": [
+   402,
+   112,
+   30,
+   20
+  ],
+  "quang-nam/banh-dap": [
+   434,
+   112,
+   34,
+   20
+  ],
+  "quang-nam/bg-bien-cua-dai": [
+   0,
+   138,
+   100,
+   20
+  ],
+  "quang-nam/bg-ruong-hoi-an": [
+   102,
+   138,
+   92,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "quang-nam/xe-dap-hoa",
+   "name": "Xe đạp phố cổ",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "quang-nam/tiem-may",
+   "name": "Tiệm may đo",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "quang-nam/xe-banh-mi",
+   "name": "Xe bánh mì",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "quang-nam/quan-tre-bien",
+   "name": "Quán tre ven biển",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "quang-nam/tui-lua",
+   "name": "Túi lụa",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "quang-nam/tiem-den-long",
+   "name": "Tiệm đèn lồng",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "quang-nam/nuoc-mot",
+   "name": "Nước mót",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "quang-nam/lang-rau-tra-que",
+   "name": "Làng rau Trà Quế",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "quang-nam/den-long-lua",
+   "name": "Đèn lồng lụa",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "quang-nam/hoi-quan",
+   "name": "Hội quán Phúc Kiến",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "quang-nam/ghe-may",
+   "name": "Ghế mây quán cà phê",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "quang-nam/xuong-moc-kim-bong",
+   "name": "Xưởng mộc Kim Bồng",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "quang-nam/thung-chai",
+   "name": "Thuyền thúng",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "quang-nam/nha-co-hoi-an",
+   "name": "Nhà cổ phố Hội",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "quang-nam/trai-dua-nuoc",
+   "name": "Trái dừa nước",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "quang-nam/lo-cao-lau",
+   "name": "Lò bánh cao lầu",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "quang-nam/com-ga",
+   "name": "Cơm gà Hội An",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "quang-nam/rung-dua-bay-mau",
+   "name": "Rừng dừa Bảy Mẫu",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "quang-nam/banh-dap",
+   "name": "Bánh đập",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "quang-nam/xuong-dong-ghe",
+   "name": "Xưởng đóng ghe",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "quang-nam/mi-quang",
+   "name": "Mì Quảng",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "quang-nam/cau-den-long",
+   "name": "Cầu đèn lồng",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "quang-nam/ghe-mat",
+   "name": "Thuyền có mắt",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "quang-nam/gian-hoa-giay",
+   "name": "Giàn hoa giấy",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "quang-nam/chua-cau",
+   "name": "Chùa Cầu",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "quang-nam/bg-song-thu-bon",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-cu-lao-cham",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-rung-dua-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-nui-my-son",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-bien-cua-dai",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-pho-co-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-ruong-hoi-an",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-may-qn",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "quang-nam/bg-lang-gach-xa",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "pavement",
+  "plaza": "#cdbf9f",
+  "plazaLt": "#e0d4b6",
+  "plazaDk": "#b3a483",
+  "brick": "#a5553a",
+  "brickDk": "#7e3e2a",
+  "road": "#5a4f45"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go quang-ngai a",
+  "requestedSize": "1536x1024",
+  "promptSha256": "54c5f063e8b5911449e3db14e31bfc483b60347a2546a7233c7f667ca9f00dc3",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-16T17:30:47.968543+00:00",
+  "wallMs": 70544,
+  "threadId": "01a1e569-564a-7640-9ea7-147851956371",
+  "source": "CODEX_HOME/generated_images/01a1e569-564a-7640-9ea7-147851956371/exec-8ae1d429-6dad-4c40-b7cb-b2c13922ed5b.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "aebb0fca46b00cab3846de90a2b1d122711ee8cca8214e5e6940d5f9c46e4b5c",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

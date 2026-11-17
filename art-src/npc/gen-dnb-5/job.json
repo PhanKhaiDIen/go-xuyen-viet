@@ -1,0 +1,18 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e559-3e8b-77a0-84cc-e12b9824a250",
+ "source": "CODEX_HOME/generated_images/01a1e559-3e8b-77a0-84cc-e12b9824a250/exec-eca656f5-fa54-4642-a73a-d2b7a910e3ac.png",
+ "references": [
+  "generated.png",
+  "tp-hcm-xe-om.jpg",
+  "tp-hcm-banh-mi.jpg",
+  "tp-hcm-ca-phe-vot.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:13:13.431941+00:00",
+ "seconds": 72
+}

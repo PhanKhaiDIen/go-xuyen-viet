@@ -1,0 +1,18 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e552-150e-75d2-92e6-48195fe0ca89",
+ "source": "CODEX_HOME/generated_images/01a1e552-150e-75d2-92e6-48195fe0ca89/exec-b664cd32-bff0-41df-861e-054f2a9f9f0b.png",
+ "references": [
+  "generated.png",
+  "ha-giang-lo-lo.jpg",
+  "ha-giang-me-hmong.jpg",
+  "ha-giang-dat-bo.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:05:24.001110+00:00",
+ "seconds": 70
+}

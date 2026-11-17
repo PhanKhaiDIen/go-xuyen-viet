@@ -1,0 +1,19 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e552-ff97-7250-9298-3f90af6cebd6",
+ "source": "CODEX_HOME/generated_images/01a1e552-ff97-7250-9298-3f90af6cebd6/exec-f0e1f081-289d-4abc-bc13-4f79b4ea6480.png",
+ "references": [
+  "generated.png",
+  "lao-cai-hmong-den.jpg",
+  "lao-cai-dao-do.jpg",
+  "lao-cai-hmong-hoa.jpg",
+  "lao-cai-giay.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:06:24.139300+00:00",
+ "seconds": 81
+}

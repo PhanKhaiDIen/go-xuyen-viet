@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A character sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE: draw every character in exactly the same art style and the same cute chibi proportions as the villager in image 1 (big round head about 40% of the body height, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its green shirt or hats.
+
+Attached images 2 to 3 are real PHOTOGRAPHS used as costume and object references. Copy the clothing (cut, layers, colors, headwear), tools, animals and objects FAITHFULLY from the photo named in each cell so people who know the tradition recognize it instantly. Do not draw the real person's face: draw a generic cute chibi face in the style of image 1.
+
+Every cell: ONE Vietnamese local character seen from the side for a 2D side-scrolling game, FACING RIGHT, full body with feet (or seat / boat bottom) on the bottom edge of its cell, horizontally centered, the person about 300 px tall, with at least 30 px of magenta margin on the left, right and top. Any animal or object they hold is drawn at true scale next to them. No ground strip, no water, no background, no other people, no lettering.
+
+Row 1, left to right:
+1. (costume reference: attached image 2) a Bru-Van Kieu woman in the costume from the photo: long-sleeved dark indigo-black cotton tunic with thin red and white trim, a dark tube skirt with wide woven bands of red, white and blue patterns near the hem, hair in a bun, carrying a small back basket.
+2. (costume reference: attached image 3) a farmer in a conical hat and a long-sleeved shirt holding a coffee branch with dark glossy green leaves and clusters of small white coffee flowers like in the photo, a woven basket on her back.
+
+Row 2, left to right:
+3. (everyday clothes, no photo) a man in a cap and a work shirt standing with a woven basket full of clusters of small green and red pepper berries, holding up one long string of pepper berries.
+4. (everyday clothes, no photo) a young female guide in a white ao dai and a conical hat, holding a small red flag with a yellow star.

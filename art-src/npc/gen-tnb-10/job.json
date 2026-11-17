@@ -1,0 +1,16 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e55f-7818-7503-8a07-10f515a829a1",
+ "source": "CODEX_HOME/generated_images/01a1e55f-7818-7503-8a07-10f515a829a1/exec-22fd5cbe-a945-4aa0-a6c1-10eb181b0f36.png",
+ "references": [
+  "generated.png",
+  "hau-giang-khom.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:20:00.847094+00:00",
+ "seconds": 79
+}

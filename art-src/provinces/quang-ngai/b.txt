@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of QUANG NGAI province (Tra Khuc river bamboo water wheels, Ly Son volcanic island with garlic fields, Dung Quat shipyard, malt candy, Sa Huynh culture), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: volcanic black-brown rock and garlic-field green, deep ocean blue, with molasses amber accents.
+
+Row 1, left to right:
+1. A small pagoda built inside a big cave in a dark volcanic cliff.
+2. A pier with a white high-speed passenger ferry (low: wider than tall).
+3. A small eatery with big pots of tiny clam soup and stacks of white bowls.
+
+Row 2, left to right:
+4. Tall sugarcane plants with long leaves (TALL: clearly taller than wide).
+5. A braid of white garlic bulbs (low: wider than tall).
+6. A small clay pot of braised river gobies (low: wider than tall).
+
+Row 3, left to right:
+7. Thin round translucent peanut candy sheets stacked (low: wider than tall).
+8. A glass jar of big golden rock sugar crystals (low: wider than tall).
+9. Green seaweed drying on a mat (low: wider than tall).

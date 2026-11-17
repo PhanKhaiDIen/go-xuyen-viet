@@ -1,6 +1,30 @@
-# Bàn giao: vẽ 63 tỉnh theo vùng (nhánh `art/vung-bac-trung-bo`)
+# Bàn giao: vẽ 63 tỉnh theo vùng (nhánh `art/vung-bac-trung-bo` → `art/vung-nam-trung-bo`)
 
-Cập nhật 16/11/2026, 18h. Đọc file này trước, rồi các mục "Làng 25 công trình", "QUY TẮC ĐA DẠNG", "VẼ ĐỊA DANH THEO
+Cập nhật 17/11/2026, 11h (máy văn phòng). Đọc file này trước, rồi mục "Nam Trung Bộ" ngay dưới.
+
+## Nam Trung Bộ — XONG 8/8 tỉnh (nhánh `art/vung-nam-trung-bo`, tách từ `art/vung-bac-trung-bo`, đã push)
+
+- `content_ntb.py` (8 tỉnh), `landmarks_ntb.py` (21 địa danh, ảnh đã soát), 39/39 tấm Codex, 8 tỉnh đã build
+  (`src/renderer/art/<tỉnh>.png` + `index.js`); nền mới `beach` (game.js: Khánh Hòa, Bình Thuận); CREDITS 123 ảnh.
+- Đã so 5 tấm r1 mới với ảnh gốc, xem `review.png` và xem thử `?xem` đủ 25/25 cả 6 tỉnh, console sạch.
+  Chưa chạy app Electron thật.
+- Đà Nẵng: đổi công trình xây cuối giữa làng từ Cầu Rồng sang tượng Quan Âm Linh Ứng (chỉ sửa `spec.json`, KHÔNG sửa
+  content): cầu dài thu vào ô 32 px chỉ cao ~4 px, bị hàng trước che. Cầu Vàng cũng dẹt như vậy. Cầu Rồng vẫn có
+  trong cảnh xa.
+- Nhà thờ Mằng Lăng (Phú Yên) vẽ màu kem, ngoài đời xám đen — vẽ lại tấm `phu-yen/r1` nếu người dùng chê.
+- Hạn mức ảnh Codex (ChatGPT Plus) tính RIÊNG với hạn mức token trong trang "Giới hạn gói": còn token vẫn có thể
+  báo "image tool's usage limit was reached" / "does not offer its native image tool". Máy văn phòng chạy Codex qua
+  công cụ Bash của Claude được (route_media của skill).
+- Làm tiếp: người dùng mở PR `art/vung-nam-trung-bo` → `main` (gồm cả Bắc Trung Bộ nếu PR đó chưa merge), rồi trên
+  `main` chạy `make_wiki.py` gắn link wiki cho Bắc + Nam Trung Bộ; vùng kế: Tây Nguyên (đã có nhánh
+  `origin/art/vung-tay-nguyen` — xem `docs/tiep-tuc/vung-tay-nguyen.md` trên nhánh đó trước khi làm).
+- Đã soát: lò gốm Bàu Trúc (Ninh Thuận) vẽ thành lò nung mái vòm thay vì đốt lộ thiên — chấp nhận được.
+- Không có ảnh dùng được → đổi: Mỹ Sơn → Hội quán Phúc Kiến; Quảng Ngãi không có địa danh thật (xây cuối = guồng xe
+  nước sông Trà, không mang tên công trình); Mũi Điện → cánh đồng Tuy Hòa.
+
+---
+
+Phần dưới: bàn giao cũ (16/11/2026, 18h). Đọc file này trước, rồi các mục "Làng 25 công trình", "QUY TẮC ĐA DẠNG", "VẼ ĐỊA DANH THEO
 ẢNH THẬT" trong `CLAUDE.md`.
 
 ## Người dùng muốn gì + đã chọn
@@ -27,7 +51,7 @@ Cập nhật 16/11/2026, 18h. Đọc file này trước, rồi các mục "Làng
 |---|---|---|
 | ĐBSH, Đông Bắc, Tây Bắc | 25 | xong, đã merge |
 | Bắc Trung Bộ | 6 | xong, nhánh này |
-| Nam Trung Bộ | 8 | chưa làm; đã có danh sách ảnh ứng viên (cuối file) |
+| Nam Trung Bộ | 8 | xong, nhánh `art/vung-nam-trung-bo` |
 | Tây Nguyên | 5 | chưa làm |
 | Đông Nam Bộ | 6 | chưa làm |
 | ĐBSCL | 13 | chưa làm |

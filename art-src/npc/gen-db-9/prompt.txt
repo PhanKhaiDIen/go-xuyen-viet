@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A character sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE: draw every character in exactly the same art style and the same cute chibi proportions as the villager in image 1 (big round head about 40% of the body height, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its green shirt or hats.
+
+Attached images 2 to 4 are real PHOTOGRAPHS used as costume and object references. Copy the clothing (cut, layers, colors, headwear), tools, animals and objects FAITHFULLY from the photo named in each cell so people who know the tradition recognize it instantly. Do not draw the real person's face: draw a generic cute chibi face in the style of image 1.
+
+Every cell: ONE Vietnamese local character seen from the side for a 2D side-scrolling game, FACING RIGHT, full body with feet (or seat / boat bottom) on the bottom edge of its cell, horizontally centered, the person about 300 px tall, with at least 30 px of magenta margin on the left, right and top. Any animal or object they hold is drawn at true scale next to them. No ground strip, no water, no background, no other people, no lettering.
+
+Row 1, left to right:
+1. (costume reference: attached image 2) a Xoan singer as in the photo: long red tunic over white trousers, red head wrap, holding a small fan.
+2. (costume reference: attached image 3) a farmer in a plain shirt and conical hat carrying a basket of round yellow-green pomelos like those in the photo.
+
+Row 2, left to right:
+3. (costume reference: attached image 4) a Muong woman in the costume from the photo: short light-colored blouse, long dark tube skirt with a wide patterned waistband, white head scarf.
+4. (everyday clothes, no photo) a man in a plain brown shirt sitting on a low stool, wrapping a square sticky rice cake in green dong leaves and tying it with bamboo strips.
