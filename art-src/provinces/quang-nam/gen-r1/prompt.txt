@@ -1,0 +1,15 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 4 are real PHOTOGRAPHS of famous landmarks of QUANG NAM province (Hoi An ancient town with mustard-yellow houses and silk lanterns, the Japanese Covered Bridge, Chinese assembly halls, Cam Thanh coconut basket boats, mi Quang, cao lau), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo.
+
+Row 1, left to right:
+1. The landmark in attached image 2: the Japanese Covered Bridge of Hoi An: a short arched wooden bridge on low stone piers, fully covered by a dark brown-tiled roof with upturned ends, dark red-brown wooden walls and railings, a small temple room in the middle with a slightly higher roof (draw only the bridge, no canal water, no houses) (about as tall as wide).
+2. The landmark in attached image 3: an old Hoi An shophouse: a low one-storey house with bright mustard-yellow walls, a dark brown tiled roof, dark wooden doors and shutters, an old bicycle leaning in front (no person, no tree) (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the Fujian Assembly Hall gate of Hoi An: a symmetrical Chinese-style gate with three arched doors, pinkish-red and cream walls with round and square ornamental windows, two tiers of green-glazed tiled roofs with curved ridges and ceramic decorations on top (about as tall as wide).
+4. Leave this cell completely empty magenta.

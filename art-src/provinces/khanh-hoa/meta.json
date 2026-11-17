@@ -1,0 +1,425 @@
+{
+ "img": "art/khanh-hoa.png",
+ "frames": {
+  "khanh-hoa/nha-yen": [
+   0,
+   0,
+   38,
+   64
+  ],
+  "khanh-hoa/thap-tram-huong": [
+   40,
+   0,
+   48,
+   52
+  ],
+  "khanh-hoa/ponagar": [
+   90,
+   0,
+   60,
+   42
+  ],
+  "khanh-hoa/nha-tho-nui": [
+   152,
+   0,
+   44,
+   40
+  ],
+  "khanh-hoa/cho-dam": [
+   198,
+   0,
+   64,
+   36
+  ],
+  "khanh-hoa/cap-treo-bien": [
+   264,
+   0,
+   44,
+   36
+  ],
+  "khanh-hoa/du-thuyen": [
+   310,
+   0,
+   64,
+   36
+  ],
+  "khanh-hoa/hon-chong": [
+   376,
+   0,
+   60,
+   34
+  ],
+  "khanh-hoa/tam-bun": [
+   438,
+   0,
+   60,
+   34
+  ],
+  "khanh-hoa/vuon-xoai": [
+   0,
+   66,
+   52,
+   32
+  ],
+  "khanh-hoa/vien-hai-duong": [
+   54,
+   66,
+   64,
+   30
+  ],
+  "khanh-hoa/tram-lan": [
+   120,
+   66,
+   60,
+   30
+  ],
+  "khanh-hoa/cay-dua-nho": [
+   182,
+   66,
+   28,
+   30
+  ],
+  "khanh-hoa/bg-dao-hon-tre": [
+   212,
+   66,
+   92,
+   30
+  ],
+  "khanh-hoa/xe-dien": [
+   306,
+   66,
+   48,
+   28
+  ],
+  "khanh-hoa/bg-thanh-pho-nt": [
+   356,
+   66,
+   92,
+   26
+  ],
+  "khanh-hoa/do-lan": [
+   450,
+   66,
+   30,
+   24
+  ],
+  "khanh-hoa/nem-nuong": [
+   0,
+   100,
+   40,
+   24
+  ],
+  "khanh-hoa/banh-can": [
+   42,
+   100,
+   40,
+   24
+  ],
+  "khanh-hoa/long-tom-hum": [
+   84,
+   100,
+   64,
+   24
+  ],
+  "khanh-hoa/bg-nui-co-tien": [
+   150,
+   100,
+   92,
+   24
+  ],
+  "khanh-hoa/bg-song-cai": [
+   244,
+   100,
+   78,
+   24
+  ],
+  "khanh-hoa/bg-vinh-cam-ranh": [
+   324,
+   100,
+   88,
+   24
+  ],
+  "khanh-hoa/san-ho": [
+   414,
+   100,
+   36,
+   22
+  ],
+  "khanh-hoa/bg-may-kh": [
+   0,
+   126,
+   92,
+   22
+  ],
+  "khanh-hoa/phao-boi": [
+   94,
+   126,
+   32,
+   20
+  ],
+  "khanh-hoa/kem-dua": [
+   128,
+   126,
+   26,
+   20
+  ],
+  "khanh-hoa/tom-hum": [
+   156,
+   126,
+   34,
+   20
+  ],
+  "khanh-hoa/muc-nuong": [
+   192,
+   126,
+   34,
+   20
+  ],
+  "khanh-hoa/yen-sao": [
+   228,
+   126,
+   26,
+   20
+  ],
+  "khanh-hoa/bg-vinh-nha-trang": [
+   256,
+   126,
+   78,
+   20
+  ],
+  "khanh-hoa/bg-dao-yen": [
+   336,
+   126,
+   72,
+   18
+  ],
+  "khanh-hoa/ngoc-trai": [
+   410,
+   126,
+   20,
+   16
+  ],
+  "khanh-hoa/bg-nui-kh": [
+   0,
+   150,
+   100,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "khanh-hoa/do-lan",
+   "name": "Đồ lặn",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "khanh-hoa/hon-chong",
+   "name": "Hòn Chồng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "khanh-hoa/san-ho",
+   "name": "San hô",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "khanh-hoa/cho-dam",
+   "name": "Chợ lớn hình hoa sen",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "khanh-hoa/phao-boi",
+   "name": "Phao bơi",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "khanh-hoa/cap-treo-bien",
+   "name": "Cáp treo vượt biển",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "khanh-hoa/xe-dien",
+   "name": "Xe điện du lịch",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "khanh-hoa/vien-hai-duong",
+   "name": "Viện Hải dương học",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "khanh-hoa/nem-nuong",
+   "name": "Nem nướng Ninh Hòa",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "khanh-hoa/thap-tram-huong",
+   "name": "Tháp Trầm Hương",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "khanh-hoa/kem-dua",
+   "name": "Kem dừa",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "khanh-hoa/tram-lan",
+   "name": "Trạm lặn biển",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "khanh-hoa/tom-hum",
+   "name": "Tôm hùm",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "khanh-hoa/nha-tho-nui",
+   "name": "Nhà thờ Núi",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "khanh-hoa/muc-nuong",
+   "name": "Mực nướng",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "khanh-hoa/tam-bun",
+   "name": "Tắm bùn khoáng",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "khanh-hoa/banh-can",
+   "name": "Bánh căn",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "khanh-hoa/nha-yen",
+   "name": "Nhà nuôi yến",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "khanh-hoa/ngoc-trai",
+   "name": "Ngọc trai",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "khanh-hoa/du-thuyen",
+   "name": "Du thuyền",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "khanh-hoa/yen-sao",
+   "name": "Yến sào",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "khanh-hoa/long-tom-hum",
+   "name": "Lồng bè tôm hùm",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "khanh-hoa/cay-dua-nho",
+   "name": "Cây dừa",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "khanh-hoa/vuon-xoai",
+   "name": "Vườn xoài Cam Lâm",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "khanh-hoa/ponagar",
+   "name": "Tháp Bà Ponagar",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "khanh-hoa/bg-vinh-nha-trang",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-dao-hon-tre",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-nui-co-tien",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-song-cai",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-thanh-pho-nt",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-vinh-cam-ranh",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-dao-yen",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-may-kh",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "khanh-hoa/bg-nui-kh",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "beach",
+  "sand": "#ecdcae",
+  "sandLt": "#f6ead0",
+  "sandDk": "#d6c08d",
+  "water": "#36b3c4",
+  "foam": "#d9f4f4"
+ }
+}

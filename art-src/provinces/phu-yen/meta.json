@@ -1,0 +1,422 @@
+{
+ "img": "art/phu-yen.png",
+ "frames": {
+  "phu-yen/thap-nhan": [
+   0,
+   0,
+   44,
+   56
+  ],
+  "phu-yen/mang-lang": [
+   46,
+   0,
+   52,
+   48
+  ],
+  "phu-yen/nui-da-bia": [
+   100,
+   0,
+   48,
+   44
+  ],
+  "phu-yen/ganh-da-dia": [
+   150,
+   0,
+   64,
+   38
+  ],
+  "phu-yen/nha-go-ven-bien": [
+   216,
+   0,
+   60,
+   36
+  ],
+  "phu-yen/tau-ca-ngu": [
+   278,
+   0,
+   64,
+   34
+  ],
+  "phu-yen/quan-la-ven-dam": [
+   344,
+   0,
+   60,
+   30
+  ],
+  "phu-yen/bg-nui-da-bia-xa": [
+   406,
+   0,
+   80,
+   30
+  ],
+  "phu-yen/xe-may-cho-ca": [
+   0,
+   58,
+   46,
+   28
+  ],
+  "phu-yen/cho-ca-ngu": [
+   48,
+   58,
+   64,
+   28
+  ],
+  "phu-yen/bg-ghenh-da-xa-py": [
+   114,
+   58,
+   70,
+   28
+  ],
+  "phu-yen/doi-hoa-vang": [
+   186,
+   58,
+   64,
+   26
+  ],
+  "phu-yen/be-ca-vinh": [
+   252,
+   58,
+   64,
+   24
+  ],
+  "phu-yen/ca-ngu": [
+   318,
+   58,
+   42,
+   24
+  ],
+  "phu-yen/banh-canh-he": [
+   362,
+   58,
+   36,
+   24
+  ],
+  "phu-yen/canh-dong-tuy-hoa": [
+   400,
+   58,
+   64,
+   24
+  ],
+  "phu-yen/mat-ca-ngu": [
+   466,
+   58,
+   38,
+   24
+  ],
+  "phu-yen/bg-dam-o-loan": [
+   0,
+   88,
+   90,
+   24
+  ],
+  "phu-yen/bg-song-da-rang": [
+   92,
+   88,
+   88,
+   24
+  ],
+  "phu-yen/bg-vinh-xuan-dai": [
+   182,
+   88,
+   92,
+   24
+  ],
+  "phu-yen/bg-may-py": [
+   276,
+   88,
+   84,
+   24
+  ],
+  "phu-yen/bg-doi-co-xanh": [
+   362,
+   88,
+   92,
+   22
+  ],
+  "phu-yen/thuyen-dam": [
+   456,
+   88,
+   40,
+   20
+  ],
+  "phu-yen/choi-dam": [
+   0,
+   114,
+   44,
+   20
+  ],
+  "phu-yen/chao-hau": [
+   46,
+   114,
+   36,
+   20
+  ],
+  "phu-yen/so-huyet": [
+   84,
+   114,
+   36,
+   20
+  ],
+  "phu-yen/dan-da": [
+   122,
+   114,
+   48,
+   20
+  ],
+  "phu-yen/bg-bien-py": [
+   172,
+   114,
+   88,
+   20
+  ],
+  "phu-yen/cau-da-rang": [
+   262,
+   114,
+   64,
+   18
+  ],
+  "phu-yen/da-luc-giac": [
+   328,
+   114,
+   32,
+   16
+  ],
+  "phu-yen/hoa-vang": [
+   362,
+   114,
+   32,
+   16
+  ],
+  "phu-yen/vo-oc": [
+   396,
+   114,
+   28,
+   16
+  ],
+  "phu-yen/sao-bien": [
+   426,
+   114,
+   28,
+   16
+  ],
+  "phu-yen/bg-thanh-pho-tuy-hoa": [
+   0,
+   136,
+   80,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "phu-yen/da-luc-giac",
+   "name": "Cột đá lục giác",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "phu-yen/doi-hoa-vang",
+   "name": "Đồi hoa vàng cỏ xanh",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "phu-yen/thuyen-dam",
+   "name": "Thuyền đầm",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "phu-yen/thap-nhan",
+   "name": "Tháp Nhạn",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "phu-yen/hoa-vang",
+   "name": "Hoa vàng",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "phu-yen/choi-dam",
+   "name": "Chòi canh đầm",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "phu-yen/chao-hau",
+   "name": "Cháo hàu",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "phu-yen/be-ca-vinh",
+   "name": "Bè nuôi cá",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "phu-yen/ca-ngu",
+   "name": "Cá ngừ đại dương",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "phu-yen/cau-da-rang",
+   "name": "Cầu sông Đà Rằng",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "phu-yen/vo-oc",
+   "name": "Vỏ ốc",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "phu-yen/nha-go-ven-bien",
+   "name": "Nhà gỗ ven biển",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "phu-yen/banh-canh-he",
+   "name": "Bánh canh hẹ",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "phu-yen/canh-dong-tuy-hoa",
+   "name": "Cánh đồng Tuy Hòa",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "phu-yen/xe-may-cho-ca",
+   "name": "Xe máy chở cá",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "phu-yen/nui-da-bia",
+   "name": "Núi Đá Bia",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "phu-yen/so-huyet",
+   "name": "Sò huyết đầm Ô Loan",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "phu-yen/cho-ca-ngu",
+   "name": "Chợ cá ngừ",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "phu-yen/sao-bien",
+   "name": "Sao biển",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "phu-yen/tau-ca-ngu",
+   "name": "Tàu câu cá ngừ",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "phu-yen/mat-ca-ngu",
+   "name": "Mắt cá ngừ",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "phu-yen/mang-lang",
+   "name": "Nhà thờ Mằng Lăng",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "phu-yen/dan-da",
+   "name": "Đàn đá Tuy An",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "phu-yen/quan-la-ven-dam",
+   "name": "Quán lá ven đầm",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "phu-yen/ganh-da-dia",
+   "name": "Gành Đá Đĩa",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "phu-yen/bg-bien-py",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-dam-o-loan",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-song-da-rang",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-nui-da-bia-xa",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-doi-co-xanh",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-vinh-xuan-dai",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-thanh-pho-tuy-hoa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-may-py",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "phu-yen/bg-ghenh-da-xa-py",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river",
+  "water": "#2c7fa6",
+  "ripple": "#6cc0de"
+ }
+}
