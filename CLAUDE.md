@@ -117,6 +117,16 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   Địa danh KHÔNG có ảnh → THAY bằng địa danh khác có ảnh, hoặc cảnh đời thường tiêu biểu không mang tên công trình cụ thể
   (`swap_dbsh.py`, tấm `s1`). ⚠️ KHÔNG chạy lại make_prompts.py cho tỉnh đã có tấm r*/s*: nó ghi đè spec.json và mất
   phần trỏ sang tấm vẽ theo ảnh.
+- NHÌN LÀ BIẾT TỈNH NÀO (người dùng 17/11/2026: "các địa danh nổi tiếng và không khí ở đó chính xác tới mức nhìn là biết
+  ở tỉnh nào"): `art-src/swaps_nhan_dien.py` (SWAP: tỉnh → [(id cũ, id mới, tên, cao, rộng, "File:...", mô tả)]) thay
+  món chung chung (đồ ăn, nhà chung, dịch vụ) bằng địa danh thật có ảnh đã soát, cùng hàng / vị trí / thứ tự xây →
+  `python -I -X utf8 art-src/swap_landmarks.py swaps_nhan_dien [tỉnh…]` (tải ảnh, ghi tấm s<n> kế tiếp chưa dùng, sửa
+  spec.json, chạy lại an toàn) → `bash art-src/run_ref_sheets.sh <tỉnh…>` → build_province. Docstring của
+  swaps_nhan_dien liệt kê địa danh KHÔNG có ảnh dùng được. ⚠️ Commons chặn IP (429 cả upload.wikimedia.org) nếu tải
+  nhiều ảnh thu nhỏ cỡ lạ hoặc chạy nhiều agent song song: chỉ chạy MỘT tiến trình tìm ảnh, nghỉ ≥ 3 s giữa các lượt.
+  Bị chặn thì người dùng cho phép dùng ẢNH NGOÀI (báo, trang du lịch): soát bằng mắt, chép vào `ref/<id>.jpg`, trường
+  ảnh trong SWAP = URL bài gốc, credits.json ghi nguồn THẬT + "không rõ giấy phép, chỉ làm ảnh tham khảo" (KHÔNG ghi
+  Wikipedia cho ảnh không lấy từ đó). 18 tỉnh từ Hà Giang tới Bình Thuận đang dùng ảnh ngoài.
 - NPC BẢN ĐỊA (người dùng 16/11/2026: "mỗi tỉnh có npc mặc đồ theo vibe tỉnh đó" → chọn người bản địa, vẽ theo
   ảnh thật, thử ĐBSH trước): mỗi tỉnh 2 người mặc trang phục / làm nghề đặc trưng (liền anh liền chị quan họ, ông đồ,
   cô lái đò Tam Cốc…), cư dân của người chơi giữ nguyên. `art-src/npc_<vùng>.py` (id, tên, ảnh Wikimedia đã soát hoặc
