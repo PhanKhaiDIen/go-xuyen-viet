@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e558-2544-7a21-b388-e48b31aac6f0",
+ "source": "CODEX_HOME/generated_images/01a1e558-2544-7a21-b388-e48b31aac6f0/exec-cd0c79c1-3036-4d45-b658-83fad326a2c0.png",
+ "references": [
+  "generated.png",
+  "tay-ninh-tin-do-cao-dai.jpg",
+  "tay-ninh-banh-trang.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:12:01.183829+00:00",
+ "seconds": 72
+}

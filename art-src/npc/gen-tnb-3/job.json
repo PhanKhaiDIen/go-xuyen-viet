@@ -1,0 +1,17 @@
+{
+ "route": "codex-cli",
+ "tool": "image_gen",
+ "thread": "01a1e560-a417-7cc3-b074-fd2aa403b5e0",
+ "source": "CODEX_HOME/generated_images/01a1e560-a417-7cc3-b074-fd2aa403b5e0/exec-ad09e8a4-0651-48d2-927a-51b480591062.png",
+ "references": [
+  "generated.png",
+  "an-giang-co-gai-cham.jpg",
+  "an-giang-dua-bo.jpg"
+ ],
+ "size": [
+  1536,
+  1024
+ ],
+ "startedAt": "2026-11-16T17:21:17.571999+00:00",
+ "seconds": 80
+}
