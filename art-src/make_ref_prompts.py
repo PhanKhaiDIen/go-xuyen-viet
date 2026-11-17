@@ -13,7 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from art_bible import STYLE as STYLE_TEXT  # noqa: E402
+from art_bible import PHOTO_FIDELITY, STYLE as STYLE_TEXT  # noqa: E402
 STYLE = HERE / "gen-buildings" / "generated.png"
 PER_SHEET = 4  # công cụ vẽ của Codex nhận tối đa 5 ảnh: 1 ảnh style + 4 ảnh thật
 
@@ -32,9 +32,9 @@ A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x51
 
 Attached image 1 is the STYLE REFERENCE only: match its art style exactly ({STYLE}). Do not copy its buildings.
 
-Attached images 2 to {last} are real PHOTOGRAPHS of famous landmarks of {en}, Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo.
+Attached images 2 to {last} are real PHOTOGRAPHS of famous landmarks of {en}, Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo. {PHOTO}
 """
-HEAD = HEAD.replace("{STYLE}", STYLE_TEXT)  # chuẩn mỹ thuật chung, xem art_bible.py
+HEAD = HEAD.replace("{STYLE}", STYLE_TEXT).replace("{PHOTO}", PHOTO_FIDELITY)  # chuẩn mỹ thuật chung, xem art_bible.py
 
 
 def shape_note(h, w):
