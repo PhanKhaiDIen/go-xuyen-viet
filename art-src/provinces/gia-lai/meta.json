@@ -1,0 +1,423 @@
+{
+ "img": "art/gia-lai.png",
+ "frames": {
+  "gia-lai/minh-thanh": [
+   0,
+   0,
+   36,
+   92
+  ],
+  "gia-lai/thap-nuoc-gl": [
+   38,
+   0,
+   38,
+   68
+  ],
+  "gia-lai/tuong-nha-mo": [
+   78,
+   0,
+   22,
+   44
+  ],
+  "gia-lai/nha-mo": [
+   102,
+   0,
+   60,
+   40
+  ],
+  "gia-lai/rung-cao-su": [
+   164,
+   0,
+   52,
+   38
+  ],
+  "gia-lai/nha-may-duong": [
+   218,
+   0,
+   60,
+   38
+  ],
+  "gia-lai/tram-cong-chieng": [
+   280,
+   0,
+   60,
+   36
+  ],
+  "gia-lai/quan-pho-kho": [
+   342,
+   0,
+   56,
+   36
+  ],
+  "gia-lai/ben-bien-ho": [
+   400,
+   0,
+   60,
+   36
+  ],
+  "gia-lai/cho-pleiku": [
+   0,
+   94,
+   64,
+   36
+  ],
+  "gia-lai/say-cao-su": [
+   66,
+   94,
+   60,
+   34
+  ],
+  "gia-lai/bg-dong-cao-su-xa": [
+   128,
+   94,
+   88,
+   34
+  ],
+  "gia-lai/nui-dang-ya": [
+   218,
+   94,
+   64,
+   32
+  ],
+  "gia-lai/bg-thanh-pho-pleiku": [
+   284,
+   94,
+   80,
+   30
+  ],
+  "gia-lai/khen-bau": [
+   366,
+   94,
+   16,
+   28
+  ],
+  "gia-lai/bo-mia": [
+   384,
+   94,
+   30,
+   28
+  ],
+  "gia-lai/bg-cao-nguyen-pleiku": [
+   416,
+   94,
+   92,
+   28
+  ],
+  "gia-lai/bg-doi-da-quy": [
+   0,
+   132,
+   84,
+   28
+  ],
+  "gia-lai/bg-cot-dien-gio": [
+   86,
+   132,
+   60,
+   28
+  ],
+  "gia-lai/bui-da-quy": [
+   148,
+   132,
+   60,
+   26
+  ],
+  "gia-lai/cong-chieng": [
+   210,
+   132,
+   44,
+   26
+  ],
+  "gia-lai/bg-nui-lua-xa": [
+   256,
+   132,
+   92,
+   26
+  ],
+  "gia-lai/cay-cao-su": [
+   350,
+   132,
+   28,
+   24
+  ],
+  "gia-lai/bo-rong": [
+   380,
+   132,
+   48,
+   24
+  ],
+  "gia-lai/xe-cong-nong": [
+   430,
+   132,
+   48,
+   24
+  ],
+  "gia-lai/trong-gl": [
+   0,
+   162,
+   36,
+   24
+  ],
+  "gia-lai/bg-bien-ho-xa": [
+   38,
+   162,
+   84,
+   24
+  ],
+  "gia-lai/bg-song-ba": [
+   124,
+   162,
+   92,
+   24
+  ],
+  "gia-lai/bg-may-gl": [
+   218,
+   162,
+   92,
+   24
+  ],
+  "gia-lai/bo-mot-nang": [
+   312,
+   162,
+   36,
+   20
+  ],
+  "gia-lai/bap-nuong": [
+   350,
+   162,
+   26,
+   20
+  ],
+  "gia-lai/pho-kho": [
+   378,
+   162,
+   40,
+   20
+  ],
+  "gia-lai/banh-can": [
+   420,
+   162,
+   30,
+   20
+  ],
+  "gia-lai/dien-mat-troi": [
+   0,
+   188,
+   64,
+   18
+  ]
+ },
+ "buildings": [
+  {
+   "key": "gia-lai/bo-mot-nang",
+   "name": "Bò một nắng",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "gia-lai/tram-cong-chieng",
+   "name": "Nhà cồng chiêng",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "gia-lai/cay-cao-su",
+   "name": "Chén cao su",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "gia-lai/say-cao-su",
+   "name": "Lò sấy cao su",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "gia-lai/bap-nuong",
+   "name": "Ngô nướng",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "gia-lai/nui-dang-ya",
+   "name": "Núi lửa Chư Đăng Ya",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "gia-lai/khen-bau",
+   "name": "Khèn bầu",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "gia-lai/quan-pho-kho",
+   "name": "Quán phở khô",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "gia-lai/bo-rong",
+   "name": "Bò kéo xe",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "gia-lai/rung-cao-su",
+   "name": "Rừng cao su",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "gia-lai/bo-mia",
+   "name": "Bó mía An Khê",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "gia-lai/bui-da-quy",
+   "name": "Rẫy dã quỳ",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "gia-lai/tuong-nha-mo",
+   "name": "Tượng gỗ nhà mồ",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "gia-lai/nha-mo",
+   "name": "Nhà mồ Gia Rai",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "gia-lai/xe-cong-nong",
+   "name": "Xe công nông",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "gia-lai/ben-bien-ho",
+   "name": "Bến Biển Hồ",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "gia-lai/cong-chieng",
+   "name": "Bộ cồng chiêng",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "gia-lai/nha-may-duong",
+   "name": "Nhà máy đường",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "gia-lai/trong-gl",
+   "name": "Trống da",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "gia-lai/thap-nuoc-gl",
+   "name": "Tháp nước",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "gia-lai/pho-kho",
+   "name": "Phở khô Gia Lai",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "gia-lai/dien-mat-troi",
+   "name": "Cánh đồng điện mặt trời",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "gia-lai/banh-can",
+   "name": "Bánh căn",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "gia-lai/cho-pleiku",
+   "name": "Chợ Pleiku",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "gia-lai/minh-thanh",
+   "name": "Chùa Minh Thành",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "gia-lai/bg-bien-ho-xa",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-nui-lua-xa",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-dong-cao-su-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-cao-nguyen-pleiku",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-thanh-pho-pleiku",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-doi-da-quy",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-song-ba",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-may-gl",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "gia-lai/bg-cot-dien-gio",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b66a45",
+  "pathDk": "#934f30",
+  "grass": "#69a94f"
+ }
+}

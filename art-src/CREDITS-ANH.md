@@ -47,12 +47,27 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `linh-ung`: [Son-Tra-Peninsula Da-Nang Vietnam Statue-of-the-Bodhisattva-of-Mercy-01.jpg](https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Statue-of-the-Bodhisattva-of-Mercy-01.jpg) — CEphoto, Uwe Aranas — CC BY-SA 3.0
 - `ngu-hanh-son`: [Da Nang Marble Mountains 2020 IMG 4008.jpg](https://commons.wikimedia.org/wiki/File:Da_Nang_Marble_Mountains_2020_IMG_4008.jpg) — Kuroczynski — CC BY-SA 4.0
 
+## dak-lak
+
+- `khai-doan`: [Khai doan pagoda.jpg](https://commons.wikimedia.org/wiki/File:Khai_doan_pagoda.jpg) — DXLINH — CC BY-SA 3.0
+- `tuong-dai-bmt`: [Buôn Ma Thuột city square.jpg](https://commons.wikimedia.org/wiki/File:Bu%C3%B4n_Ma_Thu%E1%BB%99t_city_square.jpg) — Rdavout — CC BY-SA 3.0
+- `nha-dai-ede`: [Dan toc hoc 19.jpg](https://commons.wikimedia.org/wiki/File:Dan_toc_hoc_19.jpg) — vi:User:Rungbachduong — CC BY-SA 3.0
+- `nha-day`: [Buôn Ma Thuột - buildings at Exile House former prison Apr 2024 06.jpg](https://commons.wikimedia.org/wiki/File:Bu%C3%B4n_Ma_Thu%E1%BB%99t_-_buildings_at_Exile_House_former_prison_Apr_2024_06.jpg) — Dominic Nelson — CC BY-SA 4.0
+
+## dak-nong
+
+- `dray-sap`: [Draysap01.JPG](https://commons.wikimedia.org/wiki/File:Draysap01.JPG) — Dotuanhungdaklak at Vietnamese Wikipedia — CC BY-SA 3.0
+
 ## dien-bien
 
 - `ham-de-castries`: [Bunker of Colonel de Castries - Dien Bien Phu - Vietnam - 02 (48168824237).jpg](https://commons.wikimedia.org/wiki/File:Bunker_of_Colonel_de_Castries_-_Dien_Bien_Phu_-_Vietnam_-_02_(48168824237).jpg) — Adam Jones from Kelowna, BC, Canada — CC BY-SA 2.0
 - `cau-muong-thanh`: [Muong Thanh Bridge with 1954 Battle Monument - Dien Bien Phu - Vietnam (48159214017).jpg](https://commons.wikimedia.org/wiki/File:Muong_Thanh_Bridge_with_1954_Battle_Monument_-_Dien_Bien_Phu_-_Vietnam_(48159214017).jpg) — Adam Jones from Kelowna, BC, Canada — CC BY-SA 2.0
 - `bao-tang-dbp`: [The Museum of Dien Bien Phu Victory (front, 2022).jpg](https://commons.wikimedia.org/wiki/File:The_Museum_of_Dien_Bien_Phu_Victory_(front,_2022).jpg) — Ioe2015 — CC BY-SA 4.0
 - `tuong-dai-dbp`: [The Victory Monument of Dien Bien Phu (front).jpg](https://commons.wikimedia.org/wiki/File:The_Victory_Monument_of_Dien_Bien_Phu_(front).jpg) — Ioe2015 — CC BY-SA 4.0
+
+## gia-lai
+
+- `minh-thanh`: [Minh Thanh Temple in Pleiku.jpg](https://commons.wikimedia.org/wiki/File:Minh_Thanh_Temple_in_Pleiku.jpg) — Genghiskhan — CC BY-SA 3.0
 
 ## ha-giang
 
@@ -133,9 +148,26 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `hon-chong`: [Hon Chong from Co Tien beach.JPG](https://commons.wikimedia.org/wiki/File:Hon_Chong_from_Co_Tien_beach.JPG) — Vinhtantran — CC BY-SA 3.0
 - `thap-tram-huong`: [Turo Trầm Hương 03.jpg](https://commons.wikimedia.org/wiki/File:Turo_Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_03.jpg) — RG72 — CC BY-SA 4.0
 
+## kon-tum
+
+- `nha-tho-go`: [Kontum wooden catholic church.jpg](https://commons.wikimedia.org/wiki/File:Kontum_wooden_catholic_church.jpg) — Rdavout — CC BY-SA 3.0
+- `nha-rong`: [Nhà rông Kon Klor Kon Tum.png](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_r%C3%B4ng_Kon_Klor_Kon_Tum.png) — Taynguyenjk — CC BY-SA 4.0
+- `nguc-kon-tum`: [KonTumPrison.jpg](https://commons.wikimedia.org/wiki/File:KonTumPrison.jpg) — Martinfred — CC BY-SA 4.0
+
 ## lai-chau
 
 - `tuong-dai-lc`: [Lai Châu Town Square Monument (2014).jpg](https://commons.wikimedia.org/wiki/File:Lai_Ch%C3%A2u_Town_Square_Monument_(2014).jpg) — Idan Robbins — CC BY-SA 4.0
+
+## lam-dong
+
+- `ga-da-lat`: [Da Lat train station 02.JPG](https://commons.wikimedia.org/wiki/File:Da_Lat_train_station_02.JPG) — Diane Selwyn (talk) — Public domain
+- `nha-tho-con-ga`: [Cathedral of Da Lat (2).jpg](https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat_(2).jpg) — qiv — CC BY-SA 2.5
+- `dinh-bao-dai`: [Bao Dai's Summer Palace 08.jpg](https://commons.wikimedia.org/wiki/File:Bao_Dai%27s_Summer_Palace_08.jpg) — Diane Selwyn (talk) — Public domain
+- `linh-phuoc`: [Da Lat - Linh Phuoc Temple 01.jpg](https://commons.wikimedia.org/wiki/File:Da_Lat_-_Linh_Phuoc_Temple_01.jpg) — P. Hughes — CC BY 4.0
+- `domaine-marie`: [Nha tho Domaine de Marie - Huy Phuong 1.jpg](https://commons.wikimedia.org/wiki/File:Nha_tho_Domaine_de_Marie_-_Huy_Phuong_1.jpg) — Trần Huy Phương — CC BY-SA 3.0
+- `su-pham`: [Pedagogical College of Da Lat 2025.jpg](https://commons.wikimedia.org/wiki/File:Pedagogical_College_of_Da_Lat_2025.jpg) — MinhVN123 — CC BY-SA 4.0
+- `hang-nga`: [HangNgaCrazyHouse2.jpg](https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse2.jpg) — Kelisi — CC BY-SA 3.0
+- `truc-lam`: [Zen Monastery Truc Lam Da Lat.JPG](https://commons.wikimedia.org/wiki/File:Zen_Monastery_Truc_Lam_Da_Lat.JPG) — The original uploader was Liftold at Vietnamese Wikipedia. — CC BY-SA 3.0
 
 ## lang-son
 

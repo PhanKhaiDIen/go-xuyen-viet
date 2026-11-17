@@ -1,0 +1,426 @@
+{
+ "img": "art/lam-dong.png",
+ "frames": {
+  "lam-dong/hang-nga": [
+   0,
+   0,
+   52,
+   78
+  ],
+  "lam-dong/linh-phuoc": [
+   54,
+   0,
+   52,
+   60
+  ],
+  "lam-dong/domaine-marie": [
+   108,
+   0,
+   60,
+   52
+  ],
+  "lam-dong/su-pham": [
+   170,
+   0,
+   68,
+   50
+  ],
+  "lam-dong/biet-thu-phap": [
+   240,
+   0,
+   56,
+   48
+  ],
+  "lam-dong/nha-tho-con-ga": [
+   298,
+   0,
+   52,
+   42
+  ],
+  "lam-dong/truc-lam": [
+   352,
+   0,
+   60,
+   40
+  ],
+  "lam-dong/hang-thong": [
+   414,
+   0,
+   48,
+   40
+  ],
+  "lam-dong/cap-treo": [
+   0,
+   80,
+   52,
+   38
+  ],
+  "lam-dong/dinh-bao-dai": [
+   54,
+   80,
+   64,
+   36
+  ],
+  "lam-dong/bg-thanh-pho-da-lat": [
+   120,
+   80,
+   80,
+   34
+  ],
+  "lam-dong/quan-gac-go": [
+   202,
+   80,
+   44,
+   32
+  ],
+  "lam-dong/ga-da-lat": [
+   248,
+   80,
+   68,
+   32
+  ],
+  "lam-dong/bg-thung-lung": [
+   318,
+   80,
+   92,
+   32
+  ],
+  "lam-dong/xe-ngua": [
+   412,
+   80,
+   52,
+   30
+  ],
+  "lam-dong/bg-thac-datanla": [
+   0,
+   120,
+   72,
+   30
+  ],
+  "lam-dong/nha-kinh-hoa": [
+   74,
+   120,
+   64,
+   28
+  ],
+  "lam-dong/mai-anh-dao": [
+   140,
+   120,
+   36,
+   28
+  ],
+  "lam-dong/doi-che-bao-loc": [
+   178,
+   120,
+   64,
+   28
+  ],
+  "lam-dong/xe-jeep": [
+   244,
+   120,
+   48,
+   28
+  ],
+  "lam-dong/bg-langbiang": [
+   294,
+   120,
+   92,
+   28
+  ],
+  "lam-dong/bg-doi-thong-xa": [
+   388,
+   120,
+   88,
+   28
+  ],
+  "lam-dong/bg-doi-che-xa": [
+   0,
+   152,
+   88,
+   28
+  ],
+  "lam-dong/xe-hoa": [
+   90,
+   152,
+   38,
+   24
+  ],
+  "lam-dong/thuyen-thien-nga": [
+   130,
+   152,
+   36,
+   24
+  ],
+  "lam-dong/banh-trang-nuong": [
+   168,
+   152,
+   36,
+   24
+  ],
+  "lam-dong/bg-ho-xuan-huong": [
+   206,
+   152,
+   76,
+   24
+  ],
+  "lam-dong/bg-nha-kinh-xa": [
+   284,
+   152,
+   76,
+   24
+  ],
+  "lam-dong/bg-may-ld": [
+   362,
+   152,
+   66,
+   24
+  ],
+  "lam-dong/dau-nanh": [
+   430,
+   152,
+   28,
+   20
+  ],
+  "lam-dong/ken-tam": [
+   460,
+   152,
+   36,
+   20
+  ],
+  "lam-dong/atiso": [
+   0,
+   182,
+   28,
+   20
+  ],
+  "lam-dong/dau-tay": [
+   30,
+   182,
+   44,
+   20
+  ],
+  "lam-dong/ca-tam": [
+   76,
+   182,
+   44,
+   18
+  ]
+ },
+ "buildings": [
+  {
+   "key": "lam-dong/xe-hoa",
+   "name": "Xe hoa",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "lam-dong/domaine-marie",
+   "name": "Nhà thờ Domaine de Marie",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "lam-dong/dau-nanh",
+   "name": "Sữa đậu nành nóng",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "lam-dong/su-pham",
+   "name": "Cao đẳng Sư phạm Đà Lạt",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "lam-dong/thuyen-thien-nga",
+   "name": "Thuyền thiên nga",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "lam-dong/nha-kinh-hoa",
+   "name": "Nhà kính hoa",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "lam-dong/ca-tam",
+   "name": "Cá tầm",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "lam-dong/linh-phuoc",
+   "name": "Chùa Linh Phước",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "lam-dong/banh-trang-nuong",
+   "name": "Bánh tráng nướng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "lam-dong/dinh-bao-dai",
+   "name": "Dinh Bảo Đại",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "lam-dong/ken-tam",
+   "name": "Kén tằm",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "lam-dong/truc-lam",
+   "name": "Thiền viện Trúc Lâm",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "lam-dong/xe-ngua",
+   "name": "Xe ngựa",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "lam-dong/nha-tho-con-ga",
+   "name": "Nhà thờ Con Gà",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "lam-dong/quan-gac-go",
+   "name": "Quán cà phê gác gỗ",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "lam-dong/biet-thu-phap",
+   "name": "Biệt thự Pháp",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "lam-dong/atiso",
+   "name": "Atiso",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "lam-dong/hang-nga",
+   "name": "Biệt thự Hằng Nga",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "lam-dong/mai-anh-dao",
+   "name": "Mai anh đào",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "lam-dong/cap-treo",
+   "name": "Cáp treo",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "lam-dong/dau-tay",
+   "name": "Vườn dâu tây",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "lam-dong/doi-che-bao-loc",
+   "name": "Đồi chè Bảo Lộc",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "lam-dong/xe-jeep",
+   "name": "Xe jeep",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "lam-dong/hang-thong",
+   "name": "Đồi thông",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "lam-dong/ga-da-lat",
+   "name": "Ga Đà Lạt",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "lam-dong/bg-langbiang",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-ho-xuan-huong",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-doi-thong-xa",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-nha-kinh-xa",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-thanh-pho-da-lat",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-thung-lung",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-doi-che-xa",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-may-ld",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "lam-dong/bg-thac-datanla",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "pavement",
+  "plaza": "#b8b6ad",
+  "plazaLt": "#cfcdc4",
+  "plazaDk": "#9c9a91",
+  "brick": "#7d6a5e",
+  "brickDk": "#5f5046",
+  "road": "#45474b"
+ }
+}
