@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+
+Each cell holds exactly one street-life building or object of DAK NONG province (Dray Sap waterfall on the Serepok, Dak Nong UNESCO volcanic cave geopark, M'Nong people, bauxite and alumina, pepper, macadamia and durian farms, Ta Dung lake), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: volcanic black rock and mist white, bauxite red-orange earth, with pepper green, waterfall white and lake teal accents.
+
+Row 1, left to right:
+1. Folded M'Nong brocade cloth in black, red and white patterns (low: wider than tall).
+2. A bamboo tube of stewed vegetables with a wooden stick inside.
+3. A lithophone: long stone bars laid on a wooden frame (low: wider than tall).
+
+Row 2, left to right:
+4. Wooden bee boxes with honey bees (low: wider than tall).
+5. A big river catfish on a banana leaf (low: wider than tall).
+6. A narrow tall M'Nong back-basket with a lid.
+
+Row 3, left to right:
+7. A motorbike carrying two big sacks of pepper, facing right (low: wider than tall).
+8. Leave this cell completely empty magenta.
+9. Leave this cell completely empty magenta.

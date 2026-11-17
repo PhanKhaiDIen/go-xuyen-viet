@@ -1,0 +1,359 @@
+{
+ "id": "dak-nong",
+ "ground": {
+  "type": "village",
+  "path": "#9e6b52",
+  "pathDk": "#7c513c",
+  "grass": "#5d9f52"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "tho-cam-mnong",
+   "name": "Thổ cẩm M'Nông",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "nha-mnong",
+   "name": "Nhà M'Nông",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "canh-thut",
+   "name": "Canh thụt",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "vuon-macca",
+   "name": "Vườn mắc-ca",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 30,
+   "w": 26
+  },
+  {
+   "id": "xe-ben",
+   "name": "Xe ben bô-xít",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 14,
+   "w": 26
+  },
+  {
+   "id": "vuon-sau-rieng",
+   "name": "Vườn sầu riêng",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 32,
+   "w": 26
+  },
+  {
+   "id": "dan-da",
+   "name": "Đàn đá",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 10,
+   "w": 22
+  },
+  {
+   "id": "xuong-hat-dieu",
+   "name": "Xưởng hạt điều",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "da-bazan",
+   "name": "Đá bazan",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "vuon-tieu",
+   "name": "Vườn tiêu",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 34,
+   "w": 22
+  },
+  {
+   "id": "thung-ong",
+   "name": "Thùng ong",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 8,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "lo-say-tieu",
+   "name": "Sân phơi tiêu",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 14,
+   "w": 32
+  },
+  {
+   "id": "sau-rieng",
+   "name": "Sầu riêng",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "hang-nui-lua",
+   "name": "Hang núi lửa",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "ca-lang",
+   "name": "Cá lăng sông",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 9,
+   "h": 10,
+   "w": 22
+  },
+  {
+   "id": "tram-dia-chat",
+   "name": "Trạm công viên địa chất",
+   "sheet": "b",
+   "cell": 1,
+   "row": "back",
+   "pos": 10,
+   "h": 24,
+   "w": 28
+  },
+  {
+   "id": "macca",
+   "name": "Hạt mắc-ca",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "mo-bo-xit",
+   "name": "Mỏ bô-xít",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 18,
+   "w": 32
+  },
+  {
+   "id": "gui-ong",
+   "name": "Gùi ống",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 14,
+   "w": 12
+  },
+  {
+   "id": "rung-tre",
+   "name": "Rừng tre nứa",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 32,
+   "w": 24
+  },
+  {
+   "id": "tieu-den",
+   "name": "Hạt tiêu",
+   "sheet": "b",
+   "cell": 4,
+   "row": "front",
+   "pos": 0,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "nha-may-alumin",
+   "name": "Nhà máy alumin",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 34,
+   "w": 30
+  },
+  {
+   "id": "xe-may-tieu",
+   "name": "Xe máy chở tiêu",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "choi-canh",
+   "name": "Chòi canh rẫy",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 26,
+   "w": 20
+  },
+  {
+   "id": "dray-sap",
+   "name": "Thác Dray Sáp",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 30,
+   "w": 34
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "ho-ta-dung",
+   "sheet": "d",
+   "cell": 0,
+   "h": 14,
+   "w": 46,
+   "x": 20
+  },
+  {
+   "id": "rung-nui-lua",
+   "sheet": "d",
+   "cell": 1,
+   "h": 22,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "song-serepok-dn",
+   "sheet": "d",
+   "cell": 2,
+   "h": 12,
+   "w": 46,
+   "x": 95
+  },
+  {
+   "id": "doi-dat-do",
+   "sheet": "d",
+   "cell": 3,
+   "h": 14,
+   "w": 46,
+   "x": 132
+  },
+  {
+   "id": "gia-nghia",
+   "sheet": "d",
+   "cell": 4,
+   "h": 18,
+   "w": 40,
+   "x": 170
+  },
+  {
+   "id": "thac-xa",
+   "sheet": "d",
+   "cell": 5,
+   "h": 20,
+   "w": 40,
+   "x": 208
+  },
+  {
+   "id": "nui-nam-nung",
+   "sheet": "d",
+   "cell": 6,
+   "h": 26,
+   "w": 46,
+   "x": 245
+  },
+  {
+   "id": "may-dn",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "cot-dien",
+   "sheet": "d",
+   "cell": 8,
+   "h": 24,
+   "w": 30,
+   "x": 320
+  }
+ ]
+}

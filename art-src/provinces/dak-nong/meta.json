@@ -1,0 +1,423 @@
+{
+ "img": "art/dak-nong.png",
+ "frames": {
+  "dak-nong/choi-canh": [
+   0,
+   0,
+   40,
+   48
+  ],
+  "dak-nong/rung-tre": [
+   42,
+   0,
+   48,
+   44
+  ],
+  "dak-nong/vuon-tieu": [
+   92,
+   0,
+   44,
+   42
+  ],
+  "dak-nong/nha-mnong": [
+   138,
+   0,
+   64,
+   40
+  ],
+  "dak-nong/vuon-macca": [
+   204,
+   0,
+   52,
+   40
+  ],
+  "dak-nong/nha-may-alumin": [
+   258,
+   0,
+   60,
+   38
+  ],
+  "dak-nong/vuon-sau-rieng": [
+   320,
+   0,
+   52,
+   36
+  ],
+  "dak-nong/xuong-hat-dieu": [
+   374,
+   0,
+   60,
+   36
+  ],
+  "dak-nong/hang-nui-lua": [
+   436,
+   0,
+   60,
+   34
+  ],
+  "dak-nong/bg-thac-xa": [
+   0,
+   50,
+   80,
+   34
+  ],
+  "dak-nong/mo-bo-xit": [
+   82,
+   50,
+   64,
+   32
+  ],
+  "dak-nong/tram-dia-chat": [
+   148,
+   50,
+   56,
+   30
+  ],
+  "dak-nong/bg-rung-nui-lua": [
+   206,
+   50,
+   92,
+   30
+  ],
+  "dak-nong/bg-nui-nam-nung": [
+   300,
+   50,
+   92,
+   30
+  ],
+  "dak-nong/xe-ben": [
+   394,
+   50,
+   48,
+   28
+  ],
+  "dak-nong/lo-say-tieu": [
+   444,
+   50,
+   64,
+   28
+  ],
+  "dak-nong/gui-ong": [
+   0,
+   86,
+   24,
+   28
+  ],
+  "dak-nong/xe-may-tieu": [
+   26,
+   86,
+   42,
+   28
+  ],
+  "dak-nong/dray-sap": [
+   70,
+   86,
+   68,
+   28
+  ],
+  "dak-nong/bg-ho-ta-dung": [
+   140,
+   86,
+   90,
+   28
+  ],
+  "dak-nong/bg-doi-dat-do": [
+   232,
+   86,
+   84,
+   28
+  ],
+  "dak-nong/bg-gia-nghia": [
+   318,
+   86,
+   80,
+   26
+  ],
+  "dak-nong/canh-thut": [
+   400,
+   86,
+   14,
+   24
+  ],
+  "dak-nong/sau-rieng": [
+   416,
+   86,
+   32,
+   24
+  ],
+  "dak-nong/bg-song-serepok-dn": [
+   0,
+   116,
+   78,
+   24
+  ],
+  "dak-nong/da-bazan": [
+   80,
+   116,
+   40,
+   22
+  ],
+  "dak-nong/bg-may-dn": [
+   122,
+   116,
+   92,
+   22
+  ],
+  "dak-nong/dan-da": [
+   216,
+   116,
+   44,
+   20
+  ],
+  "dak-nong/thung-ong": [
+   262,
+   116,
+   36,
+   20
+  ],
+  "dak-nong/macca": [
+   300,
+   116,
+   32,
+   20
+  ],
+  "dak-nong/tieu-den": [
+   334,
+   116,
+   32,
+   20
+  ],
+  "dak-nong/bg-cot-dien": [
+   368,
+   116,
+   60,
+   20
+  ],
+  "dak-nong/tho-cam-mnong": [
+   430,
+   116,
+   40,
+   18
+  ],
+  "dak-nong/ca-lang": [
+   0,
+   142,
+   44,
+   18
+  ]
+ },
+ "buildings": [
+  {
+   "key": "dak-nong/tho-cam-mnong",
+   "name": "Thổ cẩm M'Nông",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "dak-nong/nha-mnong",
+   "name": "Nhà M'Nông",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "dak-nong/canh-thut",
+   "name": "Canh thụt",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "dak-nong/vuon-macca",
+   "name": "Vườn mắc-ca",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "dak-nong/xe-ben",
+   "name": "Xe ben bô-xít",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "dak-nong/vuon-sau-rieng",
+   "name": "Vườn sầu riêng",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "dak-nong/dan-da",
+   "name": "Đàn đá",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "dak-nong/xuong-hat-dieu",
+   "name": "Xưởng hạt điều",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "dak-nong/da-bazan",
+   "name": "Đá bazan",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "dak-nong/vuon-tieu",
+   "name": "Vườn tiêu",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "dak-nong/thung-ong",
+   "name": "Thùng ong",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "dak-nong/lo-say-tieu",
+   "name": "Sân phơi tiêu",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "dak-nong/sau-rieng",
+   "name": "Sầu riêng",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "dak-nong/hang-nui-lua",
+   "name": "Hang núi lửa",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "dak-nong/ca-lang",
+   "name": "Cá lăng sông",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "dak-nong/tram-dia-chat",
+   "name": "Trạm công viên địa chất",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "dak-nong/macca",
+   "name": "Hạt mắc-ca",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "dak-nong/mo-bo-xit",
+   "name": "Mỏ bô-xít",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "dak-nong/gui-ong",
+   "name": "Gùi ống",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "dak-nong/rung-tre",
+   "name": "Rừng tre nứa",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "dak-nong/tieu-den",
+   "name": "Hạt tiêu",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "dak-nong/nha-may-alumin",
+   "name": "Nhà máy alumin",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "dak-nong/xe-may-tieu",
+   "name": "Xe máy chở tiêu",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "dak-nong/choi-canh",
+   "name": "Chòi canh rẫy",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "dak-nong/dray-sap",
+   "name": "Thác Dray Sáp",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "dak-nong/bg-ho-ta-dung",
+   "x": 20,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-rung-nui-lua",
+   "x": 58,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-song-serepok-dn",
+   "x": 95,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-doi-dat-do",
+   "x": 132,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-gia-nghia",
+   "x": 170,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-thac-xa",
+   "x": 208,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-nui-nam-nung",
+   "x": 245,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-may-dn",
+   "x": 282,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dak-nong/bg-cot-dien",
+   "x": 320,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#9e6b52",
+  "pathDk": "#7c513c",
+  "grass": "#5d9f52"
+ }
+}
