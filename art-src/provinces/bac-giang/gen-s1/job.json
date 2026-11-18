@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go bac-giang s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "75aaba6824893413c478b285347c9c69b3f096c12b433708b3c9b0b5a02b14b2",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "457e89c5bc05b91b410d8f7419d990e4ebf07f392a7989e814b13d4f2e7974c6",
+      "bytes": 108430
+    },
+    {
+      "sha256": "750b7a4768cc4d0f6eac1c9f18325169d48e53c43d9510547d0ecf77deb0be16",
+      "bytes": 301305
+    },
+    {
+      "sha256": "c67246222d1898d0b17dcebc339577253e05f1a5a6bb6148b0d4db10a624c0a1",
+      "bytes": 146956
+    },
+    {
+      "sha256": "a0922178976e69c56417afcdd6cedf62346a8b364bfea494cf4bc9911fa7e98b",
+      "bytes": 164545
+    }
+  ],
+  "startedAt": "2026-11-18T14:54:56.225584+00:00",
+  "wallMs": 105054,
+  "threadId": "01a1ef27-5bf4-70a1-89f6-88fa65152951",
+  "source": "CODEX_HOME/generated_images/01a1ef27-5bf4-70a1-89f6-88fa65152951/exec-21365e30-09a9-45d1-a800-698729973aea.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "422c123565f19a16668e13753641a846bb3676d5b588ba5f461fea4955284b87",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

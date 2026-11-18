@@ -7,34 +7,34 @@
    76,
    66
   ],
-  "bac-giang/lo-say-vai": [
-   78,
-   0,
-   68,
-   60
-  ],
   "bac-giang/vinh-nghiem": [
-   148,
+   78,
    0,
    80,
    56
   ],
-  "bac-giang/lo-gom-tho-ha": [
-   230,
+  "bac-giang/cay-da-huong": [
+   160,
+   0,
+   76,
+   52
+  ],
+  "bac-giang/chua-bo-da": [
+   238,
    0,
    76,
    48
   ],
-  "bac-giang/nha-may-dam": [
-   308,
+  "bac-giang/lo-gom-tho-ha": [
+   316,
    0,
-   70,
+   76,
    48
   ],
-  "bac-giang/cay-vai-co": [
-   380,
+  "bac-giang/dinh-tho-ha": [
+   394,
    0,
-   70,
+   76,
    46
   ],
   "bac-giang/banh-da-ke": [
@@ -49,159 +49,159 @@
    76,
    44
   ],
-  "bac-giang/nha-co-tho-ha": [
+  "bac-giang/tay-yen-tu": [
    156,
+   68,
+   70,
+   44
+  ],
+  "bac-giang/lang-dinh-huong": [
+   228,
+   68,
+   70,
+   44
+  ],
+  "bac-giang/nha-co-tho-ha": [
+   300,
    68,
    76,
    42
   ],
-  "bac-giang/cho-vai": [
-   234,
+  "bac-giang/dong-cao": [
+   378,
    68,
-   80,
+   76,
+   40
+  ],
+  "bac-giang/ho-cam-son": [
+   0,
+   114,
+   76,
    38
   ],
-  "bac-giang/kho-lanh": [
-   316,
-   68,
-   80,
-   36
-  ],
   "bac-giang/bg-yen-tu-tay": [
-   0,
+   78,
    114,
    126,
    32
   ],
-  "bac-giang/ben-do-song-cau": [
-   128,
-   114,
-   80,
-   30
-  ],
   "bac-giang/bg-doi-vai-xa": [
-   210,
+   206,
    114,
    116,
    30
   ],
   "bac-giang/chum-gom": [
-   328,
+   324,
    114,
    56,
    28
   ],
   "bac-giang/coi-xay-thoc": [
-   386,
+   382,
    114,
    40,
    28
   ],
   "bac-giang/can-vai": [
-   428,
+   424,
    114,
    24,
    28
   ],
   "bac-giang/sot-vai": [
-   454,
+   450,
    114,
    52,
    28
   ],
   "bac-giang/bg-doi-thong-bg": [
    0,
-   148,
+   154,
    100,
    28
   ],
   "bac-giang/ganh-vai": [
    102,
-   148,
+   154,
    50,
    26
   ],
   "bac-giang/bg-nha-may-xa-bg": [
    154,
-   148,
+   154,
    90,
    26
   ],
   "bac-giang/bg-may-bg": [
    246,
-   148,
+   154,
    116,
    26
   ],
   "bac-giang/bg-lang-tho-ha": [
    364,
-   148,
+   154,
    100,
    26
   ],
   "bac-giang/ruou-lang-van": [
    466,
-   148,
+   154,
    36,
    24
   ],
   "bac-giang/mi-chu": [
    0,
-   178,
+   184,
    50,
    24
   ],
   "bac-giang/banh-da": [
    52,
-   178,
+   184,
    46,
    24
   ],
   "bac-giang/ga-doi": [
    100,
-   178,
+   184,
    44,
    24
   ],
-  "bac-giang/cau-song-thuong": [
-   146,
-   178,
-   80,
-   24
-  ],
   "bac-giang/bg-song-cau-bg": [
-   228,
-   178,
+   146,
+   184,
    100,
    24
   ],
   "bac-giang/bg-ruong-bg": [
-   330,
-   178,
+   248,
+   184,
    98,
    24
   ],
   "bac-giang/thuyen-nan": [
-   430,
-   178,
+   348,
+   184,
    54,
    20
   ],
   "bac-giang/ngan": [
-   0,
-   204,
+   404,
+   184,
    40,
    20
   ],
   "bac-giang/nong-vai-say": [
-   42,
-   204,
+   446,
+   184,
    48,
    20
   ],
   "bac-giang/bg-song-thuong": [
-   92,
-   204,
+   0,
+   210,
    116,
    20
   ]
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "bac-giang/cho-vai",
-   "name": "Chợ vải",
+   "key": "bac-giang/dinh-tho-ha",
+   "name": "Đình Thổ Hà",
    "row": "back",
    "pos": 7
   },
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "bac-giang/lo-say-vai",
-   "name": "Lò sấy vải",
+   "key": "bac-giang/dong-cao",
+   "name": "Thảo nguyên Đồng Cao",
    "row": "back",
    "pos": 4
   },
@@ -265,7 +265,7 @@
    "key": "bac-giang/doi-vai",
    "name": "Đồi vải thiều",
    "row": "back",
-   "pos": 3
+   "pos": 9
   },
   {
    "key": "bac-giang/coi-xay-thoc",
@@ -274,10 +274,10 @@
    "pos": 8
   },
   {
-   "key": "bac-giang/ben-do-song-cau",
-   "name": "Bến đò sông Cầu",
+   "key": "bac-giang/ho-cam-son",
+   "name": "Hồ Cấm Sơn",
    "row": "back",
-   "pos": 9
+   "pos": 3
   },
   {
    "key": "bac-giang/ga-doi",
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "bac-giang/kho-lanh",
-   "name": "Kho lạnh nông sản",
+   "key": "bac-giang/chua-bo-da",
+   "name": "Vườn tháp chùa Bổ Đà",
    "row": "back",
    "pos": 10
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "bac-giang/cay-vai-co",
-   "name": "Cây vải cổ thụ",
+   "key": "bac-giang/cay-da-huong",
+   "name": "Cây dã hương nghìn tuổi",
    "row": "back",
    "pos": 11
   },
@@ -334,8 +334,8 @@
    "pos": 0
   },
   {
-   "key": "bac-giang/nha-may-dam",
-   "name": "Nhà máy đạm",
+   "key": "bac-giang/tay-yen-tu",
+   "name": "Tây Yên Tử",
    "row": "back",
    "pos": 0
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "bac-giang/cau-song-thuong",
-   "name": "Cầu sông Thương",
+   "key": "bac-giang/lang-dinh-huong",
+   "name": "Lăng Dinh Hương",
    "row": "back",
    "pos": 12
   },

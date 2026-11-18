@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go phu-tho s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "fd062d7f9bc36c3528331e70a26042268bdfbfbeb0a307191fa61280663716b9",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "e9767af2ed6d07ebc74f7453afae87071fdfd26bc1e1681e456194fe633aab0a",
+      "bytes": 60804
+    },
+    {
+      "sha256": "a2b18ad88fb091bce4c4a799cbf909d69dec4940900560d785bf263a7092abf2",
+      "bytes": 249958
+    },
+    {
+      "sha256": "207433641dd7079e1827b93357276bb1fa64860ed3c69bb89861ba47656ee5f9",
+      "bytes": 33933
+    },
+    {
+      "sha256": "cb9dc51a10bb3c60bdd9508282187a5a41e1bab041572b3dda41ba0993f4ecb4",
+      "bytes": 146769
+    }
+  ],
+  "startedAt": "2026-11-18T14:51:33.075009+00:00",
+  "wallMs": 118068,
+  "threadId": "01a1ef24-4296-73f2-b4b7-fff4236ccb6a",
+  "source": "CODEX_HOME/generated_images/01a1ef24-4296-73f2-b4b7-fff4236ccb6a/exec-d8f9b759-807a-4f79-9aae-fcb1345b266f.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "19f36013853ea8f634a8bb1402a923d4a353846ca1f37aabd30a4ccc3e0d6122",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
