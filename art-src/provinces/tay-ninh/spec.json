@@ -28,6 +28,14 @@
   "r1": [
    2,
    2
+  ],
+  "r2": [
+   2,
+   2
+  ],
+  "r3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -37,15 +45,15 @@
    "sheet": "c",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 8,
    "h": 12,
    "w": 20
   },
   {
    "id": "cong-toa-thanh",
    "name": "Cổng chính Tòa Thánh",
-   "sheet": "a",
-   "cell": 5,
+   "sheet": "r2",
+   "cell": 0,
    "row": "back",
    "pos": 5,
    "h": 28,
@@ -54,7 +62,7 @@
   {
    "id": "can-cu-tw-cuc",
    "name": "Căn cứ Trung ương Cục",
-   "sheet": "c",
+   "sheet": "r3",
    "cell": 1,
    "row": "front",
    "pos": 6,
@@ -104,8 +112,8 @@
   {
    "id": "cua-khau-moc-bai",
    "name": "Cửa khẩu Mộc Bài",
-   "sheet": "a",
-   "cell": 8,
+   "sheet": "r3",
+   "cell": 0,
    "row": "back",
    "pos": 8,
    "h": 26,
@@ -124,8 +132,8 @@
   {
    "id": "tuong-phat-ba",
    "name": "Tượng Phật Bà Tây Bổ Đà Sơn",
-   "sheet": "a",
-   "cell": 3,
+   "sheet": "r2",
+   "cell": 2,
    "row": "back",
    "pos": 3,
    "h": 46,
@@ -137,7 +145,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 8,
+   "pos": 5,
    "h": 18,
    "w": 24
   },
@@ -164,8 +172,8 @@
   {
    "id": "chua-ba",
    "name": "Chùa Bà núi Bà Đen",
-   "sheet": "a",
-   "cell": 2,
+   "sheet": "r2",
+   "cell": 1,
    "row": "back",
    "pos": 2,
    "h": 30,
@@ -204,8 +212,8 @@
   {
    "id": "ga-cap-treo",
    "name": "Ga cáp treo Bà Đen",
-   "sheet": "a",
-   "cell": 1,
+   "sheet": "r2",
+   "cell": 3,
    "row": "back",
    "pos": 1,
    "h": 24,

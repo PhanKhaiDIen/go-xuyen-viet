@@ -6,19 +6,19 @@
  "haze": "#dde6ea",
  "hazeMix": 0.38,
  "sheets": {
-  "a": [
-   3,
-   3
-  ],
-  "b": [
-   3,
-   3
-  ],
   "p1": [
    4,
    4
   ],
   "p2": [
+   4,
+   4
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "p3": [
    4,
    4
   ]
@@ -77,10 +77,10 @@
   {
    "id": "ga-cap-treo-hon-thom",
    "name": "Ga cáp treo Hòn Thơm",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
-   "pos": 4,
+   "pos": 9,
    "h": 30,
    "w": 30
   },
@@ -116,9 +116,9 @@
   },
   {
    "id": "lang-mac-cuu",
-   "name": "Lăng Mạc Cửu",
-   "sheet": "a",
-   "cell": 3,
+   "name": "Đền lăng Mạc Cửu",
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 3,
    "h": 22,
@@ -140,7 +140,7 @@
    "sheet": "p1",
    "cell": 9,
    "row": "back",
-   "pos": 9,
+   "pos": 4,
    "h": 16,
    "w": 30
   },
@@ -157,8 +157,8 @@
   {
    "id": "thach-dong",
    "name": "Thạch Động",
-   "sheet": "a",
-   "cell": 2,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 2,
    "h": 30,
@@ -215,10 +215,10 @@
    "w": 22
   },
   {
-   "id": "tuong-nguyen-trung-truc",
-   "name": "Tượng đài Nguyễn Trung Trực",
-   "sheet": "b",
-   "cell": 2,
+   "id": "rang-dua-bien",
+   "name": "Rặng dừa ven biển",
+   "sheet": "p3",
+   "cell": 0,
    "row": "back",
    "pos": 11,
    "h": 34,
@@ -267,8 +267,8 @@
   {
    "id": "dinh-cau",
    "name": "Dinh Cậu",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 3,
    "row": "back",
    "pos": 6,
    "h": 32,

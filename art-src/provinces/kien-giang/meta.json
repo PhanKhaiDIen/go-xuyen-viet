@@ -1,0 +1,420 @@
+{
+ "img": "art/kien-giang.png",
+ "frames": {
+  "kien-giang/thach-dong": [
+   0,
+   0,
+   76,
+   56
+  ],
+  "kien-giang/bungalow": [
+   78,
+   0,
+   76,
+   50
+  ],
+  "kien-giang/lang-mac-cuu": [
+   156,
+   0,
+   76,
+   50
+  ],
+  "kien-giang/nha-thung-nuoc-mam": [
+   234,
+   0,
+   80,
+   48
+  ],
+  "kien-giang/cang-rach-gia": [
+   316,
+   0,
+   76,
+   46
+  ],
+  "kien-giang/dinh-cau": [
+   394,
+   0,
+   76,
+   46
+  ],
+  "kien-giang/cho-dem": [
+   0,
+   58,
+   76,
+   44
+  ],
+  "kien-giang/vuon-tieu": [
+   78,
+   58,
+   70,
+   44
+  ],
+  "kien-giang/rang-dua-bien": [
+   150,
+   58,
+   56,
+   42
+  ],
+  "kien-giang/trai-ngoc-trai": [
+   208,
+   58,
+   76,
+   40
+  ],
+  "kien-giang/hai-dang-ganh-dau": [
+   286,
+   58,
+   46,
+   40
+  ],
+  "kien-giang/bg-cap-treo-xa": [
+   334,
+   58,
+   116,
+   40
+  ],
+  "kien-giang/bg-nui-to-chau": [
+   0,
+   104,
+   98,
+   40
+  ],
+  "kien-giang/ga-cap-treo-hon-thom": [
+   100,
+   104,
+   76,
+   36
+  ],
+  "kien-giang/bg-nui-ham-ninh": [
+   178,
+   104,
+   110,
+   36
+  ],
+  "kien-giang/bg-hon-phu-tu": [
+   290,
+   104,
+   76,
+   34
+  ],
+  "kien-giang/lang-chai-ham-ninh": [
+   368,
+   104,
+   76,
+   32
+  ],
+  "kien-giang/bg-dao-hon-thom": [
+   0,
+   146,
+   116,
+   30
+  ],
+  "kien-giang/bg-nam-du": [
+   118,
+   146,
+   116,
+   28
+  ],
+  "kien-giang/bg-pho-rach-gia": [
+   236,
+   146,
+   100,
+   26
+  ],
+  "kien-giang/cho-phu-quoc": [
+   338,
+   146,
+   34,
+   24
+  ],
+  "kien-giang/ghe-cau-muc": [
+   374,
+   146,
+   46,
+   24
+  ],
+  "kien-giang/ruou-sim": [
+   422,
+   146,
+   24,
+   24
+  ],
+  "kien-giang/ghe-nam-bai-bien": [
+   448,
+   146,
+   30,
+   24
+  ],
+  "kien-giang/nuoc-mam": [
+   0,
+   178,
+   34,
+   24
+  ],
+  "kien-giang/sim-rung": [
+   36,
+   178,
+   38,
+   24
+  ],
+  "kien-giang/bg-may-kg": [
+   76,
+   178,
+   58,
+   24
+  ],
+  "kien-giang/goi-ca-trich": [
+   136,
+   178,
+   34,
+   20
+  ],
+  "kien-giang/nhum-nuong": [
+   172,
+   178,
+   32,
+   20
+  ],
+  "kien-giang/thung-chai": [
+   206,
+   178,
+   32,
+   20
+  ],
+  "kien-giang/tieu": [
+   240,
+   178,
+   30,
+   20
+  ],
+  "kien-giang/bg-bien-pq": [
+   272,
+   178,
+   112,
+   20
+  ],
+  "kien-giang/ngoc-trai": [
+   386,
+   178,
+   40,
+   18
+  ],
+  "kien-giang/sao-bien": [
+   428,
+   178,
+   28,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "kien-giang/goi-ca-trich",
+   "name": "Gỏi cá trích",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "kien-giang/lang-chai-ham-ninh",
+   "name": "Làng chài Hàm Ninh",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "kien-giang/nhum-nuong",
+   "name": "Nhum nướng",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "kien-giang/cho-dem",
+   "name": "Chợ đêm Phú Quốc",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "kien-giang/cho-phu-quoc",
+   "name": "Chó Phú Quốc",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "kien-giang/ga-cap-treo-hon-thom",
+   "name": "Ga cáp treo Hòn Thơm",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "kien-giang/ghe-cau-muc",
+   "name": "Ghe câu mực",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "kien-giang/bungalow",
+   "name": "Khu nghỉ ven biển",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "kien-giang/ruou-sim",
+   "name": "Rượu sim",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "kien-giang/lang-mac-cuu",
+   "name": "Đền lăng Mạc Cửu",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "kien-giang/sao-bien",
+   "name": "Sao biển",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "kien-giang/trai-ngoc-trai",
+   "name": "Trại ngọc trai",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "kien-giang/ngoc-trai",
+   "name": "Ngọc trai",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "kien-giang/thach-dong",
+   "name": "Thạch Động",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "kien-giang/thung-chai",
+   "name": "Thuyền thúng du lịch",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "kien-giang/cang-rach-gia",
+   "name": "Cảng cá Rạch Giá",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "kien-giang/tieu",
+   "name": "Tiêu Phú Quốc",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "kien-giang/vuon-tieu",
+   "name": "Vườn tiêu Phú Quốc",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "kien-giang/ghe-nam-bai-bien",
+   "name": "Ghế bãi biển",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "kien-giang/rang-dua-bien",
+   "name": "Rặng dừa ven biển",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "kien-giang/nuoc-mam",
+   "name": "Nước mắm Phú Quốc",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "kien-giang/nha-thung-nuoc-mam",
+   "name": "Nhà thùng nước mắm",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "kien-giang/sim-rung",
+   "name": "Sim rừng",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "kien-giang/hai-dang-ganh-dau",
+   "name": "Hải đăng mũi đảo",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "kien-giang/dinh-cau",
+   "name": "Dinh Cậu",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "kien-giang/bg-dao-hon-thom",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-bien-pq",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-nui-ham-ninh",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-cap-treo-xa",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-nui-to-chau",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-nam-du",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-hon-phu-tu",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-pho-rach-gia",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "kien-giang/bg-may-kg",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "beach"
+ }
+}

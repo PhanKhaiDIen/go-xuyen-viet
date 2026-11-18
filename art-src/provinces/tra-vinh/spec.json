@@ -9,10 +9,6 @@
  "haze": "#dde6ea",
  "hazeMix": 0.38,
  "sheets": {
-  "a": [
-   3,
-   3
-  ],
   "p1": [
    4,
    4
@@ -20,6 +16,14 @@
   "p2": [
    4,
    4
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "r2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -56,8 +60,8 @@
   {
    "id": "chua-hang",
    "name": "Cổng chùa Hang",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r1",
+   "cell": 3,
    "row": "back",
    "pos": 7,
    "h": 26,
@@ -96,8 +100,8 @@
   {
    "id": "den-tho-bac-tv",
    "name": "Đền thờ Bác Hồ Trà Vinh",
-   "sheet": "a",
-   "cell": 8,
+   "sheet": "r2",
+   "cell": 0,
    "row": "back",
    "pos": 8,
    "h": 24,
@@ -156,8 +160,8 @@
   {
    "id": "bao-tang-khmer",
    "name": "Bảo tàng Văn hóa Khmer",
-   "sheet": "a",
-   "cell": 2,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 2,
    "h": 24,
@@ -196,8 +200,8 @@
   {
    "id": "ao-ba-om",
    "name": "Ao Bà Om",
-   "sheet": "a",
-   "cell": 1,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 1,
    "h": 24,
@@ -266,8 +270,8 @@
   {
    "id": "chua-ang",
    "name": "Chùa Âng",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 6,
    "h": 32,

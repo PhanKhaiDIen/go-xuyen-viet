@@ -1,0 +1,411 @@
+{
+ "img": "art/vinh-long.png",
+ "frames": {
+  "vinh-long/lo-gach-mang-thit": [
+   0,
+   0,
+   80,
+   66
+  ],
+  "vinh-long/chua-tien-chau": [
+   82,
+   0,
+   76,
+   54
+  ],
+  "vinh-long/nha-co-cai-cuong": [
+   160,
+   0,
+   76,
+   48
+  ],
+  "vinh-long/nha-ven-song-vl": [
+   238,
+   0,
+   70,
+   46
+  ],
+  "vinh-long/vuon-buoi": [
+   310,
+   0,
+   76,
+   44
+  ],
+  "vinh-long/ruong-khoai-lang": [
+   388,
+   0,
+   76,
+   44
+  ],
+  "vinh-long/bao-tang-vinh-long": [
+   0,
+   68,
+   76,
+   44
+  ],
+  "vinh-long/xuong-gom-do": [
+   78,
+   68,
+   76,
+   42
+  ],
+  "vinh-long/nha-tho-vinh-long": [
+   156,
+   68,
+   56,
+   42
+  ],
+  "vinh-long/vuon-chom-chom": [
+   214,
+   68,
+   66,
+   42
+  ],
+  "vinh-long/homestay-cu-lao": [
+   282,
+   68,
+   76,
+   40
+  ],
+  "vinh-long/bg-lo-gach-xa": [
+   360,
+   68,
+   36,
+   40
+  ],
+  "vinh-long/bg-thi-xa-vl": [
+   398,
+   68,
+   42,
+   36
+  ],
+  "vinh-long/bg-cau-my-thuan": [
+   0,
+   114,
+   116,
+   32
+  ],
+  "vinh-long/bg-vuon-xa": [
+   118,
+   114,
+   32,
+   32
+  ],
+  "vinh-long/van-thanh-mieu-vl": [
+   152,
+   114,
+   76,
+   30
+  ],
+  "vinh-long/ghe-cho-gom": [
+   230,
+   114,
+   76,
+   30
+  ],
+  "vinh-long/vong-homestay": [
+   308,
+   114,
+   48,
+   28
+  ],
+  "vinh-long/xe-cho-gach": [
+   358,
+   114,
+   50,
+   28
+  ],
+  "vinh-long/lu-gom-do": [
+   410,
+   114,
+   44,
+   28
+  ],
+  "vinh-long/buoi-nam-roi": [
+   456,
+   114,
+   40,
+   24
+  ],
+  "vinh-long/chau-kieng-gom": [
+   0,
+   148,
+   38,
+   24
+  ],
+  "vinh-long/bg-song-co-chien": [
+   40,
+   148,
+   46,
+   24
+  ],
+  "vinh-long/bg-rach-dua-nuoc": [
+   88,
+   148,
+   24,
+   24
+  ],
+  "vinh-long/bg-may-vl": [
+   114,
+   148,
+   80,
+   24
+  ],
+  "vinh-long/cam-sanh": [
+   196,
+   148,
+   28,
+   20
+  ],
+  "vinh-long/khoai-lang": [
+   226,
+   148,
+   40,
+   20
+  ],
+  "vinh-long/ca-kho-to": [
+   268,
+   148,
+   30,
+   20
+  ],
+  "vinh-long/dat-set": [
+   300,
+   148,
+   34,
+   20
+  ],
+  "vinh-long/mam-com-vuon": [
+   336,
+   148,
+   34,
+   20
+  ],
+  "vinh-long/gach-phoi": [
+   372,
+   148,
+   34,
+   20
+  ],
+  "vinh-long/ga-vuon": [
+   408,
+   148,
+   40,
+   20
+  ],
+  "vinh-long/bg-dong-lua-vl": [
+   450,
+   148,
+   22,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "vinh-long/buoi-nam-roi",
+   "name": "Bưởi Năm Roi",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "vinh-long/homestay-cu-lao",
+   "name": "Homestay cù lao An Bình",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "vinh-long/cam-sanh",
+   "name": "Cam sành Tam Bình",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "vinh-long/xuong-gom-do",
+   "name": "Xưởng gốm đỏ",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "vinh-long/khoai-lang",
+   "name": "Khoai lang Bình Tân",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "vinh-long/chua-tien-chau",
+   "name": "Chùa Tiên Châu",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "vinh-long/vong-homestay",
+   "name": "Võng miệt vườn",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "vinh-long/nha-tho-vinh-long",
+   "name": "Nhà thờ chánh tòa Vĩnh Long",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "vinh-long/xe-cho-gach",
+   "name": "Xe chở gạch",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "vinh-long/vuon-buoi",
+   "name": "Vườn bưởi Năm Roi",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "vinh-long/ca-kho-to",
+   "name": "Cá kho tộ",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "vinh-long/ruong-khoai-lang",
+   "name": "Ruộng khoai lang Bình Tân",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "vinh-long/chau-kieng-gom",
+   "name": "Chậu kiểng gốm",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "vinh-long/van-thanh-mieu-vl",
+   "name": "Văn Thánh Miếu Vĩnh Long",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "vinh-long/dat-set",
+   "name": "Đất sét Mang Thít",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "vinh-long/bao-tang-vinh-long",
+   "name": "Bảo tàng tỉnh Vĩnh Long",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "vinh-long/lu-gom-do",
+   "name": "Lu gốm đỏ",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "vinh-long/nha-co-cai-cuong",
+   "name": "Nhà cổ Cai Cường",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "vinh-long/mam-com-vuon",
+   "name": "Mâm cơm miệt vườn",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "vinh-long/vuon-chom-chom",
+   "name": "Vườn chôm chôm",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "vinh-long/gach-phoi",
+   "name": "Gạch phơi",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "vinh-long/nha-ven-song-vl",
+   "name": "Nhà ven sông",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "vinh-long/ga-vuon",
+   "name": "Gà vườn",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "vinh-long/ghe-cho-gom",
+   "name": "Ghe chở gốm",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "vinh-long/lo-gach-mang-thit",
+   "name": "Lò gạch gốm Mang Thít",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "vinh-long/bg-cau-my-thuan",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-song-co-chien",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-lo-gach-xa",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-vuon-xa",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-thi-xa-vl",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-dong-lua-vl",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-rach-dua-nuoc",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "vinh-long/bg-may-vl",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b06a4a",
+  "pathDk": "#8a4f36",
+  "grass": "#5fae4f"
+ }
+}

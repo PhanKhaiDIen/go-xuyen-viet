@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go tay-ninh r2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "59043e0392bb23c7a2473a956b14835bd437dd9ac020c12319b9766d69f424d6",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "5f5ce52f81c6bfa771aeca5552f4b1db1e085533fdd7b568eddf0199d7b9a619",
+      "bytes": 75141
+    },
+    {
+      "sha256": "f3ab63b4e6f96057476d8a04bd63d8f37c0a750b291fe43cd0a468a09acdf996",
+      "bytes": 222298
+    },
+    {
+      "sha256": "457e0abd4186f0dee363e02c7ab700f8493164a688ccf0b2657111fd5eb567c7",
+      "bytes": 50772
+    },
+    {
+      "sha256": "ca5ac2cfb148dfed299dc0abc649246afae05493d8e0c22d772947c82adb89c2",
+      "bytes": 186165
+    }
+  ],
+  "startedAt": "2026-11-18T03:58:58.348240+00:00",
+  "wallMs": 114642,
+  "threadId": "01a1ecce-ce3c-7143-ae45-1c8546f09c9a",
+  "source": "CODEX_HOME/generated_images/01a1ecce-ce3c-7143-ae45-1c8546f09c9a/exec-3ea66d98-8677-4f02-835a-7dad73fca818.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "5be97acfc8d67431febbdb19f6024c7d4d69b2b31eeb49666344213c632d03a5",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

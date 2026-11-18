@@ -32,6 +32,10 @@
   "r2": [
    2,
    2
+  ],
+  "r3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -41,7 +45,7 @@
    "sheet": "p1",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 0,
    "h": 10,
    "w": 18
   },
@@ -88,8 +92,8 @@
   {
    "id": "nha-hat-cao-van-lau",
    "name": "Nhà hát Cao Văn Lầu",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r3",
+   "cell": 1,
    "row": "back",
    "pos": 4,
    "h": 26,
@@ -241,7 +245,7 @@
    "sheet": "p1",
    "cell": 15,
    "row": "front",
-   "pos": 0,
+   "pos": 5,
    "h": 12,
    "w": 32
   },
@@ -278,8 +282,8 @@
   {
    "id": "nha-cong-tu",
    "name": "Nhà Công tử Bạc Liêu",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r3",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 28,

@@ -19,6 +19,14 @@
   "p2": [
    4,
    4
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "r2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -35,8 +43,8 @@
   {
    "id": "dai-thanh-dien",
    "name": "Văn miếu Trấn Biên",
-   "sheet": "a",
-   "cell": 5,
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 5,
    "h": 26,
@@ -55,8 +63,8 @@
   {
    "id": "da-buu-long",
    "name": "Đá Bửu Long",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 7,
    "h": 30,
@@ -95,8 +103,8 @@
   {
    "id": "da-ba-chong",
    "name": "Đá Ba Chồng",
-   "sheet": "a",
-   "cell": 8,
+   "sheet": "r1",
+   "cell": 3,
    "row": "back",
    "pos": 8,
    "h": 34,
@@ -115,8 +123,8 @@
   {
    "id": "thac-giang-dien",
    "name": "Thác Giang Điền",
-   "sheet": "a",
-   "cell": 3,
+   "sheet": "r2",
+   "cell": 0,
    "row": "back",
    "pos": 3,
    "h": 18,
@@ -195,7 +203,7 @@
   {
    "id": "thuy-dien-tri-an",
    "name": "Thủy điện Trị An",
-   "sheet": "a",
+   "sheet": "r2",
    "cell": 1,
    "row": "back",
    "pos": 1,
@@ -265,8 +273,8 @@
   {
    "id": "khue-van-cac",
    "name": "Khuê Văn Các Trấn Biên",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 40,

@@ -1,0 +1,422 @@
+{
+ "img": "art/hau-giang.png",
+ "frames": {
+  "hau-giang/tuong-dai-chuong-thien": [
+   0,
+   0,
+   60,
+   58
+  ],
+  "hau-giang/nha-may-duong": [
+   62,
+   0,
+   80,
+   54
+  ],
+  "hau-giang/kho-mia": [
+   144,
+   0,
+   76,
+   48
+  ],
+  "hau-giang/truong-hoc-que": [
+   222,
+   0,
+   76,
+   48
+  ],
+  "hau-giang/nga-bay": [
+   300,
+   0,
+   80,
+   46
+  ],
+  "hau-giang/tram-kiem-lam-lnh": [
+   382,
+   0,
+   60,
+   46
+  ],
+  "hau-giang/vuon-chanh": [
+   444,
+   0,
+   66,
+   44
+  ],
+  "hau-giang/thien-vien-truc-lam-hg": [
+   0,
+   60,
+   76,
+   42
+  ],
+  "hau-giang/nha-san-kenh": [
+   78,
+   60,
+   70,
+   42
+  ],
+  "hau-giang/lo-duong-thung": [
+   150,
+   60,
+   70,
+   42
+  ],
+  "hau-giang/bg-nha-may-xa": [
+   222,
+   60,
+   100,
+   38
+  ],
+  "hau-giang/luoi-vo": [
+   324,
+   60,
+   52,
+   36
+  ],
+  "hau-giang/trai-ca-that-lat": [
+   378,
+   60,
+   68,
+   36
+  ],
+  "hau-giang/bg-thi-tran-xa": [
+   0,
+   104,
+   90,
+   36
+  ],
+  "hau-giang/ben-pha": [
+   92,
+   104,
+   76,
+   34
+  ],
+  "hau-giang/bo-mia": [
+   170,
+   104,
+   20,
+   32
+  ],
+  "hau-giang/bg-dong-mia-xa": [
+   192,
+   104,
+   86,
+   32
+  ],
+  "hau-giang/bg-lung-ngoc-hoang": [
+   280,
+   104,
+   66,
+   32
+  ],
+  "hau-giang/bg-cau-xa-hg": [
+   348,
+   104,
+   80,
+   32
+  ],
+  "hau-giang/ruong-khom": [
+   430,
+   104,
+   76,
+   30
+  ],
+  "hau-giang/xe-cho-mia": [
+   0,
+   142,
+   52,
+   28
+  ],
+  "hau-giang/ga-noi": [
+   54,
+   142,
+   26,
+   24
+  ],
+  "hau-giang/bong-lua": [
+   82,
+   142,
+   32,
+   24
+  ],
+  "hau-giang/khom": [
+   116,
+   142,
+   38,
+   24
+  ],
+  "hau-giang/bg-kenh-xa": [
+   156,
+   142,
+   54,
+   24
+  ],
+  "hau-giang/bg-dong-khom-xa": [
+   212,
+   142,
+   68,
+   24
+  ],
+  "hau-giang/bg-may-hg": [
+   282,
+   142,
+   72,
+   24
+  ],
+  "hau-giang/chanh-khong-hat": [
+   356,
+   142,
+   38,
+   20
+  ],
+  "hau-giang/duong-phen": [
+   396,
+   142,
+   34,
+   20
+  ],
+  "hau-giang/dao-mia": [
+   432,
+   142,
+   38,
+   20
+  ],
+  "hau-giang/cha-ca-that-lat": [
+   0,
+   172,
+   46,
+   20
+  ],
+  "hau-giang/ca-dong": [
+   48,
+   172,
+   36,
+   20
+  ],
+  "hau-giang/ghe-cho-khom": [
+   86,
+   172,
+   58,
+   20
+  ],
+  "hau-giang/bg-dong-lua-hg": [
+   146,
+   172,
+   66,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "hau-giang/luoi-vo",
+   "name": "Vó cất cá",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "hau-giang/thien-vien-truc-lam-hg",
+   "name": "Thiền viện Trúc Lâm Hậu Giang",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "hau-giang/chanh-khong-hat",
+   "name": "Chanh không hạt",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "hau-giang/trai-ca-that-lat",
+   "name": "Trại cá thát lát",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "hau-giang/xe-cho-mia",
+   "name": "Xe chở mía",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "hau-giang/kho-mia",
+   "name": "Bãi mía",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "hau-giang/ga-noi",
+   "name": "Gà nòi",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "hau-giang/nha-san-kenh",
+   "name": "Nhà sàn ven kênh",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "hau-giang/duong-phen",
+   "name": "Đường mía phên",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "hau-giang/nga-bay",
+   "name": "Ngã Bảy",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "hau-giang/dao-mia",
+   "name": "Dao chặt mía",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "hau-giang/truong-hoc-que",
+   "name": "Trường học nông thôn",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "hau-giang/cha-ca-that-lat",
+   "name": "Chả cá thát lát",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "hau-giang/tram-kiem-lam-lnh",
+   "name": "Trạm kiểm lâm Lung Ngọc Hoàng",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "hau-giang/bong-lua",
+   "name": "Bông lúa",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "hau-giang/lo-duong-thung",
+   "name": "Lò nấu đường thủ công",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "hau-giang/bo-mia",
+   "name": "Bó mía tím",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "hau-giang/ruong-khom",
+   "name": "Ruộng khóm Cầu Đúc",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "hau-giang/ca-dong",
+   "name": "Rổ cá đồng",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "hau-giang/vuon-chanh",
+   "name": "Vườn chanh không hạt",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "hau-giang/khom",
+   "name": "Khóm Cầu Đúc",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "hau-giang/nha-may-duong",
+   "name": "Nhà máy đường",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "hau-giang/ghe-cho-khom",
+   "name": "Ghe chở khóm",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "hau-giang/ben-pha",
+   "name": "Bến phà",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "hau-giang/tuong-dai-chuong-thien",
+   "name": "Tượng đài Chiến thắng Chương Thiện",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "hau-giang/bg-kenh-xa",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-dong-khom-xa",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-dong-mia-xa",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-lung-ngoc-hoang",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-nha-may-xa",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-thi-tran-xa",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-cau-xa-hg",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-dong-lua-hg",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "hau-giang/bg-may-hg",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river",
+  "water": "#4f9a8f",
+  "ripple": "#86c8bd"
+ }
+}

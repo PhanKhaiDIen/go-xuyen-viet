@@ -8,10 +8,6 @@
  "haze": "#dde6ea",
  "hazeMix": 0.38,
  "sheets": {
-  "a": [
-   3,
-   3
-  ],
   "p1": [
    4,
    4
@@ -19,6 +15,10 @@
   "p2": [
    4,
    4
+  ],
+  "r1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -33,14 +33,14 @@
    "w": 22
   },
   {
-   "id": "tuong-dai-chuong-thien",
-   "name": "Tượng đài Chiến thắng Chương Thiện",
-   "sheet": "a",
-   "cell": 5,
+   "id": "thien-vien-truc-lam-hg",
+   "name": "Thiền viện Trúc Lâm Hậu Giang",
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
-   "pos": 5,
-   "h": 34,
-   "w": 24
+   "pos": 7,
+   "h": 26,
+   "w": 30
   },
   {
    "id": "chanh-khong-hat",
@@ -58,7 +58,7 @@
    "sheet": "p1",
    "cell": 2,
    "row": "back",
-   "pos": 7,
+   "pos": 5,
    "h": 14,
    "w": 30
   },
@@ -263,14 +263,14 @@
    "w": 30
   },
   {
-   "id": "den-tho-bac-long-my",
-   "name": "Đền thờ Bác Hồ (Long Mỹ)",
-   "sheet": "a",
-   "cell": 6,
+   "id": "tuong-dai-chuong-thien",
+   "name": "Tượng đài Chiến thắng Chương Thiện",
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
-   "h": 26,
-   "w": 30
+   "h": 34,
+   "w": 24
   }
  ],
  "backdrop": [

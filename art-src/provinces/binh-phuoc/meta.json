@@ -1,0 +1,423 @@
+{
+ "img": "art/binh-phuoc.png",
+ "frames": {
+  "binh-phuoc/tuong-dai-bu-dop": [
+   0,
+   0,
+   56,
+   72
+  ],
+  "binh-phuoc/nha-may-dieu": [
+   58,
+   0,
+   80,
+   60
+  ],
+  "binh-phuoc/rung-lo-o": [
+   140,
+   0,
+   60,
+   58
+  ],
+  "binh-phuoc/duc-me-thac-mo": [
+   202,
+   0,
+   76,
+   52
+  ],
+  "binh-phuoc/bg-nui-ba-ra": [
+   280,
+   0,
+   116,
+   52
+  ],
+  "binh-phuoc/cap-treo-ba-ra": [
+   398,
+   0,
+   56,
+   50
+  ],
+  "binh-phuoc/nha-dai-stieng": [
+   0,
+   74,
+   80,
+   50
+  ],
+  "binh-phuoc/vuon-dieu": [
+   82,
+   74,
+   70,
+   48
+  ],
+  "binh-phuoc/rung-cao-su": [
+   154,
+   74,
+   66,
+   48
+  ],
+  "binh-phuoc/cong-ba-ra": [
+   222,
+   74,
+   80,
+   44
+  ],
+  "binh-phuoc/tram-thu-mu": [
+   304,
+   74,
+   70,
+   44
+  ],
+  "binh-phuoc/kho-lua": [
+   376,
+   74,
+   46,
+   44
+  ],
+  "binh-phuoc/nha-may-mu": [
+   424,
+   74,
+   76,
+   42
+  ],
+  "binh-phuoc/bg-rung-bu-gia-map": [
+   0,
+   126,
+   116,
+   40
+  ],
+  "binh-phuoc/bg-dong-xoai-xa": [
+   118,
+   126,
+   90,
+   40
+  ],
+  "binh-phuoc/bg-doi-cao-su-xa": [
+   210,
+   126,
+   76,
+   36
+  ],
+  "binh-phuoc/bg-thac-dung": [
+   288,
+   126,
+   74,
+   36
+  ],
+  "binh-phuoc/benh-vien-loc-ninh": [
+   364,
+   126,
+   80,
+   32
+  ],
+  "binh-phuoc/chay-gao-bom-bo": [
+   446,
+   126,
+   36,
+   32
+  ],
+  "binh-phuoc/bg-vuon-dieu-xa": [
+   0,
+   168,
+   72,
+   32
+  ],
+  "binh-phuoc/xe-cho-mu": [
+   74,
+   168,
+   48,
+   28
+  ],
+  "binh-phuoc/to-mu": [
+   124,
+   168,
+   52,
+   28
+  ],
+  "binh-phuoc/bao-dieu": [
+   178,
+   168,
+   44,
+   28
+  ],
+  "binh-phuoc/bg-ho-thac-mo": [
+   224,
+   168,
+   78,
+   28
+  ],
+  "binh-phuoc/canh-thut": [
+   304,
+   168,
+   24,
+   24
+  ],
+  "binh-phuoc/mat-ong-rung": [
+   330,
+   168,
+   40,
+   24
+  ],
+  "binh-phuoc/ga-rung": [
+   372,
+   168,
+   28,
+   24
+  ],
+  "binh-phuoc/bg-trang-co-bu-lach": [
+   402,
+   168,
+   60,
+   24
+  ],
+  "binh-phuoc/bg-may-bp": [
+   0,
+   202,
+   70,
+   24
+  ],
+  "binh-phuoc/tho-cam-stieng": [
+   72,
+   202,
+   36,
+   20
+  ],
+  "binh-phuoc/phoi-hat-dieu": [
+   110,
+   202,
+   34,
+   20
+  ],
+  "binh-phuoc/trai-dieu": [
+   146,
+   202,
+   30,
+   20
+  ],
+  "binh-phuoc/dieu-rang-muoi": [
+   178,
+   202,
+   34,
+   20
+  ],
+  "binh-phuoc/thuyen-thac-mo": [
+   214,
+   202,
+   44,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "binh-phuoc/xe-cho-mu",
+   "name": "Xe máy chở mủ",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "binh-phuoc/vuon-dieu",
+   "name": "Vườn điều",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "binh-phuoc/canh-thut",
+   "name": "Canh thụt",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "binh-phuoc/cap-treo-ba-ra",
+   "name": "Cáp treo núi Bà Rá",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "binh-phuoc/to-mu",
+   "name": "Tờ mủ phơi",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "binh-phuoc/cong-ba-ra",
+   "name": "Khu du lịch cáp treo Bà Rá",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "binh-phuoc/tho-cam-stieng",
+   "name": "Thổ cẩm S'tiêng",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "binh-phuoc/rung-cao-su",
+   "name": "Rừng cao su",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "binh-phuoc/phoi-hat-dieu",
+   "name": "Sân phơi hạt điều",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "binh-phuoc/nha-dai-stieng",
+   "name": "Nhà dài S'tiêng",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "binh-phuoc/mat-ong-rung",
+   "name": "Mật ong rừng",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "binh-phuoc/nha-may-mu",
+   "name": "Nhà máy mủ cao su",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "binh-phuoc/trai-dieu",
+   "name": "Trái điều",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "binh-phuoc/tuong-dai-bu-dop",
+   "name": "Tượng đài chiến thắng",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "binh-phuoc/ga-rung",
+   "name": "Gà rừng",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "binh-phuoc/tram-thu-mu",
+   "name": "Trạm thu mủ",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "binh-phuoc/dieu-rang-muoi",
+   "name": "Điều rang muối",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "binh-phuoc/benh-vien-loc-ninh",
+   "name": "Bệnh viện Lộc Ninh",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "binh-phuoc/bao-dieu",
+   "name": "Xe kéo bao điều",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "binh-phuoc/kho-lua",
+   "name": "Kho lúa S'tiêng",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "binh-phuoc/chay-gao-bom-bo",
+   "name": "Chày giã gạo Bom Bo",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "binh-phuoc/nha-may-dieu",
+   "name": "Nhà máy chế biến điều",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "binh-phuoc/thuyen-thac-mo",
+   "name": "Thuyền câu hồ Thác Mơ",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "binh-phuoc/rung-lo-o",
+   "name": "Rừng lồ ô Bù Gia Mập",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "binh-phuoc/duc-me-thac-mo",
+   "name": "Đức Mẹ Thác Mơ",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "binh-phuoc/bg-nui-ba-ra",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-ho-thac-mo",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-rung-bu-gia-map",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-trang-co-bu-lach",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-doi-cao-su-xa",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-vuon-dieu-xa",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-thac-dung",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-dong-xoai-xa",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "binh-phuoc/bg-may-bp",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b25f3d",
+  "pathDk": "#8e4729",
+  "grass": "#6aa24e"
+ }
+}

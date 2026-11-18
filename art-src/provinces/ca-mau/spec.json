@@ -8,14 +8,6 @@
  "haze": "#dde6ea",
  "hazeMix": 0.38,
  "sheets": {
-  "a": [
-   3,
-   3
-  ],
-  "b": [
-   3,
-   3
-  ],
   "p1": [
    4,
    4
@@ -23,6 +15,10 @@
   "p2": [
    4,
    4
+  ],
+  "r1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -32,7 +28,7 @@
    "sheet": "p1",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 9,
    "h": 8,
    "w": 18
   },
@@ -57,10 +53,10 @@
    "w": 18
   },
   {
-   "id": "cot-moc-gps",
-   "name": "Cột mốc tọa độ GPS 0001",
-   "sheet": "a",
-   "cell": 7,
+   "id": "cot-co-mui-ca-mau",
+   "name": "Cột cờ Mũi Cà Mau",
+   "sheet": "r1",
+   "cell": 1,
    "row": "back",
    "pos": 7,
    "h": 28,
@@ -172,15 +168,15 @@
    "sheet": "p1",
    "cell": 13,
    "row": "front",
-   "pos": 9,
+   "pos": 5,
    "h": 10,
    "w": 18
   },
   {
    "id": "hon-da-bac",
    "name": "Hòn Đá Bạc",
-   "sheet": "b",
-   "cell": 1,
+   "sheet": "r1",
+   "cell": 2,
    "row": "back",
    "pos": 10,
    "h": 22,
@@ -259,7 +255,7 @@
   {
    "id": "hai-dang-hon-khoai",
    "name": "Hải đăng Hòn Khoai",
-   "sheet": "b",
+   "sheet": "r1",
    "cell": 3,
    "row": "back",
    "pos": 12,
@@ -269,8 +265,8 @@
   {
    "id": "mui-ca-mau",
    "name": "Biểu tượng mũi Cà Mau",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "r1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 30,
