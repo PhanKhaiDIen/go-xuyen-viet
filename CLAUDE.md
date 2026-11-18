@@ -212,6 +212,18 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   người: NPC biết đi của tỉnh KHÁC (`ART.npcList`) đi ngang làng trái → phải, có dấu "!" vàng; bấm lần đầu tặng rương
   (`spawnChest(true)`), bấm tiếp thì nói câu của NPC đó; hitTest trả về như NPC (`n.guest`). Không chạy khi thu nhỏ;
   trên tàu thì tạm dừng. Thử: `__langgo.event('rain' | 'rainbow' | 'guest' | 'fw')`.
+- KỶ VẬT + 6 BẬC HIẾM (người dùng 18/11/2026: "thêm tầm 100 bộ sưu tập, càng hiếm hiệu ứng càng đẹp" → chọn đặc sản /
+  kỷ vật vẽ bằng Codex, 6 bậc, chỉ hiện trong bảng Bộ sưu tập): `art-src/kyvat.py` = 112 món (id, tên, tỉnh, bậc, mô
+  tả), mỗi tỉnh ít nhất một món; THỨ TỰ danh sách = thứ tự ô trên tấm, chỉ thêm vào CUỐI. `make_kyvat.py` → 7 prompt
+  4×4 `art-src/kyvat/k*.txt` (style = gen-props) → `bash art-src/run_kyvat.sh` (hỏi trước, chạy từ tab Terminal) →
+  `build_kyvat.py` → `src/renderer/kyvat.png` + `kyvat.js` (`window.KYVAT`: frames 2x ô 20×20 logic, list), soát
+  `art-src/kyvat/review.png`. Game nạp vào `ITEMS` với id `kv_<id>`, kind `kyvat` (không bày ra làng); món chưa có hình
+  vẽ hộp quà. `RARITY` 6 bậc: Thường, Hiếm, Sử thi, Huyền thoại, Thần thoại, Độc nhất (hai bậc cuối chỉ có kỷ vật);
+  tỉ lệ `ODDS_NORMAL` / `ODDS_RARE`; trùng món được `DUPE_BONUS × (1 + bậc)`. HIỆU ỨNG theo bậc: mở rương `chestFx`
+  (tia lấp lánh → vòng sáng → cột sáng + confetti → pháo hoa → cầu vồng toàn làng; `rt.fx` = ring / beam), toast và ô
+  sưu tập mang lớp `rz2`…`rz5` (chấm nhấp nháy, vệt sáng quét, viền đổi màu / cầu vồng — đều `steps()`, không
+  gradient). Bảng sưu tập có hàng lọc theo bậc (`rt.colFilter`), món đã có xếp trước.
+  Thử: `__langgo.chestFx(x, bậc, màu)`, `__langgo.toast({title, rarity})`.
 
 ## Giao diện: bảng hiệu gỗ + giấy kem pixel (11/2026)
 
