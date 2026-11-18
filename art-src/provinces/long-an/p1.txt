@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of LONG AN province (gateway to the Mekong delta: Tan Lap floating village lookout tower in the Dong Thap Muoi wetlands, the Vam Nhut Tao battle memorial, Ton Thanh pagoda of Can Giuoc, Can Duoc fragrant rice and Chinese sausages, Ben Luc pineapples, river port and factories along the Vam Co rivers), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: ripe golden rice yellow and young-rice green, flooded-field silver water, warm sausage red and clay-brown wood, with whitewashed walls and container-port blue accents.
+
+Row 1, left to right:
+1. Bundles of long purple-pink water-lily stems with a few open flowers, tied for market (low: wider than tall).
+2. A flat drying yard spread with golden rice grains raked into stripes, a wooden rake and a conical hat lying on it (low: wider than tall).
+3. Peanuts in their shells spread to dry on a woven bamboo mat with a wooden rake (low: wider than tall).
+4. An old southern wooden house: a long low dark-tiled roof resting on a forest of round dark-brown wooden columns along an open veranda, carved wooden panels, brick steps (low: wider than tall).
+
+Row 2, left to right:
+5. A heap of big round green-striped watermelons, one cut open showing red flesh (low: wider than tall).
+6. Two tall round galvanised-steel rice silos joined by a high walkway, with a small ladder tower and a truck-loading chute (TALL: clearly taller than wide).
+7. A row of brown clay jars of rice wine beside a small copper still with a bamboo pipe (low: wider than tall).
+8. A red two-wheel hand tractor towing a small wooden trailer, facing right (low: wider than tall).
+
+Row 3, left to right:
+9. A duck farm: a low thatched duck shed with a bamboo fence and a flock of white ducks on a wet rice stubble field (TALL: clearly taller than wide).
+10. A pile of small golden-yellow pineapples with spiky green crowns in a flat bamboo basket (low: wider than tall).
+11. Long low beds of rice straw covered with small grey-white straw mushrooms, under a sheet of plastic on hoops (low: wider than tall).
+12. A modern factory: a long white-and-blue steel shed with a saw-tooth roof, a row of small windows, a loading bay and a short chimney.
+
+Row 4, left to right:
+13. A stack of white rice sacks with blank green labels next to an open sack of long white grains and a sheaf of golden rice stalks (low: wider than tall).
+14. A rice mill: a tall corrugated-iron shed, a slanted conveyor belt climbing to a round husk silo, a thin chimney and a pile of golden rice husk at the side.
+15. A small blue truck loaded high with white rice sacks, facing right (low: wider than tall).
+16. A concrete irrigation sluice gate across a canal: two grey towers with a steel gate between them and a small control hut on top.

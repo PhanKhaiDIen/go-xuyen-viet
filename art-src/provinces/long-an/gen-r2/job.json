@@ -1,0 +1,29 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go long-an r2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "7d5ec5567dbb65d843856b08eaa08358e6e1babd9c159451026dd5d512ef5340",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "dfb692a49105fa621c173207bb16f17f24f95fa0e74752d06edb56c5fd41662b",
+      "bytes": 187659
+    }
+  ],
+  "startedAt": "2026-11-18T02:47:55.888962+00:00",
+  "wallMs": 62358,
+  "threadId": "01a1ec8d-c468-7160-95a1-660d34d3c38b",
+  "source": "CODEX_HOME/generated_images/01a1ec8d-c468-7160-95a1-660d34d3c38b/exec-1571da9c-c6e3-421d-9192-5f0446d03f12.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "73013189e5721c825e0f2d779db9dd03676396abab17822e54f8b893d1f59cf7",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

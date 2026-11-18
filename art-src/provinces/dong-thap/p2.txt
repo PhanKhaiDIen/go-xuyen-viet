@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of DONG THAP province (land of pink lotus ponds in the Plain of Reeds, Tram Chim wetland with red-crowned cranes, the Sa Dec flower village and old Sa Dec houses, Cao Lanh city and the memorial of Nguyen Sinh Sac, the ancient Go Thap site, Lai Vung tangerines and Cao Lanh mangoes), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: lotus pink and lotus-leaf green, reed-marsh olive and flood-water silver, with Sa Dec flower-field magenta and marigold yellow and old-house cream-white accents.
+
+Row 1, left to right:
+1. A flat wide marsh plain with lotus ponds and reeds (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+2. A far wetland of grass and water with flocks of birds flying (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+3. A far cable-stayed bridge with two slim pylons over a wide river (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+4. The wide brown Tien river with a small cargo barge (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 2, left to right:
+5. A far riverside street of old two-storey houses (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+6. Far flower fields in stripes of pink, yellow and red (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+7. Flooded rice fields shining like a mirror (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+8. A far mango orchard of round dark-green trees (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 3, left to right:
+9. Soft white clouds over the plain (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+10. Leave this cell completely empty magenta.
+11. Leave this cell completely empty magenta.
+12. Leave this cell completely empty magenta.
+
+Row 4, left to right:
+13. Leave this cell completely empty magenta.
+14. Leave this cell completely empty magenta.
+15. Leave this cell completely empty magenta.
+16. Leave this cell completely empty magenta.

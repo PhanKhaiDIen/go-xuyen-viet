@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go tien-giang r1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "61e6d70cf934cd5be6c58c7006f25cab00063aadbfc005646b9a7de25b43d27e",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "accbbef40d0f54eef7e54fd97432f60f1389cf3965a0ecc29286604d26855d98",
+      "bytes": 244393
+    },
+    {
+      "sha256": "25aef5f00132383d3343a2b3e000b2f6ff8a165ed23d4707e3c485c3dc0d4a6b",
+      "bytes": 229620
+    },
+    {
+      "sha256": "7e5e19104736ab14e468344aeec5ba49838863f78cc7c95dfc6aeef974ea4b12",
+      "bytes": 371283
+    },
+    {
+      "sha256": "60832967dcc7b785b9d37d1ebb4b1c9760c1c56f98ea0d5c5acf75cc7e238a0d",
+      "bytes": 141719
+    }
+  ],
+  "startedAt": "2026-11-18T02:53:57.091247+00:00",
+  "wallMs": 84837,
+  "threadId": "01a1ec93-46cb-7d70-9902-6d0e63723163",
+  "source": "CODEX_HOME/generated_images/01a1ec93-46cb-7d70-9902-6d0e63723163/exec-016b6bee-dfff-4e05-b6e6-1c7a88cf9220.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "20a3b149192e4e8d44730e3a46ab7598bded6aa89048a5e499d5173dcdece429",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

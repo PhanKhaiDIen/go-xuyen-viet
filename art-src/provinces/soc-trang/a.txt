@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of SOC TRANG province (Khmer pagodas with flaming golden roofs: the Bat pagoda full of fruit bats, the porcelain-studded Chen Kieu pagoda, the Clay pagoda with giant candles and the huge reclining Buddha of Som Rong; Ok Om Bok moon festival and ngo long-boat races, Vung Thom pia cakes and Chinese sausage, Vinh Chau purple shallots, ST25 rice, shrimp ponds at the Hau river mouth), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Khmer temple gold and saffron orange over white and pale grey walls, deep palm and tamarind green, purple shallot violet and lacquer red accents, on warm reddish earth.
+
+Row 1, left to right:
+1. A Khmer village gate: a tall white and gold gateway with a tiered pointed top and naga serpent ends on both sides.
+2. The Clay pagoda (Buu Son tu). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+3. A Teochew bakery shophouse with a rolling shutter open on stacked bamboo trays of round flaky pia cakes, a brick oven glowing inside and red paper cake boxes piled by the door.
+
+Row 2, left to right:
+4. A Khmer village house of dark wood raised on short stilts, a steep gable roof of grey-brown palm-leaf thatch, a wooden ladder to the porch, a big clay water jar and a betel tree beside it.
+5. An open wooden Khmer folk-theatre stage under a corrugated roof, a gilded pointed proscenium frame with naga ends, a painted forest-palace backdrop, a red curtain pulled to the side and two small actors in glittering costumes.
+6. The Chen Kieu (Salon) pagoda covered in broken porcelain. REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+
+Row 3, left to right:
+7. The Bat pagoda (Mahatup) (TALL: clearly taller than wide). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+8. The giant reclining Buddha of Som Rong pagoda (low: wider than tall). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+9. An open-sided drying shed with a palm-leaf roof, bundles of purple shallots with dry leaves hanging in long rows from bamboo poles, and baskets of shallots stacked on the floor.

@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one street-life building or object of TIEN GIANG province (My Tho river town on the Tien river: Vinh Trang pagoda, My Tho and Cai Be churches, the Rach Gam - Xoai Mut victory monument, old colonial Go Cong, Thoi Son fruit island with horse carts and monkey bridges, Lo Ren milk apples, Cai Lay durians, Hoa Loc mangoes, fried elephant-ear fish, Dong Tam snake farm), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: lush orchard: deep tropical leaf green and milky purple milk-apple, durian olive and mango yellow, ochre-brown Mekong water, with Vinh Trang pastel cream, ochre and blue-white porcelain accents.
+
+Row 1, left to right:
+1. A small frying stall: a pan of hot oil with round crispy bean-sprout fritters topped with a shrimp, a plate of finished golden fritters (low: wider than tall).
+2. A basket of small bright red acerola cherries with green leaves (low: wider than tall).
+3. A big yellow-and-brown python coiled on a low tree stump (low: wider than tall).
+
+Row 2, left to right:
+4. A small brown horse pulling a two-wheeled wooden cart with a little canopy roof and a bench for tourists along a country lane, facing right (low: wider than tall).
+5. A riverside boat-building yard: a half-built wooden boat hull on trestles with planks and tools (low: wider than tall).
+6. A thin monkey bridge of a single bamboo pole across a small canal with a bamboo handrail on one side (low: wider than tall).
+
+Row 3, left to right:
+7. Big glazed brown rainwater jars with dragon patterns under a tin gutter, a coconut-shell ladle on top (low: wider than tall).
+8. Leave this cell completely empty magenta.
+9. Leave this cell completely empty magenta.

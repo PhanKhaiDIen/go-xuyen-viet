@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of TIEN GIANG province (My Tho river town on the Tien river: Vinh Trang pagoda, My Tho and Cai Be churches, the Rach Gam - Xoai Mut victory monument, old colonial Go Cong, Thoi Son fruit island with horse carts and monkey bridges, Lo Ren milk apples, Cai Lay durians, Hoa Loc mangoes, fried elephant-ear fish, Dong Tam snake farm), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: lush orchard: deep tropical leaf green and milky purple milk-apple, durian olive and mango yellow, ochre-brown Mekong water, with Vinh Trang pastel cream, ochre and blue-white porcelain accents.
+
+Row 1, left to right:
+1. The wide brown Tien river with a sand barge (low: wider than tall).
+2. Far low green river islands thick with coconut and fruit trees (low: wider than tall).
+3. Far rooftops of a river town with a church spire (low: wider than tall).
+
+Row 2, left to right:
+4. Far orchards of round fruit trees (low: wider than tall).
+5. A far flat muddy coast with rows of clam-farming poles in the sea (low: wider than tall).
+6. A far elevated expressway on slim concrete pillars (low: wider than tall).
+
+Row 3, left to right:
+7. Far green rice fields (low: wider than tall).
+8. A far line of nipa palms along the riverbank (low: wider than tall).
+9. White clouds over the river (low: wider than tall).
