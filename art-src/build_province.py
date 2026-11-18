@@ -23,6 +23,12 @@ ROOT = Path(__file__).resolve().parent.parent
 PROV_DIR = ROOT / "art-src" / "provinces"
 OUT_DIR = ROOT / "src" / "renderer" / "art"
 
+# Làng rộng 425 logic (cửa sổ 850 px) thay vì 340: spec.json vẫn ghi w / h / x theo khung 340 cũ, lúc dựng thì giãn
+# chiều rộng (và vị trí cảnh xa) theo WIDE. Hàng sau được cao thêm cùng tỉ lệ nhưng không quá BACK_MAX_H; hàng
+# trước giữ trần chiều cao cũ để không che hàng sau nhiều hơn. Phải khớp W trong game.js.
+WIDE = 425 / 340
+BACK_MAX_H = 46
+
 
 def cells_of(path, rows, cols):
     """cắt theo QUYỀN SỞ HỮU: mỗi mảng hình thuộc ô chứa tâm của nó (Codex hay vẽ lấn ranh giới ô vài px,
@@ -56,10 +62,10 @@ def cells_of(path, rows, cols):
 
 def fit(crgb, ca, lh, lw):
     sh, sw = ca.shape
-    th = lh * SCALE
+    th = round(lh * SCALE)
     tw = round(sw * th / sh)
-    if tw > lw * SCALE:
-        tw = lw * SCALE
+    if tw > round(lw * SCALE):
+        tw = round(lw * SCALE)
         th = round(sh * tw / sw)
     tw += tw % 2
     th += th % 2
@@ -82,7 +88,8 @@ def build(pid):
         if cell is None:
             print(f"warn: {b['id']} trống ô {b['sheet']}{b['cell']}")
             continue
-        col, aa = fit(*cell, b["h"], b["w"])
+        lh = b["h"] if b["row"] == "front" else min(b["h"] * WIDE, max(b["h"], BACK_MAX_H))
+        col, aa = fit(*cell, lh, b["w"] * WIDE)
         key = f"{pid}/{b['id']}"
         sprites[key] = finish(col, aa)
         buildings.append({"key": key, "name": b["name"], "row": b["row"], "pos": b.get("pos")})
@@ -91,11 +98,11 @@ def build(pid):
         if cell is None:
             print(f"warn: nền {p['id']} trống")
             continue
-        col, aa = fit(*cell, p["h"], p["w"])
+        col, aa = fit(*cell, p["h"], p["w"] * WIDE)
         col = haze(col, spec.get("haze", "#dde6ea"), spec.get("hazeMix", 0.35))
         key = f"{pid}/bg-{p['id']}"
         sprites[key] = finish(col, aa)
-        backdrop.append({"key": key, "x": p["x"], "dy": p.get("dy", 0), "flip": p.get("flip", False)})
+        backdrop.append({"key": key, "x": round(p["x"] * WIDE), "dy": p.get("dy", 0), "flip": p.get("flip", False)})
     atlas, frames = pack(sprites)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     atlas.save(OUT_DIR / f"{pid}.png", optimize=True)

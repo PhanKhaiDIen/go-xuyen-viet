@@ -4,205 +4,205 @@
   "hoa-binh/tuong-bac-ho": [
    0,
    0,
-   40,
-   74
+   50,
+   92
   ],
   "hoa-binh/thac-bo": [
-   42,
+   52,
    0,
-   60,
-   74
-  ],
-  "hoa-binh/nha-san-muong": [
-   104,
-   0,
-   60,
-   44
-  ],
-  "hoa-binh/deo-thung-khe": [
-   166,
-   0,
-   64,
-   44
+   76,
+   92
   ],
   "hoa-binh/nha-may-duong": [
-   232,
+   130,
    0,
-   60,
-   44
+   76,
+   56
+  ],
+  "hoa-binh/nha-san-muong": [
+   208,
+   0,
+   76,
+   54
+  ],
+  "hoa-binh/deo-thung-khe": [
+   286,
+   0,
+   80,
+   54
   ],
   "hoa-binh/ruong-mia": [
-   294,
+   368,
    0,
-   60,
-   40
-  ],
-  "hoa-binh/xuong-tho-cam": [
-   356,
-   0,
-   60,
-   40
+   76,
+   50
   ],
   "hoa-binh/vuon-cam": [
-   418,
    0,
-   60,
-   40
+   94,
+   76,
+   50
+  ],
+  "hoa-binh/xuong-tho-cam": [
+   78,
+   94,
+   76,
+   48
   ],
   "hoa-binh/rung-vau": [
-   0,
-   76,
-   52,
-   38
+   156,
+   94,
+   66,
+   48
   ],
   "hoa-binh/nha-san-mai-chau": [
-   54,
+   224,
+   94,
    76,
-   60,
-   36
+   46
   ],
   "hoa-binh/bg-nui-da-hb": [
+   302,
+   94,
    116,
-   76,
-   92,
-   36
+   46
   ],
   "hoa-binh/lo-ruou-can": [
-   210,
-   76,
-   56,
-   34
+   420,
+   94,
+   70,
+   42
+  ],
+  "hoa-binh/nha-may-thuy-dien": [
+   0,
+   146,
+   80,
+   40
   ],
   "hoa-binh/dieu-cay": [
-   268,
-   76,
+   82,
+   146,
    22,
    32
   ],
-  "hoa-binh/nha-may-thuy-dien": [
-   292,
-   76,
-   64,
-   32
-  ],
   "hoa-binh/binh-ruou-can": [
-   358,
-   76,
+   106,
+   146,
    20,
    32
   ],
   "hoa-binh/den-long-tre": [
-   380,
-   76,
+   128,
+   146,
    20,
    32
   ],
+  "hoa-binh/cong-chieng": [
+   150,
+   146,
+   50,
+   30
+  ],
+  "hoa-binh/bg-dap-xa": [
+   202,
+   146,
+   116,
+   30
+  ],
+  "hoa-binh/vay-muong": [
+   320,
+   146,
+   56,
+   28
+  ],
   "hoa-binh/gui-muong": [
-   402,
-   76,
+   378,
+   146,
    26,
    28
   ],
   "hoa-binh/bo-mia": [
-   430,
-   76,
+   406,
+   146,
    28,
    28
   ],
   "hoa-binh/xe-dap-homestay": [
-   460,
-   76,
+   436,
+   146,
    40,
    28
   ],
-  "hoa-binh/sap-cam": [
+  "hoa-binh/ben-thuyen-ho": [
    0,
-   116,
+   188,
+   80,
+   28
+  ],
+  "hoa-binh/sap-cam": [
+   82,
+   188,
    44,
    28
   ],
   "hoa-binh/cho-xoi": [
-   46,
-   116,
+   128,
+   188,
    20,
    28
   ],
   "hoa-binh/bg-ho-hoa-binh": [
-   68,
-   116,
-   100,
-   26
+   150,
+   188,
+   106,
+   28
   ],
   "hoa-binh/bg-thung-lung-mai-chau": [
-   170,
-   116,
+   258,
+   188,
+   106,
+   28
+  ],
+  "hoa-binh/bg-doi-cam-xa": [
+   366,
+   188,
+   100,
+   28
+  ],
+  "hoa-binh/bg-rung-hb": [
+   0,
+   218,
    100,
    26
   ],
-  "hoa-binh/cong-chieng": [
-   272,
-   116,
-   40,
-   24
-  ],
-  "hoa-binh/bg-dap-xa": [
-   314,
-   116,
-   92,
-   24
-  ],
-  "hoa-binh/bg-doi-cam-xa": [
-   408,
-   116,
-   80,
-   24
-  ],
   "hoa-binh/bg-ruong-mia-xa": [
-   0,
-   146,
-   80,
+   102,
+   218,
+   86,
+   24
+  ],
+  "hoa-binh/bg-ban-muong": [
+   190,
+   218,
+   90,
    24
   ],
   "hoa-binh/bg-may-hb": [
-   82,
-   146,
-   92,
+   282,
+   218,
+   94,
    24
   ],
-  "hoa-binh/vay-muong": [
-   176,
-   146,
-   44,
-   22
-  ],
-  "hoa-binh/ben-thuyen-ho": [
-   222,
-   146,
-   64,
-   22
-  ],
-  "hoa-binh/bg-rung-hb": [
-   288,
-   146,
-   80,
-   22
-  ],
   "hoa-binh/lon-man": [
-   370,
-   146,
+   378,
+   218,
    34,
    20
   ],
   "hoa-binh/mam-co-la": [
-   406,
-   146,
+   414,
+   218,
    48,
-   20
-  ],
-  "hoa-binh/bg-ban-muong": [
-   0,
-   172,
-   72,
    20
   ]
  },
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "hoa-binh/bg-ho-hoa-binh",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-nui-da-hb",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-dap-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-thung-lung-mai-chau",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-doi-cam-xa",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-ruong-mia-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-ban-muong",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-may-hb",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hoa-binh/bg-rung-hb",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

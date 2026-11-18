@@ -4,206 +4,206 @@
   "quang-binh/tam-toa": [
    0,
    0,
-   44,
-   78
+   52,
+   92
   ],
   "quang-binh/khach-san-dong-hoi": [
-   46,
+   54,
    0,
-   40,
-   72
+   50,
+   90
   ],
   "quang-binh/rung-ke-bang": [
-   88,
+   106,
    0,
-   52,
-   64
+   66,
+   80
   ],
   "quang-binh/phong-nha": [
-   142,
+   174,
    0,
-   60,
-   44
+   76,
+   56
   ],
   "quang-binh/cong-dong-hoi": [
-   204,
+   252,
    0,
-   60,
-   44
+   76,
+   56
   ],
   "quang-binh/homestay-phong-nha": [
-   266,
+   330,
    0,
-   54,
-   44
+   66,
+   56
   ],
   "quang-binh/vuon-tieu": [
-   322,
+   398,
    0,
-   48,
-   42
+   60,
+   52
   ],
   "quang-binh/bg-nui-ke-bang": [
-   372,
    0,
-   100,
-   38
+   94,
+   126,
+   48
   ],
   "quang-binh/che-bien-ca": [
-   0,
-   80,
-   56,
-   36
+   128,
+   94,
+   70,
+   46
   ],
   "quang-binh/bg-rung-qb": [
-   58,
-   80,
-   88,
-   30
-  ],
-  "quang-binh/bo-tot": [
-   148,
-   80,
-   44,
-   28
+   200,
+   94,
+   110,
+   38
   ],
   "quang-binh/bg-hang-xa": [
-   194,
-   80,
-   72,
-   28
+   312,
+   94,
+   90,
+   34
   ],
   "quang-binh/nha-ga-dong-hoi": [
-   268,
+   404,
+   94,
    80,
-   64,
+   30
+  ],
+  "quang-binh/lan-tham-hiem": [
+   0,
+   144,
+   76,
+   28
+  ],
+  "quang-binh/bo-tot": [
+   78,
+   144,
+   46,
+   28
+  ],
+  "quang-binh/vooc": [
+   126,
+   144,
+   34,
+   28
+  ],
+  "quang-binh/banh-xeo": [
+   162,
+   144,
+   48,
+   28
+  ],
+  "quang-binh/ben-thuyen-phong-nha": [
+   212,
+   144,
+   80,
+   28
+  ],
+  "quang-binh/cau-nhat-le": [
+   294,
+   144,
+   80,
+   26
+  ],
+  "quang-binh/ruou-ngu-vi": [
+   376,
+   144,
+   36,
+   24
+  ],
+  "quang-binh/chao-canh": [
+   414,
+   144,
+   50,
    24
   ],
   "quang-binh/nuoc-mam": [
-   334,
-   80,
+   466,
+   144,
    26,
    24
   ],
-  "quang-binh/vooc": [
-   362,
-   80,
-   28,
-   24
-  ],
-  "quang-binh/banh-xeo": [
-   392,
-   80,
-   40,
+  "quang-binh/khoai-deo": [
+   0,
+   174,
+   44,
    24
   ],
   "quang-binh/bg-song-son": [
-   434,
-   80,
+   46,
+   174,
    78,
    24
   ],
+  "quang-binh/bg-doi-cat-xa": [
+   126,
+   174,
+   116,
+   24
+  ],
   "quang-binh/bg-may-qb": [
-   0,
-   118,
+   244,
+   174,
    90,
    24
   ],
-  "quang-binh/ruou-ngu-vi": [
-   92,
-   118,
-   32,
-   22
+  "quang-binh/bg-ruong-qb": [
+   336,
+   174,
+   100,
+   24
   ],
-  "quang-binh/cau-nhat-le": [
-   126,
-   118,
-   64,
-   22
-  ],
-  "quang-binh/lan-tham-hiem": [
-   192,
-   118,
+  "quang-binh/ghe-nan": [
+   438,
+   174,
    60,
-   22
-  ],
-  "quang-binh/khoai-deo": [
-   254,
-   118,
-   40,
-   22
-  ],
-  "quang-binh/ben-thuyen-phong-nha": [
-   296,
-   118,
-   64,
-   22
-  ],
-  "quang-binh/chao-canh": [
-   362,
-   118,
-   40,
    20
   ],
   "quang-binh/mu-bao-ho": [
-   404,
-   118,
-   32,
+   0,
+   200,
+   34,
+   20
+  ],
+  "quang-binh/tieu": [
+   36,
+   200,
+   56,
+   20
+  ],
+  "quang-binh/doi-cat": [
+   94,
+   200,
+   80,
    20
   ],
   "quang-binh/quat-giay": [
-   438,
-   118,
+   176,
+   200,
    24,
    20
   ],
   "quang-binh/bg-bien-nhat-le": [
-   0,
-   144,
+   202,
+   200,
    98,
    20
   ],
-  "quang-binh/bg-ruong-qb": [
+  "quang-binh/bg-thanh-pho-dh": [
+   302,
+   200,
    100,
-   144,
-   80,
    20
   ],
-  "quang-binh/bg-doi-cat-xa": [
-   182,
-   144,
-   92,
-   18
-  ],
-  "quang-binh/ghe-nan": [
-   276,
-   144,
-   48,
-   16
-  ],
-  "quang-binh/tieu": [
-   326,
-   144,
-   44,
-   16
-  ],
-  "quang-binh/doi-cat": [
-   372,
-   144,
-   64,
-   16
-  ],
-  "quang-binh/bg-thanh-pho-dh": [
-   0,
-   166,
-   80,
-   16
-  ],
   "quang-binh/kayak-hang": [
-   82,
-   166,
-   52,
-   14
+   404,
+   200,
+   62,
+   16
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "quang-binh/bg-nui-ke-bang",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-song-son",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-doi-cat-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-bien-nhat-le",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-rung-qb",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-hang-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-thanh-pho-dh",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-may-qb",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-binh/bg-ruong-qb",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

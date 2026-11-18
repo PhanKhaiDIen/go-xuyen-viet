@@ -4,206 +4,206 @@
   "thai-nguyen/thap-nuoc": [
    0,
    0,
-   28,
-   60
+   34,
+   76
   ],
   "thai-nguyen/che-co-thu": [
-   30,
-   0,
-   42,
-   60
-  ],
-  "thai-nguyen/lo-cao": [
-   74,
+   36,
    0,
    52,
-   52
+   76
+  ],
+  "thai-nguyen/lo-cao": [
+   90,
+   0,
+   66,
+   64
   ],
   "thai-nguyen/ong-khoi": [
-   128,
-   0,
-   28,
-   48
-  ],
-  "thai-nguyen/atk-dinh-hoa": [
    158,
    0,
-   60,
-   46
+   36,
+   62
+  ],
+  "thai-nguyen/atk-dinh-hoa": [
+   196,
+   0,
+   76,
+   56
   ],
   "thai-nguyen/bao-tang-dan-toc": [
-   220,
+   274,
    0,
-   64,
-   42
+   80,
+   54
   ],
   "thai-nguyen/san-van-dong": [
-   286,
+   356,
    0,
-   64,
-   42
+   80,
+   52
   ],
   "thai-nguyen/doi-che-tan-cuong": [
-   352,
    0,
-   64,
-   42
+   78,
+   80,
+   52
   ],
   "thai-nguyen/quan-che": [
-   418,
-   0,
-   56,
-   36
-  ],
-  "thai-nguyen/xuong-can-thep": [
-   0,
-   62,
-   64,
-   34
-  ],
-  "thai-nguyen/nha-may-che": [
-   66,
-   62,
-   60,
-   34
+   82,
+   78,
+   70,
+   46
   ],
   "thai-nguyen/khu-cong-nghiep": [
-   128,
-   62,
-   64,
-   34
+   154,
+   78,
+   80,
+   44
+  ],
+  "thai-nguyen/xuong-can-thep": [
+   236,
+   78,
+   80,
+   42
+  ],
+  "thai-nguyen/nha-may-che": [
+   318,
+   78,
+   76,
+   42
+  ],
+  "thai-nguyen/xuong-sao-che": [
+   396,
+   78,
+   76,
+   38
+  ],
+  "thai-nguyen/bg-nha-may-xa": [
+   0,
+   132,
+   110,
+   36
   ],
   "thai-nguyen/ke-sach": [
-   194,
-   62,
+   112,
+   132,
    44,
    32
   ],
-  "thai-nguyen/xuong-sao-che": [
-   240,
-   62,
-   60,
-   30
+  "thai-nguyen/bg-tam-dao-tn": [
+   158,
+   132,
+   126,
+   32
   ],
-  "thai-nguyen/bg-nha-may-xa": [
-   302,
-   62,
-   88,
-   30
+  "thai-nguyen/xe-dap-sv": [
+   286,
+   132,
+   44,
+   28
   ],
   "thai-nguyen/sap-che": [
-   392,
-   62,
+   332,
+   132,
    44,
    28
   ],
   "thai-nguyen/gui-hai-che": [
-   438,
-   62,
+   378,
+   132,
    32,
    28
   ],
-  "thai-nguyen/xe-dap-sv": [
-   472,
-   62,
-   40,
+  "thai-nguyen/chao-sao": [
+   412,
+   132,
+   50,
    26
   ],
-  "thai-nguyen/bg-tam-dao-tn": [
+  "thai-nguyen/bg-doi-che-xa": [
    0,
-   98,
-   100,
+   170,
+   126,
    26
   ],
   "thai-nguyen/banh-chung-bo-dau": [
-   102,
-   98,
-   40,
-   22
+   128,
+   170,
+   44,
+   24
   ],
   "thai-nguyen/thep-cuon": [
-   144,
-   98,
-   44,
-   22
+   174,
+   170,
+   50,
+   24
   ],
-  "thai-nguyen/chao-sao": [
-   190,
-   98,
-   40,
+  "thai-nguyen/bg-ho-nui-coc": [
+   226,
+   170,
+   126,
+   24
+  ],
+  "thai-nguyen/bg-may-tn": [
+   354,
+   170,
+   116,
+   24
+  ],
+  "thai-nguyen/bg-rung-atk": [
+   0,
+   198,
+   100,
    22
   ],
   "thai-nguyen/phoi-thep": [
-   232,
-   98,
+   102,
+   198,
    36,
    20
   ],
   "thai-nguyen/am-tra": [
-   270,
-   98,
-   36,
+   140,
+   198,
+   38,
+   20
+  ],
+  "thai-nguyen/nong-che": [
+   180,
+   198,
+   60,
    20
   ],
   "thai-nguyen/ong-mat": [
-   308,
-   98,
+   242,
+   198,
    26,
    20
   ],
-  "thai-nguyen/bg-doi-che-xa": [
-   336,
-   98,
-   100,
+  "thai-nguyen/non-hai-che": [
+   270,
+   198,
+   38,
    20
   ],
-  "thai-nguyen/bg-ho-nui-coc": [
-   0,
-   126,
-   100,
-   20
-  ],
-  "thai-nguyen/bg-may-tn": [
-   102,
-   126,
-   92,
+  "thai-nguyen/bg-thanh-pho-tn": [
+   310,
+   198,
+   110,
    20
   ],
   "thai-nguyen/bg-song-cau": [
-   196,
-   126,
-   92,
+   0,
+   222,
+   94,
    20
   ],
-  "thai-nguyen/non-hai-che": [
-   290,
-   126,
-   32,
-   18
-  ],
-  "thai-nguyen/bg-rung-atk": [
-   324,
-   126,
-   80,
-   18
-  ],
-  "thai-nguyen/nong-che": [
-   406,
-   126,
-   48,
-   16
-  ],
-  "thai-nguyen/bg-thanh-pho-tn": [
-   0,
-   148,
-   88,
-   16
-  ],
   "thai-nguyen/bg-ruong-tn": [
-   90,
-   148,
-   80,
-   16
+   96,
+   222,
+   100,
+   20
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "thai-nguyen/bg-doi-che-xa",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-ho-nui-coc",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-tam-dao-tn",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-nha-may-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-thanh-pho-tn",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-rung-atk",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-may-tn",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-song-cau",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thai-nguyen/bg-ruong-tn",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

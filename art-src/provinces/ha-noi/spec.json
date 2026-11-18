@@ -50,7 +50,7 @@
    "sheet": "b",
    "cell": 4,
    "row": "front",
-   "pos": 1,
+   "pos": 0,
    "h": 24,
    "w": 20
   },
@@ -70,7 +70,7 @@
    "sheet": "b",
    "cell": 6,
    "row": "front",
-   "pos": 2,
+   "pos": 7,
    "h": 18,
    "w": 24
   },
@@ -110,7 +110,7 @@
    "sheet": "b",
    "cell": 7,
    "row": "front",
-   "pos": 4,
+   "pos": 11,
    "h": 24,
    "w": 20
   },
@@ -150,7 +150,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 7,
+   "pos": 2,
    "h": 15,
    "w": 24
   },
@@ -170,7 +170,7 @@
    "sheet": "b",
    "cell": 5,
    "row": "front",
-   "pos": 3,
+   "pos": 9,
    "h": 26,
    "w": 18
   },
@@ -210,7 +210,7 @@
    "sheet": "c",
    "cell": 4,
    "row": "front",
-   "pos": 9,
+   "pos": 4,
    "h": 13,
    "w": 22
   },
@@ -250,7 +250,7 @@
    "sheet": "s1",
    "cell": 0,
    "row": "front",
-   "pos": 11,
+   "pos": 3,
    "h": 24,
    "w": 28
   },
@@ -270,7 +270,7 @@
    "sheet": "s1",
    "cell": 1,
    "row": "front",
-   "pos": 0,
+   "pos": 1,
    "h": 18,
    "w": 28
   },

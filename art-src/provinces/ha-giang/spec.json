@@ -51,7 +51,7 @@
    "sheet": "a",
    "cell": 5,
    "row": "back",
-   "pos": 5,
+   "pos": 3,
    "h": 32,
    "w": 30
   },
@@ -71,7 +71,7 @@
    "sheet": "a",
    "cell": 7,
    "row": "back",
-   "pos": 7,
+   "pos": 1,
    "h": 24,
    "w": 22
   },
@@ -81,7 +81,7 @@
    "sheet": "b",
    "cell": 8,
    "row": "front",
-   "pos": 4,
+   "pos": 9,
    "h": 14,
    "w": 22
   },
@@ -131,7 +131,7 @@
    "sheet": "r1",
    "cell": 1,
    "row": "back",
-   "pos": 3,
+   "pos": 5,
    "h": 28,
    "w": 32
   },
@@ -181,7 +181,7 @@
    "sheet": "c",
    "cell": 4,
    "row": "front",
-   "pos": 9,
+   "pos": 4,
    "h": 12,
    "w": 22
   },
@@ -211,7 +211,7 @@
    "sheet": "r1",
    "cell": 2,
    "row": "back",
-   "pos": 1,
+   "pos": 7,
    "h": 24,
    "w": 32
   },

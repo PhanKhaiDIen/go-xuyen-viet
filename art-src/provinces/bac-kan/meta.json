@@ -4,206 +4,206 @@
   "bac-kan/choi-lua-rung": [
    0,
    0,
-   34,
-   68
+   42,
+   86
   ],
   "bac-kan/ba-be": [
-   36,
+   44,
    0,
-   64,
-   50
+   80,
+   62
   ],
   "bac-kan/cay-nghien": [
-   102,
+   126,
    0,
-   52,
-   46
+   66,
+   58
   ],
   "bac-kan/dong-puong": [
-   156,
+   194,
    0,
-   64,
-   44
+   80,
+   56
   ],
   "bac-kan/mieu-dao": [
-   222,
-   0,
-   52,
-   42
-  ],
-  "bac-kan/nha-san-tay": [
    276,
    0,
-   60,
-   40
+   66,
+   52
   ],
-  "bac-kan/thuy-dien-nho": [
-   338,
+  "bac-kan/nha-san-tay": [
+   344,
    0,
-   56,
-   38
+   76,
+   50
   ],
   "bac-kan/mo-chi-kem": [
-   396,
+   422,
    0,
-   52,
-   36
+   66,
+   46
   ],
-  "bac-kan/bg-ho-dao": [
+  "bac-kan/thuy-dien-nho": [
    0,
+   88,
    70,
-   100,
-   36
-  ],
-  "bac-kan/khung-cui": [
-   102,
-   70,
-   44,
-   34
-  ],
-  "bac-kan/tram-kiem-lam": [
-   148,
-   70,
-   56,
-   34
+   46
   ],
   "bac-kan/doi-hong": [
-   206,
-   70,
-   60,
-   34
+   72,
+   88,
+   76,
+   44
   ],
-  "bac-kan/bg-nui-dong": [
-   268,
-   70,
-   80,
-   34
+  "bac-kan/bg-ho-dao": [
+   150,
+   88,
+   126,
+   44
   ],
   "bac-kan/lo-say-hong": [
-   350,
+   278,
+   88,
    70,
-   56,
-   32
+   42
+  ],
+  "bac-kan/tram-kiem-lam": [
+   350,
+   88,
+   70,
+   42
+  ],
+  "bac-kan/bg-nui-dong": [
+   0,
+   136,
+   100,
+   42
   ],
   "bac-kan/bg-deo-gio": [
-   408,
-   70,
-   88,
-   32
+   102,
+   136,
+   110,
+   40
+  ],
+  "bac-kan/khung-cui": [
+   214,
+   136,
+   48,
+   36
   ],
   "bac-kan/chuoi-rung": [
+   264,
+   136,
+   50,
+   36
+  ],
+  "bac-kan/xuong-mien": [
+   316,
+   136,
+   76,
+   36
+  ],
+  "bac-kan/bg-rung-bk": [
+   394,
+   136,
+   110,
+   34
+  ],
+  "bac-kan/cau-treo": [
    0,
-   108,
-   40,
-   30
+   180,
+   80,
+   32
+  ],
+  "bac-kan/bg-ban-pac-ngoi": [
+   82,
+   180,
+   90,
+   32
   ],
   "bac-kan/banh-coong-phu": [
-   42,
-   108,
+   174,
+   180,
    38,
    28
   ],
   "bac-kan/ca-nuong": [
-   82,
-   108,
+   214,
+   180,
    40,
    28
   ],
   "bac-kan/mang-rung": [
-   124,
-   108,
-   44,
+   256,
+   180,
+   46,
    28
   ],
-  "bac-kan/xuong-mien": [
-   170,
-   108,
-   60,
+  "bac-kan/sap-hong": [
+   304,
+   180,
+   48,
    28
   ],
-  "bac-kan/bg-rung-bk": [
-   232,
+  "bac-kan/bg-may-bk": [
+   354,
+   180,
    108,
-   88,
+   28
+  ],
+  "bac-kan/bg-thac-xa-bk": [
+   0,
+   214,
+   90,
    28
   ],
   "bac-kan/bg-doi-hong-xa": [
-   322,
-   108,
+   92,
+   214,
    80,
    28
   ],
-  "bac-kan/cau-treo": [
-   404,
-   108,
-   64,
-   26
-  ],
-  "bac-kan/sap-hong": [
-   0,
-   140,
-   44,
-   26
-  ],
-  "bac-kan/bg-ban-pac-ngoi": [
-   46,
-   140,
-   72,
-   26
-  ],
   "bac-kan/ong-buong": [
-   120,
-   140,
+   174,
+   214,
    40,
    24
   ],
   "bac-kan/me-mien": [
-   162,
-   140,
+   216,
+   214,
    42,
    24
   ],
-  "bac-kan/bg-may-bk": [
-   206,
-   140,
-   92,
-   24
-  ],
-  "bac-kan/bg-thac-xa-bk": [
-   300,
-   140,
-   72,
-   22
-  ],
   "bac-kan/vit-bau": [
-   374,
-   140,
-   36,
+   260,
+   214,
+   38,
    20
   ],
   "bac-kan/be-ca": [
-   412,
-   140,
+   300,
+   214,
    46,
    20
   ],
   "bac-kan/bg-mat-ho": [
-   0,
-   168,
+   348,
+   214,
    84,
    20
   ],
   "bac-kan/bo-cui": [
-   86,
-   168,
-   40,
-   14
+   434,
+   214,
+   50,
+   16
   ],
   "bac-kan/thuyen-doc-moc": [
-   128,
-   168,
-   52,
-   12
+   0,
+   244,
+   66,
+   14
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "bac-kan/bg-ho-dao",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-rung-bk",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-mat-ho",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-may-bk",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-deo-gio",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-nui-dong",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-ban-pac-ngoi",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-thac-xa-bk",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "bac-kan/bg-doi-hong-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

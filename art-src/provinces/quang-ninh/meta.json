@@ -4,206 +4,206 @@
   "quang-ninh/sun-wheel": [
    0,
    0,
-   60,
-   70
-  ],
-  "quang-ninh/hai-dang": [
-   62,
-   0,
-   32,
-   42
+   76,
+   88
   ],
   "quang-ninh/nha-may-nhiet-dien": [
-   96,
+   78,
    0,
-   52,
-   42
+   66,
+   54
+  ],
+  "quang-ninh/hai-dang": [
+   146,
+   0,
+   40,
+   52
   ],
   "quang-ninh/tau-ngu-dem": [
-   150,
+   188,
    0,
-   64,
-   40
+   80,
+   52
   ],
   "quang-ninh/bg-dao-karst": [
-   216,
+   270,
    0,
-   100,
-   40
-  ],
-  "quang-ninh/mo-than": [
-   318,
-   0,
-   64,
-   38
+   126,
+   50
   ],
   "quang-ninh/bao-tang-qn": [
-   384,
+   398,
    0,
-   64,
-   36
+   80,
+   46
   ],
-  "quang-ninh/chua-dong-yen-tu": [
-   450,
+  "quang-ninh/mo-than": [
    0,
-   52,
-   36
-  ],
-  "quang-ninh/cua-van": [
-   0,
-   72,
-   64,
-   36
-  ],
-  "quang-ninh/bg-yen-tu-xa": [
-   66,
-   72,
-   92,
-   36
-  ],
-  "quang-ninh/yen-tu": [
-   160,
-   72,
-   56,
-   34
+   90,
+   80,
+   46
   ],
   "quang-ninh/hon-ga-choi": [
-   218,
-   72,
-   56,
-   34
+   82,
+   90,
+   70,
+   44
+  ],
+  "quang-ninh/chua-dong-yen-tu": [
+   154,
+   90,
+   66,
+   44
+  ],
+  "quang-ninh/cua-van": [
+   222,
+   90,
+   80,
+   44
+  ],
+  "quang-ninh/bg-yen-tu-xa": [
+   304,
+   90,
+   116,
+   44
+  ],
+  "quang-ninh/yen-tu": [
+   422,
+   90,
+   70,
+   42
   ],
   "quang-ninh/o-bien": [
-   276,
-   72,
-   40,
-   32
+   0,
+   138,
+   50,
+   40
   ],
   "quang-ninh/bai-chay": [
-   318,
-   72,
-   64,
-   32
-  ],
-  "quang-ninh/hai-san": [
-   384,
-   72,
-   44,
-   28
+   52,
+   138,
+   80,
+   38
   ],
   "quang-ninh/trai-ngoc": [
-   430,
-   72,
-   64,
-   28
+   134,
+   138,
+   80,
+   34
   ],
   "quang-ninh/xe-dien": [
-   0,
-   110,
-   52,
-   26
+   216,
+   138,
+   66,
+   32
   ],
   "quang-ninh/bg-cau-xa": [
-   54,
-   110,
-   92,
-   26
-  ],
-  "quang-ninh/bg-may-qn": [
-   148,
-   110,
-   92,
-   26
-  ],
-  "quang-ninh/xe-goong": [
-   242,
-   110,
-   42,
-   24
+   284,
+   138,
+   116,
+   32
   ],
   "quang-ninh/bg-ha-long-city": [
-   286,
+   402,
+   138,
    110,
-   88,
+   30
+  ],
+  "quang-ninh/hai-san": [
+   0,
+   180,
+   46,
+   28
+  ],
+  "quang-ninh/cha-muc": [
+   48,
+   180,
+   50,
+   28
+  ],
+  "quang-ninh/bg-may-qn": [
+   100,
+   180,
+   104,
+   28
+  ],
+  "quang-ninh/bg-lang-chai-xa": [
+   206,
+   180,
+   100,
+   28
+  ],
+  "quang-ninh/bg-thuyen-buom": [
+   308,
+   180,
+   76,
+   26
+  ],
+  "quang-ninh/cang-tau": [
+   386,
+   180,
+   80,
    24
   ],
   "quang-ninh/sa-sung": [
-   376,
-   110,
-   44,
-   22
-  ],
-  "quang-ninh/cha-muc": [
-   422,
-   110,
-   40,
-   22
-  ],
-  "quang-ninh/bg-thuyen-buom": [
    0,
-   138,
-   60,
-   22
+   210,
+   48,
+   24
   ],
-  "quang-ninh/bg-lang-chai-xa": [
-   62,
-   138,
-   80,
-   22
+  "quang-ninh/xe-goong": [
+   50,
+   210,
+   42,
+   24
+  ],
+  "quang-ninh/bg-doi-than": [
+   94,
+   210,
+   110,
+   24
   ],
   "quang-ninh/thuyen-thung": [
-   144,
-   138,
+   206,
+   210,
    34,
    20
   ],
   "quang-ninh/ngoc-trai": [
-   180,
-   138,
+   242,
+   210,
    32,
    20
   ],
   "quang-ninh/banh-gat-gu": [
-   214,
-   138,
+   276,
+   210,
+   42,
+   20
+  ],
+  "quang-ninh/mu-tho-mo": [
+   320,
+   210,
    40,
    20
   ],
-  "quang-ninh/bg-doi-than": [
-   256,
-   138,
-   88,
-   20
-  ],
-  "quang-ninh/cang-tau": [
-   346,
-   138,
-   64,
-   18
-  ],
   "quang-ninh/phao-bien": [
-   412,
-   138,
-   36,
-   18
-  ],
-  "quang-ninh/mu-tho-mo": [
-   450,
-   138,
-   32,
-   16
+   362,
+   210,
+   42,
+   20
   ],
   "quang-ninh/bg-bien-ha-long": [
    0,
-   162,
-   100,
-   14
+   236,
+   126,
+   16
   ],
   "quang-ninh/kayak": [
-   102,
-   162,
-   52,
-   12
+   128,
+   236,
+   66,
+   14
   ]
  },
  "buildings": [
@@ -211,7 +211,7 @@
    "key": "quang-ninh/kayak",
    "name": "Thuyền kayak",
    "row": "front",
-   "pos": 1
+   "pos": 3
   },
   {
    "key": "quang-ninh/yen-tu",
@@ -223,7 +223,7 @@
    "key": "quang-ninh/o-bien",
    "name": "Ô bãi biển",
    "row": "front",
-   "pos": 6
+   "pos": 11
   },
   {
    "key": "quang-ninh/cang-tau",
@@ -259,7 +259,7 @@
    "key": "quang-ninh/sa-sung",
    "name": "Sá sùng phơi",
    "row": "front",
-   "pos": 3
+   "pos": 1
   },
   {
    "key": "quang-ninh/bai-chay",
@@ -283,7 +283,7 @@
    "key": "quang-ninh/ngoc-trai",
    "name": "Hộp ngọc trai",
    "row": "front",
-   "pos": 11
+   "pos": 6
   },
   {
    "key": "quang-ninh/hon-ga-choi",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "quang-ninh/bg-dao-karst",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-bien-ha-long",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-doi-than",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-yen-tu-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-cau-xa",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-ha-long-city",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-thuyen-buom",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-may-qn",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ninh/bg-lang-chai-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

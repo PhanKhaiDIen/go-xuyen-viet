@@ -4,206 +4,206 @@
   "hue/thien-mu": [
    0,
    0,
-   36,
-   68
+   46,
+   86
   ],
   "hue/ky-dai": [
-   38,
+   48,
    0,
-   64,
-   58
+   80,
+   72
   ],
   "hue/truong-quoc-hoc": [
-   104,
+   130,
    0,
-   64,
-   48
+   80,
+   58
   ],
   "hue/khai-dinh": [
-   170,
+   212,
    0,
-   56,
-   44
-  ],
-  "hue/lang-minh-mang": [
-   228,
-   0,
-   60,
-   42
+   70,
+   54
   ],
   "hue/hang-thong": [
-   290,
-   0,
-   44,
-   42
-  ],
-  "hue/lang-tu-duc": [
-   336,
-   0,
-   64,
-   38
-  ],
-  "hue/xuong-non": [
-   402,
+   284,
    0,
    56,
-   36
+   54
+  ],
+  "hue/lang-minh-mang": [
+   342,
+   0,
+   76,
+   52
+  ],
+  "hue/lang-tu-duc": [
+   420,
+   0,
+   80,
+   46
+  ],
+  "hue/xuong-non": [
+   0,
+   88,
+   70,
+   44
   ],
   "hue/cau-ngoi-thanh-toan": [
-   0,
-   70,
-   64,
-   36
+   72,
+   88,
+   80,
+   44
+  ],
+  "hue/dien-thai-hoa": [
+   154,
+   88,
+   80,
+   38
   ],
   "hue/den-long-hue": [
-   66,
-   70,
+   236,
+   88,
    24,
    32
   ],
   "hue/ao-dai-tim": [
-   92,
-   70,
+   262,
+   88,
    24,
    32
   ],
-  "hue/dien-thai-hoa": [
-   118,
-   70,
-   64,
-   30
+  "hue/ngo-mon": [
+   288,
+   88,
+   80,
+   32
+  ],
+  "hue/bg-nui-ngu-binh": [
+   370,
+   88,
+   100,
+   32
   ],
   "hue/bg-kinh-thanh": [
-   184,
-   70,
+   0,
+   134,
+   106,
+   32
+  ],
+  "hue/bg-hang-thong-xa": [
+   108,
+   134,
    100,
-   30
+   32
   ],
   "hue/xich-lo": [
-   286,
-   70,
+   210,
+   134,
    42,
    28
   ],
-  "hue/ngo-mon": [
-   330,
-   70,
-   64,
-   26
+  "hue/bun-bo": [
+   254,
+   134,
+   50,
+   28
   ],
-  "hue/bg-nui-ngu-binh": [
-   396,
-   70,
+  "hue/cho-dong-ba": [
+   306,
+   134,
    80,
    26
   ],
-  "hue/bg-hang-thong-xa": [
+  "hue/bg-nui-truong-son-hue": [
    0,
-   108,
-   80,
+   168,
+   126,
    26
   ],
   "hue/che-hue": [
-   82,
-   108,
+   128,
+   168,
    36,
    24
   ],
   "hue/kim-thoi": [
-   120,
-   108,
+   166,
+   168,
    20,
    24
   ],
-  "hue/cho-dong-ba": [
-   142,
-   108,
-   64,
-   22
-  ],
-  "hue/bun-bo": [
-   208,
-   108,
-   40,
-   22
-  ],
-  "hue/bg-may-hue": [
-   250,
-   108,
-   92,
-   22
-  ],
-  "hue/banh-beo": [
-   344,
-   108,
-   36,
-   20
-  ],
-  "hue/non-bai-tho": [
-   382,
-   108,
-   32,
-   20
-  ],
   "hue/bg-song-huong": [
-   0,
-   136,
-   100,
-   20
+   188,
+   168,
+   126,
+   24
   ],
   "hue/bg-ruong-hue": [
-   102,
-   136,
-   92,
-   20
+   316,
+   168,
+   116,
+   24
   ],
-  "hue/bg-nui-truong-son-hue": [
+  "hue/bg-dam-chuon": [
+   0,
    196,
-   136,
+   116,
+   24
+  ],
+  "hue/bg-lang-ven-song": [
+   118,
+   196,
    100,
+   24
+  ],
+  "hue/bg-may-hue": [
+   220,
+   196,
+   106,
+   24
+  ],
+  "hue/banh-beo": [
+   328,
+   196,
+   36,
    20
   ],
   "hue/me-xung": [
-   298,
-   136,
+   366,
+   196,
+   40,
+   20
+  ],
+  "hue/non-bai-tho": [
+   408,
+   196,
    36,
-   18
-  ],
-  "hue/bg-dam-chuon": [
-   336,
-   136,
-   92,
-   18
-  ],
-  "hue/bg-lang-ven-song": [
-   430,
-   136,
-   80,
-   18
-  ],
-  "hue/hoa-dang-hue": [
-   0,
-   158,
-   34,
-   16
-  ],
-  "hue/ca-tru": [
-   36,
-   158,
-   48,
-   16
+   20
   ],
   "hue/guong-thuyen": [
-   86,
-   158,
-   48,
-   16
+   446,
+   196,
+   58,
+   20
+  ],
+  "hue/ca-tru": [
+   0,
+   222,
+   60,
+   18
   ],
   "hue/truong-tien": [
-   136,
-   158,
-   64,
-   12
+   62,
+   222,
+   80,
+   16
+  ],
+  "hue/hoa-dang-hue": [
+   144,
+   222,
+   34,
+   16
   ]
  },
  "buildings": [
@@ -211,7 +211,7 @@
    "key": "hue/den-long-hue",
    "name": "Đèn lồng",
    "row": "front",
-   "pos": 5
+   "pos": 7
   },
   {
    "key": "hue/khai-dinh",
@@ -223,7 +223,7 @@
    "key": "hue/xich-lo",
    "name": "Xích lô",
    "row": "front",
-   "pos": 6
+   "pos": 8
   },
   {
    "key": "hue/xuong-non",
@@ -247,7 +247,7 @@
    "key": "hue/me-xung",
    "name": "Mè xửng",
    "row": "front",
-   "pos": 7
+   "pos": 5
   },
   {
    "key": "hue/ky-dai",
@@ -271,7 +271,7 @@
    "key": "hue/hoa-dang-hue",
    "name": "Hoa đăng",
    "row": "front",
-   "pos": 8
+   "pos": 3
   },
   {
    "key": "hue/truong-quoc-hoc",
@@ -307,7 +307,7 @@
    "key": "hue/non-bai-tho",
    "name": "Nón bài thơ",
    "row": "front",
-   "pos": 3
+   "pos": 6
   },
   {
    "key": "hue/thien-mu",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "hue/bg-song-huong",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-nui-ngu-binh",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-kinh-thanh",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-hang-thong-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-ruong-hue",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-dam-chuon",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-lang-ven-song",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-may-hue",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "hue/bg-nui-truong-son-hue",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

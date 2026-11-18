@@ -1,209 +1,209 @@
 {
  "img": "art/thanh-hoa.png",
  "frames": {
-  "thanh-hoa/hang-phi-lao": [
-   0,
-   0,
-   44,
-   46
-  ],
   "thanh-hoa/lo-nem": [
-   46,
+   0,
+   0,
+   70,
+   56
+  ],
+  "thanh-hoa/hang-phi-lao": [
+   72,
    0,
    56,
-   44
+   56
   ],
   "thanh-hoa/thanh-nha-ho": [
-   104,
+   130,
    0,
-   64,
-   44
+   80,
+   54
   ],
   "thanh-hoa/rung-ben-en": [
-   170,
+   212,
    0,
-   52,
-   38
-  ],
-  "thanh-hoa/lam-kinh": [
-   224,
-   0,
-   60,
-   36
+   66,
+   48
   ],
   "thanh-hoa/loc-dau": [
-   286,
+   280,
    0,
-   56,
-   36
+   70,
+   46
   ],
-  "thanh-hoa/xuong-coi": [
-   344,
+  "thanh-hoa/lam-kinh": [
+   352,
    0,
-   60,
-   34
+   76,
+   44
   ],
   "thanh-hoa/ruong-coi": [
-   406,
+   430,
    0,
-   60,
-   32
+   76,
+   42
+  ],
+  "thanh-hoa/xuong-coi": [
+   0,
+   58,
+   76,
+   42
   ],
   "thanh-hoa/ben-song-ma": [
-   0,
-   48,
-   64,
-   32
+   78,
+   58,
+   80,
+   40
   ],
   "thanh-hoa/bg-doi-pu-luong": [
-   66,
-   48,
-   92,
-   32
+   160,
+   58,
+   116,
+   40
   ],
   "thanh-hoa/hon-trong-mai": [
-   160,
-   48,
-   60,
+   278,
+   58,
+   76,
+   38
+  ],
+  "thanh-hoa/vo-ca": [
+   356,
+   58,
+   50,
+   36
+  ],
+  "thanh-hoa/cang-ca": [
+   408,
+   58,
+   80,
+   34
+  ],
+  "thanh-hoa/ham-rong": [
+   0,
+   102,
+   80,
+   34
+  ],
+  "thanh-hoa/bg-nui-truong-le": [
+   82,
+   102,
+   116,
+   32
+  ],
+  "thanh-hoa/lo-banh-gai": [
+   200,
+   102,
+   70,
    30
   ],
   "thanh-hoa/xe-dap-doi": [
-   222,
-   48,
+   272,
+   102,
    44,
    28
   ],
   "thanh-hoa/voi-da": [
-   268,
-   48,
+   318,
+   102,
    40,
-   28
-  ],
-  "thanh-hoa/cang-ca": [
-   310,
-   48,
-   64,
    28
   ],
   "thanh-hoa/sap-hai-san": [
-   376,
-   48,
-   44,
+   360,
+   102,
+   46,
    28
   ],
-  "thanh-hoa/vo-ca": [
-   422,
-   48,
-   40,
-   28
-  ],
-  "thanh-hoa/ham-rong": [
-   0,
-   82,
-   64,
+  "thanh-hoa/bg-thanh-pho-th": [
+   408,
+   102,
+   100,
    26
   ],
-  "thanh-hoa/bg-nui-truong-le": [
-   66,
-   82,
-   92,
+  "thanh-hoa/bg-ho-ben-en": [
+   0,
+   138,
+   110,
    26
   ],
   "thanh-hoa/ghe-sam-son": [
-   160,
-   82,
+   112,
+   138,
    32,
    24
   ],
   "thanh-hoa/luoi-bien": [
-   194,
-   82,
+   146,
+   138,
    44,
    24
   ],
-  "thanh-hoa/lo-banh-gai": [
-   240,
-   82,
-   56,
+  "thanh-hoa/bg-may-th": [
+   192,
+   138,
+   94,
    24
   ],
-  "thanh-hoa/bg-may-th": [
-   298,
-   82,
-   92,
+  "thanh-hoa/bg-nha-may-xa-th": [
+   288,
+   138,
+   76,
    24
+  ],
+  "thanh-hoa/chieu-coi": [
+   366,
+   138,
+   56,
+   22
+  ],
+  "thanh-hoa/nem-chua": [
+   424,
+   138,
+   50,
+   22
+  ],
+  "thanh-hoa/bg-song-ma": [
+   0,
+   166,
+   116,
+   22
+  ],
+  "thanh-hoa/bg-ruong-th": [
+   118,
+   166,
+   116,
+   22
+  ],
+  "thanh-hoa/che-lam": [
+   236,
+   166,
+   42,
+   20
   ],
   "thanh-hoa/thuyen-thung-sam-son": [
-   392,
-   82,
+   280,
+   166,
    32,
    20
   ],
   "thanh-hoa/gio-ca": [
-   426,
-   82,
-   32,
-   20
-  ],
-  "thanh-hoa/bg-thanh-pho-th": [
-   0,
-   110,
-   80,
-   20
-  ],
-  "thanh-hoa/bg-ho-ben-en": [
-   82,
-   110,
-   88,
-   20
-  ],
-  "thanh-hoa/che-lam": [
-   172,
-   110,
+   314,
+   166,
    36,
-   18
+   20
   ],
-  "thanh-hoa/chieu-coi": [
-   210,
-   110,
-   44,
-   18
-  ],
-  "thanh-hoa/nem-chua": [
-   256,
-   110,
+  "thanh-hoa/mia": [
+   352,
+   166,
    40,
    18
   ],
-  "thanh-hoa/bg-song-ma": [
-   298,
-   110,
-   92,
-   18
-  ],
-  "thanh-hoa/bg-ruong-th": [
-   392,
-   110,
-   92,
-   18
-  ],
-  "thanh-hoa/bg-nha-may-xa-th": [
-   0,
-   132,
-   60,
-   18
-  ],
-  "thanh-hoa/mia": [
-   62,
-   132,
-   32,
-   14
-  ],
   "thanh-hoa/bg-bien-sam-son": [
-   96,
-   132,
-   100,
-   10
+   0,
+   190,
+   126,
+   14
   ]
  },
  "buildings": [
@@ -289,7 +289,7 @@
    "key": "thanh-hoa/ham-rong",
    "name": "Cầu Hàm Rồng",
    "row": "back",
-   "pos": 2
+   "pos": 11
   },
   {
    "key": "thanh-hoa/luoi-bien",
@@ -325,7 +325,7 @@
    "key": "thanh-hoa/lo-banh-gai",
    "name": "Lò bánh gai Tứ Trụ",
    "row": "back",
-   "pos": 11
+   "pos": 2
   },
   {
    "key": "thanh-hoa/nem-chua",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "thanh-hoa/bg-bien-sam-son",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-nui-truong-le",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-song-ma",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-ruong-th",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-doi-pu-luong",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-thanh-pho-th",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-ho-ben-en",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-may-th",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "thanh-hoa/bg-nha-may-xa-th",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

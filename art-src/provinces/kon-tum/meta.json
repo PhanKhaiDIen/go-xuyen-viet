@@ -4,204 +4,204 @@
   "kon-tum/nha-tho-go": [
    0,
    0,
-   60,
-   66
+   76,
+   82
   ],
   "kon-tum/cot-moc": [
-   62,
+   78,
    0,
-   36,
-   56
+   46,
+   68
   ],
   "kon-tum/nha-rong": [
-   100,
+   126,
    0,
-   52,
-   54
+   66,
+   66
   ],
   "kon-tum/cho-phien-kt": [
-   154,
+   194,
    0,
+   74,
+   56
+  ],
+  "kon-tum/tram-kiem-lam": [
+   270,
+   0,
+   66,
+   50
+  ],
+  "kon-tum/bg-nui-chu-mom-ray": [
+   338,
+   0,
+   116,
+   48
+  ],
+  "kon-tum/nguc-kon-tum": [
+   0,
+   84,
+   80,
+   46
+  ],
+  "kon-tum/nha-san-bahnar": [
+   82,
+   84,
+   76,
+   46
+  ],
+  "kon-tum/thong-mang-den": [
+   160,
+   84,
    60,
    44
   ],
-  "kon-tum/tram-kiem-lam": [
-   216,
-   0,
-   52,
-   40
-  ],
-  "kon-tum/nguc-kon-tum": [
-   270,
-   0,
-   64,
-   38
-  ],
-  "kon-tum/nha-san-bahnar": [
-   336,
-   0,
-   60,
-   38
-  ],
-  "kon-tum/bg-nui-chu-mom-ray": [
-   398,
-   0,
-   92,
-   38
-  ],
-  "kon-tum/thong-mang-den": [
-   0,
-   68,
-   48,
-   36
-  ],
   "kon-tum/cot-gong": [
-   50,
-   68,
-   24,
-   36
+   222,
+   84,
+   30,
+   44
   ],
   "kon-tum/bg-nui-ngoc-linh": [
+   254,
+   84,
+   116,
+   44
+  ],
+  "kon-tum/bg-rung-thong-xa": [
+   372,
+   84,
+   110,
+   42
+  ],
+  "kon-tum/ben-dak-bla": [
+   0,
+   132,
+   80,
+   38
+  ],
+  "kon-tum/vuon-sam": [
+   82,
+   132,
    76,
-   68,
+   38
+  ],
+  "kon-tum/bg-thi-xa-kt": [
+   160,
+   132,
    92,
    36
   ],
-  "kon-tum/bg-rung-thong-xa": [
-   170,
-   68,
-   88,
+  "kon-tum/lua-ray": [
+   254,
+   132,
+   76,
    34
   ],
-  "kon-tum/bg-thi-xa-kt": [
-   260,
-   68,
+  "kon-tum/cau-treo-go": [
+   332,
+   132,
    80,
+   32
+  ],
+  "kon-tum/bg-doi-tranh": [
+   0,
+   172,
+   102,
    32
   ],
   "kon-tum/bg-lang-xa": [
-   342,
-   68,
-   80,
+   104,
+   172,
+   84,
    32
   ],
-  "kon-tum/ben-dak-bla": [
-   424,
-   68,
-   64,
+  "kon-tum/thuy-dien-kt": [
+   190,
+   172,
+   80,
    30
   ],
-  "kon-tum/vuon-sam": [
-   0,
-   106,
-   60,
-   30
-  ],
-  "kon-tum/bg-doi-tranh": [
-   62,
-   106,
-   92,
-   30
-  ],
-  "kon-tum/lua-ray": [
-   156,
-   106,
-   60,
+  "kon-tum/xe-ba-gac": [
+   272,
+   172,
+   48,
    28
   ],
   "kon-tum/khung-det": [
-   218,
-   106,
+   322,
+   172,
    44,
    28
   ],
-  "kon-tum/cau-treo-go": [
-   264,
-   106,
-   64,
-   26
-  ],
-  "kon-tum/xe-ba-gac": [
-   330,
-   106,
-   44,
-   26
-  ],
   "kon-tum/gui": [
-   376,
-   106,
-   28,
-   26
+   368,
+   172,
+   30,
+   28
+  ],
+  "kon-tum/com-lam-kt": [
+   400,
+   172,
+   36,
+   24
+  ],
+  "kon-tum/chum-mang": [
+   438,
+   172,
+   38,
+   24
   ],
   "kon-tum/sam-ngoc-linh": [
-   406,
-   106,
+   478,
+   172,
    32,
    24
   ],
   "kon-tum/dan-trung": [
-   440,
-   106,
+   0,
+   206,
    40,
    24
   ],
   "kon-tum/goi-la": [
-   0,
-   138,
+   42,
+   206,
    40,
    24
   ],
-  "kon-tum/thuy-dien-kt": [
-   42,
-   138,
-   64,
-   24
-  ],
   "kon-tum/bg-song-dak-bla": [
-   108,
-   138,
+   84,
+   206,
    78,
    24
   ],
   "kon-tum/bg-ho-mang-den": [
-   188,
-   138,
+   164,
+   206,
    70,
    24
   ],
   "kon-tum/bg-may-kt": [
-   260,
-   138,
+   236,
+   206,
    56,
    24
   ],
-  "kon-tum/com-lam-kt": [
-   318,
-   138,
-   32,
-   22
-  ],
   "kon-tum/ca-suoi": [
-   352,
-   138,
+   294,
+   206,
    34,
    20
   ],
-  "kon-tum/chum-mang": [
-   388,
-   138,
-   32,
-   20
-  ],
   "kon-tum/coi-gia-nuoc": [
-   422,
-   138,
+   330,
+   206,
    36,
    20
   ],
   "kon-tum/ro-mang": [
-   460,
-   138,
+   368,
+   206,
    26,
    20
   ]
@@ -211,7 +211,7 @@
    "key": "kon-tum/com-lam-kt",
    "name": "Cơm lam",
    "row": "front",
-   "pos": 5
+   "pos": 6
   },
   {
    "key": "kon-tum/thong-mang-den",
@@ -223,7 +223,7 @@
    "key": "kon-tum/cot-gong",
    "name": "Cột đâm trâu",
    "row": "front",
-   "pos": 6
+   "pos": 5
   },
   {
    "key": "kon-tum/nguc-kon-tum",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "kon-tum/bg-nui-ngoc-linh",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-song-dak-bla",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-rung-thong-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-ho-mang-den",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-doi-tranh",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-thi-xa-kt",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-nui-chu-mom-ray",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-may-kt",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "kon-tum/bg-lang-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

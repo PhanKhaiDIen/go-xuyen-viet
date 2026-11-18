@@ -4,206 +4,206 @@
   "dak-nong/choi-canh": [
    0,
    0,
-   40,
-   48
+   50,
+   60
   ],
   "dak-nong/rung-tre": [
-   42,
+   52,
    0,
-   48,
-   44
+   60,
+   56
   ],
   "dak-nong/vuon-tieu": [
-   92,
+   114,
    0,
-   44,
-   42
-  ],
-  "dak-nong/nha-mnong": [
-   138,
-   0,
-   64,
-   40
+   56,
+   52
   ],
   "dak-nong/vuon-macca": [
-   204,
+   172,
    0,
-   52,
-   40
+   66,
+   50
+  ],
+  "dak-nong/nha-mnong": [
+   240,
+   0,
+   80,
+   48
   ],
   "dak-nong/nha-may-alumin": [
-   258,
+   322,
    0,
-   60,
-   38
+   76,
+   48
   ],
   "dak-nong/vuon-sau-rieng": [
-   320,
+   400,
    0,
-   52,
-   36
+   66,
+   46
   ],
   "dak-nong/xuong-hat-dieu": [
-   374,
    0,
-   60,
-   36
+   62,
+   76,
+   44
   ],
   "dak-nong/hang-nui-lua": [
-   436,
-   0,
-   60,
-   34
-  ],
-  "dak-nong/bg-thac-xa": [
-   0,
-   50,
-   80,
-   34
+   78,
+   62,
+   76,
+   42
   ],
   "dak-nong/mo-bo-xit": [
-   82,
-   50,
-   64,
-   32
+   156,
+   62,
+   80,
+   40
+  ],
+  "dak-nong/bg-thac-xa": [
+   238,
+   62,
+   98,
+   40
   ],
   "dak-nong/tram-dia-chat": [
-   148,
-   50,
-   56,
-   30
-  ],
-  "dak-nong/bg-rung-nui-lua": [
-   206,
-   50,
-   92,
-   30
-  ],
-  "dak-nong/bg-nui-nam-nung": [
-   300,
-   50,
-   92,
-   30
-  ],
-  "dak-nong/xe-ben": [
-   394,
-   50,
-   48,
-   28
+   338,
+   62,
+   70,
+   38
   ],
   "dak-nong/lo-say-tieu": [
-   444,
-   50,
-   64,
+   410,
+   62,
+   78,
+   36
+  ],
+  "dak-nong/dray-sap": [
+   0,
+   108,
+   86,
+   36
+  ],
+  "dak-nong/bg-rung-nui-lua": [
+   88,
+   108,
+   116,
+   36
+  ],
+  "dak-nong/bg-nui-nam-nung": [
+   206,
+   108,
+   116,
+   36
+  ],
+  "dak-nong/bg-gia-nghia": [
+   324,
+   108,
+   100,
+   32
+  ],
+  "dak-nong/xe-ben": [
+   426,
+   108,
+   48,
    28
   ],
   "dak-nong/gui-ong": [
-   0,
-   86,
+   476,
+   108,
    24,
    28
   ],
   "dak-nong/xe-may-tieu": [
-   26,
-   86,
+   0,
+   146,
    42,
    28
   ],
-  "dak-nong/dray-sap": [
-   70,
-   86,
-   68,
-   28
-  ],
   "dak-nong/bg-ho-ta-dung": [
-   140,
-   86,
+   44,
+   146,
    90,
    28
   ],
   "dak-nong/bg-doi-dat-do": [
-   232,
-   86,
+   136,
+   146,
    84,
    28
   ],
-  "dak-nong/bg-gia-nghia": [
-   318,
-   86,
-   80,
-   26
+  "dak-nong/tho-cam-mnong": [
+   222,
+   146,
+   50,
+   24
   ],
   "dak-nong/canh-thut": [
-   400,
-   86,
+   274,
+   146,
    14,
    24
   ],
+  "dak-nong/da-bazan": [
+   290,
+   146,
+   46,
+   24
+  ],
+  "dak-nong/thung-ong": [
+   338,
+   146,
+   46,
+   24
+  ],
   "dak-nong/sau-rieng": [
-   416,
-   86,
-   32,
+   386,
+   146,
+   34,
    24
   ],
   "dak-nong/bg-song-serepok-dn": [
-   0,
-   116,
+   422,
+   146,
    78,
    24
   ],
-  "dak-nong/da-bazan": [
-   80,
-   116,
-   40,
-   22
-  ],
   "dak-nong/bg-may-dn": [
-   122,
-   116,
-   92,
-   22
+   0,
+   176,
+   100,
+   24
+  ],
+  "dak-nong/bg-cot-dien": [
+   102,
+   176,
+   76,
+   24
   ],
   "dak-nong/dan-da": [
-   216,
-   116,
+   180,
+   176,
    44,
    20
   ],
-  "dak-nong/thung-ong": [
-   262,
-   116,
-   36,
+  "dak-nong/ca-lang": [
+   226,
+   176,
+   48,
    20
   ],
   "dak-nong/macca": [
-   300,
-   116,
-   32,
+   276,
+   176,
+   34,
    20
   ],
   "dak-nong/tieu-den": [
-   334,
-   116,
+   312,
+   176,
    32,
    20
-  ],
-  "dak-nong/bg-cot-dien": [
-   368,
-   116,
-   60,
-   20
-  ],
-  "dak-nong/tho-cam-mnong": [
-   430,
-   116,
-   40,
-   18
-  ],
-  "dak-nong/ca-lang": [
-   0,
-   142,
-   44,
-   18
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "dak-nong/bg-ho-ta-dung",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-rung-nui-lua",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-song-serepok-dn",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-doi-dat-do",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-gia-nghia",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-thac-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-nui-nam-nung",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-may-dn",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dak-nong/bg-cot-dien",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

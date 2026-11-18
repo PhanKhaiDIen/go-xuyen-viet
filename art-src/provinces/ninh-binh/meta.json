@@ -4,204 +4,204 @@
   "ninh-binh/bai-dinh-thap": [
    0,
    0,
-   36,
-   80
+   42,
+   92
   ],
   "ninh-binh/hang-mua": [
-   38,
+   44,
    0,
-   60,
-   62
+   76,
+   78
+  ],
+  "ninh-binh/cong-hoa-lu": [
+   122,
+   0,
+   80,
+   66
   ],
   "ninh-binh/bg-karst-1": [
-   100,
+   204,
    0,
    76,
    60
   ],
-  "ninh-binh/cong-hoa-lu": [
-   178,
-   0,
-   64,
-   54
-  ],
-  "ninh-binh/bg-karst-hang": [
-   244,
+  "ninh-binh/hang-thuyen": [
+   282,
    0,
    80,
-   46
-  ],
-  "ninh-binh/hang-thuyen": [
-   326,
-   0,
-   64,
-   44
+   56
   ],
   "ninh-binh/bg-karst-3": [
-   392,
+   364,
    0,
-   88,
-   44
+   110,
+   54
   ],
   "ninh-binh/cay-gao": [
    0,
-   82,
-   48,
-   42
+   94,
+   60,
+   52
+  ],
+  "ninh-binh/bg-karst-hang": [
+   62,
+   94,
+   92,
+   52
   ],
   "ninh-binh/lang-kong": [
-   50,
-   82,
-   60,
-   40
-  ],
-  "ninh-binh/bg-karst-2": [
-   112,
-   82,
-   88,
-   40
+   156,
+   94,
+   76,
+   50
   ],
   "ninh-binh/bg-nui-ma-yen": [
-   202,
-   82,
-   88,
-   40
-  ],
-  "ninh-binh/bich-dong": [
-   292,
-   82,
-   56,
-   38
-  ],
-  "ninh-binh/thung-nham": [
-   350,
-   82,
-   56,
-   38
+   234,
+   94,
+   110,
+   50
   ],
   "ninh-binh/dong-thien-ha": [
-   408,
-   82,
-   60,
-   38
+   346,
+   94,
+   76,
+   48
+  ],
+  "ninh-binh/bg-karst-2": [
+   0,
+   148,
+   108,
+   48
+  ],
+  "ninh-binh/bich-dong": [
+   110,
+   148,
+   70,
+   46
+  ],
+  "ninh-binh/thung-nham": [
+   182,
+   148,
+   70,
+   46
   ],
   "ninh-binh/den-dinh": [
-   0,
-   126,
-   64,
-   36
+   254,
+   148,
+   80,
+   44
   ],
   "ninh-binh/xi-mang": [
+   336,
+   148,
    66,
-   126,
-   52,
+   44
+  ],
+  "ninh-binh/phat-diem": [
+   404,
+   148,
+   80,
+   42
+  ],
+  "ninh-binh/nha-da": [
+   0,
+   198,
+   64,
+   40
+  ],
+  "ninh-binh/ga": [
+   66,
+   198,
+   80,
+   40
+  ],
+  "ninh-binh/de-tren-da": [
+   148,
+   198,
+   48,
    36
   ],
   "ninh-binh/bg-tre": [
-   120,
-   126,
+   198,
+   198,
    54,
    36
   ],
-  "ninh-binh/nha-da": [
-   176,
-   126,
-   52,
-   34
-  ],
-  "ninh-binh/phat-diem": [
-   230,
-   126,
-   64,
-   34
-  ],
-  "ninh-binh/ga": [
-   296,
-   126,
-   64,
-   32
-  ],
-  "ninh-binh/da-ninh-van": [
-   362,
-   126,
-   52,
-   30
-  ],
-  "ninh-binh/de-tren-da": [
-   416,
-   126,
-   40,
-   30
-  ],
-  "ninh-binh/xe-dien": [
-   458,
-   126,
-   52,
-   28
-  ],
   "ninh-binh/van-long": [
-   0,
-   164,
-   64,
-   28
+   254,
+   198,
+   80,
+   34
   ],
   "ninh-binh/de-nui": [
-   66,
-   164,
-   48,
-   28
+   336,
+   198,
+   60,
+   34
+  ],
+  "ninh-binh/da-ninh-van": [
+   398,
+   198,
+   56,
+   32
+  ],
+  "ninh-binh/xe-dien": [
+   0,
+   240,
+   62,
+   32
   ],
   "ninh-binh/non-la": [
-   116,
-   164,
-   44,
-   26
+   64,
+   240,
+   50,
+   28
   ],
   "ninh-binh/ben-thuyen": [
-   162,
-   164,
+   116,
+   240,
    48,
    24
   ],
   "ninh-binh/sen": [
-   212,
-   164,
-   52,
+   166,
+   240,
+   60,
+   22
+  ],
+  "ninh-binh/thuyen-tam-coc": [
+   228,
+   240,
+   70,
+   22
+  ],
+  "ninh-binh/com-chay": [
+   300,
+   240,
+   54,
    20
   ],
   "ninh-binh/bg-song-sao-khe": [
-   266,
-   164,
+   356,
+   240,
    44,
    20
   ],
   "ninh-binh/bg-lua-tam-coc": [
-   312,
-   164,
+   402,
+   240,
    46,
    20
   ],
   "ninh-binh/bg-thuyen-xa": [
-   360,
-   164,
+   450,
+   240,
    44,
    20
   ],
-  "ninh-binh/com-chay": [
-   406,
-   164,
-   48,
-   18
-  ],
-  "ninh-binh/thuyen-tam-coc": [
-   456,
-   164,
-   56,
-   18
-  ],
   "ninh-binh/be-tre": [
    0,
-   194,
+   274,
    46,
    16
   ]
@@ -229,7 +229,7 @@
    "key": "ninh-binh/phat-diem",
    "name": "Nhà thờ đá Phát Diệm",
    "row": "back",
-   "pos": 7
+   "pos": 10
   },
   {
    "key": "ninh-binh/xe-dien",
@@ -283,7 +283,7 @@
    "key": "ninh-binh/de-nui",
    "name": "Quán dê núi",
    "row": "front",
-   "pos": 2
+   "pos": 0
   },
   {
    "key": "ninh-binh/den-dinh",
@@ -301,7 +301,7 @@
    "key": "ninh-binh/thung-nham",
    "name": "Vườn chim Thung Nham",
    "row": "back",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "ninh-binh/ben-thuyen",
@@ -331,7 +331,7 @@
    "key": "ninh-binh/thuyen-tam-coc",
    "name": "Thuyền chèo chân Tam Cốc",
    "row": "front",
-   "pos": 0
+   "pos": 2
   },
   {
    "key": "ninh-binh/ga",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "ninh-binh/bg-karst-1",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-karst-2",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-song-sao-khe",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-lua-tam-coc",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-karst-hang",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-thuyen-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-tre",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-nui-ma-yen",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-binh/bg-karst-3",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

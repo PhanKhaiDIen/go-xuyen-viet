@@ -4,206 +4,206 @@
   "quang-ngai/ruong-mia": [
    0,
    0,
-   48,
-   50
+   60,
+   62
   ],
   "quang-ngai/son-my": [
-   50,
+   62,
    0,
-   60,
-   42
+   76,
+   54
   ],
   "quang-ngai/guong-nuoc": [
-   112,
+   140,
    0,
-   64,
-   42
-  ],
-  "quang-ngai/tau-cau-muc": [
-   178,
-   0,
-   64,
-   38
+   80,
+   54
   ],
   "quang-ngai/chua-hang": [
-   244,
+   222,
    0,
-   60,
-   38
+   76,
+   48
   ],
   "quang-ngai/chua-hang-ly-son": [
-   306,
+   300,
    0,
-   64,
-   38
+   80,
+   48
+  ],
+  "quang-ngai/tau-cau-muc": [
+   382,
+   0,
+   80,
+   46
   ],
   "quang-ngai/vach-da-nui-lua": [
-   372,
    0,
-   60,
-   38
+   64,
+   76,
+   46
   ],
   "quang-ngai/vuon-que": [
-   434,
-   0,
-   48,
-   36
+   78,
+   64,
+   60,
+   44
   ],
   "quang-ngai/quan-don": [
-   0,
-   52,
-   52,
-   34
+   140,
+   64,
+   66,
+   42
   ],
   "quang-ngai/mieng-nui-lua": [
-   54,
-   52,
+   208,
    64,
-   24
+   80,
+   30
   ],
   "quang-ngai/mo-chum-sa-huynh": [
-   120,
-   52,
-   48,
-   24
-  ],
-  "quang-ngai/xe-cong-nong": [
-   170,
-   52,
-   48,
-   24
+   290,
+   64,
+   60,
+   30
   ],
   "quang-ngai/ben-tau-ra-dao": [
-   220,
-   52,
+   352,
    64,
+   80,
+   30
+  ],
+  "quang-ngai/xe-cong-nong": [
+   434,
+   64,
+   58,
+   28
+  ],
+  "quang-ngai/bg-nui-truong-son-qng": [
+   0,
+   112,
+   126,
+   26
+  ],
+  "quang-ngai/bg-cang-xa-qng": [
+   128,
+   112,
+   110,
+   26
+  ],
+  "quang-ngai/ruong-toi": [
+   240,
+   112,
+   80,
    24
   ],
+  "quang-ngai/bg-may-qng": [
+   322,
+   112,
+   116,
+   24
+  ],
+  "quang-ngai/bg-dao-ly-son-xa": [
+   0,
+   140,
+   116,
+   22
+  ],
   "quang-ngai/muc-cau": [
-   286,
-   52,
-   40,
+   118,
+   140,
+   42,
    20
   ],
-  "quang-ngai/rong-bien": [
-   328,
-   52,
+  "quang-ngai/bo-que": [
+   162,
+   140,
    44,
    20
   ],
+  "quang-ngai/rong-bien": [
+   208,
+   140,
+   46,
+   20
+  ],
   "quang-ngai/duong-phen": [
-   374,
-   52,
+   256,
+   140,
    22,
    20
   ],
   "quang-ngai/phao-luoi": [
-   398,
-   52,
+   280,
+   140,
    36,
    20
   ],
   "quang-ngai/ca-bong": [
-   436,
-   52,
-   32,
+   318,
+   140,
+   34,
    20
   ],
   "quang-ngai/dua-hau": [
-   470,
-   52,
+   354,
+   140,
    36,
    20
   ],
   "quang-ngai/toi-ly-son": [
-   0,
-   88,
+   392,
+   140,
    34,
    20
   ],
-  "quang-ngai/bg-nui-truong-son-qng": [
-   36,
-   88,
+  "quang-ngai/bg-nui-thien-an-xa": [
+   0,
+   164,
    100,
    20
-  ],
-  "quang-ngai/bg-cang-xa-qng": [
-   138,
-   88,
-   88,
-   20
-  ],
-  "quang-ngai/bg-may-qng": [
-   228,
-   88,
-   92,
-   20
-  ],
-  "quang-ngai/bo-que": [
-   322,
-   88,
-   36,
-   18
-  ],
-  "quang-ngai/ruong-toi": [
-   360,
-   88,
-   64,
-   18
-  ],
-  "quang-ngai/bg-dao-ly-son-xa": [
-   0,
-   110,
-   92,
-   18
-  ],
-  "quang-ngai/keo-guong": [
-   94,
-   110,
-   28,
-   16
-  ],
-  "quang-ngai/bg-nui-thien-an-xa": [
-   124,
-   110,
-   80,
-   16
   ],
   "quang-ngai/bg-song-tra-khuc": [
-   206,
-   110,
-   100,
-   14
+   102,
+   164,
+   126,
+   18
   ],
   "quang-ngai/bg-ruong-qng": [
-   308,
-   110,
-   92,
-   14
+   230,
+   164,
+   116,
+   18
   ],
   "quang-ngai/ghe-do": [
-   402,
-   110,
+   348,
+   164,
+   36,
+   16
+  ],
+  "quang-ngai/keo-guong": [
+   386,
+   164,
    28,
-   12
+   16
   ],
   "quang-ngai/ghe-danh-ca": [
-   432,
-   110,
-   48,
-   12
+   416,
+   164,
+   60,
+   16
   ],
   "quang-ngai/bg-bien-qng": [
    0,
-   130,
-   100,
-   12
+   186,
+   126,
+   14
   ],
   "quang-ngai/bg-lang-qng": [
-   102,
-   130,
-   72,
-   12
+   128,
+   186,
+   90,
+   14
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "quang-ngai/bg-dao-ly-son-xa",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-bien-qng",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-song-tra-khuc",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-nui-thien-an-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-nui-truong-son-qng",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-ruong-qng",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-cang-xa-qng",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-may-qng",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "quang-ngai/bg-lang-qng",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

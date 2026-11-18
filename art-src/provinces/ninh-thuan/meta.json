@@ -4,204 +4,204 @@
   "ninh-thuan/po-klong": [
    0,
    0,
-   60,
-   66
+   76,
+   84
   ],
   "ninh-thuan/thap-po-rome": [
-   62,
+   78,
    0,
-   56,
-   62
+   70,
+   76
   ],
   "ninh-thuan/xuong-rong": [
-   120,
+   150,
    0,
-   52,
-   38
+   66,
+   48
   ],
   "ninh-thuan/lang-det": [
-   174,
+   218,
    0,
-   56,
-   34
+   70,
+   44
   ],
   "ninh-thuan/bg-dien-gio-xa": [
-   232,
+   290,
    0,
-   80,
-   34
+   100,
+   42
   ],
   "ninh-thuan/nha-cham": [
-   314,
+   392,
    0,
-   60,
-   32
+   76,
+   40
   ],
   "ninh-thuan/lang-gom-bau-truc": [
-   376,
    0,
-   60,
-   32
+   86,
+   76,
+   40
   ],
   "ninh-thuan/trai-de": [
-   438,
-   0,
-   60,
-   32
-  ],
-  "ninh-thuan/vuon-tao": [
-   0,
-   68,
-   60,
-   30
+   78,
+   86,
+   76,
+   38
   ],
   "ninh-thuan/bg-nui-da-nt": [
-   62,
-   68,
-   92,
-   30
+   156,
+   86,
+   116,
+   38
+  ],
+  "ninh-thuan/vuon-tao": [
+   274,
+   86,
+   76,
+   36
   ],
   "ninh-thuan/dong-cuu": [
-   156,
-   68,
-   60,
+   352,
+   86,
+   74,
+   36
+  ],
+  "ninh-thuan/vuon-nho": [
+   428,
+   86,
+   80,
+   32
+  ],
+  "ninh-thuan/bg-thap-cham-xa": [
+   0,
+   128,
+   76,
+   30
+  ],
+  "ninh-thuan/ruong-muoi-ca-na": [
+   78,
+   128,
+   80,
    28
   ],
   "ninh-thuan/xe-bo": [
+   160,
+   128,
+   56,
+   28
+  ],
+  "ninh-thuan/dien-mat-troi": [
    218,
-   68,
-   52,
+   128,
+   80,
+   28
+  ],
+  "ninh-thuan/bg-vinh-vinh-hy": [
+   300,
+   128,
+   110,
+   28
+  ],
+  "ninh-thuan/gom-cham": [
+   412,
+   128,
+   40,
    26
   ],
-  "ninh-thuan/vuon-nho": [
-   272,
-   68,
-   64,
-   26
+  "ninh-thuan/trong-ginang": [
+   454,
+   128,
+   40,
+   24
   ],
   "ninh-thuan/chau-xuong-rong": [
-   338,
-   68,
+   0,
+   160,
    20,
    24
   ],
   "ninh-thuan/de-nuong": [
-   360,
-   68,
+   22,
+   160,
    26,
    24
-  ],
-  "ninh-thuan/bg-vinh-vinh-hy": [
-   388,
-   68,
-   92,
-   24
-  ],
-  "ninh-thuan/bg-thap-cham-xa": [
-   0,
-   100,
-   60,
-   24
-  ],
-  "ninh-thuan/ruong-muoi-ca-na": [
-   62,
-   100,
-   64,
-   22
-  ],
-  "ninh-thuan/dien-mat-troi": [
-   128,
-   100,
-   64,
-   22
   ],
   "ninh-thuan/ruou-vang": [
-   194,
-   100,
-   28,
-   22
-  ],
-  "ninh-thuan/bg-may-nt": [
-   224,
-   100,
-   92,
-   22
-  ],
-  "ninh-thuan/trong-ginang": [
-   318,
-   100,
-   32,
-   20
-  ],
-  "ninh-thuan/bao-muoi": [
-   352,
-   100,
-   36,
-   20
-  ],
-  "ninh-thuan/cuu-con": [
-   390,
-   100,
-   26,
-   20
-  ],
-  "ninh-thuan/gom-cham": [
-   418,
-   100,
-   32,
-   20
-  ],
-  "ninh-thuan/nho-tim": [
-   452,
-   100,
-   34,
-   20
+   50,
+   160,
+   30,
+   24
   ],
   "ninh-thuan/bg-doi-cat-nt": [
-   0,
-   126,
-   92,
-   20
-  ],
-  "ninh-thuan/bg-bien-ca-na": [
-   94,
-   126,
-   100,
-   20
+   82,
+   160,
+   112,
+   24
   ],
   "ninh-thuan/bg-dong-co-kho": [
    196,
-   126,
-   92,
-   20
+   160,
+   116,
+   24
+  ],
+  "ninh-thuan/bg-may-nt": [
+   314,
+   160,
+   102,
+   24
   ],
   "ninh-thuan/bg-song-dinh": [
-   290,
-   126,
-   92,
-   20
-  ],
-  "ninh-thuan/tao-xanh": [
-   384,
-   126,
-   32,
-   18
+   0,
+   186,
+   116,
+   24
   ],
   "ninh-thuan/tho-cam": [
-   418,
-   126,
-   28,
-   18
+   118,
+   186,
+   36,
+   22
   ],
   "ninh-thuan/ao-tom": [
-   448,
-   126,
-   64,
-   18
+   156,
+   186,
+   80,
+   22
+  ],
+  "ninh-thuan/tao-xanh": [
+   238,
+   186,
+   38,
+   20
+  ],
+  "ninh-thuan/bao-muoi": [
+   278,
+   186,
+   38,
+   20
+  ],
+  "ninh-thuan/cuu-con": [
+   318,
+   186,
+   26,
+   20
+  ],
+  "ninh-thuan/nho-tim": [
+   346,
+   186,
+   34,
+   20
+  ],
+  "ninh-thuan/bg-bien-ca-na": [
+   382,
+   186,
+   108,
+   20
   ],
   "ninh-thuan/ca-com": [
    0,
-   148,
+   212,
    38,
    16
   ]
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "ninh-thuan/bg-vinh-vinh-hy",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-doi-cat-nt",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-nui-da-nt",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-bien-ca-na",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-dong-co-kho",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-dien-gio-xa",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-thap-cham-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-may-nt",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ninh-thuan/bg-song-dinh",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

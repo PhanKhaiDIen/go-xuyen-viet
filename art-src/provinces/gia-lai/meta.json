@@ -10,200 +10,200 @@
   "gia-lai/thap-nuoc-gl": [
    38,
    0,
-   38,
-   68
+   48,
+   86
+  ],
+  "gia-lai/nha-mo": [
+   88,
+   0,
+   76,
+   50
+  ],
+  "gia-lai/nha-may-duong": [
+   166,
+   0,
+   76,
+   48
+  ],
+  "gia-lai/quan-pho-kho": [
+   244,
+   0,
+   70,
+   46
+  ],
+  "gia-lai/rung-cao-su": [
+   316,
+   0,
+   66,
+   46
+  ],
+  "gia-lai/ben-bien-ho": [
+   384,
+   0,
+   76,
+   46
+  ],
+  "gia-lai/tram-cong-chieng": [
+   0,
+   94,
+   76,
+   44
+  ],
+  "gia-lai/say-cao-su": [
+   78,
+   94,
+   76,
+   44
   ],
   "gia-lai/tuong-nha-mo": [
-   78,
-   0,
+   156,
+   94,
    22,
    44
   ],
-  "gia-lai/nha-mo": [
-   102,
-   0,
-   60,
-   40
-  ],
-  "gia-lai/rung-cao-su": [
-   164,
-   0,
-   52,
-   38
-  ],
-  "gia-lai/nha-may-duong": [
-   218,
-   0,
-   60,
-   38
-  ],
-  "gia-lai/tram-cong-chieng": [
-   280,
-   0,
-   60,
-   36
-  ],
-  "gia-lai/quan-pho-kho": [
-   342,
-   0,
-   56,
-   36
-  ],
-  "gia-lai/ben-bien-ho": [
-   400,
-   0,
-   60,
-   36
-  ],
   "gia-lai/cho-pleiku": [
-   0,
-   94,
-   64,
-   36
-  ],
-  "gia-lai/say-cao-su": [
-   66,
-   94,
-   60,
-   34
-  ],
-  "gia-lai/bg-dong-cao-su-xa": [
-   128,
-   94,
-   88,
-   34
-  ],
-  "gia-lai/nui-dang-ya": [
-   218,
-   94,
-   64,
-   32
-  ],
-  "gia-lai/bg-thanh-pho-pleiku": [
-   284,
+   180,
    94,
    80,
-   30
+   44
+  ],
+  "gia-lai/nui-dang-ya": [
+   262,
+   94,
+   80,
+   42
+  ],
+  "gia-lai/bg-dong-cao-su-xa": [
+   344,
+   94,
+   98,
+   36
+  ],
+  "gia-lai/bg-thanh-pho-pleiku": [
+   0,
+   140,
+   100,
+   36
+  ],
+  "gia-lai/bg-cot-dien-gio": [
+   102,
+   140,
+   76,
+   34
+  ],
+  "gia-lai/bui-da-quy": [
+   180,
+   140,
+   76,
+   32
+  ],
+  "gia-lai/bg-nui-lua-xa": [
+   258,
+   140,
+   116,
+   32
   ],
   "gia-lai/khen-bau": [
-   366,
-   94,
+   376,
+   140,
    16,
    28
   ],
+  "gia-lai/bo-rong": [
+   394,
+   140,
+   56,
+   28
+  ],
   "gia-lai/bo-mia": [
-   384,
-   94,
+   452,
+   140,
    30,
    28
   ],
+  "gia-lai/xe-cong-nong": [
+   0,
+   178,
+   56,
+   28
+  ],
+  "gia-lai/cong-chieng": [
+   58,
+   178,
+   48,
+   28
+  ],
   "gia-lai/bg-cao-nguyen-pleiku": [
-   416,
-   94,
+   108,
+   178,
    92,
    28
   ],
   "gia-lai/bg-doi-da-quy": [
-   0,
-   132,
+   202,
+   178,
    84,
    28
   ],
-  "gia-lai/bg-cot-dien-gio": [
-   86,
-   132,
-   60,
-   28
-  ],
-  "gia-lai/bui-da-quy": [
-   148,
-   132,
-   60,
-   26
-  ],
-  "gia-lai/cong-chieng": [
-   210,
-   132,
-   44,
-   26
-  ],
-  "gia-lai/bg-nui-lua-xa": [
-   256,
-   132,
-   92,
-   26
-  ],
   "gia-lai/cay-cao-su": [
-   350,
-   132,
+   288,
+   178,
    28,
    24
   ],
-  "gia-lai/bo-rong": [
-   380,
-   132,
-   48,
-   24
-  ],
-  "gia-lai/xe-cong-nong": [
-   430,
-   132,
-   48,
-   24
-  ],
   "gia-lai/trong-gl": [
-   0,
-   162,
+   318,
+   178,
    36,
    24
   ],
+  "gia-lai/pho-kho": [
+   356,
+   178,
+   48,
+   24
+  ],
+  "gia-lai/dien-mat-troi": [
+   406,
+   178,
+   80,
+   24
+  ],
   "gia-lai/bg-bien-ho-xa": [
-   38,
-   162,
+   0,
+   208,
    84,
    24
   ],
   "gia-lai/bg-song-ba": [
-   124,
-   162,
-   92,
+   86,
+   208,
+   96,
    24
   ],
   "gia-lai/bg-may-gl": [
-   218,
-   162,
-   92,
+   184,
+   208,
+   96,
    24
   ],
   "gia-lai/bo-mot-nang": [
-   312,
-   162,
-   36,
+   282,
+   208,
+   38,
    20
   ],
   "gia-lai/bap-nuong": [
-   350,
-   162,
+   322,
+   208,
    26,
    20
   ],
-  "gia-lai/pho-kho": [
-   378,
-   162,
-   40,
-   20
-  ],
   "gia-lai/banh-can": [
-   420,
-   162,
+   350,
+   208,
    30,
    20
-  ],
-  "gia-lai/dien-mat-troi": [
-   0,
-   188,
-   64,
-   18
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "gia-lai/bg-bien-ho-xa",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-nui-lua-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-dong-cao-su-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-cao-nguyen-pleiku",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-thanh-pho-pleiku",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-doi-da-quy",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-song-ba",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-may-gl",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "gia-lai/bg-cot-dien-gio",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

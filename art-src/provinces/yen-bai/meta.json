@@ -4,206 +4,206 @@
   "yen-bai/doi-que": [
    0,
    0,
-   48,
-   56
+   60,
+   70
   ],
   "yen-bai/choi-canh-lua": [
-   50,
+   62,
    0,
-   38,
-   52
+   48,
+   66
   ],
   "yen-bai/ruong-mu-cang-chai": [
-   90,
+   112,
    0,
-   64,
-   48
-  ],
-  "yen-bai/con-nuoc": [
-   156,
-   0,
-   60,
-   44
+   80,
+   60
   ],
   "yen-bai/nha-van-hoa-thai": [
-   218,
+   194,
    0,
-   60,
-   44
+   76,
+   56
+  ],
+  "yen-bai/con-nuoc": [
+   272,
+   0,
+   76,
+   54
   ],
   "yen-bai/nha-san-thai": [
-   280,
+   350,
    0,
-   64,
-   44
+   80,
+   54
   ],
   "yen-bai/cay-pomu-yb": [
-   346,
+   432,
    0,
-   52,
-   42
+   66,
+   52
   ],
   "yen-bai/kho-lua": [
-   400,
    0,
-   52,
-   42
+   72,
+   66,
+   52
   ],
   "yen-bai/deo-khau-pha": [
-   0,
-   58,
-   64,
-   42
+   68,
+   72,
+   80,
+   52
   ],
   "yen-bai/du-luon": [
+   150,
+   72,
    66,
-   58,
-   52,
-   38
+   48
   ],
   "yen-bai/dap-thac-ba": [
-   120,
-   58,
-   64,
-   36
+   218,
+   72,
+   80,
+   44
   ],
   "yen-bai/bg-deo-xa-yb": [
-   186,
-   58,
-   88,
-   32
-  ],
-  "yen-bai/bg-doi-que-xa": [
-   276,
-   58,
-   80,
-   30
-  ],
-  "yen-bai/gui-lua": [
-   358,
-   58,
-   30,
-   28
+   300,
+   72,
+   110,
+   40
   ],
   "yen-bai/ben-thac-ba": [
-   390,
-   58,
-   64,
-   28
-  ],
-  "yen-bai/lo-say-que": [
-   456,
-   58,
-   56,
-   28
+   412,
+   72,
+   80,
+   36
   ],
   "yen-bai/bg-ruong-xa": [
    0,
-   102,
-   100,
-   28
+   126,
+   126,
+   36
   ],
   "yen-bai/bg-nui-yb": [
-   102,
-   102,
+   128,
+   126,
+   126,
+   36
+  ],
+  "yen-bai/bg-doi-que-xa": [
+   256,
+   126,
    100,
+   36
+  ],
+  "yen-bai/lo-say-que": [
+   358,
+   126,
+   70,
+   34
+  ],
+  "yen-bai/khan-pieu": [
+   430,
+   126,
+   54,
+   32
+  ],
+  "yen-bai/bg-du-xa": [
+   0,
+   164,
+   76,
+   32
+  ],
+  "yen-bai/bg-ban-thai": [
+   78,
+   164,
+   90,
+   30
+  ],
+  "yen-bai/tao-meo": [
+   170,
+   164,
+   52,
+   28
+  ],
+  "yen-bai/gui-lua": [
+   224,
+   164,
+   30,
+   28
+  ],
+  "yen-bai/trau-dam": [
+   256,
+   164,
+   58,
    28
   ],
   "yen-bai/bg-ho-thac-ba": [
-   204,
+   316,
+   164,
    102,
-   100,
    28
   ],
   "yen-bai/bg-may-yb": [
-   306,
-   102,
+   420,
+   164,
    92,
    28
   ],
-  "yen-bai/khan-pieu": [
-   400,
-   102,
-   44,
-   26
-  ],
-  "yen-bai/bg-du-xa": [
-   446,
-   102,
-   60,
-   26
-  ],
-  "yen-bai/tao-meo": [
+  "yen-bai/mat-ong": [
    0,
-   132,
+   198,
    44,
    24
   ],
-  "yen-bai/trau-dam": [
+  "yen-bai/bo-que": [
    46,
-   132,
-   48,
+   198,
+   54,
    24
   ],
   "yen-bai/com-tu-le": [
-   96,
-   132,
+   102,
+   198,
    26,
    24
   ],
   "yen-bai/bg-muong-lo": [
-   124,
-   132,
+   130,
+   198,
    84,
    24
   ],
-  "yen-bai/bg-ban-thai": [
-   210,
-   132,
-   72,
-   24
-  ],
   "yen-bai/ruong-ma": [
-   284,
-   132,
+   216,
+   198,
    50,
    20
   ],
-  "yen-bai/mat-ong": [
-   336,
-   132,
-   36,
-   20
-  ],
-  "yen-bai/bo-que": [
-   374,
-   132,
-   44,
-   20
-  ],
   "yen-bai/lua-phoi": [
-   420,
-   132,
-   48,
-   18
+   268,
+   198,
+   58,
+   20
   ],
   "yen-bai/con-dao-cat": [
-   470,
-   132,
-   32,
-   16
+   328,
+   198,
+   40,
+   20
   ],
   "yen-bai/ca-suoi": [
-   0,
-   158,
-   32,
-   16
+   370,
+   198,
+   40,
+   20
   ],
   "yen-bai/non-thai": [
-   34,
-   158,
-   32,
-   16
+   412,
+   198,
+   40,
+   20
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "yen-bai/bg-ruong-xa",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-nui-yb",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-ho-thac-ba",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-du-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-muong-lo",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-may-yb",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-ban-thai",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-deo-xa-yb",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "yen-bai/bg-doi-que-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

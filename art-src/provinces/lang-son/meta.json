@@ -4,206 +4,206 @@
   "lang-son/khach-san-bien-gioi": [
    0,
    0,
-   44,
-   80
+   52,
+   92
   ],
   "lang-son/cot-co-ls": [
-   46,
+   54,
    0,
-   60,
-   70
+   76,
+   88
   ],
   "lang-son/nha-pho": [
-   108,
+   132,
    0,
-   30,
-   68
+   36,
+   86
   ],
   "lang-son/thong-mau-son": [
-   140,
+   170,
    0,
-   48,
-   54
+   60,
+   68
   ],
   "lang-son/lo-tinh-dau-hoi": [
-   190,
+   232,
    0,
-   56,
-   48
+   70,
+   58
   ],
   "lang-son/cay-hoi": [
-   248,
+   304,
    0,
-   52,
-   44
-  ],
-  "lang-son/cho-trung-tam": [
-   302,
-   0,
-   64,
-   42
+   66,
+   56
   ],
   "lang-son/bg-mau-son": [
-   368,
+   372,
    0,
-   100,
-   42
+   126,
+   54
+  ],
+  "lang-son/cho-trung-tam": [
+   0,
+   94,
+   80,
+   52
   ],
   "lang-son/dao-phai": [
-   0,
    82,
-   52,
-   38
-  ],
-  "lang-son/kho-hang": [
-   54,
-   82,
-   64,
-   36
+   94,
+   66,
+   46
   ],
   "lang-son/biet-thu-mau-son": [
-   120,
-   82,
-   56,
+   150,
+   94,
+   70,
+   46
+  ],
+  "lang-son/kho-hang": [
+   222,
+   94,
+   80,
+   44
+  ],
+  "lang-son/bg-karst-ls": [
+   304,
+   94,
+   110,
+   40
+  ],
+  "lang-son/bg-thanh-pho-ls": [
+   0,
+   148,
+   110,
+   40
+  ],
+  "lang-son/cua-khau-huu-nghi": [
+   112,
+   148,
+   80,
+   38
+  ],
+  "lang-son/cho-dem": [
+   194,
+   148,
+   80,
+   36
+  ],
+  "lang-son/xe-container": [
+   276,
+   148,
+   66,
    36
   ],
   "lang-son/bg-deo-chi-lang": [
-   178,
-   82,
+   344,
+   148,
    82,
    36
   ],
-  "lang-son/xe-ba-gac": [
-   262,
+  "lang-son/bg-rung-hoi-xa": [
+   428,
+   148,
    82,
+   36
+  ],
+  "lang-son/ben-xe": [
+   0,
+   190,
+   80,
+   34
+  ],
+  "lang-son/thung-hang": [
+   82,
+   190,
+   50,
+   32
+  ],
+  "lang-son/xe-ba-gac": [
+   134,
+   190,
    52,
    32
   ],
-  "lang-son/bg-karst-ls": [
-   316,
-   82,
-   88,
+  "lang-son/lon-quay": [
+   188,
+   190,
+   50,
    32
   ],
-  "lang-son/bg-thanh-pho-ls": [
-   406,
-   82,
-   88,
-   32
-  ],
-  "lang-son/bg-rung-hoi-xa": [
-   0,
-   122,
-   72,
-   32
-  ],
-  "lang-son/cua-khau-huu-nghi": [
-   74,
-   122,
-   64,
+  "lang-son/bg-doi-bien-gioi": [
+   240,
+   190,
+   110,
    30
   ],
-  "lang-son/cho-dem": [
-   140,
-   122,
-   64,
-   30
+  "lang-son/na-chi-lang": [
+   352,
+   190,
+   52,
+   28
   ],
   "lang-son/can-hang": [
-   206,
-   122,
+   406,
+   190,
    32,
    28
   ],
-  "lang-son/ben-xe": [
-   240,
-   122,
-   64,
+  "lang-son/pho-chua": [
+   440,
+   190,
+   46,
    28
   ],
-  "lang-son/xe-container": [
-   306,
-   122,
+  "lang-son/ao-cham": [
+   0,
+   226,
    52,
    28
   ],
-  "lang-son/lon-quay": [
-   360,
-   122,
-   44,
+  "lang-son/bg-may-ls": [
+   54,
+   226,
+   100,
    28
   ],
-  "lang-son/thung-hang": [
-   406,
-   122,
-   40,
-   26
-  ],
-  "lang-son/pho-chua": [
-   448,
-   122,
-   40,
-   26
-  ],
-  "lang-son/bg-may-ls": [
-   0,
+  "lang-son/hat-de-ls": [
    156,
-   92,
+   226,
+   50,
    26
-  ],
-  "lang-son/na-chi-lang": [
-   94,
-   156,
-   44,
-   24
   ],
   "lang-son/ruou-mau-son": [
-   140,
-   156,
-   36,
+   208,
+   226,
+   38,
    24
   ],
-  "lang-son/ao-cham": [
-   178,
-   156,
-   44,
+  "lang-son/bao-hoi": [
+   248,
+   226,
+   48,
    24
   ],
   "lang-son/khau-nhuc": [
-   224,
-   156,
+   298,
+   226,
    34,
    24
   ],
   "lang-son/bg-song-ky-cung": [
-   260,
-   156,
+   334,
+   226,
    88,
    24
-  ],
-  "lang-son/bg-doi-bien-gioi": [
-   350,
-   156,
-   88,
-   24
-  ],
-  "lang-son/bao-hoi": [
-   440,
-   156,
-   44,
-   22
-  ],
-  "lang-son/hat-de-ls": [
-   0,
-   184,
-   40,
-   20
   ],
   "lang-son/bg-da-vong-phu": [
-   42,
-   184,
-   48,
-   20
+   424,
+   226,
+   60,
+   24
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "lang-son/bg-mau-son",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-karst-ls",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-song-ky-cung",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-thanh-pho-ls",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-deo-chi-lang",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-doi-bien-gioi",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-rung-hoi-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-may-ls",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "lang-son/bg-da-vong-phu",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

@@ -74,7 +74,7 @@
    "sheet": "r1",
    "cell": 0,
    "row": "back",
-   "pos": 7,
+   "pos": 9,
    "h": 30,
    "w": 32
   },
@@ -154,7 +154,7 @@
    "sheet": "b",
    "cell": 0,
    "row": "back",
-   "pos": 9,
+   "pos": 7,
    "h": 18,
    "w": 30
   },
@@ -174,7 +174,7 @@
    "sheet": "r1",
    "cell": 1,
    "row": "back",
-   "pos": 2,
+   "pos": 0,
    "h": 26,
    "w": 32
   },
@@ -254,7 +254,7 @@
    "sheet": "a",
    "cell": 0,
    "row": "back",
-   "pos": 0,
+   "pos": 2,
    "h": 32,
    "w": 26
   },

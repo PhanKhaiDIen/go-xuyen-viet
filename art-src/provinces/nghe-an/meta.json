@@ -4,206 +4,206 @@
   "nghe-an/quang-truong-hcm-vinh": [
    0,
    0,
-   38,
-   84
+   42,
+   92
   ],
   "nghe-an/rung-pu-mat": [
-   40,
+   44,
    0,
-   52,
-   46
+   66,
+   56
   ],
   "nghe-an/thanh-co-vinh": [
-   94,
+   112,
    0,
-   64,
-   44
+   80,
+   54
   ],
   "nghe-an/kim-lien": [
-   160,
+   194,
    0,
-   64,
-   42
+   80,
+   52
+  ],
+  "nghe-an/nha-san-thai-na": [
+   276,
+   0,
+   76,
+   48
+  ],
+  "nghe-an/nha-may-bia": [
+   354,
+   0,
+   76,
+   44
+  ],
+  "nghe-an/cot-co-cua-lo": [
+   432,
+   0,
+   40,
+   44
+  ],
+  "nghe-an/san-khau-vi-giam": [
+   0,
+   94,
+   76,
+   40
+  ],
+  "nghe-an/xuong-dong": [
+   78,
+   94,
+   70,
+   40
   ],
   "nghe-an/cot-den-lang": [
-   226,
-   0,
+   150,
+   94,
    20,
    40
   ],
-  "nghe-an/nha-san-thai-na": [
-   248,
-   0,
-   60,
-   38
-  ],
-  "nghe-an/nha-may-bia": [
-   310,
-   0,
-   60,
+  "nghe-an/doi-che-thanh-chuong": [
+   172,
+   94,
+   80,
    36
   ],
-  "nghe-an/cot-co-cua-lo": [
-   372,
-   0,
-   32,
-   34
-  ],
-  "nghe-an/san-khau-vi-giam": [
-   406,
-   0,
-   60,
-   32
-  ],
-  "nghe-an/xuong-dong": [
-   0,
-   86,
-   56,
-   32
-  ],
   "nghe-an/nha-tranh": [
-   58,
-   86,
-   60,
+   254,
+   94,
+   76,
+   36
+  ],
+  "nghe-an/bg-rung-na": [
+   332,
+   94,
+   110,
    30
   ],
   "nghe-an/cam-vinh": [
-   120,
-   86,
-   40,
+   444,
+   94,
+   42,
    28
-  ],
-  "nghe-an/doi-che-thanh-chuong": [
-   162,
-   86,
-   64,
-   28
-  ],
-  "nghe-an/bep-rom": [
-   228,
-   86,
-   40,
-   24
   ],
   "nghe-an/tuong-nam-dan": [
-   270,
-   86,
-   36,
-   24
+   0,
+   136,
+   44,
+   28
   ],
   "nghe-an/chao-luon": [
-   308,
-   86,
-   40,
-   24
-  ],
-  "nghe-an/bg-rung-na": [
-   350,
-   86,
-   88,
-   24
+   46,
+   136,
+   50,
+   28
   ],
   "nghe-an/ganh-nuoc": [
-   440,
-   86,
-   36,
-   22
+   98,
+   136,
+   46,
+   26
   ],
   "nghe-an/trau-cay": [
-   0,
-   120,
-   48,
-   22
-  ],
-  "nghe-an/bg-lang-sen": [
-   50,
-   120,
-   80,
-   22
+   146,
+   136,
+   60,
+   26
   ],
   "nghe-an/ao-sen": [
-   132,
-   120,
-   64,
+   208,
+   136,
+   80,
+   26
+  ],
+  "nghe-an/ruong-lac": [
+   290,
+   136,
+   76,
+   26
+  ],
+  "nghe-an/bg-lang-sen": [
+   368,
+   136,
+   100,
+   26
+  ],
+  "nghe-an/bg-thanh-pho-vinh": [
+   0,
+   166,
+   100,
+   26
+  ],
+  "nghe-an/bep-rom": [
+   102,
+   166,
+   42,
+   24
+  ],
+  "nghe-an/bg-nui-dai-hue": [
+   146,
+   166,
+   116,
+   24
+  ],
+  "nghe-an/bg-doi-che-xa-na": [
+   264,
+   166,
+   110,
+   22
+  ],
+  "nghe-an/bg-ruong-na": [
+   376,
+   166,
+   116,
+   22
+  ],
+  "nghe-an/ga-chuc": [
+   0,
+   194,
+   40,
+   20
+  ],
+  "nghe-an/non-la": [
+   42,
+   194,
+   36,
+   20
+  ],
+  "nghe-an/keo-lac": [
+   80,
+   194,
+   48,
    20
   ],
   "nghe-an/me-xung": [
-   198,
-   120,
-   40,
+   130,
+   194,
+   44,
    20
-  ],
-  "nghe-an/ruong-lac": [
-   240,
-   120,
-   60,
-   20
-  ],
-  "nghe-an/bg-thanh-pho-vinh": [
-   302,
-   120,
-   80,
-   20
-  ],
-  "nghe-an/ga-chuc": [
-   384,
-   120,
-   36,
-   18
-  ],
-  "nghe-an/non-la": [
-   422,
-   120,
-   32,
-   18
-  ],
-  "nghe-an/keo-lac": [
-   456,
-   120,
-   40,
-   18
-  ],
-  "nghe-an/bg-nui-dai-hue": [
-   0,
-   144,
-   92,
-   18
-  ],
-  "nghe-an/bg-doi-che-xa-na": [
-   94,
-   144,
-   88,
-   18
-  ],
-  "nghe-an/bg-ruong-na": [
-   184,
-   144,
-   92,
-   18
   ],
   "nghe-an/bg-bien-cua-lo": [
-   278,
-   144,
-   100,
-   16
+   176,
+   194,
+   126,
+   20
   ],
   "nghe-an/bg-may-na": [
-   380,
-   144,
-   92,
-   16
+   304,
+   194,
+   116,
+   20
   ],
   "nghe-an/guot-moc": [
-   474,
-   144,
-   32,
-   12
+   422,
+   194,
+   40,
+   16
   ],
   "nghe-an/bg-song-lam": [
    0,
-   164,
-   100,
-   12
+   216,
+   126,
+   16
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "nghe-an/bg-nui-dai-hue",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-song-lam",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-bien-cua-lo",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-rung-na",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-doi-che-xa-na",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-ruong-na",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-lang-sen",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-thanh-pho-vinh",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "nghe-an/bg-may-na",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

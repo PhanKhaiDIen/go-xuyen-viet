@@ -4,205 +4,205 @@
   "ha-noi/tran-quoc": [
    0,
    0,
-   32,
-   74
+   40,
+   92
   ],
   "ha-noi/keangnam": [
-   34,
+   42,
    0,
-   32,
-   74
+   40,
+   92
   ],
   "ha-noi/cot-co": [
-   68,
+   84,
    0,
-   68,
-   70
+   86,
+   86
   ],
   "ha-noi/thap-rua": [
-   138,
+   172,
    0,
-   54,
-   68
+   68,
+   86
   ],
   "ha-noi/khue-van-cac": [
-   194,
+   242,
    0,
-   52,
-   64
+   64,
+   80
   ],
   "ha-noi/nha-tho-lon": [
-   248,
+   308,
    0,
-   52,
+   66,
+   78
+  ],
+  "ha-noi/nha-hat-lon": [
+   376,
+   0,
+   80,
    62
   ],
-  "ha-noi/nha-ong-hoa": [
-   302,
+  "ha-noi/mua-roi": [
    0,
+   94,
+   70,
+   60
+  ],
+  "ha-noi/mot-cot": [
+   72,
+   94,
+   66,
+   58
+  ],
+  "ha-noi/nha-ong-hoa": [
+   140,
+   94,
    30,
    52
   ],
-  "ha-noi/nha-hat-lon": [
-   334,
-   0,
-   64,
-   50
+  "ha-noi/bg-skyline": [
+   172,
+   94,
+   110,
+   52
+  ],
+  "ha-noi/bg-tap-the": [
+   284,
+   94,
+   80,
+   52
   ],
   "ha-noi/nha-ong": [
-   400,
-   0,
+   366,
+   94,
    28,
    48
   ],
-  "ha-noi/mua-roi": [
-   430,
-   0,
-   56,
+  "ha-noi/ca-phe-trung": [
+   396,
+   94,
+   50,
    48
   ],
-  "ha-noi/bg-tap-the": [
+  "ha-noi/doan-mon": [
    0,
-   76,
-   72,
+   156,
+   80,
    48
   ],
-  "ha-noi/mot-cot": [
-   74,
-   76,
-   52,
+  "ha-noi/bg-cot-dien": [
+   82,
+   156,
+   66,
+   48
+  ],
+  "ha-noi/lang-bac": [
+   150,
+   156,
+   70,
    46
   ],
+  "ha-noi/ga-ha-noi": [
+   222,
+   156,
+   80,
+   44
+  ],
+  "ha-noi/ma-may": [
+   304,
+   156,
+   56,
+   44
+  ],
   "ha-noi/bg-lieu": [
-   128,
-   76,
+   362,
+   156,
    48,
    44
   ],
   "ha-noi/bg-hoa-sua": [
-   178,
-   76,
+   412,
+   156,
    48,
    44
   ],
   "ha-noi/bg-thap-nuoc": [
-   228,
-   76,
+   462,
+   156,
    36,
    44
   ],
-  "ha-noi/bg-skyline": [
-   266,
-   76,
-   88,
+  "ha-noi/the-huc": [
+   0,
+   206,
+   80,
    42
   ],
+  "ha-noi/buu-dien": [
+   82,
+   206,
+   66,
+   40
+  ],
   "ha-noi/hang-ma": [
-   356,
-   76,
+   150,
+   206,
    48,
    40
   ],
-  "ha-noi/ca-phe-trung": [
-   406,
-   76,
-   40,
-   38
-  ],
-  "ha-noi/doan-mon": [
-   448,
-   76,
-   64,
-   38
-  ],
-  "ha-noi/lang-bac": [
-   0,
-   126,
-   56,
-   38
-  ],
-  "ha-noi/bg-cot-dien": [
-   58,
-   126,
-   52,
-   38
-  ],
-  "ha-noi/ga-ha-noi": [
-   112,
-   126,
-   64,
-   36
-  ],
   "ha-noi/pho": [
-   178,
-   126,
+   200,
+   206,
    42,
    36
   ],
-  "ha-noi/ma-may": [
-   222,
-   126,
-   44,
+  "ha-noi/mau-dich": [
+   244,
+   206,
+   52,
    36
   ],
-  "ha-noi/mau-dich": [
-   268,
-   126,
-   48,
-   34
-  ],
-  "ha-noi/the-huc": [
-   318,
-   126,
-   64,
-   34
-  ],
   "ha-noi/bg-cay-sau": [
-   384,
-   126,
-   84,
-   34
+   298,
+   206,
+   88,
+   36
   ],
-  "ha-noi/buu-dien": [
+  "ha-noi/cau-long-bien": [
+   388,
+   206,
+   70,
+   32
+  ],
+  "ha-noi/bg-mai-pho": [
    0,
-   166,
-   52,
+   250,
+   86,
    32
   ],
   "ha-noi/bia-hoi": [
-   54,
-   166,
+   88,
+   250,
    40,
    30
   ],
-  "ha-noi/bg-mai-pho": [
-   96,
-   166,
-   80,
-   30
-  ],
   "ha-noi/bg-long-bien": [
-   178,
-   166,
+   130,
+   250,
    58,
    28
   ],
   "ha-noi/xe-hoa": [
-   238,
-   166,
+   190,
+   250,
    38,
    26
   ],
   "ha-noi/bun-cha": [
-   278,
-   166,
+   230,
+   250,
    40,
-   26
-  ],
-  "ha-noi/cau-long-bien": [
-   320,
-   166,
-   56,
    26
   ]
  },
@@ -211,7 +211,7 @@
    "key": "ha-noi/nha-ong",
    "name": "Nhà ống phố cổ",
    "row": "front",
-   "pos": 1
+   "pos": 0
   },
   {
    "key": "ha-noi/ga-ha-noi",
@@ -223,7 +223,7 @@
    "key": "ha-noi/pho",
    "name": "Quán phở",
    "row": "front",
-   "pos": 2
+   "pos": 7
   },
   {
    "key": "ha-noi/buu-dien",
@@ -247,7 +247,7 @@
    "key": "ha-noi/ca-phe-trung",
    "name": "Cà phê trứng",
    "row": "front",
-   "pos": 4
+   "pos": 11
   },
   {
    "key": "ha-noi/tran-quoc",
@@ -271,7 +271,7 @@
    "key": "ha-noi/bia-hoi",
    "name": "Bia hơi vỉa hè",
    "row": "front",
-   "pos": 7
+   "pos": 2
   },
   {
    "key": "ha-noi/nha-hat-lon",
@@ -283,7 +283,7 @@
    "key": "ha-noi/nha-ong-hoa",
    "name": "Nhà ống hoa giấy",
    "row": "front",
-   "pos": 3
+   "pos": 9
   },
   {
    "key": "ha-noi/keangnam",
@@ -307,7 +307,7 @@
    "key": "ha-noi/bun-cha",
    "name": "Bún chả than hoa",
    "row": "front",
-   "pos": 9
+   "pos": 4
   },
   {
    "key": "ha-noi/nha-tho-lon",
@@ -331,7 +331,7 @@
    "key": "ha-noi/lang-bac",
    "name": "Lăng Chủ tịch Hồ Chí Minh",
    "row": "front",
-   "pos": 11
+   "pos": 3
   },
   {
    "key": "ha-noi/cot-co",
@@ -343,7 +343,7 @@
    "key": "ha-noi/cau-long-bien",
    "name": "Cầu Long Biên",
    "row": "front",
-   "pos": 0
+   "pos": 1
   },
   {
    "key": "ha-noi/the-huc",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "ha-noi/bg-skyline",
-   "x": 22,
+   "x": 28,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-tap-the",
-   "x": 62,
+   "x": 78,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-cay-sau",
-   "x": 100,
+   "x": 125,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-cot-dien",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-mai-pho",
-   "x": 160,
+   "x": 200,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-lieu",
-   "x": 196,
+   "x": 245,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-hoa-sua",
-   "x": 228,
+   "x": 285,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-thap-nuoc",
-   "x": 258,
+   "x": 322,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-noi/bg-long-bien",
-   "x": 300,
+   "x": 375,
    "dy": 0,
    "flip": false
   }

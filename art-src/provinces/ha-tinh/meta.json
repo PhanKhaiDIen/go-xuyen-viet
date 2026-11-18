@@ -4,206 +4,206 @@
   "ha-tinh/cot-dien-gio": [
    0,
    0,
-   36,
-   58
+   46,
+   74
   ],
   "ha-tinh/nga-ba-dong-loc": [
-   38,
+   48,
    0,
-   64,
-   42
+   80,
+   52
   ],
   "ha-tinh/lo-thep": [
-   104,
+   130,
    0,
-   52,
-   38
-  ],
-  "ha-tinh/vuon-buoi-phuc-trach": [
-   158,
-   0,
-   60,
-   36
+   66,
+   48
   ],
   "ha-tinh/cang-vung-ang": [
-   220,
+   198,
    0,
-   64,
-   36
+   80,
+   46
   ],
-  "ha-tinh/trai-huou": [
-   286,
+  "ha-tinh/vuon-buoi-phuc-trach": [
+   280,
    0,
-   60,
-   32
+   76,
+   44
   ],
   "ha-tinh/lo-cu-do": [
-   348,
+   358,
    0,
-   56,
-   32
+   70,
+   40
   ],
   "ha-tinh/nha-ruong-ht": [
-   406,
+   430,
    0,
+   76,
+   38
+  ],
+  "ha-tinh/trai-huou": [
+   0,
+   76,
+   76,
+   38
+  ],
+  "ha-tinh/bg-cang-xa": [
+   78,
+   76,
+   110,
+   36
+  ],
+  "ha-tinh/xe-tai": [
+   190,
+   76,
    60,
+   32
+  ],
+  "ha-tinh/cho-que": [
+   252,
+   76,
+   76,
+   32
+  ],
+  "ha-tinh/doi-sim": [
+   330,
+   76,
+   76,
+   30
+  ],
+  "ha-tinh/bg-nui-hong-linh": [
+   0,
+   116,
+   126,
    30
   ],
   "ha-tinh/cot-moc-km": [
-   468,
-   0,
+   128,
+   116,
    24,
-   28
-  ],
-  "ha-tinh/xe-tai": [
-   0,
-   60,
-   52,
-   28
-  ],
-  "ha-tinh/bg-cang-xa": [
-   54,
-   60,
-   88,
    28
   ],
   "ha-tinh/ram-vuong": [
-   144,
-   60,
-   44,
+   154,
+   116,
+   50,
+   28
+  ],
+  "ha-tinh/buoi": [
+   206,
+   116,
+   48,
+   28
+  ],
+  "ha-tinh/thien-cam": [
+   256,
+   116,
+   80,
    26
   ],
-  "ha-tinh/cho-que": [
-   190,
-   60,
-   60,
-   26
+  "ha-tinh/lang-chai": [
+   338,
+   116,
+   76,
+   24
   ],
   "ha-tinh/nhung-huou": [
-   252,
-   60,
+   416,
+   116,
    24,
    24
   ],
-  "ha-tinh/buoi": [
-   278,
-   60,
+  "ha-tinh/sim": [
+   442,
+   116,
+   44,
+   24
+  ],
+  "ha-tinh/ruou-ke-go": [
+   0,
+   148,
    40,
    24
   ],
-  "ha-tinh/doi-sim": [
-   320,
-   60,
-   60,
-   24
-  ],
-  "ha-tinh/bg-nui-hong-linh": [
-   382,
-   60,
-   100,
+  "ha-tinh/bg-ho-ke-go": [
+   42,
+   148,
+   110,
    24
   ],
   "ha-tinh/bg-may-ht": [
-   0,
-   90,
-   92,
+   154,
+   148,
+   98,
    24
   ],
+  "ha-tinh/muoi": [
+   254,
+   148,
+   46,
+   22
+  ],
+  "ha-tinh/keo-cu-do": [
+   302,
+   148,
+   50,
+   22
+  ],
+  "ha-tinh/bg-ruong-ht": [
+   354,
+   148,
+   116,
+   22
+  ],
+  "ha-tinh/bg-doi-cat": [
+   0,
+   174,
+   110,
+   22
+  ],
   "ha-tinh/thuyen-thien-cam": [
-   94,
-   90,
+   112,
+   174,
    36,
    20
   ],
-  "ha-tinh/lang-chai": [
-   132,
-   90,
-   60,
-   20
-  ],
-  "ha-tinh/sim": [
-   194,
-   90,
-   36,
+  "ha-tinh/ruong-muoi": [
+   150,
+   174,
+   80,
    20
   ],
   "ha-tinh/ca-kho": [
    232,
-   90,
+   174,
    32,
    20
-  ],
-  "ha-tinh/ruou-ke-go": [
-   266,
-   90,
-   32,
-   20
-  ],
-  "ha-tinh/thien-cam": [
-   300,
-   90,
-   64,
-   20
-  ],
-  "ha-tinh/muoi": [
-   366,
-   90,
-   36,
-   18
-  ],
-  "ha-tinh/keo-cu-do": [
-   404,
-   90,
-   40,
-   18
-  ],
-  "ha-tinh/bg-ruong-ht": [
-   0,
-   116,
-   92,
-   18
-  ],
-  "ha-tinh/bg-doi-cat": [
-   94,
-   116,
-   88,
-   18
-  ],
-  "ha-tinh/bg-ho-ke-go": [
-   184,
-   116,
-   88,
-   18
-  ],
-  "ha-tinh/ruong-muoi": [
-   274,
-   116,
-   64,
-   16
   ],
   "ha-tinh/bg-song-la": [
-   340,
+   266,
+   174,
    116,
-   92,
-   16
+   20
   ],
   "ha-tinh/ghe-nhua": [
-   434,
-   116,
-   40,
-   14
+   384,
+   174,
+   50,
+   18
   ],
   "ha-tinh/bg-lang-xa-ht": [
    0,
-   136,
-   72,
-   14
+   198,
+   90,
+   16
   ],
   "ha-tinh/bg-bien-ht": [
-   74,
-   136,
-   100,
-   10
+   92,
+   198,
+   126,
+   12
   ]
  },
  "buildings": [
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "ha-tinh/bg-nui-hong-linh",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-bien-ht",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-cang-xa",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-song-la",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-ruong-ht",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-doi-cat",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-ho-ke-go",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-may-ht",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "ha-tinh/bg-lang-xa-ht",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

@@ -4,206 +4,206 @@
   "dien-bien/thap-dieu-khien": [
    0,
    0,
-   34,
-   72
+   44,
+   90
   ],
   "dien-bien/cay-hoa-ban": [
-   36,
+   46,
    0,
-   48,
-   58
+   60,
+   72
   ],
   "dien-bien/tuong-dai-dbp": [
-   86,
+   108,
    0,
-   48,
-   54
+   60,
+   68
   ],
   "dien-bien/nha-may-xi-mang": [
-   136,
+   170,
    0,
-   52,
-   44
+   66,
+   54
   ],
   "dien-bien/hang-dong": [
-   190,
+   238,
    0,
-   60,
-   38
+   76,
+   46
   ],
   "dien-bien/vuon-mac-ca": [
-   252,
+   316,
    0,
-   60,
-   36
-  ],
-  "dien-bien/khung-cui-thai": [
-   314,
-   0,
-   44,
-   34
-  ],
-  "dien-bien/doi-xe-tang": [
-   360,
-   0,
-   60,
-   34
+   76,
+   44
   ],
   "dien-bien/bg-deo-pha-din": [
+   394,
    0,
-   74,
-   92,
-   34
+   116,
+   44
   ],
-  "dien-bien/xe-dap-tho": [
-   94,
-   74,
-   48,
-   32
+  "dien-bien/doi-xe-tang": [
+   0,
+   92,
+   76,
+   42
   ],
   "dien-bien/ruong-muong-thanh": [
-   144,
-   74,
-   64,
-   30
+   78,
+   92,
+   80,
+   38
+  ],
+  "dien-bien/khung-cui-thai": [
+   160,
+   92,
+   48,
+   36
   ],
   "dien-bien/bg-doi-a1-xa": [
    210,
-   74,
-   80,
-   30
-  ],
-  "dien-bien/thit-nuong": [
-   292,
-   74,
-   44,
-   28
-  ],
-  "dien-bien/bao-tang-dbp": [
-   338,
-   74,
-   64,
-   26
+   92,
+   96,
+   36
   ],
   "dien-bien/lan-trai": [
-   404,
-   74,
-   60,
-   26
+   308,
+   92,
+   76,
+   34
   ],
-  "dien-bien/gao-dien-bien": [
-   466,
-   74,
-   40,
-   26
+  "dien-bien/bao-tang-dbp": [
+   386,
+   92,
+   80,
+   32
   ],
   "dien-bien/san-phoi-lua": [
    0,
-   110,
-   64,
-   26
+   136,
+   80,
+   32
+  ],
+  "dien-bien/xe-dap-tho": [
+   82,
+   136,
+   50,
+   32
   ],
   "dien-bien/bg-long-chao": [
-   66,
-   110,
+   134,
+   136,
+   126,
+   32
+  ],
+  "dien-bien/bg-ban-thai": [
+   262,
+   136,
    100,
-   26
+   30
   ],
   "dien-bien/khan-pieu": [
-   168,
-   110,
-   40,
-   24
+   364,
+   136,
+   46,
+   28
   ],
   "dien-bien/mu-coi": [
+   412,
+   136,
+   50,
+   28
+  ],
+  "dien-bien/quang-ganh": [
+   0,
+   170,
+   50,
+   28
+  ],
+  "dien-bien/gao-dien-bien": [
+   52,
+   170,
+   46,
+   28
+  ],
+  "dien-bien/thit-nuong": [
+   100,
+   170,
+   46,
+   28
+  ],
+  "dien-bien/phao-co": [
+   148,
+   170,
+   60,
+   28
+  ],
+  "dien-bien/bg-rung-ban": [
    210,
-   110,
+   170,
+   100,
+   28
+  ],
+  "dien-bien/mac-khen": [
+   312,
+   170,
    40,
    24
   ],
   "dien-bien/hang-rao-thep-gai": [
-   252,
-   110,
-   52,
-   24
-  ],
-  "dien-bien/bg-ban-thai": [
-   306,
-   110,
-   80,
+   354,
+   170,
+   56,
    24
   ],
   "dien-bien/bg-may-db": [
-   388,
-   110,
+   412,
+   170,
    74,
    24
   ],
-  "dien-bien/quang-ganh": [
-   464,
-   110,
-   40,
-   22
-  ],
-  "dien-bien/mac-khen": [
+  "dien-bien/com-lam": [
    0,
-   138,
-   36,
+   200,
+   50,
    22
   ],
-  "dien-bien/phao-co": [
-   38,
-   138,
-   48,
-   22
-  ],
-  "dien-bien/bg-rung-ban": [
-   88,
-   138,
+  "dien-bien/ham-de-castries": [
+   52,
+   200,
    80,
    22
   ],
+  "dien-bien/ga-den": [
+   134,
+   200,
+   46,
+   20
+  ],
   "dien-bien/bg-ruong-xa-db": [
-   170,
-   138,
+   182,
+   200,
    86,
    20
   ],
+  "dien-bien/bg-doi-tron": [
+   270,
+   200,
+   90,
+   20
+  ],
   "dien-bien/bg-song-nam-rom": [
-   258,
-   138,
+   362,
+   200,
    72,
    20
   ],
-  "dien-bien/com-lam": [
-   332,
-   138,
-   40,
-   18
-  ],
-  "dien-bien/ham-de-castries": [
-   374,
-   138,
-   64,
-   18
-  ],
-  "dien-bien/ga-den": [
-   440,
-   138,
-   36,
-   16
-  ],
-  "dien-bien/bg-doi-tron": [
-   0,
-   162,
-   72,
-   16
-  ],
   "dien-bien/cau-muong-thanh": [
-   74,
-   162,
-   64,
-   14
+   0,
+   224,
+   80,
+   16
   ]
  },
  "buildings": [
@@ -211,7 +211,7 @@
    "key": "dien-bien/ga-den",
    "name": "Gà đen",
    "row": "front",
-   "pos": 5
+   "pos": 3
   },
   {
    "key": "dien-bien/bao-tang-dbp",
@@ -259,7 +259,7 @@
    "key": "dien-bien/gao-dien-bien",
    "name": "Gạo Điện Biên",
    "row": "front",
-   "pos": 3
+   "pos": 5
   },
   {
    "key": "dien-bien/cau-muong-thanh",
@@ -313,7 +313,7 @@
    "key": "dien-bien/ham-de-castries",
    "name": "Hầm Đờ Cát",
    "row": "back",
-   "pos": 1
+   "pos": 11
   },
   {
    "key": "dien-bien/hang-rao-thep-gai",
@@ -325,7 +325,7 @@
    "key": "dien-bien/vuon-mac-ca",
    "name": "Vườn mắc ca",
    "row": "back",
-   "pos": 11
+   "pos": 1
   },
   {
    "key": "dien-bien/xe-dap-tho",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "dien-bien/bg-long-chao",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-doi-a1-xa",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-deo-pha-din",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-rung-ban",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-ruong-xa-db",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-doi-tron",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-ban-thai",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-may-db",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "dien-bien/bg-song-nam-rom",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

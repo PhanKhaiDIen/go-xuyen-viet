@@ -4,206 +4,206 @@
   "da-nang/linh-ung": [
    0,
    0,
-   36,
-   78
+   42,
+   92
   ],
   "da-nang/nha-tho-con-ga": [
-   38,
+   44,
    0,
-   48,
-   70
+   60,
+   88
   ],
   "da-nang/vong-quay": [
-   88,
+   106,
    0,
-   60,
-   68
+   76,
+   84
   ],
   "da-nang/thap-kinh": [
-   150,
+   184,
    0,
-   36,
-   52
-  ],
-  "da-nang/ca-chep-hoa-rong": [
-   188,
-   0,
-   32,
-   42
+   46,
+   66
   ],
   "da-nang/ngu-hanh-son": [
-   222,
+   232,
    0,
-   60,
-   40
+   76,
+   50
   ],
   "da-nang/cap-treo-ba-na": [
-   284,
+   310,
    0,
-   44,
-   38
+   56,
+   48
   ],
   "da-nang/ba-na": [
-   330,
+   368,
    0,
-   52,
-   38
-  ],
-  "da-nang/bg-skyline-dn": [
-   384,
-   0,
-   92,
-   38
+   66,
+   48
   ],
   "da-nang/bg-nui-ba-na": [
    0,
-   80,
-   92,
-   38
+   94,
+   116,
+   48
   ],
   "da-nang/da-non-nuoc": [
+   118,
    94,
-   80,
-   60,
-   36
+   76,
+   46
   ],
-  "da-nang/bg-deo-hai-van": [
-   156,
-   80,
-   100,
-   36
+  "da-nang/bg-skyline-dn": [
+   196,
+   94,
+   116,
+   46
+  ],
+  "da-nang/ca-chep-hoa-rong": [
+   314,
+   94,
+   34,
+   44
   ],
   "da-nang/cau-day-vang": [
-   258,
+   350,
+   94,
    80,
-   64,
-   34
+   44
+  ],
+  "da-nang/bg-deo-hai-van": [
+   0,
+   144,
+   126,
+   44
+  ],
+  "da-nang/cang-tau-khach": [
+   128,
+   144,
+   80,
+   40
+  ],
+  "da-nang/bg-son-tra": [
+   210,
+   144,
+   116,
+   38
+  ],
+  "da-nang/gian-phao-hoa": [
+   328,
+   144,
+   40,
+   36
+  ],
+  "da-nang/van-luot-song": [
+   370,
+   144,
+   30,
+   32
+  ],
+  "da-nang/cau-vang": [
+   402,
+   144,
+   80,
+   32
   ],
   "da-nang/nuoc-mia": [
-   324,
-   80,
+   0,
+   190,
    38,
    32
   ],
-  "da-nang/cang-tau-khach": [
-   364,
-   80,
-   64,
-   32
-  ],
-  "da-nang/bg-son-tra": [
-   0,
-   120,
-   92,
-   32
-  ],
-  "da-nang/gian-phao-hoa": [
-   94,
-   120,
-   32,
+  "da-nang/xe-buyt-2-tang": [
+   40,
+   190,
+   66,
    30
   ],
+  "da-nang/bg-ngu-hanh-son-xa": [
+   108,
+   190,
+   100,
+   30
+  ],
+  "da-nang/bai-tam-my-khe": [
+   210,
+   190,
+   76,
+   28
+  ],
   "da-nang/bun-cha-ca": [
-   128,
-   120,
+   288,
+   190,
    40,
    28
   ],
-  "da-nang/van-luot-song": [
-   170,
-   120,
-   24,
-   26
-  ],
-  "da-nang/cau-vang": [
-   196,
-   120,
-   64,
-   26
-  ],
-  "da-nang/xe-buyt-2-tang": [
-   262,
-   120,
-   52,
-   24
+  "da-nang/tau-hoa": [
+   330,
+   190,
+   66,
+   28
   ],
   "da-nang/che-xoa-xoa": [
-   316,
-   120,
+   398,
+   190,
    14,
    24
   ],
   "da-nang/su-tu-da": [
-   332,
-   120,
+   414,
+   190,
    20,
    24
   ],
+  "da-nang/muc-mot-nang": [
+   436,
+   190,
+   44,
+   24
+  ],
   "da-nang/phao-cuu-sinh": [
-   354,
-   120,
+   482,
+   190,
    18,
    24
   ],
   "da-nang/banh-trang-cuon": [
-   374,
-   120,
+   0,
+   224,
    34,
    24
   ],
   "da-nang/bg-song-han": [
-   410,
-   120,
+   36,
+   224,
    90,
    24
   ],
-  "da-nang/bg-ngu-hanh-son-xa": [
-   0,
-   154,
-   80,
+  "da-nang/bg-may-dn": [
+   128,
+   224,
+   110,
    24
   ],
-  "da-nang/bai-tam-my-khe": [
-   82,
-   154,
-   60,
-   22
-  ],
-  "da-nang/muc-mot-nang": [
-   144,
-   154,
-   40,
-   22
-  ],
-  "da-nang/tau-hoa": [
-   186,
-   154,
-   52,
-   22
-  ],
-  "da-nang/bg-may-dn": [
-   240,
-   154,
-   92,
-   20
-  ],
   "da-nang/bg-dao-xa-dn": [
-   334,
-   154,
-   80,
-   20
+   240,
+   224,
+   100,
+   24
   ],
   "da-nang/bg-bien-my-khe": [
-   0,
-   180,
-   100,
-   14
+   342,
+   224,
+   126,
+   16
   ],
   "da-nang/cau-rong": [
-   102,
-   180,
-   64,
-   12
+   0,
+   250,
+   80,
+   14
   ]
  },
  "buildings": [
@@ -229,7 +229,7 @@
    "key": "da-nang/cau-rong",
    "name": "Cầu Rồng",
    "row": "back",
-   "pos": 7
+   "pos": 9
   },
   {
    "key": "da-nang/gian-phao-hoa",
@@ -277,7 +277,7 @@
    "key": "da-nang/bai-tam-my-khe",
    "name": "Bãi tắm Mỹ Khê",
    "row": "back",
-   "pos": 9
+   "pos": 7
   },
   {
    "key": "da-nang/bun-cha-ca",
@@ -289,7 +289,7 @@
    "key": "da-nang/cau-vang",
    "name": "Cầu Vàng",
    "row": "back",
-   "pos": 2
+   "pos": 0
   },
   {
    "key": "da-nang/muc-mot-nang",
@@ -337,7 +337,7 @@
    "key": "da-nang/ba-na",
    "name": "Làng Pháp Bà Nà",
    "row": "back",
-   "pos": 0
+   "pos": 2
   },
   {
    "key": "da-nang/tau-hoa",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "da-nang/bg-deo-hai-van",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-son-tra",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-bien-my-khe",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-song-han",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-skyline-dn",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-nui-ba-na",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-ngu-hanh-son-xa",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-may-dn",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "da-nang/bg-dao-xa-dn",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }

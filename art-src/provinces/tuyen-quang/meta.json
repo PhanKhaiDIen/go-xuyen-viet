@@ -4,206 +4,206 @@
   "tuyen-quang/den-trung-thu": [
    0,
    0,
-   46,
-   68
+   58,
+   86
+  ],
+  "tuyen-quang/cay-da-tan-trao": [
+   60,
+   0,
+   76,
+   52
+  ],
+  "tuyen-quang/rung-lim": [
+   138,
+   0,
+   66,
+   50
+  ],
+  "tuyen-quang/suoi-khoang": [
+   206,
+   0,
+   76,
+   48
+  ],
+  "tuyen-quang/truong-lang": [
+   284,
+   0,
+   76,
+   46
   ],
   "tuyen-quang/loa": [
-   48,
+   362,
    0,
    18,
    44
   ],
-  "tuyen-quang/cay-da-tan-trao": [
-   68,
-   0,
-   60,
-   42
-  ],
-  "tuyen-quang/rung-lim": [
-   130,
-   0,
-   52,
-   40
-  ],
-  "tuyen-quang/bg-ho-na-hang": [
-   184,
-   0,
-   100,
-   40
-  ],
-  "tuyen-quang/suoi-khoang": [
-   286,
-   0,
-   60,
-   38
-  ],
-  "tuyen-quang/truong-lang": [
-   348,
-   0,
-   60,
-   38
-  ],
   "tuyen-quang/san-khau-den": [
-   410,
+   382,
    0,
-   60,
-   36
+   76,
+   44
   ],
   "tuyen-quang/vuon-cam": [
    0,
-   70,
-   60,
-   34
+   88,
+   76,
+   42
   ],
   "tuyen-quang/lan-tre": [
-   62,
+   78,
+   88,
+   66,
+   42
+  ],
+  "tuyen-quang/bg-doi-tan-trao": [
+   146,
+   88,
+   116,
+   40
+  ],
+  "tuyen-quang/bg-ho-na-hang": [
+   264,
+   88,
+   104,
+   40
+  ],
+  "tuyen-quang/bep-hoang-cam": [
+   370,
+   88,
    70,
-   52,
-   34
+   38
+  ],
+  "tuyen-quang/bg-rung-tq": [
+   0,
+   132,
+   100,
+   38
+  ],
+  "tuyen-quang/dinh-tan-trao": [
+   102,
+   132,
+   80,
+   36
+  ],
+  "tuyen-quang/xe-dap-tho": [
+   184,
+   132,
+   48,
+   32
   ],
   "tuyen-quang/den-ong-sao": [
-   116,
-   70,
+   234,
+   132,
    26,
    32
   ],
-  "tuyen-quang/bg-doi-tan-trao": [
-   144,
-   70,
-   92,
+  "tuyen-quang/cau-tre-suoi": [
+   262,
+   132,
+   80,
    32
   ],
-  "tuyen-quang/xe-dap-tho": [
-   238,
-   70,
+  "tuyen-quang/bg-nui-tq": [
+   344,
+   132,
+   110,
+   32
+  ],
+  "tuyen-quang/bg-den-xa": [
+   0,
+   172,
+   90,
+   30
+  ],
+  "tuyen-quang/ca-dang": [
+   92,
+   172,
    44,
-   30
-  ],
-  "tuyen-quang/bep-hoang-cam": [
-   284,
-   70,
-   56,
-   30
-  ],
-  "tuyen-quang/bg-rung-tq": [
-   342,
-   70,
-   80,
-   30
+   28
   ],
   "tuyen-quang/dong-rom": [
-   424,
-   70,
+   138,
+   172,
    40,
    28
   ],
+  "tuyen-quang/cho-cam": [
+   180,
+   172,
+   76,
+   28
+  ],
+  "tuyen-quang/kho-quan-luong": [
+   258,
+   172,
+   76,
+   28
+  ],
   "tuyen-quang/den-ca-chep": [
-   466,
-   70,
+   336,
+   172,
    32,
    28
   ],
   "tuyen-quang/sap-cam": [
-   0,
-   106,
+   370,
+   172,
    42,
    28
   ],
-  "tuyen-quang/dinh-tan-trao": [
-   44,
-   106,
-   64,
+  "tuyen-quang/bg-vuon-cam-xa": [
+   414,
+   172,
+   96,
    28
   ],
   "tuyen-quang/bg-may-tq": [
-   110,
-   106,
+   0,
+   204,
    84,
    28
   ],
-  "tuyen-quang/ca-dang": [
-   196,
-   106,
-   40,
+  "tuyen-quang/bg-ban-tq": [
+   86,
+   204,
+   90,
    26
   ],
-  "tuyen-quang/cau-tre-suoi": [
-   238,
-   106,
-   64,
-   26
-  ],
-  "tuyen-quang/bg-nui-tq": [
-   304,
-   106,
-   88,
-   26
+  "tuyen-quang/banh-gai": [
+   178,
+   204,
+   42,
+   24
   ],
   "tuyen-quang/bg-song-lo": [
-   394,
-   106,
+   222,
+   204,
    78,
    24
   ],
-  "tuyen-quang/bg-vuon-cam-xa": [
-   0,
-   136,
-   80,
-   24
-  ],
-  "tuyen-quang/bg-den-xa": [
-   82,
-   136,
-   72,
-   24
-  ],
-  "tuyen-quang/cho-cam": [
-   156,
-   136,
-   60,
-   22
-  ],
-  "tuyen-quang/banh-gai": [
-   218,
-   136,
-   36,
-   22
-  ],
-  "tuyen-quang/kho-quan-luong": [
-   256,
-   136,
-   60,
-   22
-  ],
   "tuyen-quang/thuyen-na-hang": [
-   318,
-   136,
+   302,
+   204,
    42,
    20
   ],
   "tuyen-quang/gio-cam": [
-   362,
-   136,
+   346,
+   204,
    34,
    20
   ],
   "tuyen-quang/ga-ri": [
-   398,
-   136,
-   36,
-   20
-  ],
-  "tuyen-quang/bg-ban-tq": [
-   436,
-   136,
-   72,
+   382,
+   204,
+   40,
    20
   ],
   "tuyen-quang/be-nua": [
-   0,
-   162,
-   52,
-   16
+   424,
+   204,
+   66,
+   18
   ]
  },
  "buildings": [
@@ -211,7 +211,7 @@
    "key": "tuyen-quang/xe-dap-tho",
    "name": "Xe đạp thồ",
    "row": "front",
-   "pos": 5
+   "pos": 4
   },
   {
    "key": "tuyen-quang/cay-da-tan-trao",
@@ -223,7 +223,7 @@
    "key": "tuyen-quang/loa",
    "name": "Loa phát thanh",
    "row": "front",
-   "pos": 6
+   "pos": 7
   },
   {
    "key": "tuyen-quang/san-khau-den",
@@ -235,7 +235,7 @@
    "key": "tuyen-quang/ca-dang",
    "name": "Cá đắng nướng",
    "row": "front",
-   "pos": 4
+   "pos": 5
   },
   {
    "key": "tuyen-quang/suoi-khoang",
@@ -247,7 +247,7 @@
    "key": "tuyen-quang/dong-rom",
    "name": "Đống rơm",
    "row": "front",
-   "pos": 7
+   "pos": 6
   },
   {
    "key": "tuyen-quang/cho-cam",
@@ -361,55 +361,55 @@
  "backdrop": [
   {
    "key": "tuyen-quang/bg-doi-tan-trao",
-   "x": 20,
+   "x": 25,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-ho-na-hang",
-   "x": 58,
+   "x": 72,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-song-lo",
-   "x": 95,
+   "x": 119,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-vuon-cam-xa",
-   "x": 132,
+   "x": 165,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-may-tq",
-   "x": 170,
+   "x": 212,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-rung-tq",
-   "x": 208,
+   "x": 260,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-ban-tq",
-   "x": 245,
+   "x": 306,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-nui-tq",
-   "x": 282,
+   "x": 352,
    "dy": 0,
    "flip": false
   },
   {
    "key": "tuyen-quang/bg-den-xa",
-   "x": 320,
+   "x": 400,
    "dy": 0,
    "flip": false
   }
