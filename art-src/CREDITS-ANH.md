@@ -20,6 +20,17 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 - `cho-long-xuyen`: [Chợ thành phố Long Xuyên.jpg](https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_th%C3%A0nh_ph%E1%BB%91_Long_Xuy%C3%AAn.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
 - `rung-tram-tra-su`: [Rừng tràm Trà Sư (37001375653).jpg](https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_tr%C3%A0m_Tr%C3%A0_S%C6%B0_(37001375653).jpg) — Tran Anh Khoa (zorrotran) — CC BY-SA 2.0
 
+## ba-ria-vung-tau
+
+- `tuong-chua-kito`: [Statue of Jesus in Vung Tau.jpg](https://commons.wikimedia.org/wiki/File%3AStatue_of_Jesus_in_Vung_Tau.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `hai-dang-vung-tau`: [Hải đăng Vũng Tàu.JPG](https://commons.wikimedia.org/wiki/File%3AH%E1%BA%A3i_%C4%91%C4%83ng_V%C5%A9ng_T%C3%A0u.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `thich-ca-phat-dai`: [VN-vungtau-buddha-1.jpg](https://commons.wikimedia.org/wiki/File%3AVN-vungtau-buddha-1.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `niet-ban-tinh-xa`: [Vung Tau Niet Ban Tinh Xa 3.JPG](https://commons.wikimedia.org/wiki/File%3AVung_Tau_Niet_Ban_Tinh_Xa_3.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `bach-dinh`: [Vung Tau Bach Dinh.JPG](https://commons.wikimedia.org/wiki/File%3AVung_Tau_Bach_Dinh.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `nha-tu-con-dao`: [Nhà tù Côn Đảo.JPG](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_t%C3%B9_C%C3%B4n_%C4%90%E1%BA%A3o.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `hon-ba`: [Vung Tau islet.jpg](https://commons.wikimedia.org/wiki/File%3AVung_Tau_islet.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `nha-lon-long-son`: [Nhà Lớn Long Sơn.jpg](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_L%E1%BB%9Bn_Long_S%C6%A1n.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+
 ## bac-giang
 
 - `vinh-nghiem`: [Chùa Vĩnh Nghiêm - Yên Dũng - Bắc Giang - panoramio (24).jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_-_Y%C3%AAn_D%C5%A9ng_-_B%E1%BA%AFc_Giang_-_panoramio_(24).jpg) — ngocchat1014 — CC BY 3.0

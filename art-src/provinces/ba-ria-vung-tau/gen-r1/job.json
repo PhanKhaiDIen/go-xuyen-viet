@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go ba-ria-vung-tau r1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "01316ec83eb0addbe8a1436c5fd714e90c7d00910b07db1b15dcfafc104e1bf3",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "b2b083734aa3464ce9ab82e6e9a7dbe58b8c1caa17e634692fd66296bbda64e3",
+      "bytes": 73456
+    },
+    {
+      "sha256": "f9d3af0ef739e68545d39424674e7e5172f67b61ce495751af46752052b11399",
+      "bytes": 37280
+    },
+    {
+      "sha256": "14702368a24ec6f16f5277551c26ddce5a1b1eede2ff62770f76fe6bbe96c537",
+      "bytes": 35635
+    },
+    {
+      "sha256": "2f2d8b17b261d89f38aa76f1e16b1062b8b0ee2b7fe2b358165e574dbc9dc68b",
+      "bytes": 64339
+    }
+  ],
+  "startedAt": "2026-11-18T03:04:18.922784+00:00",
+  "wallMs": 85893,
+  "threadId": "01a1ec9c-c3f4-73d0-8704-a95694829984",
+  "source": "CODEX_HOME/generated_images/01a1ec9c-c3f4-73d0-8704-a95694829984/exec-e242c26f-de85-4c08-bc4d-c5940838e43c.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "20dc1833e1a516a432be6d0c306028b168cc36f3ef942f53324e7b556783fd19",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

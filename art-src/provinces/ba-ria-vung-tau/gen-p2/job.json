@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go ba-ria-vung-tau p2",
+  "requestedSize": "1536x1024",
+  "promptSha256": "8813b1e73e46558bfb494a59a48bed619a2d20031406216468d93b8b27c41d4f",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T02:41:26.337582+00:00",
+  "wallMs": 71615,
+  "threadId": "01a1ec87-d241-73c0-81e3-97f2240be924",
+  "source": "CODEX_HOME/generated_images/01a1ec87-d241-73c0-81e3-97f2240be924/exec-709523bc-68be-4507-93f7-1c8fa196b4a9.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "52de61c7acf25726116b5118857420d7e5b8854e3bbda8285f6ca2442ab3eeea",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
