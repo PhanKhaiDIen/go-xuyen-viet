@@ -539,6 +539,7 @@
         name: b.name,
         province: id,
         h: () => (f ? Math.round(f[3] / 2) : 20),
+        w: () => (f ? Math.round(f[2] / 2) : 24),
         draw(ctx, cx, gy) { sprProv(ctx, id, b.key, cx, gy, 1); },
       };
     }

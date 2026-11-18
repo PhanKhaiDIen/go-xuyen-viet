@@ -237,6 +237,7 @@
     rt.cheerUntil = performance.now() + 2200;
     const cx = site.slot != null ? slotX(site.slot) : W / 2;
     burst(cx, GY - 18, 26, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
+    if (site.slot != null && site.type && !viewing()) buildPoof(site.type, site.lvl, site.slot);
     spawnChest(true);
     toast({ title: msg, sub: 'Một chiếc rương vừa rơi xuống làng', color: '#ffd57a', icon: (c) => iconBuilding(c, site.type || 'nhatranh', site.ref ? site.ref.lvl : 1) });
     checkVillagers();
@@ -542,6 +543,61 @@
       rt.particles.push({ x, y, vx: rand(-45, 45), vy: rand(-70, -20), life: rand(0.8, 1.5), max: 1.5, c: pick(colors), type });
   }
 
+  // ---- khói / bụi công trường: cụm ô vuông pixel, to dần rồi nhạt dần theo bậc (không gradient) ----
+  // Tính theo toạ độ + kích thước công trình (cx, đáy, h, w) chứ không theo ô / khổ W.
+  const SMOKE_C = ['#ffffff', '#efebe3', '#d9d4ca', '#bdb7ac'];
+  const DUST_C = ['#eadbb4', '#d8c398', '#c0a77a', '#a68e66'];
+  const DEBRIS_C = ['#8a5a32', '#b07a45', '#9a9488', '#6e6a62', '#c9b48a'];
+  const SPARK_C = ['#fff6c8', '#ffd84a'];
+  const siteBox = (type, lvl, slot) => {
+    const def = BUILDINGS[type];
+    return { cx: slotX(slot), base: slotBase(slot), h: def.h(lvl), w: def.w ? def.w(lvl) : 24 };
+  };
+  // s → s2: cỡ cụm lúc đầu → lúc cuối; g: trọng lực (âm = bốc lên); drag: lực cản; wait: trễ trước khi hiện
+  function cloud(type, x, y, vx, vy, life, s, s2, g, drag, wait = 0) {
+    rt.particles.push({ type, x, y, vx, vy, life, max: life, s, s2, g, drag, wait, pal: type === 'smoke' ? SMOKE_C : DUST_C });
+  }
+  // lúc đang xây: bụi ở chân + khói ở mép đang mọc lên, thỉnh thoảng một mảnh vụn
+  function siteSmoke(site, frac) {
+    const b = siteBox(site.type, site.lvl, site.slot), hw = b.w / 2;
+    const top = site.kind === 'upgrade' ? b.base - b.h : b.base - Math.max(2, Math.ceil(b.h * frac));
+    const r = Math.random();
+    if (r < 0.5) {
+      const s = Math.random() < 0.5 ? -1 : 1;
+      cloud('dust', b.cx + s * rand(hw * 0.4, hw + 2), b.base - rand(0, 2), s * rand(5, 14), rand(-5, -2), rand(0.7, 1.1), 2, rand(3, 5), -3, 1.6);
+    } else if (r < 0.9) {
+      cloud('smoke', b.cx + rand(-hw + 3, hw - 3), top - 1, rand(-3, 5), rand(-14, -8), rand(1.1, 1.7), 2, rand(4, 7), 0, 0.7);
+    } else {
+      rt.particles.push({ type: 'debris', x: b.cx + rand(-hw + 2, hw - 2), y: top, vx: rand(-25, 25), vy: rand(-40, -20), life: 0.9, max: 0.9, g: 150, floor: b.base, c: pick(DEBRIS_C) });
+    }
+  }
+  // lúc xây xong: vành bụi tỏa hai bên chân, khói trùm thân rồi bốc lên, mảnh vụn văng, tia lấp lánh
+  function buildPoof(type, lvl, slot) {
+    const b = siteBox(type, lvl, slot), hw = b.w / 2;
+    for (let i = 0; i < 20; i++) {
+      const s = i % 2 ? 1 : -1;
+      cloud('dust', b.cx + s * rand(hw * 0.2, hw), b.base - rand(0, 4), s * rand(14, 42), rand(-8, -1), rand(1, 1.7), 3, rand(5, 9), -2, 2.2);
+    }
+    // khói trùm thân: số cụm theo chiều cao (tháp cao nhiều khói hơn nhà thấp)
+    const n = 8 + Math.round(b.h / 3);
+    for (let i = 0; i < n; i++)
+      cloud('smoke', b.cx + rand(-hw + 2, hw - 2), b.base - 2 - (b.h - 2) * (i + Math.random()) / n, rand(-5, 5), rand(-15, -5), rand(1.3, 2.2), 4, rand(7, 10), 0, 0.8, rand(0, 0.2));
+    for (let i = 0; i < 4; i++)
+      cloud('smoke', b.cx + rand(-hw / 2, hw / 2), b.base - b.h - rand(0, 3), rand(-4, 4), rand(-20, -12), rand(1.2, 1.8), 3, rand(6, 8), 0, 0.9, rand(0.05, 0.3));
+    for (let i = 0; i < 8; i++)
+      rt.particles.push({ type: 'debris', x: b.cx + rand(-hw, hw), y: b.base - rand(b.h * 0.3, b.h), vx: rand(-34, 34), vy: rand(-48, -20), life: 1.3, max: 1.3, g: 150, floor: b.base, c: pick(DEBRIS_C) });
+    for (let i = 0; i < 7; i++)
+      rt.particles.push({ type: 'twinkle', x: b.cx + rand(-hw, hw), y: b.base - rand(4, b.h + 2), vx: 0, vy: -2, life: rand(0.6, 1.1), max: 1.1, g: 0, c: pick(SPARK_C), wait: rand(0.15, 0.8) });
+  }
+  // một cụm khói / bụi cỡ sz: vuông cắt góc, cỡ ≥ 4 có chấm sáng góc trên
+  function drawPuff(x, y, sz, c, hi) {
+    x = Math.round(x - sz / 2); y = Math.round(y - sz / 2);
+    if (sz <= 2) { R(ctx, x, y, sz, sz, c); return; }
+    R(ctx, x + 1, y, sz - 2, sz, c);
+    R(ctx, x, y + 1, sz, sz - 2, c);
+    if (sz >= 4) R(ctx, x + 1, y + 1, 1, 1, hi);
+  }
+
   function say(v, text, ms = 3000, cls = '') {
     const old = rt.bubbles.find((b) => b.v === v);
     if (old) { old.el.remove(); rt.bubbles.splice(rt.bubbles.indexOf(old), 1); }
@@ -768,13 +824,23 @@
 
     updateNpcs(dt, now);
 
+    // khói / bụi lúc đang xây: nhịp phun theo tốc độ gõ, có trần để không tụt khung hình
+    if (siteX != null && !rt.train && rt.lastKey && idle < 1.2 && site.type) {
+      rt.smokeAcc = (rt.smokeAcc || 0) + dt * Math.min(9, 1.5 + rate * 0.12);
+      const frac = Math.min(1, S.progress / cost());
+      while (rt.smokeAcc >= 1) { rt.smokeAcc -= 1; siteSmoke(site, frac); }
+    }
+
     for (const p of rt.particles) {
+      if (p.wait > 0) { p.wait -= dt; continue; }
       p.life -= dt;
+      if (p.drag) { const k = Math.max(0, 1 - p.drag * dt); p.vx *= k; p.vy *= k; }
       p.x += p.vx * dt;
       p.y += p.vy * dt;
-      if (p.type !== 'z') p.vy += 120 * dt;
+      p.vy += (p.g != null ? p.g : p.type === 'z' ? 0 : 120) * dt;
+      if (p.floor != null && p.y > p.floor) { p.y = p.floor; p.vy = -Math.abs(p.vy) * 0.3; p.vx *= 0.5; }
     }
-    rt.particles = rt.particles.filter((p) => p.life > 0 && p.y < GY + 2);
+    rt.particles = rt.particles.filter((p) => p.life > 0 && p.y < GY + 2 && p.y > -6);
     if (rt.particles.length > 300) rt.particles.splice(0, rt.particles.length - 300);
 
     // bong bóng lời thoại
@@ -998,7 +1064,25 @@
 
   function drawParticles() {
     for (const p of rt.particles) {
+      if (p.wait > 0) continue;
+      if (p.type === 'smoke' || p.type === 'dust') {
+        // bậc: 0 → 3 theo tuổi; cỡ to dần, màu nhạt dần, độ đục giảm theo bậc
+        const age = 1 - p.life / p.max, st = Math.min(3, Math.floor(age * 4));
+        ctx.globalAlpha = [0.95, 0.85, 0.65, 0.4][st];
+        drawPuff(p.x, p.y, Math.round(p.s + (p.s2 - p.s) * age), p.pal[st], st ? p.pal[st - 1] : '#ffffff');
+        continue;
+      }
+      if (p.type === 'twinkle') {
+        // ngôi sao 4 cánh nháy: to → nhỏ → chấm
+        ctx.globalAlpha = 1;
+        const k = p.life / p.max, x = Math.round(p.x), y = Math.round(p.y);
+        R(ctx, x, y, 1, 1, '#ffffff');
+        if (k > 0.35) { R(ctx, x - 1, y, 1, 1, p.c); R(ctx, x + 1, y, 1, 1, p.c); R(ctx, x, y - 1, 1, 1, p.c); R(ctx, x, y + 1, 1, 1, p.c); }
+        if (k > 0.7) { R(ctx, x - 2, y, 1, 1, p.c); R(ctx, x + 2, y, 1, 1, p.c); R(ctx, x, y - 2, 1, 1, p.c); R(ctx, x, y + 2, 1, 1, p.c); }
+        continue;
+      }
       ctx.globalAlpha = Math.max(0, Math.min(1, p.life / (p.max * 0.5)));
+      if (p.type === 'debris') { R(ctx, p.x, p.y - 1, 2, 1, p.c); continue; }
       if (p.type === 'z') {
         R(ctx, p.x, p.y, 3, 1, p.c); R(ctx, p.x + 1, p.y + 1, 1, 1, p.c); R(ctx, p.x, p.y + 2, 3, 1, p.c);
       } else R(ctx, p.x, p.y, p.type === 'confetti' ? 2 : 1, 1, p.c);
