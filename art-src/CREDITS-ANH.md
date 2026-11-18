@@ -163,6 +163,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `da-buu-long`: [https://mia.vn/media/uploads/blog-du-lich/khu-du-lich-buu-long-2-1692026484.jpg](https://mia.vn/cam-nang-du-lich/khu-du-lich-buu-long-dong-nai-12394) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `dai-thanh-dien`: [https://mia.vn/media/uploads/blog-du-lich/van-mieu-tran-bien-di-tich-tram-tuoi-tai-hien-van-hoa-nguoi-viet-phuong-nam-1687513206.jpg](https://mia.vn/cam-nang-du-lich/van-mieu-tran-bien-12092) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `khue-van-cac`: [Văn Miếu Trấn Biên Đồng Nai, ngày 27 tháng 9 năm 2019 (1).jpg](https://commons.wikimedia.org/wiki/File%3AV%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%281%29.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `dinh-tan-lan`: [Đình Tân Lân - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_T%C3%A2n_L%C3%A2n_-_panoramio.jpg) — không rõ — CC BY 3.0 (tác giả chưa lấy được do Commons 429 — chạy lại fetch_refs để ghi đủ)
 
 ## dong-thap
 
@@ -420,6 +421,8 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `can-cu-tw-cuc`: [https://mia.vn/media/uploads/blog-du-lich/khu-di-tich-can-cu-trung-uong-cuc-mien-nam-1-1754926278.jpg](https://mia.vn/cam-nang-du-lich/khu-di-tich-can-cu-trung-uong-cuc-mien-nam-19044) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `ga-cap-treo`: [https://image.sggp.org.vn/w1000/Uploaded/2026/ohpohuo/2020_02_05/2nhagabaden_02_VXDG.jpg.webp](https://www.sggp.org.vn/nhung-goc-chup-dep-me-man-o-nha-ga-cap-treo-lon-nhat-the-gioi-tai-tay-ninh-post545767.html) — sggp.org.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `toa-thanh`: [Cao Dai Holy See, Tay Ninh.jpg](https://commons.wikimedia.org/wiki/File%3ACao_Dai_Holy_See%2C_Tay_Ninh.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `bieu-tuong-moc-bai`: [Bieu tuong Cua Khau Moc Bai-Lợi Thuận, Bến Cầu, Tây Ninh, Việt Nam - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Bieu_tuong_Cua_Khau_Moc_Bai-L%E1%BB%A3i_Thu%E1%BA%ADn,_B%E1%BA%BFn_C%E1%BA%A7u,_T%C3%A2y_Ninh,_Vi%E1%BB%87t_Nam_-_panoramio.jpg) — trungydang — CC BY 3.0
+- `cho-long-hoa`: [Chợ Long Hoa.jpg](https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_Long_Hoa.jpg) — Thuydaonguyen — CC BY-SA 3.0
 
 ## thai-binh
 

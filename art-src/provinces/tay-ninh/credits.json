@@ -40,5 +40,29 @@
   "page": "https://commons.wikimedia.org/wiki/File%3ACao_Dai_Holy_See%2C_Tay_Ninh.jpg",
   "author": null,
   "license": "chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ"
+ },
+ "bieu-tuong-moc-bai": {
+  "file": "File:Bieu tuong Cua Khau Moc Bai-Lợi Thuận, Bến Cầu, Tây Ninh, Việt Nam - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bieu_tuong_Cua_Khau_Moc_Bai-L%E1%BB%A3i_Thu%E1%BA%ADn,_B%E1%BA%BFn_C%E1%BA%A7u,_T%C3%A2y_Ninh,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bieu_tuong_Cua_Khau_Moc_Bai-L%E1%BB%A3i_Thu%E1%BA%ADn%2C_B%E1%BA%BFn_C%E1%BA%A7u%2C_T%C3%A2y_Ninh%2C_Vi%E1%BB%87t_Nam_-_panoramio.jpg/960px-Bieu_tuong_Cua_Khau_Moc_Bai-L%E1%BB%A3i_Thu%E1%BA%ADn%2C_B%E1%BA%BFn_C%E1%BA%A7u%2C_T%C3%A2y_Ninh%2C_Vi%E1%BB%87t_Nam_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "trungydang",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "query": "File:Bieu tuong Cua Khau Moc Bai-Lợi Thuận, Bến Cầu, Tây Ninh, Việt Nam - panoramio.jpg",
+  "alternatives": [
+   "File:Bieu tuong Cua Khau Moc Bai-Lợi Thuận, Bến Cầu, Tây Ninh, Việt Nam - panoramio.jpg"
+  ]
+ },
+ "cho-long-hoa": {
+  "file": "File:Chợ Long Hoa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_Long_Hoa.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ch%E1%BB%A3_Long_Hoa.jpg/960px-Ch%E1%BB%A3_Long_Hoa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Thuydaonguyen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "query": "File:Chợ Long Hoa.jpg",
+  "alternatives": [
+   "File:Chợ Long Hoa.jpg"
+  ]
  }
 }

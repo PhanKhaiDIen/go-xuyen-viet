@@ -36,6 +36,10 @@
   "r3": [
    2,
    2
+  ],
+  "r4": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -65,15 +69,15 @@
    "sheet": "r3",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 3,
    "h": 18,
    "w": 28
   },
   {
    "id": "cho-long-hoa",
    "name": "Chợ Long Hoa",
-   "sheet": "a",
-   "cell": 7,
+   "sheet": "r4",
+   "cell": 1,
    "row": "back",
    "pos": 7,
    "h": 24,
@@ -92,8 +96,8 @@
   {
    "id": "bieu-tuong-moc-bai",
    "name": "Biểu tượng cửa khẩu Mộc Bài",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r4",
+   "cell": 0,
    "row": "back",
    "pos": 4,
    "h": 40,
@@ -125,7 +129,7 @@
    "sheet": "b",
    "cell": 7,
    "row": "front",
-   "pos": 3,
+   "pos": 6,
    "h": 12,
    "w": 16
   },

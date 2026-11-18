@@ -1,44 +1,44 @@
 {
  "img": "art/tay-ninh.png",
  "frames": {
-  "tay-ninh/tuong-phat-ba": [
+  "tay-ninh/bieu-tuong-moc-bai": [
    0,
+   0,
+   28,
+   92
+  ],
+  "tay-ninh/tuong-phat-ba": [
+   30,
    0,
    36,
    92
   ],
   "tay-ninh/toa-thanh": [
-   38,
+   68,
    0,
    74,
    92
   ],
   "tay-ninh/cong-toa-thanh": [
-   114,
+   144,
    0,
    80,
    64
   ],
-  "tay-ninh/bieu-tuong-moc-bai": [
-   196,
-   0,
-   36,
-   58
-  ],
   "tay-ninh/nha-nghi-ba-den": [
-   234,
+   226,
    0,
    76,
    52
   ],
   "tay-ninh/chua-ba": [
-   312,
+   304,
    0,
    76,
    52
   ],
   "tay-ninh/lo-banh-trang": [
-   390,
+   382,
    0,
    76,
    50
@@ -223,7 +223,7 @@
    "key": "tay-ninh/can-cu-tw-cuc",
    "name": "Căn cứ Trung ương Cục",
    "row": "front",
-   "pos": 6
+   "pos": 3
   },
   {
    "key": "tay-ninh/cho-long-hoa",
@@ -259,7 +259,7 @@
    "key": "tay-ninh/mang-cau",
    "name": "Mãng cầu Bà Đen",
    "row": "front",
-   "pos": 3
+   "pos": 6
   },
   {
    "key": "tay-ninh/tuong-phat-ba",
