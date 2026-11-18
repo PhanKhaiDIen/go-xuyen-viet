@@ -35,6 +35,13 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 
 - `vinh-nghiem`: [Chùa Vĩnh Nghiêm - Yên Dũng - Bắc Giang - panoramio (24).jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_-_Y%C3%AAn_D%C5%A9ng_-_B%E1%BA%AFc_Giang_-_panoramio_(24).jpg) — ngocchat1014 — CC BY 3.0
 - `cong-tho-ha`: [Vietnam - village gate of Tho Ha.jpg](https://commons.wikimedia.org/wiki/File:Vietnam_-_village_gate_of_Tho_Ha.jpg) — P. Hughes — CC BY 4.0
+- `tay-yen-tu`: [https://media.thuonghieucongluan.vn/uploads/2023/02/16/10-1676518578.jpg](https://thuonghieucongluan.com.vn/chiem-nguong-ve-dep-cua-khu-du-lich-tam-linh-sinh-thai-tay-yen-tu-a188523.html) — thuonghieucongluan.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `chua-bo-da`: [https://media.vov.vn/sites/default/files/styles/large_watermark/public/2022-09/chua_bo_da_24.jpg](https://vov.vn/multimedia/anh/can-canh-vuon-thap-co-chua-bo-da-o-bac-giang-dep-nhu-bong-lai-tien-canh-post967985.vov) — vov.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `ho-cam-son`: [https://media.vov.vn/sites/default/files/styles/large/public/2022-06/bac_giang_danh_thuc_tiem_nang_du_lich_ho_cam_son_5.jpg](https://vov.vn/multimedia/anh/bac-giang-danh-thuc-tiem-nang-du-lich-ho-cam-son-post950973.vov) — vov.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `lang-dinh-huong`: [http://vietlandmarks.com/upload/50663d8733bef.jpg](http://vietlandmarks.com/module/groups/action/view/id/191) — vietlandmarks.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cay-da-huong`: [https://afamilycdn.com/150157425591193600/2022/12/16/caydahuongnghinnamtuoi12-1671177336254-16711773363512027784851.jpg](https://afamily.vn/can-canh-cay-da-huong-nghin-nam-tuoi-hut-khach-du-lich-o-bac-giang-20221216150234508.chn) — afamily.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `dong-cao`: [https://muongthanh.com/images/dong-cao-bac-giang-diem-du-lich-ly-tuong.jpg](https://muongthanh.com/blog-du-lich/kham-pha-nhung-diem-du-lich-it-nguoi-biet-tai-thanh-pho-bac-giang-n472.html) — muongthanh.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `dinh-tho-ha`: [http://www.covatvietnam.info/wp-content/uploads/2018/03/03Dinhthoha01.jpg](http://www.covatvietnam.info/dinh-chua-co/dinh-tho-ha-bac-giang/) — covatvietnam.info — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## bac-kan
 
@@ -350,6 +357,14 @@ Feel free to use any of my images, but please mention me as the author an — CC
 
 - `cot-co-ls`: [Cột cờ Lạng Sơn.jpg](https://commons.wikimedia.org/wiki/File:C%E1%BB%99t_c%E1%BB%9D_L%E1%BA%A1ng_S%C6%A1n.jpg) — Minh Chu — CC BY-SA 2.0
 - `cua-khau-huu-nghi`: [https://cdn.tienphong.vn/images/v90nSjib2uhxOKjHJ8GysTiI970ZsC42pRX03d2m445xTvhaFZhuEuyGbFNmGgk9/tp_2.jpg.avif](https://cafef.vn/du-an-len-doi-cua-khau-huu-nghi-dang-thi-cong-ra-sao-188260918163306785.chn) — cafef.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `chua-tam-thanh`: [https://buulong.com.vn/wp-content/uploads/2026/01/chua-tam-thanh-o-lang-son-ac7d1f.webp](https://buulong.com.vn/chua-tam-thanh-o-lang-son.html) — buulong.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `thanh-nha-mac`: [https://bizweb.dktcdn.net/100/006/093/files/thanh-nha-mac-5.jpg?v=1710476045915](https://antamtour.vn/thanh-nha-mac) — antamtour.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `nang-to-thi`: [https://www.tichxua.com/wp-content/uploads/2025/06/Nang-To-Thi-Lang-Son.webp](https://www.tichxua.com/hon-vong-phu-truyen-thuyet-nang-to-thi/) — tichxua.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cho-dong-kinh`: [https://timtaxi.vn/wp-content/uploads/2023/11/Cho-Dong-Kinh-o-dau-scaled.jpg](https://timtaxi.vn/cho-dong-kinh-lang-son-co-gi/) — timtaxi.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `den-ky-cung`: [https://diadiemvietnam.vn/wp-content/uploads/2023/11/Den-Ky-Cung-Lang-Son.jpg](https://diadiemvietnam.vn/den-ky-cung/) — diadiemvietnam.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `ga-dong-dang`: [https://storage.googleapis.com/blogvxr-uploads/2025/05/442ec791-ga-dong-dang-1336089.jpg](https://blog.vexere.com/ga-dong-dang/) — blog.vexere.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `ai-chi-lang`: [https://statics.vinpearl.com/ai-chi-lang-0_1631869429.jpg](https://vinpearl.com/vi/kham-pha-lich-su-va-ve-dep-cua-ai-chi-lang-lang-son) — vinpearl.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `dong-nhi-thanh`: [https://vnn-imgs-f.vgcloud.vn/2020/07/01/10/nhi-thanh-hang-dong-ky-vi-giua-pho-thi-lang-son-3.jpg](https://vietnamnet.vn/nhi-thanh-hang-dong-ky-vi-giua-pho-thi-lang-son-653187.html) — vietnamnet.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## lao-cai
 
@@ -399,6 +414,14 @@ Feel free to use any of my images, but please mention me as the author an — CC
 
 - `den-thuong`: [Thuong temple.JPG](https://commons.wikimedia.org/wiki/File:Thuong_temple.JPG) — Viethavvh at vi.wikipedia — Public domain
 - `cong-den-hung`: [Đền Hùng.JPG](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng.JPG) — Hoangvantoanajc — CC BY-SA 3.0
+- `doi-che-long-coc`: [https://xevietnam.com/wp-content/uploads/2023/09/doi-che-long-coc-o-phu-tho.jpg](https://xevietnam.com/doi-che-long-coc-oc-dao-xanh-voi-ve-dep-me-hoac-o-phu-tho) — xevietnam.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `den-mau-au-co`: [https://vanhoatamlinh.com/wp-content/uploads/2022/02/den-quoc-mau-au-co-o-ha-hoa-phu-tho.jpg](https://vanhoatamlinh.com/den-quoc-mau-au-co-o-ha-hoa-phu-tho/) — vanhoatamlinh.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `bao-tang-hung-vuong`: [https://aseantraveller.net/source/img_news/4258.png](https://aseantraveller.net/tin-tuc/867_bao-tang-hung-vuong-tai-khu-di-tich-den-hung.html) — aseantraveller.net — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `quang-truong-hv`: [https://media-cdn-v2.laodong.vn/Storage/NewsPortal/2023/4/28/1185762/6.jpg](https://laodong.vn/du-lich/kham-pha/choi-dau-khi-ghe-tham-viet-tri-dip-nghi-le-1185762.html) — laodong.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `thac-xuan-son`: [https://mia.vn/media/uploads/blog-du-lich/vuon-quoc-gia-xuan-son-thac-lung-choi-1693732888.jpg](https://mytour.vn/vi/blog/bai-viet/kham-pha-vuon-quoc-gia-xuan-son-voi-he-sinh-thai-da-dang-va-phong-phu.html) — mytour.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cau-di-bo-van-lang`: [https://ik.imagekit.io/tvlk/blog/2024/01/cong-vien-van-lang-viet-tri-2-1024x694.jpg](https://www.traveloka.com/vi-vn/explore/destination/cong-vien-van-lang-viet-tri/311379) — traveloka.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `den-lac-long-quan`: [https://nguoikesu.com/images/wiki/lac-long-quan/64fad8d961f1861173925e3a6fafc573.jpg](https://nguoikesu.com/nhan-vat/lac-long-quan) — nguoikesu.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `dam-ao-chau`: [https://media-cdn-v2.laodong.vn/storage/newsportal/2025/12/15/1625799/Dam-Ao-Chau-Ha-Hoa.jpg](https://laodong.vn/xa-hoi/cu-tri-phu-tho-kien-nghi-ve-du-an-khu-du-lich-dam-ao-chau-1625799.ldo) — laodong.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## phu-yen
 
@@ -524,6 +547,14 @@ Feel free to use any of my images, but please mention me as the author an — CC
 
 - `dinh-tan-trao`: [Đình Tân Trào.jpg](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_T%C3%A2n_Tr%C3%A0o.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 4.0
 - `cay-da-tan-trao`: [Cây Đa lịch sử Tân Trào.JPG](https://commons.wikimedia.org/wiki/File:C%C3%A2y_%C4%90a_l%E1%BB%8Bch_s%E1%BB%AD_T%C3%A2n_Tr%C3%A0o.JPG) — Liftold (thảo luận) — CC BY-SA 3.0
+- `lan-na-nua`: [https://statics.vinpearl.com/lan-na-nua_1730274678.jpg](https://vinpearl.com/vi/cay-da-tan-trao-tuyen-quang) — vinpearl.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `quang-truong-ntt`: [https://ecotour.com.vn/wp-content/uploads/2025/05/quang-truong-nguyen-tat-thanh-tuyen-quang.jpg](https://ecotour.com.vn/dia-diem-du-lich-tuyen-quang) — ecotour.com.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `thanh-co-tq`: [https://media.vov.vn/sites/default/files/styles/large_watermark/public/2024-09/img_1287.jpg](https://vov.vn/xa-hoi/thanh-pho-tuyen-quang-tro-lai-phong-quang-sach-dep-chi-sau-1-ngay-nuoc-rut-post1121112.vov) — vov.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `nui-pac-ta`: [https://cdn-images.vtv.vn/562122370168008704/2024/1/2/z496025296820794819a5f907445842b7fcc65077b3c75-1704162940835703901341.jpg](https://vtv.vn/doi-song/ngan-ngo-ngam-ve-dep-mong-mo-cua-nui-pac-ta-20240102094250454.htm) — vtv.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `den-ha-tq`: [https://mia.vn/media/uploads/blog-du-lich/den-ha-4-1758862352.jpg](https://mia.vn/cam-nang-du-lich/di-tich-den-ha-tuyen-quang-19369) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cau-tinh-huc`: [https://media-cdn-v2.laodong.vn/storage/newsportal/2024/1/29/1298433/Cau-Tinh-Huc-Dai-Nha.jpg](https://laodong.vn/xa-hoi/lang-banh-ben-song-lo-nghi-ngut-khoi-toa-nhung-ngay-cuoi-nam-1301185.ldo) — laodong.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `thac-ban-ba`: [https://phuongnam.vanhoavaphattrien.vn/uploads/images/blog/tong-bien-tap/2024/05/25/banba-2-1716553699-1716604267.jpg](https://phuongnam.vanhoavaphattrien.vn/chiem-hoa-tuyen-quang-phat-trien-khu-du-lich-thac-ban-ba-theo-huong-ben-vung-khai-thac-hieu-qua-tiem-nang-ve-du-lich-a28576.html) — phuongnam.vanhoavaphattrien.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `den-thuong-tq`: [https://cdn-images.vtv.vn/66349b6076cb4dee98746cf1/2025/02/19/den-thuong--4--02838285034898549905488.jpg](https://vtv.vn/xa-hoi/tuyen-quang-nhieu-hoat-dong-van-hoa-dac-sac-tai-le-hoi-den-ha-den-thuong-den-y-la-20250219105415506.htm) — vtv.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## vinh-long
 

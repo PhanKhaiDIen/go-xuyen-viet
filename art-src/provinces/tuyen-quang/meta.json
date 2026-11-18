@@ -13,195 +13,195 @@
    76,
    52
   ],
-  "tuyen-quang/rung-lim": [
+  "tuyen-quang/den-thuong-tq": [
    138,
    0,
-   66,
-   50
+   70,
+   48
   ],
-  "tuyen-quang/suoi-khoang": [
-   206,
+  "tuyen-quang/quang-truong-ntt": [
+   210,
    0,
    76,
    48
   ],
-  "tuyen-quang/truong-lang": [
-   284,
+  "tuyen-quang/nui-pac-ta": [
+   288,
    0,
-   76,
+   70,
    46
   ],
   "tuyen-quang/loa": [
-   362,
+   360,
    0,
    18,
    44
   ],
   "tuyen-quang/san-khau-den": [
-   382,
+   380,
    0,
    76,
    44
   ],
-  "tuyen-quang/vuon-cam": [
+  "tuyen-quang/den-ha-tq": [
    0,
+   88,
+   70,
+   44
+  ],
+  "tuyen-quang/lan-na-nua": [
+   72,
+   88,
+   66,
+   44
+  ],
+  "tuyen-quang/vuon-cam": [
+   140,
    88,
    76,
    42
   ],
-  "tuyen-quang/lan-tre": [
-   78,
+  "tuyen-quang/thanh-co-tq": [
+   218,
    88,
-   66,
+   70,
    42
   ],
+  "tuyen-quang/thac-ban-ba": [
+   290,
+   88,
+   66,
+   40
+  ],
   "tuyen-quang/bg-doi-tan-trao": [
-   146,
+   358,
    88,
    116,
    40
   ],
   "tuyen-quang/bg-ho-na-hang": [
-   264,
-   88,
+   0,
+   134,
    104,
    40
   ],
-  "tuyen-quang/bep-hoang-cam": [
-   370,
-   88,
-   70,
+  "tuyen-quang/cau-tinh-huc": [
+   106,
+   134,
+   76,
    38
   ],
   "tuyen-quang/bg-rung-tq": [
-   0,
-   132,
+   184,
+   134,
    100,
    38
   ],
   "tuyen-quang/dinh-tan-trao": [
-   102,
-   132,
+   286,
+   134,
    80,
    36
   ],
   "tuyen-quang/xe-dap-tho": [
-   184,
-   132,
+   368,
+   134,
    48,
    32
   ],
   "tuyen-quang/den-ong-sao": [
-   234,
-   132,
+   418,
+   134,
    26,
    32
   ],
-  "tuyen-quang/cau-tre-suoi": [
-   262,
-   132,
-   80,
-   32
-  ],
   "tuyen-quang/bg-nui-tq": [
-   344,
-   132,
+   0,
+   176,
    110,
    32
   ],
   "tuyen-quang/bg-den-xa": [
-   0,
-   172,
+   112,
+   176,
    90,
    30
   ],
   "tuyen-quang/ca-dang": [
-   92,
-   172,
+   204,
+   176,
    44,
    28
   ],
   "tuyen-quang/dong-rom": [
-   138,
-   172,
+   250,
+   176,
    40,
    28
   ],
-  "tuyen-quang/cho-cam": [
-   180,
-   172,
-   76,
-   28
-  ],
-  "tuyen-quang/kho-quan-luong": [
-   258,
-   172,
-   76,
-   28
-  ],
   "tuyen-quang/den-ca-chep": [
-   336,
-   172,
+   292,
+   176,
    32,
    28
   ],
   "tuyen-quang/sap-cam": [
-   370,
-   172,
+   326,
+   176,
    42,
    28
   ],
   "tuyen-quang/bg-vuon-cam-xa": [
-   414,
-   172,
+   370,
+   176,
    96,
    28
   ],
   "tuyen-quang/bg-may-tq": [
    0,
-   204,
+   210,
    84,
    28
   ],
   "tuyen-quang/bg-ban-tq": [
    86,
-   204,
+   210,
    90,
    26
   ],
   "tuyen-quang/banh-gai": [
    178,
-   204,
+   210,
    42,
    24
   ],
   "tuyen-quang/bg-song-lo": [
    222,
-   204,
+   210,
    78,
    24
   ],
   "tuyen-quang/thuyen-na-hang": [
    302,
-   204,
+   210,
    42,
    20
   ],
   "tuyen-quang/gio-cam": [
    346,
-   204,
+   210,
    34,
    20
   ],
   "tuyen-quang/ga-ri": [
    382,
-   204,
+   210,
    40,
    20
   ],
   "tuyen-quang/be-nua": [
    424,
-   204,
+   210,
    66,
    18
   ]
@@ -211,7 +211,7 @@
    "key": "tuyen-quang/xe-dap-tho",
    "name": "Xe đạp thồ",
    "row": "front",
-   "pos": 4
+   "pos": 7
   },
   {
    "key": "tuyen-quang/cay-da-tan-trao",
@@ -223,7 +223,7 @@
    "key": "tuyen-quang/loa",
    "name": "Loa phát thanh",
    "row": "front",
-   "pos": 7
+   "pos": 3
   },
   {
    "key": "tuyen-quang/san-khau-den",
@@ -238,8 +238,8 @@
    "pos": 5
   },
   {
-   "key": "tuyen-quang/suoi-khoang",
-   "name": "Suối khoáng nóng",
+   "key": "tuyen-quang/den-ha-tq",
+   "name": "Đền Hạ",
    "row": "back",
    "pos": 4
   },
@@ -250,8 +250,8 @@
    "pos": 6
   },
   {
-   "key": "tuyen-quang/cho-cam",
-   "name": "Lán chợ cam",
+   "key": "tuyen-quang/den-thuong-tq",
+   "name": "Đền Thượng",
    "row": "back",
    "pos": 8
   },
@@ -259,7 +259,7 @@
    "key": "tuyen-quang/banh-gai",
    "name": "Bánh gai",
    "row": "front",
-   "pos": 3
+   "pos": 4
   },
   {
    "key": "tuyen-quang/vuon-cam",
@@ -271,11 +271,11 @@
    "key": "tuyen-quang/be-nua",
    "name": "Bè nứa",
    "row": "front",
-   "pos": 8
+   "pos": 9
   },
   {
-   "key": "tuyen-quang/truong-lang",
-   "name": "Trường làng",
+   "key": "tuyen-quang/quang-truong-ntt",
+   "name": "Quảng trường Nguyễn Tất Thành",
    "row": "back",
    "pos": 9
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "tuyen-quang/kho-quan-luong",
-   "name": "Kho lương thảo",
+   "key": "tuyen-quang/thanh-co-tq",
+   "name": "Thành cổ Tuyên Quang",
    "row": "back",
    "pos": 2
   },
@@ -295,11 +295,11 @@
    "key": "tuyen-quang/den-ca-chep",
    "name": "Đèn cá chép",
    "row": "front",
-   "pos": 9
+   "pos": 8
   },
   {
-   "key": "tuyen-quang/bep-hoang-cam",
-   "name": "Bếp Hoàng Cầm",
+   "key": "tuyen-quang/thac-ban-ba",
+   "name": "Thác Bản Ba",
    "row": "back",
    "pos": 10
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "tuyen-quang/rung-lim",
-   "name": "Rừng lim",
+   "key": "tuyen-quang/nui-pac-ta",
+   "name": "Núi Pác Tạ",
    "row": "back",
    "pos": 11
   },
@@ -334,8 +334,8 @@
    "pos": 0
   },
   {
-   "key": "tuyen-quang/lan-tre",
-   "name": "Lán tre trong rừng",
+   "key": "tuyen-quang/lan-na-nua",
+   "name": "Lán Nà Nưa",
    "row": "back",
    "pos": 0
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "tuyen-quang/cau-tre-suoi",
-   "name": "Cầu tre qua suối",
+   "key": "tuyen-quang/cau-tinh-huc",
+   "name": "Cầu Tình Húc",
    "row": "back",
    "pos": 12
   },
