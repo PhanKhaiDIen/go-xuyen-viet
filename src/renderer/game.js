@@ -73,6 +73,12 @@
     onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
+    // bản thử trên trình duyệt: không có khay → ẩn làng, bấm bất kỳ đâu để hiện lại
+    hideWindow() {
+      const app = document.getElementById('app');
+      app.style.visibility = 'hidden';
+      setTimeout(() => document.addEventListener('click', () => { app.style.visibility = ''; }, { once: true }), 0);
+    },
     openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
     searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
   };
@@ -1122,6 +1128,7 @@
 
   // nút bấm
   $('btnCollection').addEventListener('click', openCollection);
+  $('btnHide').addEventListener('click', () => { rt.interactive = false; api.hideWindow(); });
   document.querySelectorAll('[data-close]').forEach((b) =>
     b.addEventListener('click', () => { $(b.dataset.close).hidden = true; })
   );
