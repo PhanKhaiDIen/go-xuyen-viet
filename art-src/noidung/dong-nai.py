@@ -70,8 +70,8 @@ LANDMARKS = [
      "the Ba Chong rocks of Dinh Quan: three huge rounded grey granite boulders with dark streaks stacked one on top of"
      " another on a wide rocky base, the top boulder balanced at a tilt as if it could roll off; a few shrubs at the base"),
     ("nha-tho-xuan-loc", "File:Nhà thờ Chính tòa Giáo phận Xuân Lộc.jpg",
-     "the Xuan Loc cathedral: a Gothic Revival church with salmon-orange terracotta walls and white trim, one very tall"
-     " slender central bell tower ending in a sharp white pointed spire with a cross, a long nave with a steep dark roof,"
+     "the Xuan Loc cathedral: a Gothic Revival church with salmon-pink walls with lighter pink trim, one very tall"
+     " slender central bell tower ending in a sharp white pointed spire with a cross, a long nave with a steep red-brown tiled roof,"
      " rows of tall narrow pointed-arch windows and buttresses; leave out the pine trees"),
     ("thac-giang-dien", "File:Giang Dien Waterfall.JPG",
      "the Giang Dien waterfall: a wide low waterfall where many small white cascades pour side by side over a long dark"
@@ -93,4 +93,4 @@ NOTES = (
 
 NOTES += " | 18/11: san bay Long Thanh chi co anh flycam luc dang xay -> nha ga san bay khong ten"
 
-NOTES += " | 18/11: da-buu-long, thuy-dien-tri-an dung anh bao (mo ta sua theo anh); dinh-tan-lan, nha-tho-xuan-loc cho anh Commons"
+NOTES += " | 18/11: da-buu-long, thuy-dien-tri-an dung anh bao (mo ta sua theo anh); dinh-tan-lan, nha-tho-xuan-loc cho anh Commons; chieu 18/11 da co anh, ve tam r3"

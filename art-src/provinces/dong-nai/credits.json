@@ -38,7 +38,13 @@
  "dinh-tan-lan": {
   "file": "File:Đình Tân Lân - panoramio.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_T%C3%A2n_L%C3%A2n_-_panoramio.jpg",
-  "author": null,
-  "license": "CC BY 3.0 (tác giả chưa lấy được do Commons 429 — chạy lại fetch_refs để ghi đủ)"
+  "author": "ChieuTimViet",
+  "license": "CC BY 3.0"
+ },
+ "nha-tho-xuan-loc": {
+  "file": "File:Nhà thờ Chính tòa Giáo phận Xuân Lộc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_Gi%C3%A1o_ph%E1%BA%ADn_Xu%C3%A2n_L%E1%BB%99c.jpg",
+  "author": "Maynardnguyen",
+  "license": "CC BY-SA 4.0"
  }
 }

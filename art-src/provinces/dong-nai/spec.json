@@ -27,6 +27,10 @@
   "r2": [
    2,
    2
+  ],
+  "r3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -76,15 +80,15 @@
    "sheet": "p1",
    "cell": 2,
    "row": "front",
-   "pos": 4,
+   "pos": 1,
    "h": 8,
    "w": 24
   },
   {
    "id": "dinh-tan-lan",
    "name": "Đình Tân Lân",
-   "sheet": "a",
-   "cell": 4,
+   "sheet": "r3",
+   "cell": 0,
    "row": "back",
    "pos": 4,
    "h": 22,
@@ -96,7 +100,7 @@
    "sheet": "p1",
    "cell": 3,
    "row": "front",
-   "pos": 7,
+   "pos": 3,
    "h": 12,
    "w": 28
   },
@@ -116,7 +120,7 @@
    "sheet": "p1",
    "cell": 4,
    "row": "front",
-   "pos": 3,
+   "pos": 7,
    "h": 16,
    "w": 16
   },
@@ -156,15 +160,15 @@
    "sheet": "p1",
    "cell": 7,
    "row": "front",
-   "pos": 2,
+   "pos": 0,
    "h": 14,
    "w": 18
   },
   {
    "id": "nha-tho-xuan-loc",
    "name": "Nhà thờ Chính tòa Xuân Lộc",
-   "sheet": "a",
-   "cell": 2,
+   "sheet": "r3",
+   "cell": 1,
    "row": "back",
    "pos": 2,
    "h": 44,
@@ -196,7 +200,7 @@
    "sheet": "p1",
    "cell": 10,
    "row": "front",
-   "pos": 1,
+   "pos": 10,
    "h": 18,
    "w": 26
   },
@@ -216,7 +220,7 @@
    "sheet": "p1",
    "cell": 11,
    "row": "front",
-   "pos": 10,
+   "pos": 4,
    "h": 12,
    "w": 28
   },
@@ -236,7 +240,7 @@
    "sheet": "p1",
    "cell": 13,
    "row": "front",
-   "pos": 0,
+   "pos": 2,
    "h": 12,
    "w": 18
   },
