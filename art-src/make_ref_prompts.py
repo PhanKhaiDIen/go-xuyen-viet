@@ -50,10 +50,14 @@ def make(pid, items):
     spec_p = d / "spec.json"
     spec = json.loads(spec_p.read_text(encoding="utf-8"))
     by_id = {b["id"]: b for b in spec["buildings"]}
-    have = [(lid, desc) for lid, _q, desc in items if (d / "ref" / f"{lid}.jpg").exists() and lid in by_id]
+    # tấm r* ĐÃ VẼ thì giữ nguyên (không chia lại nhóm), địa danh mới có ảnh xếp vào tấm r kế tiếp
+    drawn = {k for k in spec["sheets"] if k[:1] == "r" and k[1:].isdigit() and (d / f"gen-{k}" / "generated.png").exists()}
+    have = [(lid, desc) for lid, _q, desc in items if (d / "ref" / f"{lid}.jpg").exists() and lid in by_id
+            and by_id[lid]["sheet"] not in drawn]
     en = EN.get(pid) or pid.replace("-", " ").upper()
     groups = [have[i:i + PER_SHEET] for i in range(0, len(have), PER_SHEET)]
-    for gi, group in enumerate(groups, 1):
+    first = 1 + max([int(k[1:]) for k in drawn] or [0])
+    for gi, group in enumerate(groups, first):
         sheet = f"r{gi}"
         lines = []
         for ci in range(4):
@@ -72,7 +76,7 @@ def make(pid, items):
                                          encoding="utf-8", newline=chr(10))
         spec["sheets"][sheet] = [2, 2]
     spec_p.write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(pid, f"{len(have)} địa danh → {len(groups)} tấm")
+    print(pid, f"{len(have)} địa danh mới → {len(groups)} tấm (giữ {len(drawn)} tấm đã vẽ)")
 
 
 if __name__ == "__main__":
