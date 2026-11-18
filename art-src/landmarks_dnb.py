@@ -60,3 +60,12 @@ LANDMARKS = {
          " curved roofs in several tiers, low wings with green tile roofs; leave out umbrellas and people, blank signs"),
     ],
 }
+
+# 5 tỉnh còn lại: lấy LANDMARKS từ art-src/noidung/<id>.py (xem content_dnb.py)
+import runpy as _rp  # noqa: E402
+from pathlib import Path as _P  # noqa: E402
+
+for _i in ["binh-phuoc", "tay-ninh", "binh-duong", "dong-nai", "ba-ria-vung-tau"]:
+    _f = _P(__file__).parent / "noidung" / f"{_i}.py"
+    if _f.exists():
+        LANDMARKS[_i] = _rp.run_path(str(_f))["LANDMARKS"]

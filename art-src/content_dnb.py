@@ -59,3 +59,12 @@ PROVINCES = [
         ],
     },
 ]
+
+# 5 tỉnh còn lại: mỗi tỉnh một file art-src/noidung/<id>.py (PROVINCE + LANDMARKS + NOTES) do agent tìm ảnh soạn
+# 17/11/2026, Claude soát lại (bỏ địa danh không xác nhận được, đổi món trùng trong vùng).
+import runpy as _rp  # noqa: E402
+from pathlib import Path as _P  # noqa: E402
+
+DNB_FILES = ["binh-phuoc", "tay-ninh", "binh-duong", "dong-nai", "ba-ria-vung-tau"]
+PROVINCES += [_rp.run_path(str(_P(__file__).parent / "noidung" / f"{_i}.py"))["PROVINCE"]
+              for _i in DNB_FILES if (_P(__file__).parent / "noidung" / f"{_i}.py").exists()]
