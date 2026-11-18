@@ -15,4 +15,6 @@ contextBridge.exposeInMainWorld('langgo', {
   onMini: (cb) => ipcRenderer.on('mini', (_e, on) => cb(on)),
   openWiki: (title) => ipcRenderer.send('open-wiki', title),
   searchImages: (q) => ipcRenderer.send('search-images', q),
+  savePassport: (dataUrl) => ipcRenderer.invoke('save-passport', dataUrl),
+  copyPassport: (dataUrl) => ipcRenderer.invoke('copy-passport', dataUrl),
 });
