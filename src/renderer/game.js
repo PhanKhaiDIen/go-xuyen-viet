@@ -76,12 +76,10 @@
     onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
     loadState: async () => null, saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
-    // bản thử trên trình duyệt: không có khay → ẩn làng, bấm bất kỳ đâu để hiện lại
-    hideWindow() {
-      const app = document.getElementById('app');
-      app.style.visibility = 'hidden';
-      setTimeout(() => document.addEventListener('click', () => { app.style.visibility = ''; }, { once: true }), 0);
-    },
+    // bản thử trên trình duyệt: không đổi cỡ cửa sổ được, chỉ đổi giao diện sang nút ngôi nhà
+    onMini(cb) { this.miniCb = cb; },
+    hideWindow() { this.miniCb && this.miniCb(true); },
+    showWindow() { this.miniCb && this.miniCb(false); },
     openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
     searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
   };
@@ -719,6 +717,8 @@
       $('buildPct').textContent = '';
       $('build').title = $('buildLabel').textContent;
       $('barFill').style.width = '100%';
+      $('miniFill').style.width = '100%';
+      $('mini').title = `Mở lại làng · ${$('buildLabel').textContent}`;
       return;
     }
     const c = cost();
@@ -732,6 +732,8 @@
     $('buildPct').textContent = tag;
     $('build').title = `Đang xây ${label} · ${pct}% · còn ${fmt(left)} phím`;
     $('barFill').style.width = pct + '%';
+    $('miniFill').style.width = pct + '%';
+    $('mini').title = `Mở lại làng · đang xây ${label} ${pct}%`;
   }
 
   function openCollection() {
@@ -1097,7 +1099,7 @@
     last = now;
     update(dt, now);
     acc += dt;
-    if (acc >= 1 / 30) { acc = 0; render(now); }
+    if (acc >= 1 / 30) { acc = 0; if (!rt.mini) render(now); }
     requestAnimationFrame(frame);
   }
 
@@ -1145,6 +1147,7 @@
   document.addEventListener('mousemove', (e) => {
     if (rt.dragging) return;
     const overUi = !!(e.target.closest && e.target.closest('.hit'));
+    if (rt.mini) { setInteractive(overUi); return; } // canvas đang ẩn, chỉ còn nút ngôi nhà
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
     const hit = overUi ? null : hitTest(e.clientX, e.clientY);
     setInteractive(panelOpen || overUi || !!hit);
@@ -1215,7 +1218,17 @@
 
   // nút bấm
   $('btnCollection').addEventListener('click', openCollection);
-  $('btnHide').addEventListener('click', () => { rt.interactive = false; api.hideWindow(); });
+  // Thu nhỏ: main co cửa sổ còn 48×48 ở góc phải dưới và báo 'mini'; bấm nút ngôi nhà để mở lại.
+  function setMini(on) {
+    rt.mini = on;
+    document.body.classList.toggle('mini', on);
+    $('tooltip').hidden = true;
+    rt.interactive = null; // main vừa cho chuột đi xuyên → đồng bộ lại ở lần rê chuột tới
+    if (!on) render(performance.now());
+  }
+  if (api.onMini) api.onMini(setMini);
+  $('btnHide').addEventListener('click', () => api.hideWindow());
+  $('mini').addEventListener('click', () => (api.showWindow ? api.showWindow() : setMini(false)));
   document.querySelectorAll('[data-close]').forEach((b) =>
     b.addEventListener('click', () => { $(b.dataset.close).hidden = true; })
   );

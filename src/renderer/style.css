@@ -95,6 +95,17 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
   background-image: repeating-linear-gradient(90deg, transparent 0 6px, var(--gold-dk) 6px 7px);
   transition: width .15s steps(4);
 }
+/* ---------- làng thu nhỏ: nút ngôi nhà 40×40 trong cửa sổ 48×48 (góc phải dưới) ---------- */
+#mini { display: none; }
+body.mini #app { display: none; }
+body.mini #mini {
+  position: fixed; right: 4px; bottom: 4px; width: 40px; height: 40px; padding: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+}
+#mini .ic { width: 20px; height: 20px; color: var(--paper); --ic2: var(--stamp); }
+#miniBar { width: 28px; height: 6px; padding: 1px; background: var(--wood-dk); box-shadow: var(--out); display: block; }
+#miniFill { display: block; height: 100%; width: 0; background: var(--gold); }
+
 #btnTrain { animation: trainBlink 1.2s steps(1) infinite; }
 @keyframes trainBlink { 50% { background: var(--gold-lt); } }
 #btnCollection .ic { color: var(--gold-lt); --ic2: var(--wood); }
