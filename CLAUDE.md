@@ -205,6 +205,13 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `RAM_T8` (tới 2035, hết thì thêm năm). `drawSeason` vẽ bằng code sau công trình, trước cư dân; `updateSeason` phát hạt
   `petal` / `fw`, báo toast một lần mỗi mùa (`S.seasonSeen`); cư dân nói câu theo mùa. Không vẽ khi trên tàu / thu nhỏ.
   Thử: `?mua=tet|trungthu|le`, `__langgo.setSeason('tet')`, `setSeason()` = về lịch thật.
+- SỰ KIỆN BẤT NGỜ (người dùng 18/11/2026: cần khoảnh khắc đáng quay / chụp): khối `EV` trong game.js, CHỈ runtime,
+  hẹn giờ bằng performance.now(). MƯA 25-60 phút một trận, kéo 1,5-3 phút (hạt `rain`), tạnh lúc 6-18 giờ thì có CẦU
+  VỒNG 75 giây vẽ sau hàng nhà (`drawRainbow`) + toast gợi ý chụp hộ chiếu. PHÁO HOA mừng: `celebrate(n)` khi xong tỉnh
+  (8 quả) và mỗi `KEY_MILE` = 10.000 phím (4 quả), dùng chung `firework()` với mùa lễ. KHÁCH PHƯƠNG XA 15-40 phút một
+  người: NPC biết đi của tỉnh KHÁC (`ART.npcList`) đi ngang làng trái → phải, có dấu "!" vàng; bấm lần đầu tặng rương
+  (`spawnChest(true)`), bấm tiếp thì nói câu của NPC đó; hitTest trả về như NPC (`n.guest`). Không chạy khi thu nhỏ;
+  trên tàu thì tạm dừng. Thử: `__langgo.event('rain' | 'rainbow' | 'guest' | 'fw')`.
 
 ## Giao diện: bảng hiệu gỗ + giấy kem pixel (11/2026)
 
