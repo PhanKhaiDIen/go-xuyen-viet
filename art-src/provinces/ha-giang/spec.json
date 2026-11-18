@@ -28,6 +28,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -37,7 +41,7 @@
    "sheet": "c",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 11,
    "h": 10,
    "w": 26
   },
@@ -257,19 +261,19 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 5,
    "h": 12,
    "w": 16
   },
   {
-   "id": "man-trang",
-   "name": "Cây mận trắng",
-   "sheet": "b",
-   "cell": 3,
+   "id": "nui-doi-quan-ba",
+   "name": "Núi đôi Cô Tiên",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 12,
-   "h": 30,
-   "w": 24
+   "h": 26,
+   "w": 32
   },
   {
    "id": "lung-cu",

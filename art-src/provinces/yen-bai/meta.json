@@ -7,17 +7,17 @@
    48,
    56
   ],
-  "yen-bai/ruong-bac-thang": [
-   50,
-   0,
-   64,
-   54
-  ],
   "yen-bai/choi-canh-lua": [
-   116,
+   50,
    0,
    38,
    52
+  ],
+  "yen-bai/ruong-mu-cang-chai": [
+   90,
+   0,
+   64,
+   48
   ],
   "yen-bai/con-nuoc": [
    156,
@@ -352,7 +352,7 @@
    "pos": 12
   },
   {
-   "key": "yen-bai/ruong-bac-thang",
+   "key": "yen-bai/ruong-mu-cang-chai",
    "name": "Ruộng bậc thang Mù Cang Chải",
    "row": "back",
    "pos": 6

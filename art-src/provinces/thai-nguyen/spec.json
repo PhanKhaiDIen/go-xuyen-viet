@@ -24,6 +24,10 @@
   "d": [
    3,
    3
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -118,13 +122,13 @@
    "w": 18
   },
   {
-   "id": "giang-duong",
-   "name": "Giảng đường đại học",
-   "sheet": "a",
-   "cell": 3,
+   "id": "bao-tang-dan-toc",
+   "name": "Bảo tàng Văn hóa các dân tộc Việt Nam",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 3,
-   "h": 30,
+   "h": 28,
    "w": 32
   },
   {
@@ -258,23 +262,23 @@
    "w": 16
   },
   {
-   "id": "ky-tuc-xa",
-   "name": "Ký túc xá",
-   "sheet": "b",
-   "cell": 3,
+   "id": "atk-dinh-hoa",
+   "name": "Khu di tích ATK Định Hóa",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 12,
-   "h": 36,
-   "w": 24
+   "h": 30,
+   "w": 30
   },
   {
-   "id": "doi-che",
+   "id": "doi-che-tan-cuong",
    "name": "Đồi chè Tân Cương",
-   "sheet": "a",
-   "cell": 6,
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 6,
-   "h": 36,
+   "h": 34,
    "w": 32
   }
  ],

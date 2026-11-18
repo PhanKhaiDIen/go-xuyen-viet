@@ -43,20 +43,20 @@
    56,
    52
   ],
-  "nam-dinh/biet-thu": [
+  "nam-dinh/den-tran": [
    318,
    0,
-   56,
-   52
+   60,
+   40
   ],
   "nam-dinh/thap-chim": [
-   376,
+   380,
    0,
    44,
    38
   ],
   "nam-dinh/choi-thinh-long": [
-   422,
+   426,
    0,
    48,
    36
@@ -271,7 +271,7 @@
    "key": "nam-dinh/ruong-muoi",
    "name": "Đồng muối Bạch Long",
    "row": "front",
-   "pos": 8
+   "pos": 11
   },
   {
    "key": "nam-dinh/thap-chim",
@@ -343,11 +343,11 @@
    "key": "nam-dinh/xe-pho",
    "name": "Gánh phở rong",
    "row": "front",
-   "pos": 11
+   "pos": 8
   },
   {
-   "key": "nam-dinh/biet-thu",
-   "name": "Biệt thự Pháp Nam Định",
+   "key": "nam-dinh/den-tran",
+   "name": "Đền Trần Nam Định",
    "row": "back",
    "pos": 12
   },

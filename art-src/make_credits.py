@@ -8,8 +8,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 HEAD = """# Nguồn ảnh mẫu địa danh
 
-Các công trình dưới đây được vẽ lại (pixel art) dựa trên ảnh từ Wikimedia Commons. Ảnh gốc không nằm trong repo;
-bản vẽ lại là tác phẩm phái sinh và giữ nguyên ghi công + giấy phép của ảnh gốc.
+Các công trình dưới đây được vẽ lại (pixel art) dựa trên ảnh thật. Ảnh gốc không nằm trong repo. Có hai loại nguồn:
+
+- Ảnh Wikimedia Commons giấy phép tự do (CC BY / BY-SA / CC0 / PD): bản vẽ lại là tác phẩm phái sinh và giữ nguyên
+  ghi công + giấy phép của ảnh gốc.
+- Ảnh báo / trang du lịch (dòng ghi "không rõ giấy phép"): chỉ dùng làm ảnh tham khảo hình dáng cho Codex vẽ lại,
+  không chép, không phát hành ảnh gốc. Ghi nguồn thật để biết bản vẽ dựa vào đâu.
 """
 
 

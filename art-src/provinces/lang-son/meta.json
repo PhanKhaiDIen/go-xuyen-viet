@@ -97,46 +97,46 @@
    72,
    32
   ],
-  "lang-son/cho-dem": [
+  "lang-son/cua-khau-huu-nghi": [
    74,
    122,
    64,
    30
   ],
-  "lang-son/can-hang": [
+  "lang-son/cho-dem": [
    140,
+   122,
+   64,
+   30
+  ],
+  "lang-son/can-hang": [
+   206,
    122,
    32,
    28
   ],
   "lang-son/ben-xe": [
-   174,
+   240,
    122,
    64,
    28
   ],
   "lang-son/xe-container": [
-   240,
+   306,
    122,
    52,
    28
   ],
   "lang-son/lon-quay": [
-   294,
+   360,
    122,
    44,
    28
   ],
   "lang-son/thung-hang": [
-   340,
+   406,
    122,
    40,
-   26
-  ],
-  "lang-son/tram-kiem-soat": [
-   382,
-   122,
-   64,
    26
   ],
   "lang-son/pho-chua": [
@@ -262,10 +262,10 @@
    "pos": 3
   },
   {
-   "key": "lang-son/tram-kiem-soat",
-   "name": "Trạm kiểm soát biên giới",
+   "key": "lang-son/cua-khau-huu-nghi",
+   "name": "Cửa khẩu Hữu Nghị",
    "row": "back",
-   "pos": 3
+   "pos": 12
   },
   {
    "key": "lang-son/bao-hoi",
@@ -349,7 +349,7 @@
    "key": "lang-son/biet-thu-mau-son",
    "name": "Biệt thự đá trên núi",
    "row": "back",
-   "pos": 12
+   "pos": 3
   },
   {
    "key": "lang-son/cot-co-ls",

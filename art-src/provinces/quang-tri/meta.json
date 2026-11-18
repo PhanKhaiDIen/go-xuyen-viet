@@ -19,92 +19,92 @@
    32,
    42
   ],
-  "quang-tri/cay-phi-lao": [
+  "quang-tri/cau-dakrong": [
    106,
+   0,
+   64,
+   42
+  ],
+  "quang-tri/cay-phi-lao": [
+   172,
    0,
    52,
    42
   ],
   "quang-tri/thanh-co-qt": [
-   160,
+   226,
    0,
    60,
    42
   ],
   "quang-tri/nha-tranh-van-kieu": [
-   222,
+   288,
    0,
    56,
    36
   ],
   "quang-tri/dao-con-co": [
-   280,
+   346,
    0,
    60,
    34
   ],
   "quang-tri/nha-may-go": [
-   342,
+   408,
    0,
    60,
    30
   ],
   "quang-tri/xuong-ca-phe": [
-   404,
    0,
+   48,
    56,
    30
   ],
-  "quang-tri/nghia-trang-hoa": [
-   0,
-   48,
-   64,
-   30
-  ],
   "quang-tri/bo-doi-xe": [
-   66,
+   58,
    48,
    44,
    28
   ],
   "quang-tri/cot-moc-km-qt": [
-   112,
+   104,
    48,
    22,
    28
   ],
   "quang-tri/cho-phien-qt": [
-   136,
+   128,
    48,
    60,
    28
   ],
   "quang-tri/doi-ca-phe": [
-   198,
+   190,
    48,
    60,
    28
   ],
   "quang-tri/bao-ca-phe": [
-   260,
+   252,
    48,
    40,
    26
   ],
   "quang-tri/bg-nui-truong-son": [
-   302,
+   294,
    48,
    100,
    26
   ],
   "quang-tri/chao-bot": [
-   404,
+   396,
    48,
    40,
    24
   ],
   "quang-tri/dia-dao": [
-   446,
+   438,
    48,
    56,
    24
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "quang-tri/nghia-trang-hoa",
-   "name": "Vườn hoa tưởng niệm",
+   "key": "quang-tri/cau-dakrong",
+   "name": "Cầu treo Đakrông",
    "row": "back",
    "pos": 1
   },

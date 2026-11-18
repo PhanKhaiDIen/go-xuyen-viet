@@ -1,56 +1,56 @@
 {
  "img": "art/lao-cai.png",
  "frames": {
-  "lao-cai/khach-san-sapa": [
+  "lao-cai/dai-phat-fansipan": [
    0,
    0,
-   44,
+   52,
    68
   ],
   "lao-cai/pomu": [
-   46,
+   54,
    0,
    32,
    68
   ],
   "lao-cai/hoang-a-tuong": [
-   80,
+   88,
    0,
    64,
    54
   ],
   "lao-cai/lo-thao-qua": [
-   146,
+   154,
    0,
    56,
    42
   ],
   "lao-cai/nha-dao-do": [
-   204,
+   212,
    0,
    60,
    42
   ],
   "lao-cai/cap-treo": [
-   266,
+   274,
    0,
    52,
    40
   ],
   "lao-cai/chop-fansipan": [
-   320,
+   328,
    0,
    40,
    38
   ],
   "lao-cai/do-quyen": [
-   362,
+   370,
    0,
    48,
    38
   ],
   "lao-cai/cho-bac-ha": [
-   412,
+   420,
    0,
    64,
    36
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "lao-cai/khach-san-sapa",
-   "name": "Khách sạn phố núi",
+   "key": "lao-cai/dai-phat-fansipan",
+   "name": "Đại Phật Fansipan",
    "row": "back",
    "pos": 2
   },

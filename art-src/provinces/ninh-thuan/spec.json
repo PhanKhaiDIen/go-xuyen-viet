@@ -28,6 +28,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -182,13 +186,13 @@
    "w": 16
   },
   {
-   "id": "ham-ruou-vang",
-   "name": "Hầm rượu vang",
-   "sheet": "b",
-   "cell": 1,
+   "id": "thap-po-rome",
+   "name": "Tháp Po Rome",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 10,
-   "h": 22,
+   "h": 34,
    "w": 28
   },
   {

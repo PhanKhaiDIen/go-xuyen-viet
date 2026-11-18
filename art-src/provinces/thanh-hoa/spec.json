@@ -28,6 +28,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -67,7 +71,7 @@
    "sheet": "a",
    "cell": 7,
    "row": "back",
-   "pos": 7,
+   "pos": 3,
    "h": 18,
    "w": 30
   },
@@ -102,14 +106,14 @@
    "w": 16
   },
   {
-   "id": "choi-cuu-ho",
-   "name": "Chòi cứu hộ biển",
-   "sheet": "a",
-   "cell": 8,
+   "id": "lam-kinh",
+   "name": "Khu di tích Lam Kinh",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 8,
-   "h": 30,
-   "w": 18
+   "h": 28,
+   "w": 30
   },
   {
    "id": "xe-dap-doi",
@@ -122,14 +126,14 @@
    "w": 22
   },
   {
-   "id": "khach-san-bien",
-   "name": "Khách sạn biển",
-   "sheet": "a",
-   "cell": 3,
+   "id": "hon-trong-mai",
+   "name": "Hòn Trống Mái",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
-   "pos": 3,
-   "h": 40,
-   "w": 22
+   "pos": 7,
+   "h": 30,
+   "w": 30
   },
   {
    "id": "voi-da",
@@ -137,7 +141,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 8,
+   "pos": 1,
    "h": 14,
    "w": 20
   },
@@ -197,7 +201,7 @@
    "sheet": "b",
    "cell": 5,
    "row": "front",
-   "pos": 1,
+   "pos": 8,
    "h": 12,
    "w": 22
   },

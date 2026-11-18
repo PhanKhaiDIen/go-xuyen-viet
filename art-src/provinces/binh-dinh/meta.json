@@ -25,183 +25,183 @@
    52,
    50
   ],
-  "binh-dinh/vuon-dua-tam-quan": [
+  "binh-dinh/thap-duong-long": [
    220,
+   0,
+   64,
+   46
+  ],
+  "binh-dinh/vuon-dua-tam-quan": [
+   286,
    0,
    52,
    46
   ],
   "binh-dinh/cang-quy-nhon": [
-   274,
+   340,
    0,
    64,
    44
   ],
-  "binh-dinh/vo-duong": [
-   340,
-   0,
-   60,
-   42
-  ],
   "binh-dinh/bg-nui-vung-chua": [
-   402,
+   406,
    0,
    92,
    40
   ],
-  "binh-dinh/lo-banh-trang": [
-   0,
-   66,
-   56,
-   38
-  ],
   "binh-dinh/lang-non-ngua": [
-   58,
+   0,
    66,
    56,
    36
   ],
+  "binh-dinh/tuong-quang-trung": [
+   58,
+   66,
+   52,
+   36
+  ],
   "binh-dinh/lo-ruou-bau-da": [
-   116,
+   112,
    66,
    52,
    32
   ],
   "binh-dinh/ngua-tay-son": [
-   170,
+   166,
    66,
    40,
    32
   ],
   "binh-dinh/ben-ca-no": [
-   212,
+   208,
    66,
    60,
    32
   ],
   "binh-dinh/bg-doi-dua-xa": [
-   274,
+   270,
    66,
    84,
    32
   ],
   "binh-dinh/gia-vu-khi": [
-   360,
+   356,
    66,
    36,
    30
   ],
   "binh-dinh/lang-chai-nhon-ly": [
-   398,
+   394,
    66,
    60,
    30
   ],
   "binh-dinh/bg-ghenh-da-xa-bd": [
    0,
-   106,
+   104,
    80,
    28
   ],
   "binh-dinh/bg-nui-tay-son": [
    82,
-   106,
+   104,
    100,
    26
   ],
   "binh-dinh/ga-choi": [
    184,
-   106,
+   104,
    26,
    24
   ],
   "binh-dinh/bg-dam-thi-nai": [
    212,
-   106,
+   104,
    100,
    24
   ],
   "binh-dinh/bg-ruong-bd": [
    314,
-   106,
+   104,
    92,
    24
   ],
   "binh-dinh/bg-may-bd": [
    408,
-   106,
+   104,
    88,
    24
   ],
   "binh-dinh/ruou-bau-da": [
    0,
-   136,
+   134,
    32,
    22
   ],
   "binh-dinh/the-bai-choi": [
    34,
-   136,
+   134,
    28,
    22
   ],
   "binh-dinh/banh-it-la-gai": [
    64,
-   136,
+   134,
    36,
    22
   ],
   "binh-dinh/bg-thanh-pho-qn": [
    102,
-   136,
+   134,
    80,
    22
   ],
   "binh-dinh/non-ngua": [
    184,
-   136,
+   134,
    32,
    20
   ],
   "binh-dinh/banh-hoi": [
    218,
-   136,
+   134,
    32,
    20
   ],
   "binh-dinh/cha-ram": [
    252,
-   136,
+   134,
    36,
    20
   ],
   "binh-dinh/dua-xiem": [
    290,
-   136,
+   134,
    30,
    20
   ],
   "binh-dinh/cau-tre": [
    322,
-   136,
+   134,
    46,
    20
   ],
   "binh-dinh/cau-vuot-dam": [
    370,
-   136,
+   134,
    64,
    16
   ],
   "binh-dinh/banh-trang-nuoc-dua": [
    436,
-   136,
+   134,
    28,
    16
   ],
   "binh-dinh/bg-bien-quy-nhon": [
    0,
-   160,
+   158,
    100,
    16
   ]
@@ -211,7 +211,7 @@
    "key": "binh-dinh/non-ngua",
    "name": "Nón ngựa",
    "row": "front",
-   "pos": 5
+   "pos": 1
   },
   {
    "key": "binh-dinh/cang-quy-nhon",
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "binh-dinh/lo-banh-trang",
-   "name": "Lò bánh tráng",
+   "key": "binh-dinh/thap-duong-long",
+   "name": "Tháp Dương Long",
    "row": "back",
    "pos": 3
   },
@@ -307,11 +307,11 @@
    "key": "binh-dinh/ruou-bau-da",
    "name": "Rượu Bàu Đá",
    "row": "front",
-   "pos": 1
+   "pos": 5
   },
   {
-   "key": "binh-dinh/vo-duong",
-   "name": "Võ đường",
+   "key": "binh-dinh/tuong-quang-trung",
+   "name": "Bảo tàng Quang Trung",
    "row": "back",
    "pos": 1
   },

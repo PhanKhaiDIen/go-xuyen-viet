@@ -36,6 +36,10 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -145,7 +149,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 8,
+   "pos": 11,
    "h": 10,
    "w": 26
   },
@@ -265,19 +269,19 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 8,
    "h": 16,
    "w": 22
   },
   {
-   "id": "biet-thu",
-   "name": "Biệt thự Pháp Nam Định",
-   "sheet": "b",
-   "cell": 3,
+   "id": "den-tran",
+   "name": "Đền Trần Nam Định",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 12,
-   "h": 28,
-   "w": 28
+   "h": 30,
+   "w": 30
   },
   {
    "id": "bui-chu",

@@ -28,6 +28,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -142,13 +146,13 @@
    "w": 18
   },
   {
-   "id": "cho-vinh",
-   "name": "Chợ phố",
-   "sheet": "b",
-   "cell": 0,
+   "id": "thanh-co-vinh",
+   "name": "Thành cổ Vinh",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 9,
-   "h": 22,
+   "h": 28,
    "w": 32
   },
   {
@@ -162,14 +166,14 @@
    "w": 20
   },
   {
-   "id": "thap-truyen-hinh",
-   "name": "Tòa nhà Vinh",
-   "sheet": "a",
-   "cell": 2,
+   "id": "quang-truong-hcm-vinh",
+   "name": "Quảng trường Hồ Chí Minh (Vinh)",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 2,
-   "h": 40,
-   "w": 22
+   "h": 42,
+   "w": 26
   },
   {
    "id": "trau-cay",

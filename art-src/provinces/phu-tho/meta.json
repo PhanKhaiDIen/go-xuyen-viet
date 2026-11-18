@@ -1,207 +1,207 @@
 {
  "img": "art/phu-tho.png",
  "frames": {
-  "phu-tho/thanh-pho-ngai-ba-song": [
+  "phu-tho/cong-den-hung": [
    0,
    0,
-   42,
-   80
+   60,
+   50
   ],
   "phu-tho/nha-may-giay": [
-   44,
+   62,
    0,
    64,
    50
   ],
   "phu-tho/hoa-chat": [
-   110,
+   128,
    0,
    64,
    46
   ],
   "phu-tho/den-thuong": [
-   176,
+   194,
    0,
    64,
    46
   ],
   "phu-tho/lo-banh-chung": [
-   242,
+   260,
    0,
    48,
    44
   ],
   "phu-tho/trong-dong": [
-   292,
+   310,
    0,
    52,
    44
   ],
   "phu-tho/doi-co": [
-   346,
+   364,
    0,
    52,
    44
   ],
   "phu-tho/cay-thi": [
-   400,
+   418,
    0,
    56,
    40
   ],
   "phu-tho/vuon-buoi": [
    0,
-   82,
+   52,
    60,
    38
   ],
   "phu-tho/bg-nghia-linh": [
    62,
-   82,
+   52,
    92,
    38
   ],
   "phu-tho/mieu-hat-xoan": [
    156,
-   82,
+   52,
    60,
    36
   ],
   "phu-tho/nha-la-co": [
    218,
-   82,
+   52,
    60,
    36
   ],
   "phu-tho/kieu-ruoc": [
    280,
-   82,
+   52,
    48,
    32
   ],
   "phu-tho/ong-co": [
    330,
-   82,
+   52,
    34,
    32
   ],
   "phu-tho/tram-bom": [
    366,
-   82,
+   52,
    56,
    30
   ],
   "phu-tho/bg-doi-co-xa": [
    424,
-   82,
+   52,
    88,
    30
   ],
   "phu-tho/quat-co": [
    0,
-   122,
+   92,
    28,
    28
   ],
   "phu-tho/trong-xoan": [
    30,
-   122,
+   92,
    40,
    28
   ],
   "phu-tho/cho-muong": [
    72,
-   122,
+   92,
    60,
    28
   ],
   "phu-tho/bg-vuon-buoi-xa": [
    134,
-   122,
+   92,
    80,
    28
   ],
   "phu-tho/sap-buoi": [
    216,
-   122,
+   92,
    44,
    24
   ],
   "phu-tho/bg-rung-xuan-son": [
    262,
-   122,
+   92,
    88,
    24
   ],
   "phu-tho/ganh-buoi": [
    352,
-   122,
+   92,
    40,
    22
   ],
   "phu-tho/bg-ngai-ba-song": [
    394,
-   122,
+   92,
    100,
    22
   ],
   "phu-tho/trau-cau": [
    0,
-   152,
+   122,
    32,
    20
   ],
   "phu-tho/bg-viet-tri": [
    34,
-   152,
+   122,
    88,
    20
   ],
   "phu-tho/bg-ong-khoi-xa": [
    124,
-   152,
+   122,
    60,
    20
   ],
   "phu-tho/bg-ruong-pt": [
    186,
-   152,
+   122,
    80,
    20
   ],
   "phu-tho/non-co": [
    268,
-   152,
+   122,
    32,
    18
   ],
   "phu-tho/ca-anh-vu": [
    302,
-   152,
+   122,
    40,
    18
   ],
   "phu-tho/banh-chung": [
    344,
-   152,
+   122,
    36,
    18
   ],
   "phu-tho/bg-may-pt": [
    382,
-   152,
+   122,
    92,
    18
   ],
   "phu-tho/thit-chua": [
    476,
-   152,
+   122,
    36,
    16
   ],
   "phu-tho/banh-giay": [
    0,
-   174,
+   144,
    36,
    14
   ]
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "phu-tho/thanh-pho-ngai-ba-song",
-   "name": "Tòa nhà thành phố",
+   "key": "phu-tho/cong-den-hung",
+   "name": "Cổng Đền Hùng",
    "row": "back",
    "pos": 11
   },

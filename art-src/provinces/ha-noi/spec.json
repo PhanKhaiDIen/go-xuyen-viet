@@ -37,6 +37,10 @@
   "r4": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -241,14 +245,14 @@
    "w": 26
   },
   {
-   "id": "cay-bang",
-   "name": "Cây bàng mùa đỏ lá",
-   "sheet": "c",
-   "cell": 5,
+   "id": "lang-bac",
+   "name": "Lăng Chủ tịch Hồ Chí Minh",
+   "sheet": "s1",
+   "cell": 0,
    "row": "front",
    "pos": 11,
-   "h": 30,
-   "w": 26
+   "h": 24,
+   "w": 28
   },
   {
    "id": "cot-co",
@@ -261,13 +265,13 @@
    "w": 34
   },
   {
-   "id": "tau-dien",
-   "name": "Tàu điện Hà Nội xưa",
-   "sheet": "c",
-   "cell": 6,
+   "id": "cau-long-bien",
+   "name": "Cầu Long Biên",
+   "sheet": "s1",
+   "cell": 1,
    "row": "front",
    "pos": 0,
-   "h": 16,
+   "h": 18,
    "w": 28
   },
   {

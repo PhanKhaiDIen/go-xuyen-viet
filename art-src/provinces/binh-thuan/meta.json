@@ -25,32 +25,32 @@
    60,
    42
   ],
-  "binh-thuan/resort": [
+  "binh-thuan/tuong-phat-nam-ta-cu": [
    204,
    0,
-   60,
-   38
+   64,
+   40
   ],
   "binh-thuan/lo-say-ca": [
-   266,
+   270,
    0,
    60,
    38
   ],
   "binh-thuan/suoi-tien": [
-   328,
+   332,
    0,
    60,
    36
   ],
   "binh-thuan/tram-van-dieu": [
-   390,
+   394,
    0,
    56,
    36
   ],
   "binh-thuan/nha-thung-nuoc-mam": [
-   448,
+   452,
    0,
    60,
    34
@@ -235,7 +235,7 @@
    "key": "binh-thuan/van-truot-cat",
    "name": "Ván trượt cát",
    "row": "front",
-   "pos": 4
+   "pos": 7
   },
   {
    "key": "binh-thuan/nha-thung-nuoc-mam",
@@ -247,11 +247,11 @@
    "key": "binh-thuan/xe-cho-thanh-long",
    "name": "Xe chở thanh long",
    "row": "front",
-   "pos": 7
+   "pos": 4
   },
   {
-   "key": "binh-thuan/resort",
-   "name": "Khu nghỉ dưỡng",
+   "key": "binh-thuan/tuong-phat-nam-ta-cu",
+   "name": "Tượng Phật nằm Tà Cú",
    "row": "back",
    "pos": 8
   },

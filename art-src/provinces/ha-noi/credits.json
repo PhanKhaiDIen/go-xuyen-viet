@@ -194,5 +194,29 @@
   "alternatives": [
    "File:Chùa Trấn Quốc, Hà Nội.jpg"
   ]
+ },
+ "lang-bac": {
+  "file": "File:Ho chi minh mausoleum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ho_chi_minh_mausoleum.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ho_chi_minh_mausoleum.jpg/960px-Ho_chi_minh_mausoleum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Gregor Dodson",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "query": "File:Ho chi minh mausoleum.jpg",
+  "alternatives": [
+   "File:Ho chi minh mausoleum.jpg"
+  ]
+ },
+ "cau-long-bien": {
+  "file": "File:Long Bien Bridge 3796092037 9c2b2a236a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Long_Bien_Bridge_3796092037_9c2b2a236a.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Long_Bien_Bridge_3796092037_9c2b2a236a.jpg/960px-Long_Bien_Bridge_3796092037_9c2b2a236a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Tuabiht Rellahcs",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "query": "File:Long Bien Bridge 3796092037 9c2b2a236a.jpg",
+  "alternatives": [
+   "File:Long Bien Bridge 3796092037 9c2b2a236a.jpg"
+  ]
  }
 }

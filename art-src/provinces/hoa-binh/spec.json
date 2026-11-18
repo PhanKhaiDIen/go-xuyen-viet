@@ -27,6 +27,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -101,13 +105,13 @@
    "w": 16
   },
   {
-   "id": "homestay-mai-chau",
-   "name": "Nhà sàn homestay",
-   "sheet": "a",
-   "cell": 8,
+   "id": "nha-san-mai-chau",
+   "name": "Nhà sàn bản Lác Mai Châu",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
-   "pos": 8,
-   "h": 24,
+   "pos": 11,
+   "h": 26,
    "w": 30
   },
   {
@@ -226,7 +230,7 @@
    "sheet": "b",
    "cell": 2,
    "row": "back",
-   "pos": 11,
+   "pos": 8,
    "h": 22,
    "w": 28
   },

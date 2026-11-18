@@ -28,6 +28,10 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -162,14 +166,14 @@
    "w": 22
   },
   {
-   "id": "khach-san-sapa",
-   "name": "Khách sạn phố núi",
-   "sheet": "a",
-   "cell": 2,
+   "id": "dai-phat-fansipan",
+   "name": "Đại Phật Fansipan",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 2,
-   "h": 34,
-   "w": 22
+   "h": 38,
+   "w": 26
   },
   {
    "id": "gui-dao",

@@ -13,22 +13,22 @@
    52,
    48
   ],
-  "phu-yen/nui-da-bia": [
-   100,
-   0,
-   48,
-   44
-  ],
   "phu-yen/ganh-da-dia": [
-   150,
+   100,
    0,
    64,
    38
   ],
   "phu-yen/nha-go-ven-bien": [
-   216,
+   166,
    0,
    60,
+   36
+  ],
+  "phu-yen/nui-da-bia-anh": [
+   228,
+   0,
+   48,
    36
   ],
   "phu-yen/tau-ca-ngu": [
@@ -211,7 +211,7 @@
    "key": "phu-yen/da-luc-giac",
    "name": "Cột đá lục giác",
    "row": "front",
-   "pos": 5
+   "pos": 9
   },
   {
    "key": "phu-yen/doi-hoa-vang",
@@ -295,10 +295,10 @@
    "key": "phu-yen/xe-may-cho-ca",
    "name": "Xe máy chở cá",
    "row": "front",
-   "pos": 9
+   "pos": 5
   },
   {
-   "key": "phu-yen/nui-da-bia",
+   "key": "phu-yen/nui-da-bia-anh",
    "name": "Núi Đá Bia",
    "row": "back",
    "pos": 10
