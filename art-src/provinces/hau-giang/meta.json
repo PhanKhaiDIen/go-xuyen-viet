@@ -67,141 +67,141 @@
    52,
    36
   ],
-  "hau-giang/trai-ca-that-lat": [
+  "hau-giang/bo-ke-xa-no": [
    306,
    60,
-   68,
+   58,
+   36
+  ],
+  "hau-giang/cong-vien-xa-no": [
+   366,
+   60,
+   58,
    36
   ],
   "hau-giang/bg-thi-tran-xa": [
-   376,
-   60,
+   0,
+   102,
    90,
    36
   ],
   "hau-giang/thap-canh-lnh": [
-   0,
+   92,
    102,
    46,
    34
   ],
   "hau-giang/tam-vu": [
-   48,
+   140,
    102,
    50,
    34
   ],
   "hau-giang/bo-mia": [
-   100,
+   192,
    102,
    20,
    32
   ],
   "hau-giang/bg-dong-mia-xa": [
-   122,
+   214,
    102,
    86,
    32
   ],
   "hau-giang/bg-lung-ngoc-hoang": [
-   210,
+   302,
    102,
    66,
    32
   ],
   "hau-giang/bg-cau-xa-hg": [
-   278,
+   370,
    102,
    80,
    32
   ],
   "hau-giang/ruong-khom": [
-   360,
-   102,
+   0,
+   140,
    76,
    30
   ],
-  "hau-giang/bo-ke-xa-no": [
-   438,
-   102,
-   46,
-   28
-  ],
-  "hau-giang/cong-vien-xa-no": [
-   0,
-   138,
-   46,
+  "hau-giang/trai-ca-that-lat": [
+   78,
+   140,
+   54,
    28
   ],
   "hau-giang/ga-noi": [
-   48,
-   138,
+   134,
+   140,
    26,
    24
   ],
   "hau-giang/cho-chom-hom": [
-   76,
-   138,
+   162,
+   140,
    44,
    24
   ],
   "hau-giang/bong-lua": [
-   122,
-   138,
+   208,
+   140,
    32,
    24
   ],
   "hau-giang/khom": [
-   156,
-   138,
+   242,
+   140,
    38,
    24
   ],
   "hau-giang/bg-kenh-xa": [
-   196,
-   138,
+   282,
+   140,
    54,
    24
   ],
   "hau-giang/bg-dong-khom-xa": [
-   252,
-   138,
+   338,
+   140,
    68,
    24
   ],
   "hau-giang/bg-may-hg": [
-   322,
-   138,
+   408,
+   140,
    72,
    24
   ],
   "hau-giang/chanh-khong-hat": [
-   396,
-   138,
+   0,
+   172,
    38,
    20
   ],
   "hau-giang/cha-ca-that-lat": [
-   436,
-   138,
+   40,
+   172,
    46,
    20
   ],
   "hau-giang/ca-dong": [
-   0,
-   168,
+   88,
+   172,
    36,
    20
   ],
   "hau-giang/ghe-cho-khom": [
-   38,
-   168,
+   126,
+   172,
    58,
    20
   ],
   "hau-giang/bg-dong-lua-hg": [
-   98,
-   168,
+   186,
+   172,
    66,
    20
   ]
@@ -228,13 +228,13 @@
   {
    "key": "hau-giang/trai-ca-that-lat",
    "name": "Trại cá thát lát",
-   "row": "back",
-   "pos": 5
+   "row": "front",
+   "pos": 4
   },
   {
    "key": "hau-giang/bo-ke-xa-no",
    "name": "Kênh xáng Xà No",
-   "row": "front",
+   "row": "back",
    "pos": 4
   },
   {
@@ -258,8 +258,8 @@
   {
    "key": "hau-giang/cong-vien-xa-no",
    "name": "Công viên Xà No",
-   "row": "front",
-   "pos": 0
+   "row": "back",
+   "pos": 1
   },
   {
    "key": "hau-giang/cho-noi-nga-bay",
@@ -312,8 +312,8 @@
   {
    "key": "hau-giang/ruong-khom",
    "name": "Ruộng khóm Cầu Đúc",
-   "row": "back",
-   "pos": 1
+   "row": "front",
+   "pos": 0
   },
   {
    "key": "hau-giang/ca-dong",
@@ -325,7 +325,7 @@
    "key": "hau-giang/vuon-chanh",
    "name": "Vườn chanh không hạt",
    "row": "back",
-   "pos": 4
+   "pos": 5
   },
   {
    "key": "hau-giang/khom",

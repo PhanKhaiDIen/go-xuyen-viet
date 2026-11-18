@@ -91,32 +91,32 @@
    76,
    36
   ],
-  "quang-tri/bg-nui-truong-son": [
+  "quang-tri/ben-tha-hoa": [
    78,
+   102,
+   70,
+   34
+  ],
+  "quang-tri/bg-nui-truong-son": [
+   150,
    102,
    126,
    32
   ],
   "quang-tri/ta-con": [
-   206,
+   278,
    102,
    76,
    30
   ],
-  "quang-tri/ben-tha-hoa": [
-   284,
-   102,
-   58,
-   28
-  ],
   "quang-tri/cot-moc-km-qt": [
-   344,
+   356,
    102,
    22,
    28
   ],
   "quang-tri/bao-ca-phe": [
-   368,
+   380,
    102,
    46,
    28
@@ -228,25 +228,25 @@
   {
    "key": "quang-tri/nha-may-go",
    "name": "Xưởng gỗ",
-   "row": "back",
-   "pos": 7
+   "row": "front",
+   "pos": 11
   },
   {
    "key": "quang-tri/ben-tha-hoa",
    "name": "Bến thả hoa sông Thạch Hãn",
-   "row": "front",
-   "pos": 4
+   "row": "back",
+   "pos": 10
   },
   {
    "key": "quang-tri/xuong-ca-phe",
    "name": "Xưởng rang cà phê",
-   "row": "back",
-   "pos": 4
+   "row": "front",
+   "pos": 8
   },
   {
    "key": "quang-tri/ta-con",
    "name": "Sân bay Tà Cơn",
-   "row": "front",
+   "row": "back",
    "pos": 7
   },
   {
@@ -258,8 +258,8 @@
   {
    "key": "quang-tri/truong-son",
    "name": "Nghĩa trang liệt sĩ Trường Sơn",
-   "row": "front",
-   "pos": 8
+   "row": "back",
+   "pos": 2
   },
   {
    "key": "quang-tri/hien-luong",
@@ -283,25 +283,25 @@
    "key": "quang-tri/den-hoa-dang",
    "name": "Hoa đăng",
    "row": "front",
-   "pos": 2
+   "pos": 9
   },
   {
    "key": "quang-tri/cot-co-hien-luong",
    "name": "Cột cờ bờ sông",
    "row": "back",
-   "pos": 2
+   "pos": 4
   },
   {
    "key": "quang-tri/cot-moc-km-qt",
    "name": "Cột mốc",
    "row": "front",
-   "pos": 9
+   "pos": 2
   },
   {
    "key": "quang-tri/cho-phien-qt",
    "name": "Chợ biên giới",
-   "row": "back",
-   "pos": 10
+   "row": "front",
+   "pos": 4
   },
   {
    "key": "quang-tri/bao-ca-phe",
@@ -343,7 +343,7 @@
    "key": "quang-tri/non-qt",
    "name": "Nón lá",
    "row": "front",
-   "pos": 11
+   "pos": 7
   },
   {
    "key": "quang-tri/cay-phi-lao",

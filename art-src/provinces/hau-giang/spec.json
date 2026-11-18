@@ -73,8 +73,8 @@
    "name": "Trại cá thát lát",
    "sheet": "p1",
    "cell": 2,
-   "row": "back",
-   "pos": 5,
+   "row": "front",
+   "pos": 4,
    "h": 14,
    "w": 30
   },
@@ -83,7 +83,7 @@
    "name": "Kênh xáng Xà No",
    "sheet": "s4",
    "cell": 1,
-   "row": "front",
+   "row": "back",
    "pos": 4,
    "h": 14,
    "w": 30
@@ -123,8 +123,8 @@
    "name": "Công viên Xà No",
    "sheet": "s4",
    "cell": 2,
-   "row": "front",
-   "pos": 0,
+   "row": "back",
+   "pos": 1,
    "h": 14,
    "w": 28
   },
@@ -213,8 +213,8 @@
    "name": "Ruộng khóm Cầu Đúc",
    "sheet": "p2",
    "cell": 0,
-   "row": "back",
-   "pos": 1,
+   "row": "front",
+   "pos": 0,
    "h": 16,
    "w": 30
   },
@@ -234,7 +234,7 @@
    "sheet": "p2",
    "cell": 2,
    "row": "back",
-   "pos": 4,
+   "pos": 5,
    "h": 22,
    "w": 26
   },

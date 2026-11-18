@@ -75,8 +75,8 @@
    "name": "Xưởng gỗ",
    "sheet": "a",
    "cell": 7,
-   "row": "back",
-   "pos": 7,
+   "row": "front",
+   "pos": 11,
    "h": 22,
    "w": 30
   },
@@ -85,8 +85,8 @@
    "name": "Bến thả hoa sông Thạch Hãn",
    "sheet": "s2",
    "cell": 2,
-   "row": "front",
-   "pos": 4,
+   "row": "back",
+   "pos": 10,
    "h": 14,
    "w": 28
   },
@@ -95,8 +95,8 @@
    "name": "Xưởng rang cà phê",
    "sheet": "a",
    "cell": 4,
-   "row": "back",
-   "pos": 4,
+   "row": "front",
+   "pos": 8,
    "h": 22,
    "w": 28
   },
@@ -105,7 +105,7 @@
    "name": "Sân bay Tà Cơn",
    "sheet": "s3",
    "cell": 0,
-   "row": "front",
+   "row": "back",
    "pos": 7,
    "h": 16,
    "w": 30
@@ -125,8 +125,8 @@
    "name": "Nghĩa trang liệt sĩ Trường Sơn",
    "sheet": "s3",
    "cell": 1,
-   "row": "front",
-   "pos": 8,
+   "row": "back",
+   "pos": 2,
    "h": 24,
    "w": 26
   },
@@ -166,7 +166,7 @@
    "sheet": "b",
    "cell": 6,
    "row": "front",
-   "pos": 2,
+   "pos": 9,
    "h": 8,
    "w": 22
   },
@@ -176,7 +176,7 @@
    "sheet": "a",
    "cell": 2,
    "row": "back",
-   "pos": 2,
+   "pos": 4,
    "h": 44,
    "w": 16
   },
@@ -186,7 +186,7 @@
    "sheet": "c",
    "cell": 4,
    "row": "front",
-   "pos": 9,
+   "pos": 2,
    "h": 14,
    "w": 12
   },
@@ -195,8 +195,8 @@
    "name": "Chợ biên giới",
    "sheet": "b",
    "cell": 1,
-   "row": "back",
-   "pos": 10,
+   "row": "front",
+   "pos": 4,
    "h": 20,
    "w": 30
   },
@@ -266,7 +266,7 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 7,
    "h": 10,
    "w": 16
   },

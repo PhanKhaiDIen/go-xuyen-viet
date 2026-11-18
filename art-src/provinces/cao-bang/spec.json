@@ -49,8 +49,8 @@
    "name": "Đồi cỏ Vinh Quý",
    "sheet": "s3",
    "cell": 3,
-   "row": "front",
-   "pos": 5,
+   "row": "back",
+   "pos": 11,
    "h": 18,
    "w": 30
   },
@@ -59,8 +59,8 @@
    "name": "Xưởng đan trúc",
    "sheet": "a",
    "cell": 5,
-   "row": "back",
-   "pos": 5,
+   "row": "front",
+   "pos": 3,
    "h": 22,
    "w": 30
   },
@@ -99,8 +99,8 @@
    "name": "Cầu đá suối",
    "sheet": "a",
    "cell": 4,
-   "row": "back",
-   "pos": 4,
+   "row": "front",
+   "pos": 9,
    "h": 18,
    "w": 32
   },
@@ -110,7 +110,7 @@
    "sheet": "c",
    "cell": 2,
    "row": "front",
-   "pos": 7,
+   "pos": 10,
    "h": 10,
    "w": 22
   },
@@ -129,8 +129,8 @@
    "name": "Hồ Thang Hen",
    "sheet": "s4",
    "cell": 2,
-   "row": "front",
-   "pos": 3,
+   "row": "back",
+   "pos": 1,
    "h": 24,
    "w": 30
   },
@@ -190,7 +190,7 @@
    "sheet": "c",
    "cell": 4,
    "row": "front",
-   "pos": 9,
+   "pos": 0,
    "h": 10,
    "w": 18
   },
@@ -220,7 +220,7 @@
    "sheet": "a",
    "cell": 1,
    "row": "back",
-   "pos": 1,
+   "pos": 5,
    "h": 24,
    "w": 30
   },
@@ -230,7 +230,7 @@
    "sheet": "c",
    "cell": 5,
    "row": "front",
-   "pos": 10,
+   "pos": 7,
    "h": 14,
    "w": 18
   },
@@ -239,8 +239,8 @@
    "name": "Nhà xay lúa",
    "sheet": "b",
    "cell": 2,
-   "row": "back",
-   "pos": 11,
+   "row": "front",
+   "pos": 5,
    "h": 22,
    "w": 26
   },
@@ -249,7 +249,7 @@
    "name": "Sông Quây Sơn",
    "sheet": "s4",
    "cell": 1,
-   "row": "front",
+   "row": "back",
    "pos": 0,
    "h": 14,
    "w": 30
@@ -260,7 +260,7 @@
    "sheet": "a",
    "cell": 0,
    "row": "back",
-   "pos": 0,
+   "pos": 4,
    "h": 24,
    "w": 30
   },

@@ -210,20 +210,20 @@
   {
    "key": "ha-tinh/ho-ke-go",
    "name": "Hồ Kẻ Gỗ",
-   "row": "front",
-   "pos": 0
+   "row": "back",
+   "pos": 9
   },
   {
    "key": "ha-tinh/vuon-buoi-phuc-trach",
    "name": "Vườn bưởi Phúc Trạch",
-   "row": "back",
-   "pos": 2
+   "row": "front",
+   "pos": 0
   },
   {
    "key": "ha-tinh/bien-xuan-thanh",
    "name": "Biển Xuân Thành",
-   "row": "front",
-   "pos": 8
+   "row": "back",
+   "pos": 2
   },
   {
    "key": "ha-tinh/cot-dien-gio",
@@ -247,7 +247,7 @@
    "key": "ha-tinh/cap-treo-huong-tich",
    "name": "Cáp treo Hương Tích",
    "row": "front",
-   "pos": 7
+   "pos": 9
   },
   {
    "key": "ha-tinh/den-ba-hai",
@@ -276,8 +276,8 @@
   {
    "key": "ha-tinh/ruong-muoi",
    "name": "Ruộng muối",
-   "row": "back",
-   "pos": 9
+   "row": "front",
+   "pos": 8
   },
   {
    "key": "ha-tinh/ram-vuong",
@@ -343,7 +343,7 @@
    "key": "ha-tinh/xe-tai",
    "name": "Xe tải container",
    "row": "front",
-   "pos": 9
+   "pos": 7
   },
   {
    "key": "ha-tinh/van-mieu-ha-tinh",

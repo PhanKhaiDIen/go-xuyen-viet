@@ -49,17 +49,17 @@
    66,
    48
   ],
-  "thai-nguyen/quan-che": [
-   0,
-   78,
-   70,
-   46
-  ],
   "thai-nguyen/chua-hang": [
-   72,
+   0,
    78,
    76,
    46
+  ],
+  "thai-nguyen/quan-che": [
+   78,
+   78,
+   70,
+   44
   ],
   "thai-nguyen/den-duom": [
    150,
@@ -67,141 +67,141 @@
    66,
    42
   ],
-  "thai-nguyen/xuong-sao-che": [
+  "thai-nguyen/hang-phuong-hoang": [
    218,
+   78,
+   70,
+   42
+  ],
+  "thai-nguyen/xuong-sao-che": [
+   290,
    78,
    76,
    38
   ],
   "thai-nguyen/ho-nui-coc": [
-   296,
+   368,
    78,
    76,
    38
   ],
-  "thai-nguyen/hang-phuong-hoang": [
-   374,
-   78,
-   62,
+  "thai-nguyen/quang-truong-vng": [
+   0,
+   126,
+   70,
    36
   ],
   "thai-nguyen/bg-nha-may-xa": [
-   0,
+   72,
    126,
    110,
    36
   ],
   "thai-nguyen/tnxp-915": [
-   112,
+   184,
    126,
    70,
    32
   ],
   "thai-nguyen/bg-tam-dao-tn": [
-   184,
+   256,
    126,
    126,
    32
   ],
   "thai-nguyen/nang-cong": [
-   312,
+   384,
    126,
    56,
    30
   ],
   "thai-nguyen/sap-che": [
-   370,
+   442,
    126,
    44,
    28
   ],
-  "thai-nguyen/quang-truong-vng": [
-   416,
-   126,
-   56,
-   28
-  ],
   "thai-nguyen/gui-hai-che": [
-   474,
-   126,
+   0,
+   164,
    32,
    28
   ],
   "thai-nguyen/chao-sao": [
-   0,
+   34,
    164,
    50,
    26
   ],
   "thai-nguyen/bg-doi-che-xa": [
-   52,
+   86,
    164,
    126,
    26
   ],
   "thai-nguyen/banh-chung-bo-dau": [
-   180,
+   214,
    164,
    44,
    24
   ],
   "thai-nguyen/bg-ho-nui-coc": [
-   226,
+   260,
    164,
    126,
    24
   ],
   "thai-nguyen/bg-may-tn": [
-   354,
+   388,
    164,
    116,
    24
   ],
   "thai-nguyen/bg-rung-atk": [
    0,
-   192,
+   194,
    100,
    22
   ],
   "thai-nguyen/phoi-thep": [
    102,
-   192,
+   194,
    36,
    20
   ],
   "thai-nguyen/am-tra": [
    140,
-   192,
+   194,
    38,
    20
   ],
   "thai-nguyen/nong-che": [
    180,
-   192,
+   194,
    60,
    20
   ],
   "thai-nguyen/non-hai-che": [
    242,
-   192,
+   194,
    38,
    20
   ],
   "thai-nguyen/bg-thanh-pho-tn": [
    282,
-   192,
+   194,
    110,
    20
   ],
   "thai-nguyen/bg-song-cau": [
    394,
-   192,
+   194,
    94,
    20
   ],
   "thai-nguyen/bg-ruong-tn": [
    0,
-   216,
+   218,
    100,
    20
   ]
@@ -216,8 +216,8 @@
   {
    "key": "thai-nguyen/quan-che",
    "name": "Quán chè đỉnh đồi",
-   "row": "back",
-   "pos": 5
+   "row": "front",
+   "pos": 9
   },
   {
    "key": "thai-nguyen/tnxp-915",
@@ -259,7 +259,7 @@
    "key": "thai-nguyen/am-tra",
    "name": "Bộ ấm trà",
    "row": "front",
-   "pos": 3
+   "pos": 0
   },
   {
    "key": "thai-nguyen/bao-tang-dan-toc",
@@ -288,20 +288,20 @@
   {
    "key": "thai-nguyen/xuong-sao-che",
    "name": "Xưởng sao chè",
-   "row": "back",
-   "pos": 2
+   "row": "front",
+   "pos": 4
   },
   {
    "key": "thai-nguyen/quang-truong-vng",
    "name": "Quảng trường Võ Nguyên Giáp",
-   "row": "front",
-   "pos": 9
+   "row": "back",
+   "pos": 0
   },
   {
    "key": "thai-nguyen/thac-mua-roi",
    "name": "Thác Mưa Rơi (Thần Sa)",
    "row": "back",
-   "pos": 10
+   "pos": 11
   },
   {
    "key": "thai-nguyen/nong-che",
@@ -318,26 +318,26 @@
   {
    "key": "thai-nguyen/hang-phuong-hoang",
    "name": "Hang Phượng Hoàng — suối Mỏ Gà",
-   "row": "front",
-   "pos": 4
+   "row": "back",
+   "pos": 2
   },
   {
    "key": "thai-nguyen/ong-khoi",
    "name": "Ống khói nhà máy",
    "row": "back",
-   "pos": 11
+   "pos": 10
   },
   {
    "key": "thai-nguyen/gui-hai-che",
    "name": "Gùi hái chè",
    "row": "front",
-   "pos": 0
+   "pos": 3
   },
   {
    "key": "thai-nguyen/lo-cao",
    "name": "Lò cao gang thép",
    "row": "back",
-   "pos": 0
+   "pos": 5
   },
   {
    "key": "thai-nguyen/non-hai-che",

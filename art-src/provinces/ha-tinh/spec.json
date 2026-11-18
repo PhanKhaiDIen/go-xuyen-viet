@@ -56,8 +56,8 @@
    "name": "Hồ Kẻ Gỗ",
    "sheet": "s5",
    "cell": 0,
-   "row": "front",
-   "pos": 0,
+   "row": "back",
+   "pos": 9,
    "h": 18,
    "w": 30
   },
@@ -66,8 +66,8 @@
    "name": "Vườn bưởi Phúc Trạch",
    "sheet": "a",
    "cell": 5,
-   "row": "back",
-   "pos": 2,
+   "row": "front",
+   "pos": 0,
    "h": 26,
    "w": 30
   },
@@ -76,8 +76,8 @@
    "name": "Biển Xuân Thành",
    "sheet": "s5",
    "cell": 1,
-   "row": "front",
-   "pos": 8,
+   "row": "back",
+   "pos": 2,
    "h": 14,
    "w": 28
   },
@@ -117,7 +117,7 @@
    "sheet": "s4",
    "cell": 0,
    "row": "front",
-   "pos": 7,
+   "pos": 9,
    "h": 24,
    "w": 14
   },
@@ -166,8 +166,8 @@
    "name": "Ruộng muối",
    "sheet": "b",
    "cell": 0,
-   "row": "back",
-   "pos": 9,
+   "row": "front",
+   "pos": 8,
    "h": 14,
    "w": 32
   },
@@ -277,7 +277,7 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 9,
+   "pos": 7,
    "h": 16,
    "w": 26
   },
