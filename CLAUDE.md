@@ -76,6 +76,11 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `rt.preview {id, step, auto}` (runtime) đè `viewProv()` / `viewBuildings()` = `fullVillage(id).slice(0, step)`;
   HUD thêm lớp `.preview` (ẩn tiến độ, hiện `#pvBar`: ◀ ▶, "Xây từng bước" 0,35 s/công trình, Danh sách, Thoát).
   Không đổi save, không lên tàu được khi đang xem thử; phím vẫn xây tỉnh thật.
+- THU NHỎ LÀNG (người dùng 18/11/2026: người không rành máy ẩn xong "không biết bật lại"): nút `#btnHide` KHÔNG ẩn hẳn
+  mà IPC `hide-window` → `setMini(true)` trong main.js co cửa sổ còn 48×48 (`MINI`) ở góc phải dưới, gửi `mini` cho
+  renderer (`body.mini`: ẩn `#app`, hiện nút ngôi nhà `#mini` có vạch tiến độ, ngừng vẽ canvas). Bấm nút → `show-window`
+  → mở lại đúng chỗ cũ (`fullPos`). Khay: bấm biểu tượng / "Hiện / Thu nhỏ làng" đổi qua lại, "Ẩn hẳn" mới ẩn cửa sổ;
+  mở lại app từ Start menu (second-instance) cũng hiện làng.
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
