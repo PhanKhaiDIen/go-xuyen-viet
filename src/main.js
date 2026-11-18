@@ -2,7 +2,7 @@
 // Quyền riêng tư: ứng dụng CHỈ ĐẾM số lần nhấn phím. Không đọc mã phím,
 // không ghi lại nội dung bạn gõ, không gửi dữ liệu đi đâu cả.
 
-const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell } = require('electron');
+const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell, dialog, clipboard, ClipboardItem } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
@@ -186,6 +186,47 @@ ipcMain.on('search-images', (_e, query) => {
   const q = query.replace(/\s+/g, ' ').trim().slice(0, 120);
   if (!q) return;
   shell.openExternal('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q));
+});
+
+// Hộ chiếu: renderer vẽ ảnh PNG rồi gửi sang để LƯU ra file người dùng chọn hoặc CHÉP vào clipboard.
+// Ảnh không rời khỏi máy; chỉ nhận đúng data URL PNG, giải mã lại qua nativeImage trước khi ghi.
+const pngOf = (dataUrl) => {
+  if (typeof dataUrl !== 'string' || !dataUrl.startsWith('data:image/png;base64,') || dataUrl.length > 8e6) return null;
+  const img = nativeImage.createFromDataURL(dataUrl);
+  return img.isEmpty() ? null : img;
+};
+ipcMain.handle('save-passport', async (_e, dataUrl) => {
+  const img = pngOf(dataUrl);
+  if (!img || !win) return null;
+  const d = new Date();
+  const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+  const r = await dialog.showSaveDialog(win, {
+    title: 'Lưu ảnh hộ chiếu Làng Gõ',
+    defaultPath: path.join(app.getPath('pictures'), `ho-chieu-lang-go-${ymd}.png`),
+    filters: [{ name: 'Ảnh PNG', extensions: ['png'] }],
+  });
+  if (r.canceled || !r.filePath) return null;
+  try {
+    fs.writeFileSync(r.filePath, img.toPNG());
+    shell.showItemInFolder(r.filePath);
+    return r.filePath;
+  } catch (err) {
+    console.error(err);
+    return null;
+  }
+});
+ipcMain.handle('copy-passport', async (_e, dataUrl) => {
+  const img = pngOf(dataUrl);
+  if (!img) return false;
+  try {
+    // Electron 45 bỏ clipboard.writeImage, thay bằng write([ClipboardItem]) kiểu W3C; giữ lối cũ cho bản Electron cũ
+    if (typeof clipboard.writeImage === 'function') clipboard.writeImage(img);
+    else await clipboard.write([new ClipboardItem({ 'image/png': new Blob([img.toPNG()], { type: 'image/png' }) })]);
+    return true;
+  } catch (err) {
+    console.error(err);
+    return false;
+  }
 });
 
 // Kéo làng sang trái/phải bằng tay cầm
