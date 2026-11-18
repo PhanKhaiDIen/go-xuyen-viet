@@ -192,6 +192,13 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   đang mọc. Xây xong: `buildPoof` = vành bụi + khói trùm thân (số cụm theo chiều cao) + mảnh vụn + lấp lánh. Tính theo
   `cx` / đáy / `def.h` / `def.w` (công trình tỉnh có `w` từ atlas), không theo ô hay `W`. Cụm vuông cắt góc, màu + độ
   đục giảm theo 4 bậc. Không phát khi ghé thăm / xem thử.
+- TRANG TRÍ THEO MÙA (người dùng 18/11/2026: làng ngày nào cũng giống nhau, cần lý do quay lại và khoe): `seasonOf(date)`
+  trong game.js → `tet` (10 ngày trước → 7 ngày sau mùng 1: chậu đào miền Bắc / mai miền Nam, đèn lồng đỏ, cánh hoa
+  rơi), `trungthu` (7 ngày trước → 1 ngày sau rằm tháng 8: đèn ông sao, đèn lồng màu, trăng ban đêm), `le` (30/4, 1/5,
+  1-3/9: cờ đỏ sao vàng). Pháo hoa ban đêm từ giao thừa tới mùng 3, đêm 30/4 và 2/9. Ngày âm TRA BẢNG `TET_DAY` /
+  `RAM_T8` (tới 2035, hết thì thêm năm). `drawSeason` vẽ bằng code sau công trình, trước cư dân; `updateSeason` phát hạt
+  `petal` / `fw`, báo toast một lần mỗi mùa (`S.seasonSeen`); cư dân nói câu theo mùa. Không vẽ khi trên tàu / thu nhỏ.
+  Thử: `?mua=tet|trungthu|le`, `__langgo.setSeason('tet')`, `setSeason()` = về lịch thật.
 
 ## Giao diện: bảng hiệu gỗ + giấy kem pixel (11/2026)
 
