@@ -33,9 +33,12 @@
     { name: 'Hiếm', color: '#4aa3ff' },
     { name: 'Sử thi', color: '#b07cff' },
     { name: 'Huyền thoại', color: '#ffc93c' },
+    { name: 'Thần thoại', color: '#ff5a6e' },
+    { name: 'Độc nhất', color: '#5ff0d8' },
   ];
-  const ODDS_NORMAL = [60, 28, 10, 2];
-  const ODDS_RARE = [0, 55, 35, 10];
+  // tỉ lệ ra từng bậc (%, rương thường / rương tím). Bậc 4-5 chỉ có kỷ vật (art-src/kyvat.py).
+  const ODDS_NORMAL = [55, 27, 12, 4.6, 1.2, 0.2];
+  const ODDS_RARE = [0, 46, 30, 17, 6, 1];
 
   const ITEMS = [
     { id: 'denlong', name: 'Đèn lồng đỏ', r: 0, kind: 'decor' },
@@ -58,6 +61,9 @@
     { id: 'lan', name: 'Múa lân', r: 3, kind: 'pet' },
     { id: 'bp_thap', name: 'Bản vẽ: Tháp đồng hồ', r: 3, kind: 'blueprint', building: 'thap' },
   ];
+  // KỶ VẬT / ĐẶC SẢN 63 tỉnh (kyvat.js, SINH bởi art-src/build_kyvat.py): chỉ để sưu tập, không bày ra làng
+  const KV = window.KYVAT || { img: null, frames: {}, list: [] };
+  for (const k of KV.list) ITEMS.push({ id: 'kv_' + k.id, name: k.name, r: k.r, kind: 'kyvat', prov: k.prov, kv: k.id });
   const ITEM = Object.fromEntries(ITEMS.map((i) => [i.id, i]));
 
   const NAMES = ['Tí', 'Tèo', 'Bin', 'Na', 'Mít', 'Su', 'Bơ', 'Cún', 'Bống', 'Khoai', 'Sóc', 'Bi'];
@@ -456,8 +462,10 @@
     let roll = Math.random() * odds.reduce((a, b) => a + b, 0);
     let r = 0;
     for (; r < odds.length; r++) { roll -= odds[r]; if (roll < 0) break; }
-    r = Math.min(r, 3);
-    return pick(ITEMS.filter((i) => i.r === r));
+    r = Math.min(r, RARITY.length - 1);
+    let pool = [];
+    for (; r >= 0 && !pool.length; r--) pool = ITEMS.filter((i) => i.r === r);
+    return pick(pool);
   }
 
   function openChest(idx) {
@@ -474,17 +482,75 @@
       if (item.kind === 'pet') { S.pets.push(item.id); rt.pets.push(makePetEntity(item.id)); }
       if (item.kind === 'hat') { const v = giveHat(item.id); if (v) sub = `${v.name} đã đội ${item.name.toLowerCase()}`; }
       if (item.kind === 'blueprint') { S.nextBlueprint = item.building; sub = 'Công trình tiếp theo sẽ là ' + BUILDINGS[item.building].name; }
+      if (item.kind === 'kyvat') sub = `Kỷ vật mới của ${provName(item.prov)}!`;
     } else {
-      S.progress += DUPE_BONUS;
-      sub = `Trùng! +${DUPE_BONUS} tiến độ xây`;
+      const bonus = DUPE_BONUS * (1 + item.r); // món càng hiếm, trùng càng được nhiều
+      S.progress += bonus;
+      sub = `Trùng! +${bonus} tiến độ xây`;
     }
     const col = RARITY[item.r].color;
-    burst(c.x, GY - 6, 14 + item.r * 8, [col, '#ffffff', '#ffd84a'], 'spark');
+    chestFx(c.x, item.r, col);
     toast({ title: item.name, rarity: item.r, sub, color: col, icon: (cv) => iconItem(cv, item, false) });
     while (canBuild() && S.progress >= cost()) completeBuild();
     if (!canBuild()) S.progress = Math.min(S.progress, cost());
     dirty = true;
     updateHud();
+  }
+
+  // HIỆU ỨNG MỞ RƯƠNG theo bậc: càng hiếm càng nhiều lớp (tia lấp lánh → vòng sáng → cột sáng → pháo hoa → cầu vồng)
+  function chestFx(x, r, col) {
+    const y = GY - 6;
+    const fx = (rt.fx = rt.fx || []);
+    burst(x, y, 14 + r * 8, [col, '#ffffff', '#ffd84a'], 'spark');
+    if (r >= 1)
+      for (let i = 0; i < 4 + r * 3; i++)
+        rt.particles.push({ type: 'twinkle', x: x + rand(-14 - r * 4, 14 + r * 4), y: y - rand(2, 16 + r * 5), vx: 0, vy: -2, life: rand(0.6, 1.1), max: 1.1, g: 0, c: i % 2 ? col : '#ffffff', wait: rand(0, 0.5 + r * 0.2) });
+    if (r >= 2) fx.push({ type: 'ring', x, y, t: 0, dur: 0.6, r1: 16 + r * 5, c: col });
+    if (r >= 3) {
+      fx.push({ type: 'beam', x, t: 0, dur: 1 + r * 0.35, c: col, rainbow: r >= 5, w: r >= 4 ? 5 : 3 });
+      burst(x, y, 20, [col, '#ffffff', '#ffd84a'], 'confetti');
+    }
+    if (r >= 4) {
+      fx.push({ type: 'ring', x, y, t: -0.2, dur: 0.7, r1: 42, c: '#ffffff' });
+      celebrate(r === 4 ? 3 : 7);
+    }
+    if (r >= 5) {
+      for (let i = 0; i < 40; i++)
+        rt.particles.push({ type: 'twinkle', x: rand(4, W - 4), y: rand(4, GY - 4), vx: 0, vy: -1, life: rand(0.7, 1.2), max: 1.2, g: 0, c: pick(RAINBOW), wait: rand(0, 2.6) });
+      fx.push({ type: 'ring', x, y, t: -0.45, dur: 0.9, r1: 70, c: col });
+      flashHud();
+    }
+  }
+  function updateFx(dt) {
+    if (!rt.fx || !rt.fx.length) return;
+    for (const f of rt.fx) f.t += dt;
+    rt.fx = rt.fx.filter((f) => f.t < f.dur);
+  }
+  function drawFx() {
+    if (!rt.fx) return;
+    for (const f of rt.fx) {
+      if (f.t < 0) continue;
+      const k = f.t / f.dur;
+      if (f.type === 'ring') {
+        // vòng sáng nở ra, mờ theo 4 bậc
+        ctx.globalAlpha = [1, 0.8, 0.55, 0.3][Math.min(3, Math.floor(k * 4))];
+        const rad = Math.max(2, Math.round(f.r1 * k)), n = rad * 5;
+        for (let i = 0; i < n; i++) {
+          const a = (i / n) * Math.PI * 2;
+          R(ctx, f.x + Math.round(Math.cos(a) * rad), f.y + Math.round(Math.sin(a) * rad * 0.6), 1, 1, f.c);
+        }
+      } else if (f.type === 'beam') {
+        // cột sáng từ rương lên trời: hiện nhanh, tan dần; bậc Độc nhất đổi màu cầu vồng
+        const c = f.rainbow ? RAINBOW[Math.floor(f.t * 10) % RAINBOW.length] : f.c;
+        const a = k < 0.12 ? k / 0.12 : 1 - k;
+        ctx.globalAlpha = 0.5 * Math.round(a * 5) / 5;
+        R(ctx, f.x - Math.floor(f.w / 2) - 1, 0, f.w + 2, GY - 4, c);
+        ctx.globalAlpha = 0.85 * Math.round(a * 5) / 5;
+        R(ctx, f.x - Math.floor(f.w / 2), 0, f.w, GY - 4, c);
+        R(ctx, f.x, 0, 1, GY - 4, '#ffffff');
+      }
+    }
+    ctx.globalAlpha = 1;
   }
 
   function giveHat(id) {
@@ -634,6 +700,8 @@
     toastBusy = true;
     el.innerHTML = '';
     el.style.setProperty('--tc', t.color || '#b8c4b0');
+    el.className = t.rarity >= 2 ? 'rz' + t.rarity : '';
+    if (t.rarity != null) el.style.setProperty('--rc', RARITY[t.rarity].color);
     if (t.icon) { const c = document.createElement('canvas'); t.icon(c); el.appendChild(c); }
     const box = document.createElement('div');
     if (t.rarity != null) {
@@ -646,7 +714,7 @@
     el.appendChild(box);
     el.hidden = false;
     el.style.animation = 'none'; void el.offsetWidth; el.style.animation = '';
-    setTimeout(nextToast, 3200);
+    setTimeout(nextToast, t.rarity >= 3 ? 3200 + (t.rarity - 2) * 900 : 3200);
   }
 
   function flashHud() {
@@ -669,10 +737,27 @@
     ctx.fillRect(0, 0, c.width, c.height);
     ctx.globalCompositeOperation = 'source-over';
   }
+  let kvImg = null;
+  if (KV.img) {
+    kvImg = new Image();
+    kvImg.onload = () => { if (!$('panel').hidden) openCollection(); };
+    kvImg.src = KV.img;
+  }
+  // kỷ vật: sprite 2x trong kyvat.png; món chưa có hình thì vẽ hộp quà
+  function drawKyvat(g, id, cx, by) {
+    const f = KV.frames[id];
+    if (f && kvImg && kvImg.complete && kvImg.naturalWidth) {
+      g.drawImage(kvImg, f[0], f[1], f[2], f[3], Math.round(cx - f[2] / 4), by - f[3] / 2, f[2] / 2, f[3] / 2);
+      return;
+    }
+    R(g, cx - 6, by - 10, 12, 10, '#c8322b'); R(g, cx - 7, by - 13, 14, 3, '#e8665d');
+    R(g, cx - 1, by - 13, 2, 13, '#ffd84a'); R(g, cx - 3, by - 15, 2, 2, '#ffd84a'); R(g, cx + 1, by - 15, 2, 2, '#ffd84a');
+  }
   function iconItem(c, item, locked) {
     if (item.kind === 'blueprint') return iconBuilding(c, item.building, 1, locked);
     const ctx = prepIcon(c, 22, 22);
     const env = { night: false, date: new Date(), seed: 0 };
+    if (item.kind === 'kyvat') drawKyvat(ctx, item.kv, 11, 21);
     if (item.kind === 'decor') DECOR[item.id](ctx, 11, 20, 0, env);
     if (item.kind === 'pet') PETS[item.id](ctx, item.id === 'lan' ? 13 : 11, 19, 1, 0);
     if (item.kind === 'hat') drawVillager(ctx, { x: 11, dir: 1, shirt: '#3498db', hair: '#2c2c2c', hat: item.id, state: 'idle', phase: 0 }, 20, 0);
@@ -760,11 +845,31 @@
     const owned = ITEMS.filter((i) => S.inventory[i.id]).length;
     $('panelCount').textContent = `${owned}/${ITEMS.length}`;
     $('panelStats').textContent = `Tổng ${fmt(S.totalKeys)} phím · Kỷ lục ngày ${fmt(S.bestDay)} · ${S.buildings.length} công trình · ${S.villagers.length} cư dân`;
-    for (const item of ITEMS) {
+    // hàng lọc theo bậc hiếm (rt.colFilter: null = tất cả)
+    const bar = document.createElement('div');
+    bar.className = 'colFilter';
+    const chip = (label, r) => {
+      const of = ITEMS.filter((i) => r == null || i.r === r);
+      const b = document.createElement('button');
+      b.className = 'key pv' + (rt.colFilter === r || (r == null && rt.colFilter == null) ? ' on' : '');
+      if (r != null) b.style.setProperty('--rc', RARITY[r].color);
+      b.innerHTML = (r != null ? '<i class="dot"></i>' : '') + '<span></span>';
+      b.querySelector('span').textContent = `${label} ${of.filter((i) => S.inventory[i.id]).length}/${of.length}`;
+      b.addEventListener('click', () => { rt.colFilter = r; openCollection(); });
+      bar.appendChild(b);
+    };
+    chip('Tất cả', null);
+    RARITY.forEach((x, r) => chip(x.name, r));
+    grid.appendChild(bar);
+    // món đã có xếp trước, còn lại giữ thứ tự gốc
+    const shown = ITEMS.filter((i) => rt.colFilter == null || i.r === rt.colFilter);
+    for (const item of shown.filter((i) => S.inventory[i.id]).concat(shown.filter((i) => !S.inventory[i.id]))) {
       const n = S.inventory[item.id] || 0;
       const cell = document.createElement('div');
-      cell.className = 'cell' + (n ? '' : ' locked');
+      cell.className = 'cell' + (n ? ' rz' + item.r : ' locked');
       cell.style.setProperty('--rc', RARITY[item.r].color);
+      const where = item.prov ? provName(item.prov) : '';
+      cell.title = n ? item.name + (where ? ` · kỷ vật ${where}` : '') : where ? `Chưa có · kỷ vật của ${where}` : 'Chưa có';
       const cv = document.createElement('canvas');
       iconItem(cv, item, !n);
       cell.appendChild(cv);
@@ -772,7 +877,7 @@
       info.style.minWidth = '0';
       info.innerHTML = `<div class="nm"></div><div class="rr"></div><div class="cnt"></div>`;
       info.querySelector('.nm').textContent = n ? item.name : '???';
-      info.querySelector('.rr').textContent = RARITY[item.r].name;
+      info.querySelector('.rr').textContent = RARITY[item.r].name + (where ? ' · ' + where : '');
       info.querySelector('.cnt').textContent = n > 1 ? `x${n}` : '';
       cell.appendChild(info);
       grid.appendChild(cell);
@@ -852,6 +957,7 @@
     }
 
     updateSeason(dt);
+    updateFx(dt);
     updateEvents(dt, now);
 
     for (const p of rt.particles) {
@@ -1340,6 +1446,7 @@
   }
 
   function drawParticles() {
+    drawFx();
     for (const p of rt.particles) {
       if (p.wait > 0) continue;
       if (p.type === 'smoke' || p.type === 'dust') {
@@ -1846,7 +1953,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();

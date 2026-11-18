@@ -1,0 +1,31 @@
+Create one image, 1024x1024 pixels, square.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 256x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no writing on any object.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming, polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, clean dark outline, light from the upper left). Do not copy its objects.
+
+Each cell holds exactly ONE collectible item: a famous local specialty, craft or treasure of a Vietnamese province, drawn as a single compact object (or one tight little group) that fills most of its cell, centered, with at least 24 px of magenta margin on every side. No ground, no table, no cast shadow, no glow, no sparkles, no people, no hands, nothing between cells. Each item will be shown as a tiny 40-pixel icon, so give it a strong, instantly readable silhouette, a few big shapes, true real-life colours and good light/dark contrast; leave out tiny clutter. Every cell must look clearly different from the others.
+
+Row 1, left to right:
+1. A bowl of wide reddish-brown rice noodles with crab paste, green vegetables and a fried fish cake.
+2. A branch of bright red flame-tree flowers with feathery green leaves.
+3. A bunch of round light-brown longan fruits on a twig, one opened showing white flesh and a black seed.
+4. A large red wooden barrel drum with a hide head and rows of round studs, on a low wooden stand with two drumsticks.
+
+Row 2, left to right:
+5. The Ngoc Lu bronze drum: an ancient green-patina bronze drum with a wide flat top showing a many-pointed star in the centre and rings of flying birds and people, four handles on the waist.
+6. A few rectangular sticky rice bars speckled orange and green beside a small box.
+7. A painted wooden water puppet of chu Teu: a smiling chubby boy with a topknot, bare chest and red loincloth, on a short pole.
+8. Small square peanut-sesame candies dusted with white powder in an open round tin.
+
+Row 3, left to right:
+9. Golden crispy round scorched-rice crackers topped with pork floss on a plate.
+10. A bundle of small pink fermented pork rolls wrapped in green banana leaves and tied with string.
+11. An ancient Dong Son bronze drum, dark bronze with green patina, flat top with a star in the centre and concentric patterned rings, flared base.
+12. A bowl of orange-red spicy eel soup with green herbs and a small baguette beside it.
+
+Row 4, left to right:
+13. A round peanut-molasses candy sandwiched between two crisp sesame rice crackers.
+14. A pile of amber-coloured chewy dried sweet potato slices.
+15. A burlap sack of roasted coffee beans with a branch of red coffee cherries.
+16. A delicate pale Hue conical leaf hat with a purple silk chin strap, faint silhouettes showing through the leaves.

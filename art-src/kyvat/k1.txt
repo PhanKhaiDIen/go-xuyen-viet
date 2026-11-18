@@ -1,0 +1,31 @@
+Create one image, 1024x1024 pixels, square.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 256x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no writing on any object.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming, polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, clean dark outline, light from the upper left). Do not copy its objects.
+
+Each cell holds exactly ONE collectible item: a famous local specialty, craft or treasure of a Vietnamese province, drawn as a single compact object (or one tight little group) that fills most of its cell, centered, with at least 24 px of magenta margin on every side. No ground, no table, no cast shadow, no glow, no sparkles, no people, no hands, nothing between cells. Each item will be shown as a tiny 40-pixel icon, so give it a strong, instantly readable silhouette, a few big shapes, true real-life colours and good light/dark contrast; leave out tiny clutter. Every cell must look clearly different from the others.
+
+Row 1, left to right:
+1. A glass jar of golden-green mint honey with a wooden honey dipper and a sprig of purple mint flowers.
+2. A Hmong khen: a bamboo mouth organ with six long curved bamboo pipes through a dark wooden body.
+3. A small pile of glossy brown chestnuts, one in its spiky green husk.
+4. A hand-forged steel kitchen cleaver with a dark wooden handle resting on a small anvil.
+
+Row 2, left to right:
+5. A folded stack of indigo brocade cloth with bright red, yellow and green geometric embroidery.
+6. A small bamboo basket full of purple-red plums with green leaves.
+7. A tied bundle of translucent grey-brown glass noodles.
+8. A few large brown eight-pointed star anise pods.
+
+Row 3, left to right:
+9. A whole glossy red-brown roast duck on a plate.
+10. Three bumpy green-orange oranges, one cut in half showing orange flesh.
+11. A small round bamboo tray of silvery-white fuzzy tea buds beside a tiny clay teacup.
+12. A small brown clay teapot with two tiny cups of green tea and a few fresh tea leaves.
+
+Row 4, left to right:
+13. A round pale yellow pomelo with a leaf on its stem.
+14. A bunch of bright red lychees on a twig, one peeled showing white flesh.
+15. Golden fried round squid patties on a plate with a small squid beside them.
+16. An open oyster shell holding one large glowing white pearl.

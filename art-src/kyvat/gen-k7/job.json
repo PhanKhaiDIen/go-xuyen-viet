@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go ky vat k7",
+  "requestedSize": "1024x1024",
+  "promptSha256": "9e212bebb7282150b246de79951d319ff64ce6861052cbac3c98b5cce604f0e2",
+  "references": [
+    {
+      "sha256": "9f2e26b524bb4789572e3912995d3b4b42570a5490d9e56889fe974cd67221b0",
+      "bytes": 1810661
+    }
+  ],
+  "startedAt": "2026-11-18T09:18:27.647788+00:00",
+  "wallMs": 93800,
+  "threadId": "01a1edf3-4e66-7e12-8726-28b6791e4065",
+  "source": "CODEX_HOME/generated_images/01a1edf3-4e66-7e12-8726-28b6791e4065/exec-c22b5286-1365-4e37-b542-431585cbefa8.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "3c366b51619fa29d5804bb64a691b3d72c62a5710866b4fc1bc19ceac28645b5",
+    "size": [
+      1254,
+      1254
+    ]
+  }
+}

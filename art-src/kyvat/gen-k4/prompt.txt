@@ -1,0 +1,31 @@
+Create one image, 1024x1024 pixels, square.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 256x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no writing on any object.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (charming, polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, clean dark outline, light from the upper left). Do not copy its objects.
+
+Each cell holds exactly ONE collectible item: a famous local specialty, craft or treasure of a Vietnamese province, drawn as a single compact object (or one tight little group) that fills most of its cell, centered, with at least 24 px of magenta margin on every side. No ground, no table, no cast shadow, no glow, no sparkles, no people, no hands, nothing between cells. Each item will be shown as a tiny 40-pixel icon, so give it a strong, instantly readable silhouette, a few big shapes, true real-life colours and good light/dark contrast; leave out tiny clutter. Every cell must look clearly different from the others.
+
+Row 1, left to right:
+1. A bowl of red-orange spicy beef noodle soup with thick round noodles, beef slices, a pork knuckle and herbs.
+2. Square chewy sesame candies coated with white sesame seeds on a small tray.
+3. One of the Nine Dynastic Urns of Hue: a massive dark bronze tripod urn with two upright handles and relief carvings of mountains, rivers and animals on its belly, standing on a stone plinth.
+4. A polished white marble statue of a smiling laughing Buddha on a marble base.
+
+Row 2, left to right:
+5. Three silk lanterns of different shapes hanging together: a round red one, a garlic-shaped yellow one and a diamond-shaped blue one, with tassels.
+6. A bowl of thick yellow noodles with sliced barbecued pork, crispy croutons and fresh greens.
+7. A shallow bowl of wide yellow turmeric noodles with shrimp, peanuts and a big sesame rice cracker.
+8. A few chunks of white spongy rock sugar candy with sesame seeds.
+
+Row 3, left to right:
+9. A braided string of small white garlic bulbs.
+10. A sturdy conical hat with a small silver cap on its tip and fine embroidered patterns woven under the leaves.
+11. Small pyramid-shaped dark cakes wrapped in green banana leaves, one unwrapped showing a black sticky cake.
+12. A whole shiny blue-and-silver tuna fish with yellow fins.
+
+Row 4, left to right:
+13. A precious white edible swiftlet bird's nest shaped like a half cup, displayed in an open red-and-gold silk gift box.
+14. A gnarled piece of dark agarwood with a thin curl of fragrant smoke, on a small carved wooden stand.
+15. A bunch of dark purple-red grapes with a green vine leaf.
+16. A hand-built Cham terracotta jar, reddish-brown with dark smoky patches and simple incised patterns.
