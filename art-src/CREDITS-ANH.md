@@ -22,14 +22,14 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 
 ## ba-ria-vung-tau
 
-- `tuong-chua-kito`: [Statue of Jesus in Vung Tau.jpg](https://commons.wikimedia.org/wiki/File%3AStatue_of_Jesus_in_Vung_Tau.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `hai-dang-vung-tau`: [Hải đăng Vũng Tàu.JPG](https://commons.wikimedia.org/wiki/File%3AH%E1%BA%A3i_%C4%91%C4%83ng_V%C5%A9ng_T%C3%A0u.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `thich-ca-phat-dai`: [VN-vungtau-buddha-1.jpg](https://commons.wikimedia.org/wiki/File%3AVN-vungtau-buddha-1.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `niet-ban-tinh-xa`: [Vung Tau Niet Ban Tinh Xa 3.JPG](https://commons.wikimedia.org/wiki/File%3AVung_Tau_Niet_Ban_Tinh_Xa_3.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `bach-dinh`: [Vung Tau Bach Dinh.JPG](https://commons.wikimedia.org/wiki/File%3AVung_Tau_Bach_Dinh.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `nha-tu-con-dao`: [Nhà tù Côn Đảo.JPG](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_t%C3%B9_C%C3%B4n_%C4%90%E1%BA%A3o.JPG) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `hon-ba`: [Vung Tau islet.jpg](https://commons.wikimedia.org/wiki/File%3AVung_Tau_islet.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `nha-lon-long-son`: [Nhà Lớn Long Sơn.jpg](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_L%E1%BB%9Bn_Long_S%C6%A1n.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `tuong-chua-kito`: [Statue of Jesus in Vung Tau.jpg](https://commons.wikimedia.org/wiki/File%3AStatue_of_Jesus_in_Vung_Tau.jpg) — Chris Phan from Eugene, Oregon, United States — CC BY-SA 2.0
+- `hai-dang-vung-tau`: [Hải đăng Vũng Tàu.JPG](https://commons.wikimedia.org/wiki/File%3AH%E1%BA%A3i_%C4%91%C4%83ng_V%C5%A9ng_T%C3%A0u.JPG) — Hoangvantoanajc — CC BY-SA 3.0
+- `thich-ca-phat-dai`: [VN-vungtau-buddha-1.jpg](https://commons.wikimedia.org/wiki/File%3AVN-vungtau-buddha-1.jpg) — Balou46 — CC BY-SA 3.0
+- `niet-ban-tinh-xa`: [Vung Tau Niet Ban Tinh Xa 3.JPG](https://commons.wikimedia.org/wiki/File%3AVung_Tau_Niet_Ban_Tinh_Xa_3.JPG) — BrightRaven — CC BY 3.0
+- `bach-dinh`: [Vung Tau Bach Dinh.JPG](https://commons.wikimedia.org/wiki/File%3AVung_Tau_Bach_Dinh.JPG) — BrightRaven — CC BY-SA 3.0
+- `nha-tu-con-dao`: [Nhà tù Côn Đảo.JPG](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_t%C3%B9_C%C3%B4n_%C4%90%E1%BA%A3o.JPG) — Tycho (shansov.net) — CC BY-SA 3.0
+- `hon-ba`: [Vung Tau islet.jpg](https://commons.wikimedia.org/wiki/File%3AVung_Tau_islet.jpg) — Alexis Lê-Quôc from New York, United States — CC BY 2.0
+- `nha-lon-long-son`: [Nhà Lớn Long Sơn.jpg](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_L%E1%BB%9Bn_Long_S%C6%A1n.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
 
 ## bac-giang
 
@@ -44,11 +44,11 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 
 - `nha-hat-cao-van-lau`: [https://cdn.daidoanket.vn/w1200/uploaded/images/2025/09/08/558d9b5c-a60c-440f-a7eb-1e7bc07b6c91.jpg](https://daidoanket.vn/kien-truc-doc-dao-nha-hat-3-non-la-bac-lieu-10293729.html) — daidoanket.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `nha-cong-tu`: [https://cdn.baophapluat.vn/uploaded/vuhoangviet/2023_05_29/2dd7bdd5e7980ec65789-7035.jpg](https://baophapluat.vn/kham-pha-nha-cua-cong-tu-bac-lieu-post476833.html) — baophapluat.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
-- `dien-gio`: [Bạc Liêu windpower farm (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AB%E1%BA%A1c_Li%C3%AAu_windpower_farm_%28cropped%29.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `nha-tho-tac-say`: [Nhà thờ Tắc Sậy.jpg](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_th%E1%BB%9D_T%E1%BA%AFc_S%E1%BA%ADy.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `quan-am-phat-dai`: [Tượng Quán Thế Âm ở Bạc Liêu.jpg](https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_Qu%C3%A1n_Th%E1%BA%BF_%C3%82m_%E1%BB%9F_B%E1%BA%A1c_Li%C3%AAu.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `thap-vinh-hung`: [Vinh Hung tower, Vinh Loi, Bac Lieu.jpg](https://commons.wikimedia.org/wiki/File%3AVinh_Hung_tower%2C_Vinh_Loi%2C_Bac_Lieu.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `tuong-dai-chien-thang`: [Tượng đài Chiến Thắng Bạc Liêu.jpg](https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Chi%E1%BA%BFn_Th%E1%BA%AFng_B%E1%BA%A1c_Li%C3%AAu.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `dien-gio`: [Bạc Liêu windpower farm (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AB%E1%BA%A1c_Li%C3%AAu_windpower_farm_%28cropped%29.jpg) — Tycho (shansov.net) — CC BY-SA 3.0
+- `nha-tho-tac-say`: [Nhà thờ Tắc Sậy.jpg](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_th%E1%BB%9D_T%E1%BA%AFc_S%E1%BA%ADy.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
+- `quan-am-phat-dai`: [Tượng Quán Thế Âm ở Bạc Liêu.jpg](https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_Qu%C3%A1n_Th%E1%BA%BF_%C3%82m_%E1%BB%9F_B%E1%BA%A1c_Li%C3%AAu.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
+- `thap-vinh-hung`: [Vinh Hung tower, Vinh Loi, Bac Lieu.jpg](https://commons.wikimedia.org/wiki/File%3AVinh_Hung_tower%2C_Vinh_Loi%2C_Bac_Lieu.jpg) — Nguyễn Hoàng Nhật Thiên Nam — CC BY-SA 4.0
+- `tuong-dai-chien-thang`: [Tượng đài Chiến Thắng Bạc Liêu.jpg](https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Chi%E1%BA%BFn_Th%E1%BA%AFng_B%E1%BA%A1c_Li%C3%AAu.jpg) — HaThanhPhuoc — CC BY-SA 4.0
 
 ## bac-ninh
 
@@ -89,9 +89,9 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 
 - `benh-vien-loc-ninh`: [Benh vien Loc Ninh.png](https://commons.wikimedia.org/wiki/File:Benh_vien_Loc_Ninh.png) — Kieprongbuon812 at Vietnamese Wikipedia — CC BY-SA 4.0
 - `tuong-dai-bu-dop`: [Tuongdaichienthang .jp.jpg](https://commons.wikimedia.org/wiki/File:Tuongdaichienthang_.jp.jpg) — Vinhduong0020 — CC BY-SA 4.0
-- `cap-treo-ba-ra`: [Cáp treo núi Bà Rá.jpg](https://commons.wikimedia.org/wiki/File%3AC%C3%A1p_treo_n%C3%BAi_B%C3%A0_R%C3%A1.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `cong-ba-ra`: [Khu du lịch Cáp treo Bà Rá.jpg](https://commons.wikimedia.org/wiki/File%3AKhu_du_l%E1%BB%8Bch_C%C3%A1p_treo_B%C3%A0_R%C3%A1.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `duc-me-thac-mo`: [Đức Mẹ Thác Mơ.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%90%E1%BB%A9c_M%E1%BA%B9_Th%C3%A1c_M%C6%A1.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `cap-treo-ba-ra`: [Cáp treo núi Bà Rá.jpg](https://commons.wikimedia.org/wiki/File%3AC%C3%A1p_treo_n%C3%BAi_B%C3%A0_R%C3%A1.jpg) — Playmarble — CC BY-SA 3.0
+- `cong-ba-ra`: [Khu du lịch Cáp treo Bà Rá.jpg](https://commons.wikimedia.org/wiki/File%3AKhu_du_l%E1%BB%8Bch_C%C3%A1p_treo_B%C3%A0_R%C3%A1.jpg) — Baonghi — CC BY-SA 3.0
+- `duc-me-thac-mo`: [Đức Mẹ Thác Mơ.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%90%E1%BB%A9c_M%E1%BA%B9_Th%C3%A1c_M%C6%A1.jpg) — Baojcn01 — CC BY-SA 4.0
 
 ## binh-thuan
 
@@ -162,8 +162,9 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `thuy-dien-tri-an`: [https://imgcdn.tapchicongthuong.vn/tcct-media/24/9/23/ava_66f11c2f01425.jpg](https://tapchicongthuong.vn/thuy-dien-tri-an-xa-lu-qua-dap-tran-127019.htm) — tapchicongthuong.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `da-buu-long`: [https://mia.vn/media/uploads/blog-du-lich/khu-du-lich-buu-long-2-1692026484.jpg](https://mia.vn/cam-nang-du-lich/khu-du-lich-buu-long-dong-nai-12394) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `dai-thanh-dien`: [https://mia.vn/media/uploads/blog-du-lich/van-mieu-tran-bien-di-tich-tram-tuoi-tai-hien-van-hoa-nguoi-viet-phuong-nam-1687513206.jpg](https://mia.vn/cam-nang-du-lich/van-mieu-tran-bien-12092) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
-- `khue-van-cac`: [Văn Miếu Trấn Biên Đồng Nai, ngày 27 tháng 9 năm 2019 (1).jpg](https://commons.wikimedia.org/wiki/File%3AV%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%281%29.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
-- `dinh-tan-lan`: [Đình Tân Lân - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_T%C3%A2n_L%C3%A2n_-_panoramio.jpg) — không rõ — CC BY 3.0 (tác giả chưa lấy được do Commons 429 — chạy lại fetch_refs để ghi đủ)
+- `khue-van-cac`: [Văn Miếu Trấn Biên Đồng Nai, ngày 27 tháng 9 năm 2019 (1).jpg](https://commons.wikimedia.org/wiki/File%3AV%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%281%29.jpg) — Phương Huy — CC BY-SA 4.0
+- `dinh-tan-lan`: [Đình Tân Lân - panoramio.jpg](https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_T%C3%A2n_L%C3%A2n_-_panoramio.jpg) — ChieuTimViet — CC BY 3.0
+- `nha-tho-xuan-loc`: [Nhà thờ Chính tòa Giáo phận Xuân Lộc.jpg](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Ch%C3%ADnh_t%C3%B2a_Gi%C3%A1o_ph%E1%BA%ADn_Xu%C3%A2n_L%E1%BB%99c.jpg) — Maynardnguyen — CC BY-SA 4.0
 
 ## dong-thap
 
@@ -349,7 +350,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 
 ## ninh-thuan
 
-- `po-klong`: [Po Klong Garai 00.jpg](https://commons.wikimedia.org/wiki/File:Po_Klong_Garai_00.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+- `po-klong`: [Po Klong Garai 00.jpg](https://commons.wikimedia.org/wiki/File:Po_Klong_Garai_00.jpg) — Tycho (shansov.net) — CC BY-SA 3.0
 - `thap-po-rome`: [https://dbnd.1cdn.vn/thumbs/1200x630/2021/10/06/bbf5eec36d19505e600732f6455b2c61ee9b7c532cc55d98a1ea07cb87f48ce6da8cb3763362c295ed-_20211006094746hinhanh-1648704809676.jpg](https://daibieunhandan.vn/den-ninh-thuan-khong-nen-bo-qua-thap-po-rome-10274368.html) — daibieunhandan.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## phu-tho
@@ -368,7 +369,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 
 - `tam-toa`: [Tam Toa Church, Dong Hoi.jpg](https://commons.wikimedia.org/wiki/File:Tam_Toa_Church,_Dong_Hoi.jpg) — Michael Anranter — CC BY-SA 2.0
 - `cong-dong-hoi`: [Dong Hoi Citadel Gate.JPG](https://commons.wikimedia.org/wiki/File:Dong_Hoi_Citadel_Gate.JPG) — User: (WT-shared) Baklavabaklava at  wts wikivoyage — CC BY-SA 3.0
-- `phong-nha`: [Phong Nha cave entrance.jpg](https://commons.wikimedia.org/wiki/File:Phong_Nha_cave_entrance.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+- `phong-nha`: [Phong Nha cave entrance.jpg](https://commons.wikimedia.org/wiki/File:Phong_Nha_cave_entrance.jpg) — Tycho (shansov.net) — CC BY-SA 3.0
 
 ## quang-nam
 
@@ -420,7 +421,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `cua-khau-moc-bai`: [https://dbnd.1cdn.vn/2025/12/24/moc_bai_2_33757a7c9e(1).png](https://daibieunhandan.vn/tay-ninh-nang-tam-khu-kinh-te-cua-khau-moc-bai-10401683.html) — daibieunhandan.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `can-cu-tw-cuc`: [https://mia.vn/media/uploads/blog-du-lich/khu-di-tich-can-cu-trung-uong-cuc-mien-nam-1-1754926278.jpg](https://mia.vn/cam-nang-du-lich/khu-di-tich-can-cu-trung-uong-cuc-mien-nam-19044) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 - `ga-cap-treo`: [https://image.sggp.org.vn/w1000/Uploaded/2026/ohpohuo/2020_02_05/2nhagabaden_02_VXDG.jpg.webp](https://www.sggp.org.vn/nhung-goc-chup-dep-me-man-o-nha-ga-cap-treo-lon-nhat-the-gioi-tai-tay-ninh-post545767.html) — sggp.org.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
-- `toa-thanh`: [Cao Dai Holy See, Tay Ninh.jpg](https://commons.wikimedia.org/wiki/File%3ACao_Dai_Holy_See%2C_Tay_Ninh.jpg) — không rõ — chưa lấy được thông tin (Commons 429) — ảnh tự do đã lọc lúc agent soát, chạy lại fetch_refs để ghi đủ
+- `toa-thanh`: [Cao Dai Holy See, Tay Ninh.jpg](https://commons.wikimedia.org/wiki/File%3ACao_Dai_Holy_See%2C_Tay_Ninh.jpg) — Mussi Katz — Public domain
 - `bieu-tuong-moc-bai`: [Bieu tuong Cua Khau Moc Bai-Lợi Thuận, Bến Cầu, Tây Ninh, Việt Nam - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Bieu_tuong_Cua_Khau_Moc_Bai-L%E1%BB%A3i_Thu%E1%BA%ADn,_B%E1%BA%BFn_C%E1%BA%A7u,_T%C3%A2y_Ninh,_Vi%E1%BB%87t_Nam_-_panoramio.jpg) — trungydang — CC BY 3.0
 - `cho-long-hoa`: [Chợ Long Hoa.jpg](https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_Long_Hoa.jpg) — Thuydaonguyen — CC BY-SA 3.0
 
@@ -434,7 +435,7 @@ Feel free to use any of my images, but please mention me as the author an — CC
 
 ## thai-nguyen
 
-- `bao-tang-dan-toc`: [Bảo tàng Văn hóa các Dân tộc Việt Nam.jpg](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_V%C4%83n_h%C3%B3a_c%C3%A1c_D%C3%A2n_t%E1%BB%99c_Vi%E1%BB%87t_Nam.jpg) — [Tycho]  talk , http://shansov.net — CC BY-SA 3.0
+- `bao-tang-dan-toc`: [Bảo tàng Văn hóa các Dân tộc Việt Nam.jpg](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_V%C4%83n_h%C3%B3a_c%C3%A1c_D%C3%A2n_t%E1%BB%99c_Vi%E1%BB%87t_Nam.jpg) — Tycho (shansov.net) — CC BY-SA 3.0
 - `atk-dinh-hoa`: [ATK DH Thai Nguyen.JPG](https://commons.wikimedia.org/wiki/File:ATK_DH_Thai_Nguyen.JPG) — Minhminh284 — CC BY-SA 3.0
 - `doi-che-tan-cuong`: [Tea hill in Thai Nguyen.jpg](https://commons.wikimedia.org/wiki/File:Tea_hill_in_Thai_Nguyen.jpg) — Bacthai20 — CC0
 
