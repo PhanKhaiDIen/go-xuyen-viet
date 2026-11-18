@@ -169,6 +169,11 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   key `vil_<tư thế>_<màu>`; mũ `hat_<id>` đặt theo `SPRITES.vil` (đỉnh đầu + độ lún mũ).
 - Sinh ảnh: skill `generate2dsprite` / `generate2dmedia` (`route_media.py --route codex-cli`). Hỏi trước khi chạy.
 - Còn vẽ bằng code: cờ cấp, giàn giáo, mặt đất, hạt hiệu ứng. Ban đêm cửa sổ chưa sáng (chỉ phủ lớp tối).
+- KHÓI / BỤI KHI XÂY (người dùng: "animation khi xây nhà kiểu bốc khói"): hạt `smoke` / `dust` / `debris` / `twinkle`
+  trong `rt.particles` (game.js). Đang xây: `siteSmoke` phun theo tốc độ gõ (trần 9 cụm/giây) — bụi ở chân, khói ở mép
+  đang mọc. Xây xong: `buildPoof` = vành bụi + khói trùm thân (số cụm theo chiều cao) + mảnh vụn + lấp lánh. Tính theo
+  `cx` / đáy / `def.h` / `def.w` (công trình tỉnh có `w` từ atlas), không theo ô hay `W`. Cụm vuông cắt góc, màu + độ
+  đục giảm theo 4 bậc. Không phát khi ghé thăm / xem thử.
 
 ## Giao diện: bảng hiệu gỗ + giấy kem pixel (11/2026)
 
