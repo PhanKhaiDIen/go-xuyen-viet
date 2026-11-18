@@ -19,13 +19,9 @@ nhánh này. Merge theo đúng thứ tự đó. Đọc thêm mục "QUY TRÌNH M
 
 ## Còn lại
 
-1. **Credits chưa đủ**: ảnh Commons tải trước khi bị chặn (Bà Rịa – Vũng Tàu cả 8, Tây Ninh / Đồng Nai / Bình Phước
-   / Bạc Liêu vài ảnh) chưa có tác giả + giấy phép → API Commons đã mở lại: chỉ cần hỏi API lấy tác giả + giấy phép
-   (không tải lại ảnh), như đã làm cho đình Tân Lân
-   (backup credits.json, giữ các mục ảnh báo).
-2. Chưa soát kỹ: Cần Thơ (chợ nổi ở giữa thấp, nhìn nhỏ), Bình Phước (Đức Mẹ Thác Mơ nhỏ), Bình Dương (tháp đôi
+1. Chưa soát kỹ: Cần Thơ (chợ nổi ở giữa thấp, nhìn nhỏ), Bình Phước (Đức Mẹ Thác Mơ nhỏ), Bình Dương (tháp đôi
    vẽ thấp). 23 địa danh cũ (cầu dẹt) vẫn lộ < 12 px.
-3. Chạy `make_wiki.py` cho các tỉnh mới (xem `link-wiki-cong-trinh.md`), mở PR, chạy app thật.
+2. Chạy `make_wiki.py` cho các tỉnh mới (xem `link-wiki-cong-trinh.md`), mở PR, chạy app thật.
 
 ## Cảnh báo
 
