@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go yen-bai s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "54b7bc87d6002a3c78a7c9e606f293b539d4f3e6b3ca5f18fd74f3c254e9d5c5",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "aa2885ae04c4350bfb425a268b6b21dcb42b09f059bb3e7ada4252a89f70c1ea",
+      "bytes": 358677
+    },
+    {
+      "sha256": "1ddfd6df00946f5513653826a47f3b1afd72eb3b360b10a2c370c82e8a16be62",
+      "bytes": 189146
+    },
+    {
+      "sha256": "311dbdeb71c6ce55c149acacf592976689c02a21801de7ebef29782047049ee1",
+      "bytes": 79997
+    },
+    {
+      "sha256": "1ba838e934c09b606591c34143c989c15f3683856ff92b470bebfa1b487bc22e",
+      "bytes": 155103
+    }
+  ],
+  "startedAt": "2026-11-18T09:59:11.576245+00:00",
+  "wallMs": 90575,
+  "threadId": "01a1ee18-98d3-7802-8877-f95d7b521b2f",
+  "source": "CODEX_HOME/generated_images/01a1ee18-98d3-7802-8877-f95d7b521b2f/exec-69640ded-1630-44ec-bccc-c4eb235a06e9.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "f49c5cb74c95cedb9956f7d30aa5bf02d322d71a15c70069d94fbf746f9452e2",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

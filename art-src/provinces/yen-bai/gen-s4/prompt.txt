@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 4 are real PHOTOGRAPHS of landmarks of YEN BAI province (Mu Cang Chai rice terraces, Khau Pha pass paragliding, Thac Ba lake, Muong Lo valley of the Thai people, cinnamon), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: the Horseshoe hill of Mu Cang Chai: bright green terraced rice fields curving in a big horseshoe shape around a hollow, a few pine trees on the ridge behind (low: wider than tall).
+2. The landmark in attached image 3: the Tram Tau hot spring: a curved turquoise hot-spring pool edged with grey river stones, two small thatched umbrellas beside it and a wisp of steam (low: wider than tall).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the Pung Luong bamboo forest: a dense grove of very tall straight slender bright green bamboo stems with feathery leaves only at the top (tall: clearly taller than wide).
+4. Leave this cell completely empty magenta.

@@ -1,17 +1,17 @@
 {
  "img": "art/yen-bai.png",
  "frames": {
-  "yen-bai/doi-que": [
+  "yen-bai/chua-ngoc-am": [
    0,
+   0,
+   48,
+   92
+  ],
+  "yen-bai/doi-que": [
+   50,
    0,
    60,
    70
-  ],
-  "yen-bai/choi-canh-lua": [
-   62,
-   0,
-   48,
-   66
   ],
   "yen-bai/ruong-mu-cang-chai": [
    112,
@@ -25,184 +25,184 @@
    76,
    56
   ],
-  "yen-bai/con-nuoc": [
-   272,
-   0,
-   76,
-   54
-  ],
   "yen-bai/nha-san-thai": [
-   350,
+   272,
    0,
    80,
    54
   ],
-  "yen-bai/cay-pomu-yb": [
-   432,
+  "yen-bai/thac-pu-nhu": [
+   354,
    0,
-   66,
+   56,
    52
   ],
-  "yen-bai/kho-lua": [
+  "yen-bai/den-dong-cuong": [
+   412,
    0,
-   72,
-   66,
+   76,
    52
   ],
   "yen-bai/deo-khau-pha": [
-   68,
-   72,
+   0,
+   94,
    80,
    52
   ],
+  "yen-bai/che-co-thu-suoi-giang": [
+   82,
+   94,
+   70,
+   50
+  ],
   "yen-bai/du-luon": [
-   150,
-   72,
+   154,
+   94,
    66,
    48
   ],
-  "yen-bai/dap-thac-ba": [
-   218,
-   72,
-   80,
-   44
+  "yen-bai/tuong-dai-nguyen-thai-hoc": [
+   222,
+   94,
+   30,
+   48
   ],
   "yen-bai/bg-deo-xa-yb": [
-   300,
-   72,
+   254,
+   94,
    110,
    40
   ],
-  "yen-bai/ben-thac-ba": [
-   412,
-   72,
-   80,
+  "yen-bai/ho-thac-ba": [
+   366,
+   94,
+   76,
+   38
+  ],
+  "yen-bai/doi-mam-xoi": [
+   0,
+   148,
+   76,
+   36
+  ],
+  "yen-bai/thuy-dien-thac-ba": [
+   78,
+   148,
+   76,
    36
   ],
   "yen-bai/bg-ruong-xa": [
-   0,
-   126,
+   156,
+   148,
    126,
    36
   ],
   "yen-bai/bg-nui-yb": [
-   128,
-   126,
+   284,
+   148,
    126,
    36
   ],
   "yen-bai/bg-doi-que-xa": [
-   256,
-   126,
+   412,
+   148,
    100,
    36
   ],
-  "yen-bai/lo-say-que": [
-   358,
-   126,
+  "yen-bai/doi-mong-ngua": [
+   0,
+   186,
    70,
    34
   ],
-  "yen-bai/khan-pieu": [
-   430,
-   126,
-   54,
+  "yen-bai/suoi-khoang-tram-tau": [
+   72,
+   186,
+   56,
+   32
+  ],
+  "yen-bai/rung-truc-pung-luong": [
+   130,
+   186,
+   46,
    32
   ],
   "yen-bai/bg-du-xa": [
-   0,
-   164,
+   178,
+   186,
    76,
    32
   ],
   "yen-bai/bg-ban-thai": [
-   78,
-   164,
+   256,
+   186,
    90,
    30
   ],
   "yen-bai/tao-meo": [
-   170,
-   164,
+   348,
+   186,
    52,
    28
   ],
   "yen-bai/gui-lua": [
-   224,
-   164,
+   402,
+   186,
    30,
    28
   ],
   "yen-bai/trau-dam": [
-   256,
-   164,
+   434,
+   186,
    58,
    28
   ],
   "yen-bai/bg-ho-thac-ba": [
-   316,
-   164,
+   0,
+   222,
    102,
    28
   ],
   "yen-bai/bg-may-yb": [
-   420,
-   164,
+   104,
+   222,
    92,
    28
   ],
   "yen-bai/mat-ong": [
-   0,
    198,
+   222,
    44,
    24
   ],
   "yen-bai/bo-que": [
-   46,
-   198,
+   244,
+   222,
    54,
    24
   ],
   "yen-bai/com-tu-le": [
-   102,
-   198,
+   300,
+   222,
    26,
    24
   ],
   "yen-bai/bg-muong-lo": [
-   130,
-   198,
+   328,
+   222,
    84,
    24
   ],
   "yen-bai/ruong-ma": [
-   216,
-   198,
+   414,
+   222,
    50,
    20
   ],
   "yen-bai/lua-phoi": [
-   268,
-   198,
+   0,
+   252,
    58,
-   20
-  ],
-  "yen-bai/con-dao-cat": [
-   328,
-   198,
-   40,
-   20
-  ],
-  "yen-bai/ca-suoi": [
-   370,
-   198,
-   40,
-   20
-  ],
-  "yen-bai/non-thai": [
-   412,
-   198,
-   40,
    20
   ]
  },
@@ -211,13 +211,13 @@
    "key": "yen-bai/ruong-ma",
    "name": "Ruộng mạ",
    "row": "front",
-   "pos": 5
+   "pos": 11
   },
   {
-   "key": "yen-bai/choi-canh-lua",
-   "name": "Chòi canh lúa",
+   "key": "yen-bai/doi-mam-xoi",
+   "name": "Đồi Mâm Xôi",
    "row": "back",
-   "pos": 5
+   "pos": 0
   },
   {
    "key": "yen-bai/tao-meo",
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "yen-bai/con-nuoc",
-   "name": "Cọn nước",
+   "key": "yen-bai/thac-pu-nhu",
+   "name": "Thác Pú Nhu",
    "row": "back",
    "pos": 4
   },
@@ -253,7 +253,7 @@
    "key": "yen-bai/nha-van-hoa-thai",
    "name": "Sân xòe",
    "row": "back",
-   "pos": 8
+   "pos": 3
   },
   {
    "key": "yen-bai/trau-dam",
@@ -262,26 +262,26 @@
    "pos": 3
   },
   {
-   "key": "yen-bai/ben-thac-ba",
-   "name": "Bến thuyền hồ",
+   "key": "yen-bai/ho-thac-ba",
+   "name": "Hồ Thác Bà",
    "row": "back",
-   "pos": 3
+   "pos": 8
   },
   {
    "key": "yen-bai/lua-phoi",
    "name": "Lúa phơi",
    "row": "front",
-   "pos": 8
+   "pos": 0
   },
   {
-   "key": "yen-bai/cay-pomu-yb",
-   "name": "Cây táo mèo",
+   "key": "yen-bai/che-co-thu-suoi-giang",
+   "name": "Chè cổ thụ Suối Giàng",
    "row": "back",
    "pos": 9
   },
   {
-   "key": "yen-bai/khan-pieu",
-   "name": "Khăn piêu",
+   "key": "yen-bai/tuong-dai-nguyen-thai-hoc",
+   "name": "Tượng đài Nguyễn Thái Học",
    "row": "front",
    "pos": 2
   },
@@ -292,14 +292,14 @@
    "pos": 2
   },
   {
-   "key": "yen-bai/con-dao-cat",
-   "name": "Liềm gặt",
+   "key": "yen-bai/doi-mong-ngua",
+   "name": "Đồi Móng Ngựa",
    "row": "front",
    "pos": 9
   },
   {
-   "key": "yen-bai/kho-lua",
-   "name": "Kho lúa",
+   "key": "yen-bai/den-dong-cuong",
+   "name": "Đền Đông Cuông",
    "row": "back",
    "pos": 10
   },
@@ -310,14 +310,14 @@
    "pos": 1
   },
   {
-   "key": "yen-bai/lo-say-que",
-   "name": "Lò sấy quế",
+   "key": "yen-bai/chua-ngoc-am",
+   "name": "Tháp chùa Ngọc Am",
    "row": "back",
    "pos": 1
   },
   {
-   "key": "yen-bai/ca-suoi",
-   "name": "Giỏ cá suối",
+   "key": "yen-bai/suoi-khoang-tram-tau",
+   "name": "Suối khoáng Trạm Tấu",
    "row": "front",
    "pos": 10
   },
@@ -331,23 +331,23 @@
    "key": "yen-bai/com-tu-le",
    "name": "Xôi Tú Lệ",
    "row": "front",
-   "pos": 0
+   "pos": 8
   },
   {
    "key": "yen-bai/nha-san-thai",
    "name": "Nhà sàn Thái",
    "row": "back",
-   "pos": 0
+   "pos": 5
   },
   {
-   "key": "yen-bai/non-thai",
-   "name": "Nón Thái",
+   "key": "yen-bai/rung-truc-pung-luong",
+   "name": "Rừng trúc Púng Luông",
    "row": "front",
-   "pos": 11
+   "pos": 5
   },
   {
-   "key": "yen-bai/dap-thac-ba",
-   "name": "Đập thủy điện",
+   "key": "yen-bai/thuy-dien-thac-ba",
+   "name": "Thủy điện Thác Bà",
    "row": "back",
    "pos": 12
   },

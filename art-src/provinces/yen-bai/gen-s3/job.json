@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go yen-bai s3 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "7044f93b9716d0b3841877260531c59aba8aeffe1424c191a72c582367557e7e",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "890f4049fa065a68265aac090bcbc0df001568e4ad07846338c6dcf6266b4b62",
+      "bytes": 90933
+    },
+    {
+      "sha256": "3041f1dd85e3b82b7f24e9e759be08d42dfd6643b812d3450fb134044b121bde",
+      "bytes": 271396
+    },
+    {
+      "sha256": "64187166523ce44b585fce98076d5f96b6ddf1c164529d421d5de5d0ce5d2abd",
+      "bytes": 305093
+    },
+    {
+      "sha256": "aa06d7c495eae0ba0a8ec4d814f4be73f9b5fef3f1bf2f9912faed3ffdcc8a89",
+      "bytes": 45644
+    }
+  ],
+  "startedAt": "2026-11-18T10:00:42.443868+00:00",
+  "wallMs": 59568,
+  "threadId": "01a1ee19-fbb6-70f3-a814-37f832901344",
+  "source": "CODEX_HOME/generated_images/01a1ee19-fbb6-70f3-a814-37f832901344/exec-903053d9-2c3b-45b5-8758-be162691009e.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "b4beb84ec1426fa71786f2813aaba708f7fe82001c018a3a93d32086094c9beb",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
