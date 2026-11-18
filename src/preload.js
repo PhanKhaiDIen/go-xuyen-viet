@@ -11,6 +11,8 @@ contextBridge.exposeInMainWorld('langgo', {
   setMouse: (interactive) => ipcRenderer.send('set-mouse', interactive),
   dragBy: (dx, dy) => ipcRenderer.send('drag-by', dx, dy),
   hideWindow: () => ipcRenderer.send('hide-window'),
+  showWindow: () => ipcRenderer.send('show-window'),
+  onMini: (cb) => ipcRenderer.on('mini', (_e, on) => cb(on)),
   openWiki: (title) => ipcRenderer.send('open-wiki', title),
   searchImages: (q) => ipcRenderer.send('search-images', q),
 });

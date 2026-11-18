@@ -8,6 +8,11 @@ const fs = require('fs');
 
 const WIN_W = 850; // khớp W = 425 logic trong game.js (x2)
 const WIN_H = 164;
+// Nút ẩn trên HUD thu làng thành một nút ngôi nhà nhỏ (không ẩn hẳn) để người dùng không rành máy
+// vẫn thấy chỗ bấm mở lại; nút neo theo góc phải dưới của làng.
+const MINI = 48;
+let mini = false;
+let fullPos = null; // chỗ làng đứng trước khi thu nhỏ → mở lại đúng chỗ (tránh lệch dần do làm tròn DPI)
 
 let win = null;
 let tray = null;
@@ -21,13 +26,36 @@ if (!app.requestSingleInstanceLock()) {
   app.quit();
 }
 
+const winSize = () => (mini ? { width: MINI, height: MINI } : { width: WIN_W, height: WIN_H });
+
 function placeWindow() {
   const { workArea } = screen.getPrimaryDisplay();
+  const { width, height } = winSize();
+  fullPos = null;
   // Góc phải dưới, nằm ngay trên thanh taskbar
-  const x = workArea.x + workArea.width - WIN_W - 12;
-  const y = workArea.y + workArea.height - WIN_H;
-  win.setBounds({ x, y, width: WIN_W, height: WIN_H });
+  const x = workArea.x + workArea.width - width - 12;
+  const y = workArea.y + workArea.height - height;
+  win.setBounds({ x, y, width, height });
 }
+
+// Đổi giữa làng đầy đủ và nút thu nhỏ, giữ nguyên góc phải dưới (chỗ người dùng đã kéo làng tới).
+function setMini(on) {
+  if (!win) return;
+  if (mini !== on) {
+    const b = win.getBounds();
+    const right = b.x + b.width, bottom = b.y + b.height;
+    if (on) fullPos = { x: b.x, y: b.y };
+    mini = on;
+    win.webContents.send('mini', on); // renderer đổi giao diện trước khi cửa sổ đổi cỡ
+    const { width, height } = winSize();
+    const pos = !on && fullPos ? fullPos : { x: right - width, y: bottom - height };
+    fullPos = on ? fullPos : null;
+    win.setBounds({ ...pos, width, height });
+    win.setIgnoreMouseEvents(true, { forward: true }); // renderer bật lại khi rê chuột vào nút / làng
+  }
+  win.show();
+}
+const toggleVillage = () => setMini(win.isVisible() && !mini);
 
 function createWindow() {
   win = new BrowserWindow({
@@ -91,9 +119,10 @@ function createTray() {
   const send = (ch) => () => win && win.webContents.send(ch);
   tray.setContextMenu(
     Menu.buildFromTemplate([
-      { label: 'Hiện / Ẩn làng', click: () => (win.isVisible() ? win.hide() : win.show()) },
-      { label: 'Bộ sưu tập', click: send('open-collection') },
-      { label: 'Xem thử các tỉnh', click: () => { win.show(); send('open-preview')(); } },
+      { label: 'Hiện / Thu nhỏ làng', click: toggleVillage },
+      { label: 'Ẩn hẳn (bấm biểu tượng này để hiện lại)', click: () => win.hide() },
+      { label: 'Bộ sưu tập', click: () => { setMini(false); send('open-collection')(); } },
+      { label: 'Xem thử các tỉnh', click: () => { setMini(false); send('open-preview')(); } },
       { label: 'Đưa làng về góc phải', click: placeWindow },
       { type: 'separator' },
       {
@@ -107,7 +136,7 @@ function createTray() {
       { label: 'Thoát', click: () => app.quit() },
     ])
   );
-  tray.on('click', () => (win.isVisible() ? win.hide() : win.show()));
+  tray.on('click', toggleVillage);
 }
 
 // ---- IPC ----
@@ -139,17 +168,9 @@ ipcMain.on('set-mouse', (_e, interactive) => {
   else win.setIgnoreMouseEvents(true, { forward: true });
 });
 
-// Nút ẩn trên HUD: ẩn cửa sổ, vẫn đếm phím. Lần đầu mỗi phiên nhắc cách hiện lại qua khay.
-let hideHinted = false;
-ipcMain.on('hide-window', () => {
-  if (!win) return;
-  win.setIgnoreMouseEvents(true, { forward: true }); // hiện lại thì không chặn chuột vùng trong suốt
-  win.hide();
-  if (!hideHinted && tray) {
-    hideHinted = true;
-    tray.displayBalloon({ title: 'Làng Gõ đã ẩn', content: 'Vẫn đếm phím. Bấm biểu tượng Làng Gõ ở khay để hiện lại.' });
-  }
-});
+// Nút ẩn trên HUD → thu thành nút ngôi nhà (vẫn đếm phím); bấm nút ngôi nhà → mở lại làng.
+ipcMain.on('hide-window', () => setMini(true));
+ipcMain.on('show-window', () => setMini(false));
 
 // Bấm công trình / món ăn → mở bài Wikipedia tiếng Việt trong trình duyệt mặc định.
 // Chỉ nhận TÊN BÀI rồi tự dựng URL vi.wikipedia.org, không mở link tuỳ ý từ renderer.
@@ -171,7 +192,7 @@ ipcMain.on('search-images', (_e, query) => {
 ipcMain.on('drag-by', (_e, dx, dy) => {
   if (!win) return;
   const b = win.getBounds();
-  win.setBounds({ x: Math.round(b.x + dx), y: Math.round(b.y + dy), width: WIN_W, height: WIN_H });
+  win.setBounds({ x: Math.round(b.x + dx), y: Math.round(b.y + dy), ...winSize() });
 });
 
 app.whenReady().then(() => {
@@ -182,7 +203,8 @@ app.whenReady().then(() => {
   screen.on('display-metrics-changed', placeWindow);
 });
 
-app.on('second-instance', () => win && win.show());
+// Mở lại Làng Gõ từ Start menu / shortcut khi đang chạy → hiện làng đầy đủ
+app.on('second-instance', () => setMini(false));
 
 app.on('before-quit', () => {
   try {
