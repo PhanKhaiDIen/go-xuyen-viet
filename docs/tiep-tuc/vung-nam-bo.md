@@ -15,13 +15,17 @@ nhánh này. Merge theo đúng thứ tự đó. Đọc thêm mục "QUY TRÌNH M
 - Đủ 19 tỉnh phía Nam: TP.HCM (13 địa danh thật), Tây Ninh, Bình Dương, Bình Phước, Bà Rịa – Vũng Tàu, Đồng Nai,
   13 tỉnh ĐBSCL. Mỗi tỉnh 4-13 địa danh vẽ theo ảnh, còn lại là nghề / món ăn / đời sống riêng; món chung của vùng
   chỉ một tỉnh (xem docstring `content_tnb.py`).
-- Đã soát: ảnh xem trước từng làng (`render_village.py`), trình duyệt nạp đủ 63 tỉnh, console sạch. CHƯA chạy app thật.
+- Đã soát: ảnh xem trước từng làng (`render_village.py`), trình duyệt nạp đủ 63 tỉnh, console sạch. Đã chạy app thật (18/11, bản thử với
+  `--user-data-dir` riêng + `--remote-debugging-port`, không đụng save thật): cửa sổ 850×164, đủ 63 tỉnh, xem
+  thử Đồng Nai / TP.HCM / Cà Mau đúng; `openWiki` mở đúng bài trên Chrome.
+- Link Wikipedia: chạy lại `make_wiki.py` → 538/1575 công trình (trước 172). 162 tên bài chọn tay cho 38 tỉnh
+  mới (đã tra API, đọc câu mở đầu), 66 mục SKIP (xe, thuyền, thú, cây, đồ vật, bài sai nghĩa).
 
 ## Còn lại
 
 1. Chưa soát kỹ: Cần Thơ (chợ nổi ở giữa thấp, nhìn nhỏ), Bình Phước (Đức Mẹ Thác Mơ nhỏ), Bình Dương (tháp đôi
    vẽ thấp). 23 địa danh cũ (cầu dẹt) vẫn lộ < 12 px.
-2. Chạy `make_wiki.py` cho các tỉnh mới (xem `link-wiki-cong-trinh.md`), mở PR, chạy app thật.
+2. Mở PR theo thứ tự: `art/dia-danh-nhan-dien` → `feat/lang-rong-850` → nhánh này.
 
 ## Cảnh báo
 
