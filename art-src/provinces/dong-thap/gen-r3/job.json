@@ -1,0 +1,29 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go dong-thap r3 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "a95a21ac067ccf6e3037c63a88e72bed601f2cde78bb1c5046d9e5a924e37bd9",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "2f71dadf3d3f913c904bd575b5b738cfa09aa564ebc801c0f3e73440f29fd038",
+      "bytes": 152595
+    }
+  ],
+  "startedAt": "2026-11-18T02:52:52.316907+00:00",
+  "wallMs": 63971,
+  "threadId": "01a1ec92-4a01-7683-8870-5feac289eee6",
+  "source": "CODEX_HOME/generated_images/01a1ec92-4a01-7683-8870-5feac289eee6/exec-93991234-75ae-4b16-8a20-18b5d4a235ed.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "8e9e346469e20f7cd9d9ae5bce4dabc1d44fbe619bf78da79740f271b24e0eb3",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

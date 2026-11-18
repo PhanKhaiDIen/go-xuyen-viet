@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark or building of CAN THO city (capital of the Mekong delta: Cai Rang floating market with produce-laden boats, Ninh Kieu riverside wharf, the Binh Thuy ancient house, a Cantonese assembly hall, Khmer and colonial landmarks, fruit orchards and silt-brown rivers), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Mekong riverside: silt-brown river water and dark tarred wooden boats, lush orchard greens, warm apricot-yellow colonial walls with green shutters, red brick and jade-green glazed Chinese roofs, with bright market-fruit accents (watermelon green, mango yellow, dragon-red).
+
+Row 1, left to right:
+1. A Mekong fruit orchard: a low wooden farmhouse with a corrugated roof behind rows of durian, mangosteen and rambutan trees heavy with red and green fruit, a narrow irrigation ditch in front.
+2. The Cantonese Quang Trieu assembly hall (Ong pagoda). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+3. A cluster of narrow riverside houses on tall wooden stilts over brown water, pastel blue and pink walls, corrugated tin roofs, wooden steps down to the water and potted plants on the balconies.
+
+Row 2, left to right:
+4. A two-deck wooden river dinner cruise boat painted dark red with a curved roof, rows of yellow lanterns and open windows, facing right (low: wider than tall).
+5. The bronze Ho Chi Minh statue at Ninh Kieu wharf (TALL: clearly taller than wide). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+6. A pan of hot oil with small round ladle-shaped tin molds frying golden mung-bean and shrimp cakes (banh cong), a plate of lettuce and herbs beside (low: wider than tall).
+
+Row 3, left to right:
+7. A small charcoal grill with skewers of pink grilled pork sausages, a stack of rice paper, green herbs and a bowl of thick orange dipping sauce (low: wider than tall).
+8. A dense clump of bamboo and low trees covered with many white storks perching and nesting, a few flying above.
+9. A lottery-ticket seller's folding stand with strips of colourful tickets clipped on a board and a small stool (low: wider than tall).

@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go an-giang p1",
+  "requestedSize": "1536x1024",
+  "promptSha256": "003757df607b1780a4cef8689433fa58047f3385dad5f14868d1e56c1f103654",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T02:30:54.851609+00:00",
+  "wallMs": 102776,
+  "threadId": "01a1ec7e-2f9c-7910-9b83-d5718b7213ef",
+  "source": "CODEX_HOME/generated_images/01a1ec7e-2f9c-7910-9b83-d5718b7213ef/exec-6f0181b0-8d3c-4d9c-9d79-f3e9f8a5eb01.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "f10ae9aff8e6e01fb491929968b05ef6650c3c7474fd6ec170a70e3bd3da3124",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

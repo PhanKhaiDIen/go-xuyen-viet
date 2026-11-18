@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of BINH DUONG province (the blue-glass twin towers of the new city administrative centre, Thu Dau Mot town, Hoi Khanh pagoda's reclining Buddha, Dai Nam golden temple park, Phu Cuong cathedral, Lai Thieu blue-and-white ceramics and dragon jars, Tuong Binh Hiep lacquerware, huge industrial parks, Lai Thieu mangosteen and durian orchards), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: modern blue glass and clean white concrete of the new city and factories, lacquer black with red and gold, cobalt-blue on cream glazed ceramics, and lush orchard green with mangosteen purple accents.
+
+Row 1, left to right:
+1. A woven basket of round purple mangosteens with green caps, one cut open showing white segments (low: wider than tall).
+2. A pile of spiky green durians on a wooden crate, one split open showing yellow flesh (low: wider than tall).
+3. A dark carved wooden cabinet with mother-of-pearl inlay, from the local furniture workshops.
+4. A plate of shredded chicken salad with white mangosteen segments, herbs and onion (low: wider than tall).
+
+Row 2, left to right:
+5. A glossy black lacquer painting on a wooden easel, with gold-leaf trees and white eggshell inlay.
+6. A tray of small rice-cake saucers topped with shredded pork skin, scallion oil and coconut cream (low: wider than tall).
+7. A lacquer workshop: an open wooden house with black lacquer panels drying on racks and a red-and-gold lacquered screen at the door.
+8. A potter's wheel with a half-shaped wet clay pot on it and a bucket of water.
+
+Row 3, left to right:
+9. A long brick pottery kiln stepping up a slope in several chambers with small round fire holes, short chimneys with smoke and stacks of glazed jars beside it (low: wider than tall).
+10. A big truck pulling a blue shipping container, facing right (low: wider than tall).
+11. An old fruit orchard: a big leafy mangosteen tree full of purple fruits, a spiky-fruited durian tree and a small tin-roofed garden hut.
+12. Two big round brown-glazed water jars with a raised dragon coiling around the belly.
+
+Row 4, left to right:
+13. A yellow forklift carrying a pallet of cardboard boxes, facing right (low: wider than tall).
+14. A long single-storey row of small rented rooms for factory workers: identical blue doors, laundry on lines, a tin awning and a water tank on the roof (low: wider than tall).
+15. A display of Lai Thieu ceramics: cream-glazed vases and bowls hand-painted with cobalt-blue chrysanthemums and the famous rooster bowl (low: wider than tall).
+16. A big modern factory hall of white and blue steel panels with a sawtooth roof, a loading dock with roller doors and a small chimney.

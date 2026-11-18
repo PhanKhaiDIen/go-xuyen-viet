@@ -1,0 +1,422 @@
+{
+ "img": "art/can-tho.png",
+ "frames": {
+  "can-tho/khach-san-ven-song": [
+   0,
+   0,
+   50,
+   78
+  ],
+  "can-tho/chua-munirensay": [
+   52,
+   0,
+   56,
+   72
+  ],
+  "can-tho/lau-chuong-truc-lam": [
+   110,
+   0,
+   66,
+   64
+  ],
+  "can-tho/nha-tho-chinh-toa": [
+   178,
+   0,
+   76,
+   52
+  ],
+  "can-tho/tuong-bac-ninh-kieu": [
+   256,
+   0,
+   20,
+   48
+  ],
+  "can-tho/bg-skyline-can-tho": [
+   278,
+   0,
+   106,
+   48
+  ],
+  "can-tho/bao-tang-can-tho": [
+   386,
+   0,
+   76,
+   46
+  ],
+  "can-tho/chua-ong": [
+   0,
+   80,
+   76,
+   44
+  ],
+  "can-tho/dai-hoc-can-tho": [
+   78,
+   80,
+   60,
+   42
+  ],
+  "can-tho/vuon-trai-cay": [
+   140,
+   80,
+   76,
+   42
+  ],
+  "can-tho/bg-cau-can-tho": [
+   218,
+   80,
+   116,
+   42
+  ],
+  "can-tho/nha-co-binh-thuy": [
+   336,
+   80,
+   80,
+   40
+  ],
+  "can-tho/vuon-co-bang-lang": [
+   418,
+   80,
+   66,
+   40
+  ],
+  "can-tho/cho-co-can-tho": [
+   0,
+   126,
+   80,
+   40
+  ],
+  "can-tho/cho-noi-cai-rang": [
+   82,
+   126,
+   80,
+   40
+  ],
+  "can-tho/bg-cang-cai-cui": [
+   164,
+   126,
+   84,
+   40
+  ],
+  "can-tho/nha-san-ven-song": [
+   250,
+   126,
+   70,
+   38
+  ],
+  "can-tho/tau-nha-hang": [
+   322,
+   126,
+   80,
+   36
+  ],
+  "can-tho/hoa-giay-ninh-kieu": [
+   404,
+   126,
+   50,
+   32
+  ],
+  "can-tho/may-gat-lua": [
+   0,
+   168,
+   64,
+   32
+  ],
+  "can-tho/ganh-trai-cay": [
+   66,
+   168,
+   34,
+   32
+  ],
+  "can-tho/bg-cau-di-bo-ninh-kieu": [
+   102,
+   168,
+   86,
+   32
+  ],
+  "can-tho/banh-tet-la-cam": [
+   190,
+   168,
+   48,
+   28
+  ],
+  "can-tho/ve-so-dao": [
+   240,
+   168,
+   40,
+   28
+  ],
+  "can-tho/bg-vuon-xa": [
+   282,
+   168,
+   72,
+   28
+  ],
+  "can-tho/ben-do-ngang": [
+   356,
+   168,
+   60,
+   26
+  ],
+  "can-tho/lau-mam": [
+   418,
+   168,
+   50,
+   24
+  ],
+  "can-tho/nem-nuong-cai-rang": [
+   0,
+   202,
+   48,
+   24
+  ],
+  "can-tho/banh-cong": [
+   50,
+   202,
+   46,
+   24
+  ],
+  "can-tho/banh-hoi-heo-quay": [
+   98,
+   202,
+   36,
+   24
+  ],
+  "can-tho/bg-song-hau": [
+   136,
+   202,
+   62,
+   24
+  ],
+  "can-tho/bg-dan-co": [
+   200,
+   202,
+   100,
+   24
+  ],
+  "can-tho/bg-may-ct": [
+   302,
+   202,
+   68,
+   24
+  ],
+  "can-tho/bg-canh-dong-lua": [
+   372,
+   202,
+   56,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "can-tho/banh-tet-la-cam",
+   "name": "Bánh tét lá cẩm",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "can-tho/dai-hoc-can-tho",
+   "name": "Trường Đại học Cần Thơ",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "can-tho/ben-do-ngang",
+   "name": "Bến đò ngang",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "can-tho/chua-munirensay",
+   "name": "Chùa Munirensay",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "can-tho/ve-so-dao",
+   "name": "Vé số dạo",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "can-tho/nha-co-binh-thuy",
+   "name": "Nhà cổ Bình Thủy",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "can-tho/hoa-giay-ninh-kieu",
+   "name": "Giàn hoa giấy ven sông",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "can-tho/bao-tang-can-tho",
+   "name": "Bảo tàng Cần Thơ",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "can-tho/vuon-co-bang-lang",
+   "name": "Vườn cò Bằng Lăng",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "can-tho/lau-chuong-truc-lam",
+   "name": "Lầu chuông Thiền viện Trúc Lâm Phương Nam",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "can-tho/lau-mam",
+   "name": "Lẩu mắm",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "can-tho/vuon-trai-cay",
+   "name": "Vườn trái cây Phong Điền",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "can-tho/nem-nuong-cai-rang",
+   "name": "Nem nướng Cái Răng",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "can-tho/cho-co-can-tho",
+   "name": "Chợ cổ Cần Thơ",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "can-tho/may-gat-lua",
+   "name": "Máy gặt lúa",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "can-tho/chua-ong",
+   "name": "Chùa Ông (Quảng Triệu hội quán)",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "can-tho/banh-cong",
+   "name": "Bánh cống",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "can-tho/nha-tho-chinh-toa",
+   "name": "Nhà thờ chính tòa Cần Thơ",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "can-tho/banh-hoi-heo-quay",
+   "name": "Bánh hỏi heo quay",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "can-tho/nha-san-ven-song",
+   "name": "Nhà sàn ven sông",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "can-tho/tuong-bac-ninh-kieu",
+   "name": "Tượng Bác Hồ bến Ninh Kiều",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "can-tho/khach-san-ven-song",
+   "name": "Khách sạn ven sông",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "can-tho/ganh-trai-cay",
+   "name": "Gánh trái cây",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "can-tho/tau-nha-hang",
+   "name": "Tàu nhà hàng trên sông Hậu",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "can-tho/cho-noi-cai-rang",
+   "name": "Chợ nổi Cái Răng",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "can-tho/bg-cau-can-tho",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-song-hau",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-cau-di-bo-ninh-kieu",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-skyline-can-tho",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-vuon-xa",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-canh-dong-lua",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-cang-cai-cui",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-dan-co",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "can-tho/bg-may-ct",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river",
+  "water": "#8c7650",
+  "ripple": "#b8a074"
+ }
+}

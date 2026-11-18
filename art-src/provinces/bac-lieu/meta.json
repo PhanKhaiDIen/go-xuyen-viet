@@ -1,0 +1,423 @@
+{
+ "img": "art/bac-lieu.png",
+ "frames": {
+  "bac-lieu/tuong-dai-chien-thang": [
+   0,
+   0,
+   36,
+   92
+  ],
+  "bac-lieu/quan-am-phat-dai": [
+   38,
+   0,
+   38,
+   92
+  ],
+  "bac-lieu/nha-yen": [
+   78,
+   0,
+   50,
+   86
+  ],
+  "bac-lieu/dien-gio": [
+   130,
+   0,
+   76,
+   74
+  ],
+  "bac-lieu/nha-tho-tac-say": [
+   208,
+   0,
+   76,
+   66
+  ],
+  "bac-lieu/bg-dien-gio-xa": [
+   286,
+   0,
+   100,
+   60
+  ],
+  "bac-lieu/quan-hai-san": [
+   388,
+   0,
+   78,
+   56
+  ],
+  "bac-lieu/lo-say-nhan": [
+   0,
+   94,
+   70,
+   54
+  ],
+  "bac-lieu/nha-may-tom": [
+   72,
+   94,
+   80,
+   46
+  ],
+  "bac-lieu/nha-cong-tu": [
+   154,
+   94,
+   80,
+   46
+  ],
+  "bac-lieu/nha-hat-cao-van-lau": [
+   236,
+   94,
+   80,
+   44
+  ],
+  "bac-lieu/bg-pho-bac-lieu": [
+   318,
+   94,
+   102,
+   44
+  ],
+  "bac-lieu/kho-muoi": [
+   422,
+   94,
+   76,
+   42
+  ],
+  "bac-lieu/chim-vuon": [
+   0,
+   150,
+   76,
+   40
+  ],
+  "bac-lieu/dan-kim": [
+   78,
+   150,
+   16,
+   36
+  ],
+  "bac-lieu/bg-rung-phong-ho": [
+   96,
+   150,
+   98,
+   36
+  ],
+  "bac-lieu/bg-vuon-nhan": [
+   196,
+   150,
+   84,
+   36
+  ],
+  "bac-lieu/ganh-muoi": [
+   282,
+   150,
+   38,
+   32
+  ],
+  "bac-lieu/thap-vinh-hung": [
+   322,
+   150,
+   46,
+   32
+  ],
+  "bac-lieu/bg-dan-co-bay": [
+   370,
+   150,
+   62,
+   32
+  ],
+  "bac-lieu/xe-hoi-co": [
+   434,
+   150,
+   58,
+   28
+  ],
+  "bac-lieu/don-ca-tai-tu": [
+   0,
+   192,
+   66,
+   28
+  ],
+  "bac-lieu/kho-ca-khoai": [
+   68,
+   192,
+   48,
+   28
+  ],
+  "bac-lieu/bun-bo-cay": [
+   118,
+   192,
+   42,
+   24
+  ],
+  "bac-lieu/canh-dong-muoi": [
+   162,
+   192,
+   44,
+   24
+  ],
+  "bac-lieu/ghe-cao": [
+   208,
+   192,
+   48,
+   24
+  ],
+  "bac-lieu/bg-song-bac-lieu": [
+   258,
+   192,
+   62,
+   24
+  ],
+  "bac-lieu/nhan-bac-lieu": [
+   322,
+   192,
+   30,
+   20
+  ],
+  "bac-lieu/banh-tam-bi": [
+   354,
+   192,
+   34,
+   20
+  ],
+  "bac-lieu/so-huyet": [
+   390,
+   192,
+   30,
+   20
+  ],
+  "bac-lieu/ruong-lua-tom": [
+   422,
+   192,
+   42,
+   20
+  ],
+  "bac-lieu/bg-bai-bun": [
+   0,
+   222,
+   82,
+   20
+  ],
+  "bac-lieu/bg-ruong-tom": [
+   84,
+   222,
+   60,
+   20
+  ],
+  "bac-lieu/bg-dong-muoi-xa": [
+   146,
+   222,
+   62,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "bac-lieu/nhan-bac-lieu",
+   "name": "Nhãn Bạc Liêu",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "bac-lieu/lo-say-nhan",
+   "name": "Lò sấy nhãn",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "bac-lieu/bun-bo-cay",
+   "name": "Bún bò cay",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "bac-lieu/tuong-dai-chien-thang",
+   "name": "Tượng đài Chiến thắng",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "bac-lieu/xe-hoi-co",
+   "name": "Xe hơi cổ",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "bac-lieu/nha-hat-cao-van-lau",
+   "name": "Nhà hát Cao Văn Lầu",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "bac-lieu/banh-tam-bi",
+   "name": "Bánh tằm bì",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "bac-lieu/nha-may-tom",
+   "name": "Nhà máy chế biến tôm",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "bac-lieu/dan-kim",
+   "name": "Cây đàn kìm",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "bac-lieu/kho-muoi",
+   "name": "Kho muối",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "bac-lieu/so-huyet",
+   "name": "Sò huyết nướng",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "bac-lieu/quan-am-phat-dai",
+   "name": "Quán Âm Phật Đài",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "bac-lieu/don-ca-tai-tu",
+   "name": "Đờn ca tài tử",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "bac-lieu/nha-tho-tac-say",
+   "name": "Nhà thờ Tắc Sậy",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "bac-lieu/kho-ca-khoai",
+   "name": "Khô cá khoai",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "bac-lieu/dien-gio",
+   "name": "Cánh đồng điện gió",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "bac-lieu/ganh-muoi",
+   "name": "Gánh muối",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "bac-lieu/nha-yen",
+   "name": "Nhà nuôi yến",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "bac-lieu/ruong-lua-tom",
+   "name": "Ruộng lúa tôm",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "bac-lieu/quan-hai-san",
+   "name": "Quán hải sản trên sàn",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "bac-lieu/canh-dong-muoi",
+   "name": "Cánh đồng muối",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "bac-lieu/thap-vinh-hung",
+   "name": "Tháp cổ Vĩnh Hưng",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "bac-lieu/ghe-cao",
+   "name": "Ghe đi biển",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "bac-lieu/chim-vuon",
+   "name": "Vườn chim",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "bac-lieu/nha-cong-tu",
+   "name": "Nhà Công tử Bạc Liêu",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "bac-lieu/bg-dien-gio-xa",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-bai-bun",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-dong-muoi-xa",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-song-bac-lieu",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-rung-phong-ho",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-vuon-nhan",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-ruong-tom",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-pho-bac-lieu",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "bac-lieu/bg-dan-co-bay",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#b9ad94",
+  "pathDk": "#978b73",
+  "grass": "#6aae58"
+ }
+}

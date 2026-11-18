@@ -1,0 +1,350 @@
+{
+ "id": "hau-giang",
+ "ground": {
+  "type": "river",
+  "water": "#4f9a8f",
+  "ripple": "#86c8bd"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "p1": [
+   4,
+   4
+  ],
+  "p2": [
+   4,
+   4
+  ],
+  "r1": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "luoi-vo",
+   "name": "Vó cất cá",
+   "sheet": "p1",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 18,
+   "w": 22
+  },
+  {
+   "id": "thien-vien-truc-lam-hg",
+   "name": "Thiền viện Trúc Lâm Hậu Giang",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 7,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "chanh-khong-hat",
+   "name": "Chanh không hạt",
+   "sheet": "p1",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "trai-ca-that-lat",
+   "name": "Trại cá thát lát",
+   "sheet": "p1",
+   "cell": 2,
+   "row": "back",
+   "pos": 5,
+   "h": 14,
+   "w": 30
+  },
+  {
+   "id": "xe-cho-mia",
+   "name": "Xe chở mía",
+   "sheet": "p1",
+   "cell": 3,
+   "row": "front",
+   "pos": 4,
+   "h": 14,
+   "w": 26
+  },
+  {
+   "id": "kho-mia",
+   "name": "Bãi mía",
+   "sheet": "p1",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 20,
+   "w": 30
+  },
+  {
+   "id": "ga-noi",
+   "name": "Gà nòi",
+   "sheet": "p1",
+   "cell": 5,
+   "row": "front",
+   "pos": 7,
+   "h": 12,
+   "w": 14
+  },
+  {
+   "id": "nha-san-kenh",
+   "name": "Nhà sàn ven kênh",
+   "sheet": "p1",
+   "cell": 6,
+   "row": "back",
+   "pos": 8,
+   "h": 22,
+   "w": 28
+  },
+  {
+   "id": "duong-phen",
+   "name": "Đường mía phên",
+   "sheet": "p1",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "nga-bay",
+   "name": "Ngã Bảy",
+   "sheet": "p1",
+   "cell": 8,
+   "row": "back",
+   "pos": 3,
+   "h": 18,
+   "w": 32
+  },
+  {
+   "id": "dao-mia",
+   "name": "Dao chặt mía",
+   "sheet": "p1",
+   "cell": 9,
+   "row": "front",
+   "pos": 8,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "truong-hoc-que",
+   "name": "Trường học nông thôn",
+   "sheet": "p1",
+   "cell": 10,
+   "row": "back",
+   "pos": 9,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "cha-ca-that-lat",
+   "name": "Chả cá thát lát",
+   "sheet": "p1",
+   "cell": 11,
+   "row": "front",
+   "pos": 2,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "tram-kiem-lam-lnh",
+   "name": "Trạm kiểm lâm Lung Ngọc Hoàng",
+   "sheet": "p1",
+   "cell": 12,
+   "row": "back",
+   "pos": 2,
+   "h": 30,
+   "w": 24
+  },
+  {
+   "id": "bong-lua",
+   "name": "Bông lúa",
+   "sheet": "p1",
+   "cell": 13,
+   "row": "front",
+   "pos": 9,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "lo-duong-thung",
+   "name": "Lò nấu đường thủ công",
+   "sheet": "p1",
+   "cell": 14,
+   "row": "back",
+   "pos": 10,
+   "h": 20,
+   "w": 28
+  },
+  {
+   "id": "bo-mia",
+   "name": "Bó mía tím",
+   "sheet": "p1",
+   "cell": 15,
+   "row": "front",
+   "pos": 1,
+   "h": 16,
+   "w": 14
+  },
+  {
+   "id": "ruong-khom",
+   "name": "Ruộng khóm Cầu Đúc",
+   "sheet": "p2",
+   "cell": 0,
+   "row": "back",
+   "pos": 1,
+   "h": 16,
+   "w": 30
+  },
+  {
+   "id": "ca-dong",
+   "name": "Rổ cá đồng",
+   "sheet": "p2",
+   "cell": 1,
+   "row": "front",
+   "pos": 10,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "vuon-chanh",
+   "name": "Vườn chanh không hạt",
+   "sheet": "p2",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 22,
+   "w": 26
+  },
+  {
+   "id": "khom",
+   "name": "Khóm Cầu Đúc",
+   "sheet": "p2",
+   "cell": 3,
+   "row": "front",
+   "pos": 0,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "nha-may-duong",
+   "name": "Nhà máy đường",
+   "sheet": "p2",
+   "cell": 4,
+   "row": "back",
+   "pos": 0,
+   "h": 30,
+   "w": 32
+  },
+  {
+   "id": "ghe-cho-khom",
+   "name": "Ghe chở khóm",
+   "sheet": "p2",
+   "cell": 5,
+   "row": "front",
+   "pos": 11,
+   "h": 10,
+   "w": 28
+  },
+  {
+   "id": "ben-pha",
+   "name": "Bến phà",
+   "sheet": "p2",
+   "cell": 6,
+   "row": "back",
+   "pos": 12,
+   "h": 16,
+   "w": 30
+  },
+  {
+   "id": "tuong-dai-chuong-thien",
+   "name": "Tượng đài Chiến thắng Chương Thiện",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 34,
+   "w": 24
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "kenh-xa",
+   "sheet": "p2",
+   "cell": 7,
+   "h": 12,
+   "w": 46,
+   "x": 20
+  },
+  {
+   "id": "dong-khom-xa",
+   "sheet": "p2",
+   "cell": 8,
+   "h": 12,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "dong-mia-xa",
+   "sheet": "p2",
+   "cell": 9,
+   "h": 16,
+   "w": 46,
+   "x": 95
+  },
+  {
+   "id": "lung-ngoc-hoang",
+   "sheet": "p2",
+   "cell": 10,
+   "h": 16,
+   "w": 44,
+   "x": 132
+  },
+  {
+   "id": "nha-may-xa",
+   "sheet": "p2",
+   "cell": 11,
+   "h": 22,
+   "w": 40,
+   "x": 170
+  },
+  {
+   "id": "thi-tran-xa",
+   "sheet": "p2",
+   "cell": 12,
+   "h": 18,
+   "w": 40,
+   "x": 208
+  },
+  {
+   "id": "cau-xa-hg",
+   "sheet": "p2",
+   "cell": 13,
+   "h": 16,
+   "w": 44,
+   "x": 245
+  },
+  {
+   "id": "dong-lua-hg",
+   "sheet": "p2",
+   "cell": 14,
+   "h": 10,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "may-hg",
+   "sheet": "p2",
+   "cell": 15,
+   "h": 12,
+   "w": 46,
+   "x": 320
+  }
+ ]
+}

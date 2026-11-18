@@ -12,13 +12,15 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+from art_bible import STYLE as STYLE_TEXT  # noqa: E402
 
 HEAD = """Create one image, 1536x1024 pixels, landscape.
 
 A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
 
-The attached image is the STYLE REFERENCE: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left, warm cheerful palette). Do not copy its buildings.
+The attached image is the STYLE REFERENCE: match its art style exactly ({STYLE}). Do not copy its buildings.
 """
+HEAD = HEAD.replace("{STYLE}", STYLE_TEXT)  # chuẩn mỹ thuật chung, xem art_bible.py
 BODY = """
 Each cell holds exactly one {what} of {en}, Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
 Color direction for this place: {palette}.

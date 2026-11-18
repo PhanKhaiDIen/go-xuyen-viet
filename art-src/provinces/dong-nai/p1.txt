@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of DONG NAI province (Bien Hoa on the Dong Nai river, Tran Bien Temple of Literature, Tan Lan communal house with ceramic roof figures, Buu Long rock lake, the balanced Ba Chong rocks of Dinh Quan, Xuan Loc cathedral, Nam Cat Tien rainforest with gaur and crocodiles, Tri An lake, Tan Trieu pomelo, Bien Hoa ceramics, Long Thanh airport), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: deep rainforest green and wet grey-brown granite, Dong Nai river olive-blue, Bien Hoa ceramic copper-green and ochre glazes, with pomelo yellow-green and terracotta church accents.
+
+Row 1, left to right:
+1. A woven basket of bright red hairy rambutans on their leafy stems (low: wider than tall).
+2. Split fish drying in the sun on bamboo racks beside a small woven basket (low: wider than tall).
+3. A Siamese crocodile lying low at a muddy lake edge, facing right (low: wider than tall).
+4. A floating fish-farm raft: square net cages on blue plastic barrels with a little tin-roofed hut, as a free-standing object with NO background and NO rectangular frame (low: wider than tall).
+
+Row 2, left to right:
+5. A black-shanked douc langur with a grey body, black legs and a pale face, sitting on a short leafy branch.
+6. A white passenger jet just lifting off with its wheels down, facing right, as a free-standing object with NO background and NO rectangular frame (low: wider than tall).
+7. A modern airport terminal with a long glass front and a big white wavy roof shaped like lotus petals, a small airliner parked beside it facing right (low: wider than tall).
+8. A Bien Hoa ceramic vase glazed shiny copper-green with a carved white lotus relief, next to a small ochre pot.
+
+Row 3, left to right:
+9. A small pig farm shed with a low tin roof, a feeding trough and pink pigs (low: wider than tall).
+10. A stone-carving yard: grey granite lions, stone lanterns and a half-carved block under a simple tin shed.
+11. A gaur: a huge dark brown-black wild ox with a high shoulder hump, curved pale horns and white lower legs like socks, facing right (low: wider than tall).
+12. A low steel river barge heaped with yellow sand and a small wheelhouse at the back, facing right (low: wider than tall).
+
+Row 4, left to right:
+13. A riverside pomelo orchard: round trees hung with big green-yellow pomelos, some wrapped in paper bags, and a small wooden hut.
+14. A pile of large round green-yellow pomelos, one peeled showing pale pink segments (low: wider than tall).
+15. A Bien Hoa ceramics workshop: a round brick kiln with a short chimney, shelves of big vases glazed copper-green, ochre and white with carved relief patterns.
+16. A sambar deer with branched antlers and a brown coat, standing in tall grass, facing right.

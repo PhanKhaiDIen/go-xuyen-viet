@@ -1,0 +1,422 @@
+{
+ "img": "art/tien-giang.png",
+ "frames": {
+  "tien-giang/nha-tho-cai-be": [
+   0,
+   0,
+   56,
+   88
+  ],
+  "tien-giang/nha-tho-my-tho": [
+   58,
+   0,
+   70,
+   72
+  ],
+  "tien-giang/ben-cu-lao": [
+   130,
+   0,
+   76,
+   52
+  ],
+  "tien-giang/tuong-dai-rach-gam": [
+   208,
+   0,
+   70,
+   50
+  ],
+  "tien-giang/vuon-vu-sua": [
+   280,
+   0,
+   70,
+   50
+  ],
+  "tien-giang/vua-trai-cay": [
+   352,
+   0,
+   80,
+   48
+  ],
+  "tien-giang/trai-ran": [
+   434,
+   0,
+   76,
+   46
+  ],
+  "tien-giang/vuon-sau-rieng": [
+   0,
+   90,
+   70,
+   46
+  ],
+  "tien-giang/nha-co-ven-song": [
+   72,
+   90,
+   80,
+   46
+  ],
+  "tien-giang/dinh-chanh-tham-go-cong": [
+   154,
+   90,
+   80,
+   44
+  ],
+  "tien-giang/vua-ca": [
+   236,
+   90,
+   76,
+   44
+  ],
+  "tien-giang/chua-vinh-trang": [
+   314,
+   90,
+   80,
+   44
+  ],
+  "tien-giang/bg-my-tho-xa": [
+   396,
+   90,
+   96,
+   40
+  ],
+  "tien-giang/xe-ngua": [
+   0,
+   138,
+   68,
+   36
+  ],
+  "tien-giang/nha-ven-song": [
+   70,
+   138,
+   76,
+   36
+  ],
+  "tien-giang/bg-hang-dua-xa": [
+   148,
+   138,
+   106,
+   36
+  ],
+  "tien-giang/cau-khi": [
+   256,
+   138,
+   72,
+   32
+  ],
+  "tien-giang/bg-cu-lao-xa": [
+   330,
+   138,
+   112,
+   32
+  ],
+  "tien-giang/bg-vuon-cay-xa": [
+   0,
+   176,
+   98,
+   32
+  ],
+  "tien-giang/bg-cao-toc-xa": [
+   100,
+   176,
+   94,
+   32
+  ],
+  "tien-giang/xuong-dong-ghe": [
+   196,
+   176,
+   66,
+   30
+  ],
+  "tien-giang/ca-tai-tuong": [
+   264,
+   176,
+   48,
+   28
+  ],
+  "tien-giang/lu-nuoc-mua": [
+   314,
+   176,
+   42,
+   28
+  ],
+  "tien-giang/mam-tom-cha": [
+   358,
+   176,
+   40,
+   24
+  ],
+  "tien-giang/tran-trai-ran": [
+   400,
+   176,
+   42,
+   24
+  ],
+  "tien-giang/sau-rieng": [
+   444,
+   176,
+   36,
+   24
+  ],
+  "tien-giang/bg-song-tien": [
+   0,
+   210,
+   112,
+   24
+  ],
+  "tien-giang/bg-bien-go-cong": [
+   114,
+   210,
+   108,
+   24
+  ],
+  "tien-giang/bg-dong-lua-tg": [
+   224,
+   210,
+   94,
+   24
+  ],
+  "tien-giang/bg-may-tg": [
+   320,
+   210,
+   60,
+   24
+  ],
+  "tien-giang/banh-gia": [
+   382,
+   210,
+   46,
+   22
+  ],
+  "tien-giang/so-ri": [
+   430,
+   210,
+   30,
+   20
+  ],
+  "tien-giang/xoai-hoa-loc": [
+   462,
+   210,
+   34,
+   20
+  ],
+  "tien-giang/vu-sua": [
+   0,
+   236,
+   34,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "tien-giang/banh-gia",
+   "name": "Bánh giá Gò Công",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "tien-giang/nha-tho-my-tho",
+   "name": "Nhà thờ chánh tòa Mỹ Tho",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "tien-giang/so-ri",
+   "name": "Sơ ri Gò Công",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "tien-giang/tuong-dai-rach-gam",
+   "name": "Tượng đài Rạch Gầm - Xoài Mút",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "tien-giang/mam-tom-cha",
+   "name": "Mắm tôm chà Gò Công",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "tien-giang/trai-ran",
+   "name": "Trại rắn",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "tien-giang/tran-trai-ran",
+   "name": "Trăn ở trại rắn",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "tien-giang/vuon-vu-sua",
+   "name": "Vườn vú sữa Lò Rèn",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "tien-giang/xoai-hoa-loc",
+   "name": "Xoài cát Hòa Lộc",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "tien-giang/vuon-sau-rieng",
+   "name": "Vườn sầu riêng Cai Lậy",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "tien-giang/xe-ngua",
+   "name": "Xe ngựa cù lao",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "tien-giang/vua-trai-cay",
+   "name": "Vựa trái cây",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "tien-giang/sau-rieng",
+   "name": "Sầu riêng Cai Lậy",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "tien-giang/dinh-chanh-tham-go-cong",
+   "name": "Dinh Chánh Tham biện Gò Công",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "tien-giang/xuong-dong-ghe",
+   "name": "Xưởng đóng ghe",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "tien-giang/nha-co-ven-song",
+   "name": "Nhà cổ ven sông",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "tien-giang/vu-sua",
+   "name": "Vú sữa Lò Rèn",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "tien-giang/nha-tho-cai-be",
+   "name": "Nhà thờ Cái Bè",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "tien-giang/cau-khi",
+   "name": "Cầu khỉ",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "tien-giang/ben-cu-lao",
+   "name": "Bến du lịch cù lao",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "tien-giang/ca-tai-tuong",
+   "name": "Cá tai tượng chiên xù",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "tien-giang/nha-ven-song",
+   "name": "Nhà ven sông Bảo Định",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "tien-giang/lu-nuoc-mua",
+   "name": "Lu nước mưa",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "tien-giang/vua-ca",
+   "name": "Vựa cá Mỹ Tho",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "tien-giang/chua-vinh-trang",
+   "name": "Chùa Vĩnh Tràng",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "tien-giang/bg-song-tien",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-cu-lao-xa",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-my-tho-xa",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-vuon-cay-xa",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-bien-go-cong",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-cao-toc-xa",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-dong-lua-tg",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-hang-dua-xa",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tien-giang/bg-may-tg",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river",
+  "water": "#9a8457",
+  "ripple": "#c4b07e"
+ }
+}

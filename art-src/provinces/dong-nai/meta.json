@@ -1,0 +1,422 @@
+{
+ "img": "art/dong-nai.png",
+ "frames": {
+  "dong-nai/cay-rung-cat-tien": [
+   0,
+   0,
+   70,
+   72
+  ],
+  "dong-nai/khue-van-cac": [
+   72,
+   0,
+   66,
+   60
+  ],
+  "dong-nai/da-ba-chong": [
+   140,
+   0,
+   60,
+   54
+  ],
+  "dong-nai/nha-tho-xuan-loc": [
+   202,
+   0,
+   60,
+   52
+  ],
+  "dong-nai/bg-rung-cat-tien": [
+   264,
+   0,
+   114,
+   48
+  ],
+  "dong-nai/vuon-buoi": [
+   380,
+   0,
+   76,
+   46
+  ],
+  "dong-nai/lo-gom-bien-hoa": [
+   0,
+   74,
+   76,
+   46
+  ],
+  "dong-nai/da-buu-long": [
+   78,
+   74,
+   66,
+   44
+  ],
+  "dong-nai/lang-da": [
+   146,
+   74,
+   76,
+   42
+  ],
+  "dong-nai/dai-thanh-dien": [
+   224,
+   74,
+   80,
+   40
+  ],
+  "dong-nai/dinh-tan-lan": [
+   306,
+   74,
+   80,
+   38
+  ],
+  "dong-nai/bg-nui-chua-chan": [
+   388,
+   74,
+   116,
+   38
+  ],
+  "dong-nai/bo-tot": [
+   0,
+   122,
+   56,
+   36
+  ],
+  "dong-nai/thuy-dien-tri-an": [
+   58,
+   122,
+   70,
+   34
+  ],
+  "dong-nai/bg-bien-hoa-xa": [
+   130,
+   122,
+   110,
+   34
+  ],
+  "dong-nai/nai": [
+   242,
+   122,
+   44,
+   32
+  ],
+  "dong-nai/nha-ga-san-bay": [
+   288,
+   122,
+   80,
+   30
+  ],
+  "dong-nai/kho-ca": [
+   370,
+   122,
+   60,
+   28
+  ],
+  "dong-nai/vooc": [
+   432,
+   122,
+   40,
+   28
+  ],
+  "dong-nai/gom-xanh-dong": [
+   474,
+   122,
+   34,
+   28
+  ],
+  "dong-nai/bg-cu-lao-pho": [
+   0,
+   160,
+   100,
+   28
+  ],
+  "dong-nai/may-bay": [
+   102,
+   160,
+   80,
+   26
+  ],
+  "dong-nai/trai-heo": [
+   184,
+   160,
+   56,
+   26
+  ],
+  "dong-nai/long-be": [
+   242,
+   160,
+   52,
+   24
+  ],
+  "dong-nai/thac-giang-dien": [
+   296,
+   160,
+   80,
+   24
+  ],
+  "dong-nai/ghe-cat": [
+   378,
+   160,
+   70,
+   24
+  ],
+  "dong-nai/buoi": [
+   450,
+   160,
+   32,
+   24
+  ],
+  "dong-nai/bg-ho-tri-an": [
+   0,
+   190,
+   102,
+   24
+  ],
+  "dong-nai/bg-song-dong-nai": [
+   104,
+   190,
+   94,
+   24
+  ],
+  "dong-nai/bg-dong-co-cat-tien": [
+   200,
+   190,
+   50,
+   24
+  ],
+  "dong-nai/bg-may-dn": [
+   252,
+   190,
+   58,
+   24
+  ],
+  "dong-nai/bg-cau-ghenh": [
+   312,
+   190,
+   116,
+   22
+  ],
+  "dong-nai/chom-chom": [
+   430,
+   190,
+   30,
+   20
+  ],
+  "dong-nai/ca-sau": [
+   0,
+   216,
+   60,
+   16
+  ]
+ },
+ "buildings": [
+  {
+   "key": "dong-nai/chom-chom",
+   "name": "Chôm chôm Long Khánh",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "dong-nai/dai-thanh-dien",
+   "name": "Văn miếu Trấn Biên",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "dong-nai/kho-ca",
+   "name": "Khô cá Trị An",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "dong-nai/da-buu-long",
+   "name": "Đá Bửu Long",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "dong-nai/ca-sau",
+   "name": "Cá sấu Bàu Sấu",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "dong-nai/dinh-tan-lan",
+   "name": "Đình Tân Lân",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "dong-nai/long-be",
+   "name": "Lồng bè cá",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "dong-nai/da-ba-chong",
+   "name": "Đá Ba Chồng",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "dong-nai/vooc",
+   "name": "Voọc chà vá chân đen",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "dong-nai/thac-giang-dien",
+   "name": "Thác Giang Điền",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "dong-nai/may-bay",
+   "name": "Máy bay cất cánh",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "dong-nai/nha-ga-san-bay",
+   "name": "Nhà ga sân bay mới",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "dong-nai/gom-xanh-dong",
+   "name": "Gốm Biên Hòa",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "dong-nai/nha-tho-xuan-loc",
+   "name": "Nhà thờ Chính tòa Xuân Lộc",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "dong-nai/trai-heo",
+   "name": "Trại heo",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "dong-nai/lang-da",
+   "name": "Làng đá Bửu Long",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "dong-nai/bo-tot",
+   "name": "Bò tót Cát Tiên",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "dong-nai/thuy-dien-tri-an",
+   "name": "Thủy điện Trị An",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "dong-nai/ghe-cat",
+   "name": "Ghe chở cát",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "dong-nai/vuon-buoi",
+   "name": "Vườn bưởi Tân Triều",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "dong-nai/buoi",
+   "name": "Bưởi Tân Triều",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "dong-nai/lo-gom-bien-hoa",
+   "name": "Lò gốm Biên Hòa",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "dong-nai/nai",
+   "name": "Nai rừng",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "dong-nai/cay-rung-cat-tien",
+   "name": "Cây cổ thụ Cát Tiên",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "dong-nai/khue-van-cac",
+   "name": "Khuê Văn Các Trấn Biên",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "dong-nai/bg-ho-tri-an",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-cau-ghenh",
+   "x": 72,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-nui-chua-chan",
+   "x": 119,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-rung-cat-tien",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-song-dong-nai",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-cu-lao-pho",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-bien-hoa-xa",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-dong-co-cat-tien",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "dong-nai/bg-may-dn",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "river",
+  "water": "#5f8f86",
+  "ripple": "#8fb8ad"
+ }
+}

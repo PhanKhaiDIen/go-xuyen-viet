@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of HAU GIANG province (Mekong canal country: Nga Bay seven-way canal junction, Cau Duc pineapple fields, sugarcane and sugar mills, Lung Ngoc Hoang wetland reserve, that lat fish), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: pineapple yellow and leaf green, sugarcane purple, calm canal blue-green, with warm wooden browns.
+
+Row 1, left to right:
+1. A pineapple field: rows of spiky green pineapple plants with ripe yellow fruits (low: wider than tall).
+2. A woven basket of freshwater fish just caught from the paddy (low: wider than tall).
+3. A lime orchard: small trees full of green seedless limes.
+4. A pile of ripe golden pineapples with spiky green crowns (low: wider than tall).
+
+Row 2, left to right:
+5. A sugar mill: a big grey factory hall with two tall chimneys, conveyor belts and piles of sugarcane.
+6. A wooden boat loaded with pineapples, facing right (low: wider than tall).
+7. A small river ferry landing with a flat ferry boat, facing right (low: wider than tall).
+8. Far long straight canals lined with trees (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 3, left to right:
+9. Far pineapple fields (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+10. Far tall sugarcane fields (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+11. A far wetland forest of cajeput and reeds (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+12. Far factory chimneys (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 4, left to right:
+13. A far small canal town (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+14. A far simple concrete bridge over a canal (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+15. Far flat rice fields (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+16. Soft white clouds (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.

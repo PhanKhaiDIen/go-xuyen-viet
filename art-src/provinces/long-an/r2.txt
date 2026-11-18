@@ -1,0 +1,15 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Attached images 2 to 2 are real PHOTOGRAPHS of famous landmarks of LONG AN province (gateway to the Mekong delta: Tan Lap floating village lookout tower in the Dong Thap Muoi wetlands, the Vam Nhut Tao battle memorial, Ton Thanh pagoda of Can Giuoc, Can Duoc fragrant rice and Chinese sausages, Ben Luc pineapples, river port and factories along the Vam Co rivers), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo. Copy each photo closely: keep the exact proportions of every part (height-to-width ratio of the whole building and of each tower, spire, roof and wing: a very tall slim tower must stay very tall and slim), the exact number of storeys, tiers, bays, columns and windows, and the real colours sampled from the photo (do not brighten or change hues). Only simplify what is too small to see.
+
+Row 1, left to right:
+1. The landmark in attached image 2: the Tan Tao University main building: a long symmetrical cream-white neoclassical building four storeys high with a taller central bay with columns and an arched entrance, long side wings with rows of windows, low dark-green roofs; leave out the lawn and fountain (about as tall as wide).
+2. Leave this cell completely empty magenta.
+
+Row 2, left to right:
+3. Leave this cell completely empty magenta.
+4. Leave this cell completely empty magenta.

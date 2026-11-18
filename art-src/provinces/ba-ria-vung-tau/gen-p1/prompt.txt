@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of BA RIA - VUNG TAU province (seaside city on a hilly cape: the giant Christ statue on Small Mountain, the old lighthouse, the French White Villa, Buddhist hill temples, offshore oil rigs and petroleum, Con Dao island prison, banh khot and seafood, long sandy beaches), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: bright seaside: white statues and white villas, sea turquoise and deep ocean blue, warm sand beige, with rusty-orange oil-rig steel, flare orange and golden-yellow temple accents.
+
+Row 1, left to right:
+1. Low bamboo racks covered with flattened squid drying in the sun, pale cream-pink squid in neat rows (low: wider than tall).
+2. A white hydrofoil passenger ferry with a long row of windows and a blue stripe, lifted on its foils over small waves, facing right (low: wider than tall).
+3. A wooden fishing boat pulled up on the sand, hull painted blue and red with a painted eye on the bow, a small wheelhouse, nets piled on deck, facing right (low: wider than tall).
+4. A green sea turtle crawling on sand toward the sea, next to a small fenced nest of round white eggs (low: wider than tall).
+
+Row 2, left to right:
+5. A glass-sided bakery cart with fluffy sponge cakes topped with orange salted egg yolk and shredded pork floss, stacked in paper boxes.
+6. A small natural hot-spring pool with white steam rising, rocks around it and a bamboo basket of eggs dipped in the water to boil (low: wider than tall).
+7. A petrochemical plant: two round white storage tanks, a tall thin distillation column wrapped in pipes and ladders, a red-and-white striped chimney with a small flame.
+8. A bowl of thick noodle soup with a whole red blue-swimmer crab on top, beside a tray of more red crabs (low: wider than tall).
+
+Row 3, left to right:
+9. Two tandem bicycles for rent with striped canopies on top, parked on the seafront, facing right (low: wider than tall).
+10. A hill cable-car station: a steel pylon on a green slope, a cable running up and away, two small red gondola cabins hanging on it (TALL: clearly taller than wide).
+11. A seafood table: a bubbling hot-pot of sour stingray soup on a gas burner, plates of greens and rice noodles, low red plastic stools (low: wider than tall).
+12. A kitesurfing kit on the sand: a big curved red and white kite half-inflated, its lines running to a short surfboard.
+
+Row 4, left to right:
+13. A fisherman's house by the sea: low walls painted sky blue, a corrugated iron roof weighed with stones, fishing nets and orange floats drying on a bamboo pole in front.
+14. A street stall cooking banh khot: a black cast-iron pan with many small round holes full of crispy yellow mini pancakes topped with pink shrimp, a basket of lettuce and herbs, a bowl of fish sauce (low: wider than tall).
+15. A fuel tanker truck with a shiny silver cylindrical tank and an orange cab, facing right (low: wider than tall).
+16. A tall wooden lifeguard tower on stilts with a small roofed cabin, a red-and-yellow flag and a life ring hanging on the railing (TALL: clearly taller than wide).

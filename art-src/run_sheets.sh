@@ -10,7 +10,7 @@ S="${ROUTE_MEDIA:-C:/Users/dien.phan/.claude/skills/generate2dmedia/scripts/rout
 STYLE="$HERE/gen-buildings/generated.png"
 cd "$HERE/provinces" || exit 1
 for p in "$@"; do
-  for k in a b c d; do
+  for k in a b c d p1 p2 p3; do  # p* = tấm gom 4x4 (pack_prompts.py)
     [ -f "$p/$k.txt" ] || continue
     [ -f "$p/gen-$k/generated.png" ] && continue
     (cd "$p" && python "$S" image --prompt-file "$k.txt" --reference "$STYLE" --size 1536x1024 --route codex-cli \

@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of BINH PHUOC province (the cashew capital of Vietnam, endless rubber plantations and latex tapping, S'tieng people and the rice-pounding pestles of Soc Bom Bo, Ba Ra mountain and its cable car, Thac Mo lake and hydropower, the Our Lady of Thac Mo shrine, Loc Ninh colonial relics, Bu Gia Map forest), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: red basalt earth and grey-green rubber forest, cashew-apple red, orange and yellow with roasted-nut beige, S'tieng brocade black with red and white, and Thac Mo lake blue.
+
+Row 1, left to right:
+1. An old motorbike carrying two big white latex cans tied on both sides, facing right (low: wider than tall).
+2. A spreading cashew tree with glossy leaves, hung with bright red, orange and yellow cashew apples each carrying a grey kidney-shaped nut.
+3. A green bamboo tube stuffed with wild vegetables and fish, standing over glowing embers.
+4. A bamboo pole rack hung with thin pale-yellow rubber sheets drying in the sun (low: wider than tall).
+
+Row 2, left to right:
+5. A folded S'tieng brocade cloth, black with fine red and white bands, on a low wooden stool (low: wider than tall).
+6. A few straight rubber trees in a row, each trunk with a fresh spiral tapping cut and a little cup catching white latex (TALL: clearly taller than wide).
+7. Round woven bamboo trays of grey raw cashew nuts drying on red earth, with a wooden rake (low: wider than tall).
+8. A S'tieng long house on low wooden stilts: woven bamboo walls, a long steep thatched roof reaching low down the sides, a log ladder with notched steps and jars under the floor.
+
+Row 3, left to right:
+9. A wild honeycomb on a banana leaf next to two glass bottles of dark amber honey.
+10. A latex processing plant: tin-roofed sheds, a smoke-house with a short chimney, pale rubber sheets hanging to dry and stacked white rubber bales.
+11. A basket of ripe red and yellow cashew apples with their grey nuts attached (low: wider than tall).
+12. A red junglefowl rooster with a red comb, orange neck feathers and a glossy dark green tail, facing right.
+
+Row 4, left to right:
+13. A latex collection point in the plantation: a small open shed with a big white tank, a hanging scale and rows of latex buckets.
+14. A woven tray of roasted salted cashew nuts still in their thin brown skins (low: wider than tall).
+15. A two-wheeled hand cart loaded with stacked jute sacks of cashew nuts, facing right (low: wider than tall).
+16. A small S'tieng rice granary raised high on wooden posts, with a woven bamboo body and a thatched roof.

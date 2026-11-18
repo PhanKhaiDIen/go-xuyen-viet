@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go ca-mau p2",
+  "requestedSize": "1536x1024",
+  "promptSha256": "1bc02fab9bee230611acfe5265873a26ef5fb0d0dcdc272118e1aba99261f0dd",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T03:16:16.680195+00:00",
+  "wallMs": 85540,
+  "threadId": "01a1eca7-b789-7c53-9af0-885fb7bf7f74",
+  "source": "CODEX_HOME/generated_images/01a1eca7-b789-7c53-9af0-885fb7bf7f74/exec-d3352e9b-db06-4215-8cc3-af6bd89c6a59.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "8181311b7d077f4161a05ea43d049cecea70e39f7c1e36b5d0bace0b9ad31936",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

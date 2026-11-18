@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go long-an r1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "a21df782224cd3f7ef3d06ec641b635828eef5b77b6efd0a0655ae53c9c91149",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "b5bcefe7e05606ce22b653deb78df962f98307602065757902721939985694e3",
+      "bytes": 211207
+    },
+    {
+      "sha256": "36a5352df5db5eb6cf9444212d61d9504e6d2514756d11e7daec31d352645363",
+      "bytes": 154583
+    },
+    {
+      "sha256": "99b9496592437e4e0f07a836e3c188c4ec46bc6ddafbbabc64d9a4d74da0084f",
+      "bytes": 287362
+    },
+    {
+      "sha256": "f38d2cd99c90fd030250fd6dd73fc8739a7c8f6db088a63a3d8816146416ed77",
+      "bytes": 270337
+    }
+  ],
+  "startedAt": "2026-11-18T02:46:41.175776+00:00",
+  "wallMs": 74232,
+  "threadId": "01a1ec8c-9ff6-7fa1-8abb-17113fdaf13e",
+  "source": "CODEX_HOME/generated_images/01a1ec8c-9ff6-7fa1-8abb-17113fdaf13e/exec-99bac310-d5e8-4b6c-989c-0168d5af6524.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "61c1fce39a65d4b7fe6529d3d0df81b5776f509695e1ec1ab26cd35a7dde0e4b",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

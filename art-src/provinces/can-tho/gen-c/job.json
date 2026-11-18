@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go can-tho c",
+  "requestedSize": "1536x1024",
+  "promptSha256": "485052b83fb478d1d1d8c434bda2432cc93242fb41893b8a3e49bb7f3c35cbfd",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T02:24:49.073901+00:00",
+  "wallMs": 67251,
+  "threadId": "01a1ec78-9a86-7d72-be7f-a0dd4a8dc162",
+  "source": "CODEX_HOME/generated_images/01a1ec78-9a86-7d72-be7f-a0dd4a8dc162/exec-55fe0784-a65d-4133-9dab-d5773124d55f.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "4fe95d7d4eec20af4e4271b06ddf10236ead47940a185ad4ef8303562ce51c2d",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

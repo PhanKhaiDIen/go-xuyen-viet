@@ -13,12 +13,13 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+from art_bible import PHOTO_FIDELITY, STYLE as STYLE_TEXT  # noqa: E402
 STYLE = HERE / "gen-buildings" / "generated.png"
 PER_SHEET = 4  # công cụ vẽ của Codex nhận tối đa 5 ảnh: 1 ảnh style + 4 ảnh thật
 
 # tên tiếng Anh của tỉnh cho prompt: lấy từ các file nội dung vùng, Hà Nội làm tay
 EN = {"ha-noi": "HANOI city"}
-for _m in ("content_dbsh", "content_db", "content_tb", "content_btb", "content_ntb", "content_tn"):
+for _m in ("content_dbsh", "content_db", "content_tb", "content_btb", "content_ntb", "content_tn", "content_dnb", "content_tnb"):
     try:
         for _p in importlib.import_module(_m).PROVINCES:
             EN[_p["id"]] = _p["en"]
@@ -29,10 +30,11 @@ HEAD = """Create one image, 1536x1024 pixels, landscape.
 
 A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
 
-Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly ({STYLE}). Do not copy its buildings.
 
-Attached images 2 to {last} are real PHOTOGRAPHS of famous landmarks of {en}, Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo.
+Attached images 2 to {last} are real PHOTOGRAPHS of famous landmarks of {en}, Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window and arch pattern, materials and real colors exactly as in the photo. Show it straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. Draw ONLY the landmark itself: leave out people, vehicles, trees in front, sky, clouds, water reflections, ground, and turn any signboard or lettering into a blank colored panel. Do not invent features that are not in the photo. {PHOTO}
 """
+HEAD = HEAD.replace("{STYLE}", STYLE_TEXT).replace("{PHOTO}", PHOTO_FIDELITY)  # chuẩn mỹ thuật chung, xem art_bible.py
 
 
 def shape_note(h, w):
@@ -48,10 +50,14 @@ def make(pid, items):
     spec_p = d / "spec.json"
     spec = json.loads(spec_p.read_text(encoding="utf-8"))
     by_id = {b["id"]: b for b in spec["buildings"]}
-    have = [(lid, desc) for lid, _q, desc in items if (d / "ref" / f"{lid}.jpg").exists() and lid in by_id]
+    # tấm r* ĐÃ VẼ thì giữ nguyên (không chia lại nhóm), địa danh mới có ảnh xếp vào tấm r kế tiếp
+    drawn = {k for k in spec["sheets"] if k[:1] == "r" and k[1:].isdigit() and (d / f"gen-{k}" / "generated.png").exists()}
+    have = [(lid, desc) for lid, _q, desc in items if (d / "ref" / f"{lid}.jpg").exists() and lid in by_id
+            and by_id[lid]["sheet"] not in drawn]
     en = EN.get(pid) or pid.replace("-", " ").upper()
     groups = [have[i:i + PER_SHEET] for i in range(0, len(have), PER_SHEET)]
-    for gi, group in enumerate(groups, 1):
+    first = 1 + max([int(k[1:]) for k in drawn] or [0])
+    for gi, group in enumerate(groups, first):
         sheet = f"r{gi}"
         lines = []
         for ci in range(4):
@@ -70,7 +76,7 @@ def make(pid, items):
                                          encoding="utf-8", newline=chr(10))
         spec["sheets"][sheet] = [2, 2]
     spec_p.write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(pid, f"{len(have)} địa danh → {len(groups)} tấm")
+    print(pid, f"{len(have)} địa danh mới → {len(groups)} tấm (giữ {len(drawn)} tấm đã vẽ)")
 
 
 if __name__ == "__main__":

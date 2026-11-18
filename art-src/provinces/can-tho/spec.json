@@ -1,0 +1,366 @@
+{
+ "id": "can-tho",
+ "ground": {
+  "type": "river",
+  "water": "#8c7650",
+  "ripple": "#b8a074"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "c": [
+   3,
+   3
+  ],
+  "d": [
+   3,
+   3
+  ],
+  "r1": [
+   2,
+   2
+  ],
+  "r2": [
+   2,
+   2
+  ],
+  "r3": [
+   2,
+   2
+  ]
+ },
+ "buildings": [
+  {
+   "id": "banh-tet-la-cam",
+   "name": "Bánh tét lá cẩm",
+   "sheet": "c",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "dai-hoc-can-tho",
+   "name": "Trường Đại học Cần Thơ",
+   "sheet": "r1",
+   "cell": 1,
+   "row": "back",
+   "pos": 5,
+   "h": 42,
+   "w": 24
+  },
+  {
+   "id": "ben-do-ngang",
+   "name": "Bến đò ngang",
+   "sheet": "c",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 16,
+   "w": 24
+  },
+  {
+   "id": "chua-munirensay",
+   "name": "Chùa Munirensay",
+   "sheet": "r1",
+   "cell": 2,
+   "row": "back",
+   "pos": 7,
+   "h": 40,
+   "w": 22
+  },
+  {
+   "id": "ve-so-dao",
+   "name": "Vé số dạo",
+   "sheet": "b",
+   "cell": 8,
+   "row": "front",
+   "pos": 4,
+   "h": 14,
+   "w": 24
+  },
+  {
+   "id": "nha-co-binh-thuy",
+   "name": "Nhà cổ Bình Thủy",
+   "sheet": "r2",
+   "cell": 1,
+   "row": "back",
+   "pos": 11,
+   "h": 24,
+   "w": 32
+  },
+  {
+   "id": "hoa-giay-ninh-kieu",
+   "name": "Giàn hoa giấy ven sông",
+   "sheet": "c",
+   "cell": 2,
+   "row": "front",
+   "pos": 7,
+   "h": 16,
+   "w": 24
+  },
+  {
+   "id": "bao-tang-can-tho",
+   "name": "Bảo tàng Cần Thơ",
+   "sheet": "r2",
+   "cell": 2,
+   "row": "back",
+   "pos": 8,
+   "h": 28,
+   "w": 30
+  },
+  {
+   "id": "vuon-co-bang-lang",
+   "name": "Vườn cò Bằng Lăng",
+   "sheet": "b",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 22,
+   "w": 26
+  },
+  {
+   "id": "lau-chuong-truc-lam",
+   "name": "Lầu chuông Thiền viện Trúc Lâm Phương Nam",
+   "sheet": "r1",
+   "cell": 0,
+   "row": "back",
+   "pos": 3,
+   "h": 40,
+   "w": 26
+  },
+  {
+   "id": "lau-mam",
+   "name": "Lẩu mắm",
+   "sheet": "c",
+   "cell": 3,
+   "row": "front",
+   "pos": 9,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "vuon-trai-cay",
+   "name": "Vườn trái cây Phong Điền",
+   "sheet": "b",
+   "cell": 0,
+   "row": "back",
+   "pos": 9,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "nem-nuong-cai-rang",
+   "name": "Nem nướng Cái Răng",
+   "sheet": "b",
+   "cell": 6,
+   "row": "front",
+   "pos": 2,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "cho-co-can-tho",
+   "name": "Chợ cổ Cần Thơ",
+   "sheet": "r2",
+   "cell": 0,
+   "row": "back",
+   "pos": 2,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "may-gat-lua",
+   "name": "Máy gặt lúa",
+   "sheet": "c",
+   "cell": 4,
+   "row": "front",
+   "pos": 8,
+   "h": 16,
+   "w": 30
+  },
+  {
+   "id": "chua-ong",
+   "name": "Chùa Ông (Quảng Triệu hội quán)",
+   "sheet": "r2",
+   "cell": 3,
+   "row": "back",
+   "pos": 10,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "banh-cong",
+   "name": "Bánh cống",
+   "sheet": "b",
+   "cell": 5,
+   "row": "front",
+   "pos": 1,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "nha-tho-chinh-toa",
+   "name": "Nhà thờ chính tòa Cần Thơ",
+   "sheet": "r1",
+   "cell": 3,
+   "row": "back",
+   "pos": 1,
+   "h": 38,
+   "w": 30
+  },
+  {
+   "id": "banh-hoi-heo-quay",
+   "name": "Bánh hỏi heo quay",
+   "sheet": "c",
+   "cell": 5,
+   "row": "front",
+   "pos": 10,
+   "h": 12,
+   "w": 20
+  },
+  {
+   "id": "nha-san-ven-song",
+   "name": "Nhà sàn ven sông",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 4,
+   "h": 30,
+   "w": 28
+  },
+  {
+   "id": "tuong-bac-ninh-kieu",
+   "name": "Tượng Bác Hồ bến Ninh Kiều",
+   "sheet": "r3",
+   "cell": 1,
+   "row": "front",
+   "pos": 0,
+   "h": 24,
+   "w": 14
+  },
+  {
+   "id": "khach-san-ven-song",
+   "name": "Khách sạn ven sông",
+   "sheet": "a",
+   "cell": 0,
+   "row": "back",
+   "pos": 0,
+   "h": 44,
+   "w": 20
+  },
+  {
+   "id": "ganh-trai-cay",
+   "name": "Gánh trái cây",
+   "sheet": "c",
+   "cell": 6,
+   "row": "front",
+   "pos": 11,
+   "h": 16,
+   "w": 18
+  },
+  {
+   "id": "tau-nha-hang",
+   "name": "Tàu nhà hàng trên sông Hậu",
+   "sheet": "b",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "cho-noi-cai-rang",
+   "name": "Chợ nổi Cái Răng",
+   "sheet": "r3",
+   "cell": 0,
+   "row": "back",
+   "pos": 6,
+   "h": 32,
+   "w": 32
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "cau-can-tho",
+   "sheet": "d",
+   "cell": 0,
+   "h": 24,
+   "w": 46,
+   "x": 20
+  },
+  {
+   "id": "song-hau",
+   "sheet": "d",
+   "cell": 1,
+   "h": 12,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "cau-di-bo-ninh-kieu",
+   "sheet": "d",
+   "cell": 2,
+   "h": 16,
+   "w": 40,
+   "x": 95
+  },
+  {
+   "id": "skyline-can-tho",
+   "sheet": "d",
+   "cell": 3,
+   "h": 24,
+   "w": 42,
+   "x": 132
+  },
+  {
+   "id": "vuon-xa",
+   "sheet": "d",
+   "cell": 4,
+   "h": 14,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "canh-dong-lua",
+   "sheet": "d",
+   "cell": 5,
+   "h": 10,
+   "w": 46,
+   "x": 208
+  },
+  {
+   "id": "cang-cai-cui",
+   "sheet": "d",
+   "cell": 6,
+   "h": 20,
+   "w": 40,
+   "x": 245
+  },
+  {
+   "id": "dan-co",
+   "sheet": "d",
+   "cell": 7,
+   "h": 12,
+   "w": 40,
+   "x": 282
+  },
+  {
+   "id": "may-ct",
+   "sheet": "d",
+   "cell": 8,
+   "h": 12,
+   "w": 46,
+   "x": 320
+  }
+ ]
+}

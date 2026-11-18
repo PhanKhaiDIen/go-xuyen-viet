@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of CAN THO city (capital of the Mekong delta: Cai Rang floating market with produce-laden boats, Ninh Kieu riverside wharf, the Binh Thuy ancient house, a Cantonese assembly hall, Khmer and colonial landmarks, fruit orchards and silt-brown rivers), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: Mekong riverside: silt-brown river water and dark tarred wooden boats, lush orchard greens, warm apricot-yellow colonial walls with green shutters, red brick and jade-green glazed Chinese roofs, with bright market-fruit accents (watermelon green, mango yellow, dragon-red).
+
+Row 1, left to right:
+1. A far long cable-stayed bridge with two tall inverted-Y pylons and fans of cables over a wide river (low: wider than tall).
+2. The wide silt-brown Hau river with a small ferry and a few boats (low: wider than tall).
+3. A far curving pedestrian bridge over the river with two pylons shaped like lotus buds (low: wider than tall).
+
+Row 2, left to right:
+4. A far city skyline of a few mid-rise hotels and office towers (low: wider than tall).
+5. Far rows of dark green fruit orchards along a canal (low: wider than tall).
+6. Far flat golden-green rice fields (low: wider than tall).
+
+Row 3, left to right:
+7. Far river port cranes and a cargo barge (low: wider than tall).
+8. A flock of white storks flying in a line (low: wider than tall).
+9. White tropical cumulus clouds (low: wider than tall).

@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go vinh-long p1",
+  "requestedSize": "1536x1024",
+  "promptSha256": "4c8089af0cf1e5259bc54619d1c67f3e5ec118038c8825520455eb684979acb2",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T03:12:10.919007+00:00",
+  "wallMs": 76669,
+  "threadId": "01a1eca3-f7ec-7fc2-b4b9-ef722869f4ba",
+  "source": "CODEX_HOME/generated_images/01a1eca3-f7ec-7fc2-b4b9-ef722869f4ba/exec-c8abb3e4-7235-40e0-943d-3bdcf9c4d962.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "b8b966a19ba398e9676835060842c662acd37d5294217fade1f0eeda7dce4df9",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

@@ -156,6 +156,19 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `…/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/{bin,codex-path,codex-resources/*.exe}` ra thư mục thường
   rồi đặt `CODEX_BIN=<đó>/bin/codex.exe`. Lỗi "refresh token was already used" → người dùng tự `codex logout` + `codex login`.
 - Cảnh xa chỉ là hình nhỏ sau hàng nhà, trời vẫn TRONG SUỐT và không bắt chuột (người dùng lo che cửa sổ khác).
+- QUY TRÌNH MỚI (19 tỉnh phía Nam, 18/11/2026) — tiết kiệm hạn mức ảnh và vẽ sát thật:
+  - `art-src/art_bible.py`: chuẩn mỹ thuật chung cho MỌI prompt (người dùng chọn "vẽ sát ảnh hơn": tỉ lệ / màu thật,
+    viền vừa, 4-5 tông; tấm theo ảnh thêm `PHOTO_FIDELITY`). `build_province.polish()` làm nét sprite công trình.
+  - Nội dung mỗi tỉnh một file `art-src/noidung/<tỉnh>.py` (PROVINCE + LANDMARKS + NOTES); `content_dnb.py` /
+    `content_tnb.py` / `landmarks_*.py` đọc từ đó.
+  - Thứ tự: `make_prompts.py content_<vùng> <tỉnh>` → ảnh (`fetch_refs.py`, Commons; bị 429 thì ảnh báo, ghi credits
+    "không rõ giấy phép") → `make_ref_prompts.py` (giữ tấm r* đã vẽ, tấm mới đánh số tiếp) → `pack_prompts.py`
+    (người dùng: "vẽ nhiều kiến trúc trong 1 tấm" — gom món thường + cảnh xa còn phải vẽ vào tấm 4x4 p1, p2…;
+    `--with-real` gom cả địa danh không có ảnh) → Codex `run_sheets.sh` (vẽ a-d, p1-p3 rồi r*) → `build_province.py`
+    → `lo_dia_danh.py <tỉnh> --apply` (đổi chỗ cho địa danh lộ ≥ 12 px) → build lại → `render_village.py` xem trước.
+  - Sửa noidung SAU khi đã vẽ một số tấm: `merge_spec.py content_<vùng> <tỉnh>` (giữ ô đã vẽ) rồi make_ref_prompts +
+    pack_prompts. ⚠️ Đừng chạy make_prompts trơn cho tỉnh đã có tấm p*/r* (mất phần trỏ sang ô đã vẽ).
+  - Mỗi tấm Codex ~2 phút; 3 tab Terminal song song (file .ps1 không tham số — lệnh dài có tham số bị terminal huỷ).
 
 ## Art (sprite do Codex vẽ)
 

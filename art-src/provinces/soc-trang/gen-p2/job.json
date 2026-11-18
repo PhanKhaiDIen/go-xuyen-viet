@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go soc-trang p2",
+  "requestedSize": "1536x1024",
+  "promptSha256": "377cf8cd6bc8bc4e9a168bc5a0d49f043ce9f060c0e220648388291f77223ef1",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T02:35:30.741858+00:00",
+  "wallMs": 85065,
+  "threadId": "01a1ec82-6544-7ab3-8f95-6b032b1550f9",
+  "source": "CODEX_HOME/generated_images/01a1ec82-6544-7ab3-8f95-6b032b1550f9/exec-81566d44-d6ad-4ee4-a311-3e2d3f94a054.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "0bcf4862e4172fc52dbe50675742a7019ba61197282ef7ab855d7d9fa625125e",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

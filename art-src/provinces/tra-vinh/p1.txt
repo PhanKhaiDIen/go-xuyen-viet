@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of TRA VINH province (Khmer culture: Angkor-style Ang pagoda, Ba Om pond with ancient dipterocarp trees, Hang pagoda of storks; makapuno coconut, Tra Cuon sticky-rice cake, bun nuoc leo, coastal shrimp ponds and Duyen Hai power plant), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Khmer temple gold and orange, saffron robes, ancient tree green and earthy brown, with coastal blue.
+
+Row 1, left to right:
+1. A bowl of thick noodle soup with fish cakes and pork (low: wider than tall).
+2. A Khmer community hall with a tiered red roof, golden naga ends and white walls.
+3. A plate of small crabs fried in sticky tamarind sauce (low: wider than tall).
+4. A long Khmer goblet drum painted red and gold.
+
+Row 2, left to right:
+5. A grove of tall coconut palms with big green makapuno coconuts (TALL: clearly taller than wide).
+6. Red dried shrimp spread on a woven tray in the sun (low: wider than tall).
+7. Saffron monk robes hanging to dry on a bamboo line (low: wider than tall).
+8. A Khmer wooden stilt house with a steep thatched roof and a ladder.
+
+Row 3, left to right:
+9. A sack of peanuts and a small pile of roasted peanuts (low: wider than tall).
+10. A coastal fishing port with blue-and-red wooden boats.
+11. A bowl of Khmer fish noodle soup with herbs and banana flower (low: wider than tall).
+12. A bicycle loaded with green coconuts on both sides, facing right (low: wider than tall).
+
+Row 4, left to right:
+13. A coastal thermal power plant with two tall red-and-white chimneys and a big boiler hall.
+14. Long leaf-wrapped sticky rice rolls tied with string and slices showing green bean and pork (low: wider than tall).
+15. A checked krama scarf and a conical hat on a low stool (low: wider than tall).
+16. Coastal shrimp ponds with paddle-wheel aerators and a small hut on stilts (low: wider than tall).

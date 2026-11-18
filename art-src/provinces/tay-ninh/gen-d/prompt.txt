@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its objects.
+
+These are FAR BACKGROUND scenery pieces of TAY NINH province (the Cao Dai Holy See and its dragon gates, Ba Den mountain with its pagoda, giant bronze Bodhisattva statue and cable car, Moc Bai border gate, Trang Bang dew-dried rice paper, shrimp salt, sugarcane and cassava fields, Dau Tieng lake), Vietnam, that will sit far behind the village: use softer, slightly desaturated colors and less detail than foreground buildings. Each cell holds exactly one piece, seen from the side (flat 2D side-scrolling view), standing on the bottom edge of its cell, horizontally centered, with at least 20 px of magenta margin on the left, right and top. No ground strip, no cast shadow, no people, nothing between cells.
+Color direction for this place: Cao Dai temple colors: bright ochre-yellow and sky blue with pink and white trim, against dusty red laterite earth, sugarcane green and the dark blue-grey silhouette of Ba Den mountain.
+
+Row 1, left to right:
+1. A single tall cone-shaped mountain rising alone from the flat plain, dark blue-green forest with grey granite boulders, a cloud at its summit (low: wider than tall).
+2. A very wide calm lake with flooded trees standing in the water (low: wider than tall).
+3. A long cable car line climbing a mountain slope on tall white pylons with small red gondolas (low: wider than tall).
+
+Row 2, left to right:
+4. A slow winding brown river between low green banks (low: wider than tall).
+5. A far flat lowland forest with tall dipterocarp trees (low: wider than tall).
+6. Far fields of tall green sugarcane (low: wider than tall).
+
+Row 3, left to right:
+7. A long straight irrigation canal with a small concrete bridge (low: wider than tall).
+8. Two small low rocky hills side by side (low: wider than tall).
+9. White tropical clouds over the plain (low: wider than tall).

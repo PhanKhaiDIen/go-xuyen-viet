@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go tp-hcm d",
+  "requestedSize": "1536x1024",
+  "promptSha256": "ad12ac7467129f99e6b710f2cfb5497deb3420cbb1d2210478753f4e8979044c",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-17T15:57:33.279259+00:00",
+  "wallMs": 76051,
+  "threadId": "01a1ea3a-53df-7943-bbd4-e2645d9d6bba",
+  "source": "CODEX_HOME/generated_images/01a1ea3a-53df-7943-bbd4-e2645d9d6bba/exec-3138dc6d-db8e-4742-a913-0693320e656c.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "2adedfe55e5fd852937e6ad4e61bb9f250d4d1a76a9286993b4ade1bccdd1bca",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

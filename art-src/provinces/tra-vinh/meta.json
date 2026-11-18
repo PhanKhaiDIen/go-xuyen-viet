@@ -1,0 +1,399 @@
+{
+ "img": "art/tra-vinh.png",
+ "frames": {
+  "tra-vinh/cay-dau-co-thu": [
+   0,
+   0,
+   66,
+   60
+  ],
+  "tra-vinh/chua-hang": [
+   68,
+   0,
+   76,
+   56
+  ],
+  "tra-vinh/vuon-dua-sap": [
+   146,
+   0,
+   60,
+   54
+  ],
+  "tra-vinh/nha-van-hoa-phum": [
+   208,
+   0,
+   76,
+   52
+  ],
+  "tra-vinh/nha-khmer-tv": [
+   286,
+   0,
+   70,
+   52
+  ],
+  "tra-vinh/bao-tang-khmer": [
+   358,
+   0,
+   76,
+   52
+  ],
+  "tra-vinh/ao-ba-om": [
+   0,
+   62,
+   80,
+   52
+  ],
+  "tra-vinh/chua-ang": [
+   82,
+   62,
+   76,
+   52
+  ],
+  "tra-vinh/den-tho-bac-tv": [
+   160,
+   62,
+   76,
+   50
+  ],
+  "tra-vinh/cho-tra-vinh": [
+   238,
+   62,
+   76,
+   50
+  ],
+  "tra-vinh/nha-may-dien-duyen-hai": [
+   316,
+   62,
+   76,
+   48
+  ],
+  "tra-vinh/bg-rung-dau-xa": [
+   394,
+   62,
+   116,
+   44
+  ],
+  "tra-vinh/bg-dien-xa": [
+   0,
+   116,
+   94,
+   44
+  ],
+  "tra-vinh/bg-chua-khmer-xa": [
+   96,
+   116,
+   92,
+   44
+  ],
+  "tra-vinh/cang-dinh-an": [
+   190,
+   116,
+   76,
+   38
+  ],
+  "tra-vinh/dam-tom-tv": [
+   268,
+   116,
+   72,
+   36
+  ],
+  "tra-vinh/bg-dua-xa": [
+   342,
+   116,
+   44,
+   36
+  ],
+  "tra-vinh/trong-chhay-dam": [
+   388,
+   116,
+   26,
+   28
+  ],
+  "tra-vinh/ao-ca-sa": [
+   416,
+   116,
+   56,
+   28
+  ],
+  "tra-vinh/xe-dap-tho": [
+   0,
+   162,
+   48,
+   28
+  ],
+  "tra-vinh/tuong-naga": [
+   50,
+   162,
+   24,
+   28
+  ],
+  "tra-vinh/bg-thi-xa-tv": [
+   76,
+   162,
+   100,
+   28
+  ],
+  "tra-vinh/bg-may-tv": [
+   178,
+   162,
+   80,
+   24
+  ],
+  "tra-vinh/banh-canh-ben-co": [
+   260,
+   162,
+   32,
+   20
+  ],
+  "tra-vinh/chu-u-rang-me": [
+   294,
+   162,
+   40,
+   20
+  ],
+  "tra-vinh/tom-kho-tv": [
+   336,
+   162,
+   42,
+   20
+  ],
+  "tra-vinh/dau-phong-tv": [
+   380,
+   162,
+   30,
+   20
+  ],
+  "tra-vinh/bun-nuoc-leo": [
+   412,
+   162,
+   30,
+   20
+  ],
+  "tra-vinh/banh-tet-tra-cuon": [
+   444,
+   162,
+   36,
+   20
+  ],
+  "tra-vinh/khan-ran": [
+   482,
+   162,
+   30,
+   20
+  ],
+  "tra-vinh/dua-sap": [
+   0,
+   192,
+   30,
+   20
+  ],
+  "tra-vinh/bg-dam-tom-xa": [
+   32,
+   192,
+   22,
+   20
+  ]
+ },
+ "buildings": [
+  {
+   "key": "tra-vinh/banh-canh-ben-co",
+   "name": "Bánh canh Bến Có",
+   "row": "front",
+   "pos": 5
+  },
+  {
+   "key": "tra-vinh/nha-van-hoa-phum",
+   "name": "Nhà văn hóa phum sóc",
+   "row": "back",
+   "pos": 5
+  },
+  {
+   "key": "tra-vinh/chu-u-rang-me",
+   "name": "Chù ụ rang me",
+   "row": "front",
+   "pos": 6
+  },
+  {
+   "key": "tra-vinh/chua-hang",
+   "name": "Cổng chùa Hang",
+   "row": "back",
+   "pos": 7
+  },
+  {
+   "key": "tra-vinh/trong-chhay-dam",
+   "name": "Trống Chhay-dăm",
+   "row": "front",
+   "pos": 4
+  },
+  {
+   "key": "tra-vinh/vuon-dua-sap",
+   "name": "Vườn dừa sáp",
+   "row": "back",
+   "pos": 4
+  },
+  {
+   "key": "tra-vinh/tom-kho-tv",
+   "name": "Tôm khô",
+   "row": "front",
+   "pos": 7
+  },
+  {
+   "key": "tra-vinh/den-tho-bac-tv",
+   "name": "Đền thờ Bác Hồ Trà Vinh",
+   "row": "back",
+   "pos": 8
+  },
+  {
+   "key": "tra-vinh/ao-ca-sa",
+   "name": "Áo cà sa phơi",
+   "row": "front",
+   "pos": 3
+  },
+  {
+   "key": "tra-vinh/nha-khmer-tv",
+   "name": "Nhà sàn người Khmer",
+   "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "tra-vinh/dau-phong-tv",
+   "name": "Đậu phộng Trà Vinh",
+   "row": "front",
+   "pos": 8
+  },
+  {
+   "key": "tra-vinh/cang-dinh-an",
+   "name": "Cảng cá Định An",
+   "row": "back",
+   "pos": 9
+  },
+  {
+   "key": "tra-vinh/bun-nuoc-leo",
+   "name": "Bún nước lèo",
+   "row": "front",
+   "pos": 2
+  },
+  {
+   "key": "tra-vinh/bao-tang-khmer",
+   "name": "Bảo tàng Văn hóa Khmer",
+   "row": "back",
+   "pos": 2
+  },
+  {
+   "key": "tra-vinh/xe-dap-tho",
+   "name": "Xe đạp thồ dừa",
+   "row": "front",
+   "pos": 9
+  },
+  {
+   "key": "tra-vinh/nha-may-dien-duyen-hai",
+   "name": "Nhiệt điện Duyên Hải",
+   "row": "back",
+   "pos": 10
+  },
+  {
+   "key": "tra-vinh/banh-tet-tra-cuon",
+   "name": "Bánh tét Trà Cuôn",
+   "row": "front",
+   "pos": 1
+  },
+  {
+   "key": "tra-vinh/ao-ba-om",
+   "name": "Ao Bà Om",
+   "row": "back",
+   "pos": 1
+  },
+  {
+   "key": "tra-vinh/khan-ran",
+   "name": "Khăn rằn & nón lá",
+   "row": "front",
+   "pos": 10
+  },
+  {
+   "key": "tra-vinh/dam-tom-tv",
+   "name": "Đầm tôm",
+   "row": "back",
+   "pos": 11
+  },
+  {
+   "key": "tra-vinh/dua-sap",
+   "name": "Dừa sáp",
+   "row": "front",
+   "pos": 0
+  },
+  {
+   "key": "tra-vinh/cay-dau-co-thu",
+   "name": "Cây dầu cổ thụ",
+   "row": "back",
+   "pos": 0
+  },
+  {
+   "key": "tra-vinh/tuong-naga",
+   "name": "Tượng rắn thần Naga",
+   "row": "front",
+   "pos": 11
+  },
+  {
+   "key": "tra-vinh/cho-tra-vinh",
+   "name": "Chợ Trà Vinh",
+   "row": "back",
+   "pos": 12
+  },
+  {
+   "key": "tra-vinh/chua-ang",
+   "name": "Chùa Âng",
+   "row": "back",
+   "pos": 6
+  }
+ ],
+ "backdrop": [
+  {
+   "key": "tra-vinh/bg-rung-dau-xa",
+   "x": 25,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tra-vinh/bg-dien-xa",
+   "x": 165,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tra-vinh/bg-chua-khmer-xa",
+   "x": 212,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tra-vinh/bg-dua-xa",
+   "x": 260,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tra-vinh/bg-dam-tom-xa",
+   "x": 306,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tra-vinh/bg-thi-xa-tv",
+   "x": 352,
+   "dy": 0,
+   "flip": false
+  },
+  {
+   "key": "tra-vinh/bg-may-tv",
+   "x": 400,
+   "dy": 0,
+   "flip": false
+  }
+ ],
+ "ground": {
+  "type": "village",
+  "path": "#c99a5a",
+  "pathDk": "#a47a42",
+  "grass": "#63ad4f"
+ }
+}

@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of BAC LIEU province (the rich Prince of Bac Lieu's French villa, a sea wind farm of tall white turbines standing in the shallow sea, the Cao Van Lau theatre with its white conical-hat roof and don ca tai tu folk music, the white Quan Am statue by the sea, Tac Say church, the ancient Vinh Hung brick tower, white salt fields, bird sanctuary, longan orchards and shrimp farms on muddy coast), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: salt white and pale sea-mist blue, cream-yellow colonial walls, turbine white over silver-brown muddy sea, with longan tan, egret white and silk-red music accents.
+
+Row 1, left to right:
+1. A small wooden coastal fishing boat painted blue and red with a little cabin and a raised net boom, facing right (low: wider than tall).
+2. A dense clump of low mangrove-like trees full of white egrets and dark cormorants nesting on every branch, a wooden bird-watching tower peeking out.
+3. Far rows of tall white wind turbines standing in a shallow sea, linked by a long low trestle walkway (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+4. A wide grey-brown muddy coast at low tide with shallow channels (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 2, left to right:
+5. Far flat silver salt pans with small white salt heaps (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+6. A wide brown town river with small boats and a riverside road of shophouses (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+7. A far low coastal protection forest of grey-green mangrove trees (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+8. A far orchard of round dark-green longan trees (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 3, left to right:
+9. Far square shrimp ponds with tiny paddle-wheel aerators (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+10. Far low town rooftops and a few four-storey hotels (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+11. A flock of white egrets flying low over the fields (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+12. Leave this cell completely empty magenta.
+
+Row 4, left to right:
+13. Leave this cell completely empty magenta.
+14. Leave this cell completely empty magenta.
+15. Leave this cell completely empty magenta.
+16. Leave this cell completely empty magenta.
