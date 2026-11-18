@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of GIA LAI province (Pleiku city, Bien Ho crater lake, Chu Dang Ya volcano and wild sunflowers, Jarai people, gong culture, rubber and pepper plantations, dry pho), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: the hundred-year-old pine avenue: two rows of huge old pine trees with thick dark rough trunks and high spreading crowns meeting over a small straight road (tall: clearly taller than wide).
+2. The landmark in attached image 3: the Kon So Lal communal house: a Bahnar rong house on wooden stilts with an enormous steep axe-blade-shaped grey thatched roof about four times as tall as the wooden walls, a wooden stair up to the veranda (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Buu Minh pagoda: a tall slim multi-storey pagoda tower with dark brown-red tiled roofs rising behind a wide hall whose big steep tiled roof is shaped like a highland rong house, set among green tea fields (no text) (tall: clearly taller than wide).
+4. The landmark in attached image 5: Phu Cuong waterfall: a white waterfall plunging in one straight curtain over the edge of a dark basalt cliff into a rocky stream bed with big black boulders, trees on the rim (about as tall as wide).

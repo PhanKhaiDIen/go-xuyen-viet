@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of GIA LAI province (Pleiku city, Bien Ho crater lake, Chu Dang Ya volcano and wild sunflowers, Jarai people, gong culture, rubber and pepper plantations, dry pho), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Chu Dang Ya extinct volcano: a broad low cone with a wide shallow funnel crater at the top, its slopes and crater divided into a patchwork of small green, yellow and red-brown fields (about as tall as wide).
+2. The landmark in attached image 3: Bien Ho (T'Nung lake): a narrow green pine-covered peninsula with a small road running along it out into a deep blue crater lake, ending at a small red-roofed pavilion, low hills on the far shore (low: wider than tall).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Ia Ly hydropower dam: a long rock-fill dam with a row of concrete spillway gates, turquoise reservoir water in front, red-earth and forested hills behind (about as tall as wide).
+4. The landmark in attached image 5: Dai Doan Ket square of Pleiku: a tall bronze statue of a standing man with one arm raised on a stone pedestal, in front of a long curved pale grey stone relief wall carved like mountains, pine trees behind (about as tall as wide).

@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of DAK NONG province (Dray Sap waterfall on the Serepok, Dak Nong UNESCO volcanic cave geopark, M'Nong people, bauxite and alumina, pepper, macadamia and durian farms, Ta Dung lake), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: a Chu Bluk volcanic lava cave: a collapsed lava-tube skylight seen from inside, a round opening in dark basalt rock with bright daylight pouring in onto a mound of rubble covered in green ferns and vines (about as tall as wide).
+2. The landmark in attached image 3: Ta Dung lake: many small rounded green forested islands and peninsulas with irregular shores scattered across deep blue water, like a miniature bay (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the N'Trang Long monument: a tall grey stone statue of a highland warrior chief standing with a sword and shield, on a high stepped pedestal whose base is ringed with relief carvings and round bronze-drum emblems (tall: clearly taller than wide).
+4. The landmark in attached image 5: Lieng Nung waterfall: one tall white waterfall dropping from the lip of a curved amphitheatre of dark columnar basalt cliffs with a deep overhang behind the water, green grassy slopes on both sides (tall: clearly taller than wide).
