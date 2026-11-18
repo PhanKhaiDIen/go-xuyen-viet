@@ -13,195 +13,195 @@
    70,
    76
   ],
-  "ninh-thuan/xuong-rong": [
+  "ninh-thuan/vinh-hy": [
    150,
    0,
-   66,
-   48
+   76,
+   44
   ],
   "ninh-thuan/lang-det": [
-   218,
+   228,
    0,
    70,
    44
   ],
+  "ninh-thuan/hang-rai": [
+   300,
+   0,
+   76,
+   42
+  ],
   "ninh-thuan/bg-dien-gio-xa": [
-   290,
+   378,
    0,
    100,
    42
   ],
   "ninh-thuan/nha-cham": [
-   392,
-   0,
-   76,
-   40
-  ],
-  "ninh-thuan/lang-gom-bau-truc": [
    0,
    86,
    76,
    40
   ],
-  "ninh-thuan/trai-de": [
+  "ninh-thuan/dong-cuu-an-hoa": [
    78,
    86,
+   66,
+   40
+  ],
+  "ninh-thuan/nha-trung-bay-bau-truc": [
+   146,
+   86,
    76,
+   40
+  ],
+  "ninh-thuan/hai-dang-mui-dinh": [
+   224,
+   86,
+   60,
    38
   ],
   "ninh-thuan/bg-nui-da-nt": [
-   156,
+   286,
    86,
    116,
    38
   ],
-  "ninh-thuan/vuon-tao": [
-   274,
+  "ninh-thuan/dong-muoi-ca-na": [
+   404,
    86,
    76,
    36
   ],
-  "ninh-thuan/dong-cuu": [
-   352,
-   86,
-   74,
-   36
+  "ninh-thuan/vuon-nho-thai-an": [
+   0,
+   128,
+   76,
+   34
   ],
-  "ninh-thuan/vuon-nho": [
-   428,
-   86,
-   80,
+  "ninh-thuan/ga-thap-cham": [
+   78,
+   128,
+   76,
    32
   ],
   "ninh-thuan/bg-thap-cham-xa": [
-   0,
+   156,
    128,
    76,
    30
   ],
-  "ninh-thuan/ruong-muoi-ca-na": [
-   78,
-   128,
-   80,
-   28
-  ],
   "ninh-thuan/xe-bo": [
-   160,
+   234,
    128,
    56,
    28
   ],
   "ninh-thuan/dien-mat-troi": [
-   218,
+   292,
    128,
    80,
    28
   ],
   "ninh-thuan/bg-vinh-vinh-hy": [
-   300,
+   374,
    128,
    110,
    28
   ],
   "ninh-thuan/gom-cham": [
-   412,
-   128,
+   0,
+   164,
    40,
    26
   ],
   "ninh-thuan/trong-ginang": [
-   454,
-   128,
+   42,
+   164,
    40,
    24
   ],
   "ninh-thuan/chau-xuong-rong": [
-   0,
-   160,
+   84,
+   164,
    20,
    24
   ],
   "ninh-thuan/de-nuong": [
-   22,
-   160,
+   106,
+   164,
    26,
    24
   ],
   "ninh-thuan/ruou-vang": [
-   50,
-   160,
+   134,
+   164,
    30,
    24
   ],
   "ninh-thuan/bg-doi-cat-nt": [
-   82,
-   160,
+   166,
+   164,
    112,
    24
   ],
   "ninh-thuan/bg-dong-co-kho": [
-   196,
-   160,
+   280,
+   164,
    116,
    24
   ],
   "ninh-thuan/bg-may-nt": [
-   314,
-   160,
+   398,
+   164,
    102,
    24
   ],
   "ninh-thuan/bg-song-dinh": [
    0,
-   186,
+   192,
    116,
    24
   ],
   "ninh-thuan/tho-cam": [
    118,
-   186,
+   192,
    36,
    22
   ],
-  "ninh-thuan/ao-tom": [
-   156,
-   186,
-   80,
-   22
-  ],
   "ninh-thuan/tao-xanh": [
-   238,
-   186,
+   156,
+   192,
    38,
    20
   ],
   "ninh-thuan/bao-muoi": [
-   278,
-   186,
+   196,
+   192,
    38,
    20
   ],
   "ninh-thuan/cuu-con": [
-   318,
-   186,
+   236,
+   192,
    26,
    20
   ],
   "ninh-thuan/nho-tim": [
-   346,
-   186,
+   264,
+   192,
    34,
    20
   ],
   "ninh-thuan/bg-bien-ca-na": [
-   382,
-   186,
+   300,
+   192,
    108,
    20
   ],
   "ninh-thuan/ca-com": [
-   0,
-   212,
+   410,
+   192,
    38,
    16
   ]
@@ -211,7 +211,7 @@
    "key": "ninh-thuan/tao-xanh",
    "name": "Táo xanh",
    "row": "front",
-   "pos": 5
+   "pos": 3
   },
   {
    "key": "ninh-thuan/nha-cham",
@@ -223,11 +223,11 @@
    "key": "ninh-thuan/trong-ginang",
    "name": "Trống Ginăng",
    "row": "front",
-   "pos": 6
+   "pos": 8
   },
   {
-   "key": "ninh-thuan/xuong-rong",
-   "name": "Xương rồng",
+   "key": "ninh-thuan/hai-dang-mui-dinh",
+   "name": "Hải đăng Mũi Dinh",
    "row": "back",
    "pos": 7
   },
@@ -235,11 +235,11 @@
    "key": "ninh-thuan/ca-com",
    "name": "Cá cơm phơi",
    "row": "front",
-   "pos": 4
+   "pos": 0
   },
   {
-   "key": "ninh-thuan/ruong-muoi-ca-na",
-   "name": "Ruộng muối Cà Ná",
+   "key": "ninh-thuan/dong-muoi-ca-na",
+   "name": "Đồng muối Cà Ná",
    "row": "back",
    "pos": 4
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "ninh-thuan/vuon-tao",
-   "name": "Vườn táo",
+   "key": "ninh-thuan/vinh-hy",
+   "name": "Vịnh Vĩnh Hy",
    "row": "back",
    "pos": 8
   },
@@ -259,19 +259,19 @@
    "key": "ninh-thuan/xe-bo",
    "name": "Xe bò kéo",
    "row": "front",
-   "pos": 3
+   "pos": 5
   },
   {
    "key": "ninh-thuan/dien-mat-troi",
    "name": "Cánh đồng điện mặt trời",
    "row": "back",
-   "pos": 3
+   "pos": 12
   },
   {
    "key": "ninh-thuan/bao-muoi",
    "name": "Bao muối",
    "row": "front",
-   "pos": 8
+   "pos": 6
   },
   {
    "key": "ninh-thuan/lang-det",
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "ninh-thuan/dong-cuu",
-   "name": "Đàn cừu",
+   "key": "ninh-thuan/dong-cuu-an-hoa",
+   "name": "Đồng cừu An Hòa",
    "row": "back",
    "pos": 2
   },
@@ -295,7 +295,7 @@
    "key": "ninh-thuan/cuu-con",
    "name": "Cừu non",
    "row": "front",
-   "pos": 9
+   "pos": 1
   },
   {
    "key": "ninh-thuan/thap-po-rome",
@@ -307,11 +307,11 @@
    "key": "ninh-thuan/gom-cham",
    "name": "Gốm Chăm",
    "row": "front",
-   "pos": 1
+   "pos": 9
   },
   {
-   "key": "ninh-thuan/lang-gom-bau-truc",
-   "name": "Làng gốm Bàu Trúc",
+   "key": "ninh-thuan/nha-trung-bay-bau-truc",
+   "name": "Nhà trưng bày gốm Bàu Trúc",
    "row": "back",
    "pos": 1
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "ninh-thuan/ao-tom",
-   "name": "Ao nuôi tôm",
+   "key": "ninh-thuan/hang-rai",
+   "name": "Hang Rái",
    "row": "back",
    "pos": 11
   },
@@ -331,11 +331,11 @@
    "key": "ninh-thuan/nho-tim",
    "name": "Nho tím",
    "row": "front",
-   "pos": 0
+   "pos": 4
   },
   {
-   "key": "ninh-thuan/vuon-nho",
-   "name": "Vườn nho",
+   "key": "ninh-thuan/vuon-nho-thai-an",
+   "name": "Vườn nho Thái An",
    "row": "back",
    "pos": 0
   },
@@ -346,10 +346,10 @@
    "pos": 11
   },
   {
-   "key": "ninh-thuan/trai-de",
-   "name": "Trại dê",
+   "key": "ninh-thuan/ga-thap-cham",
+   "name": "Ga Tháp Chàm",
    "row": "back",
-   "pos": 12
+   "pos": 3
   },
   {
    "key": "ninh-thuan/po-klong",

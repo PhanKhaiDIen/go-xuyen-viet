@@ -13,195 +13,195 @@
    80,
    54
   ],
-  "hau-giang/kho-mia": [
+  "hau-giang/chua-aranhut": [
    144,
    0,
    76,
    48
   ],
-  "hau-giang/truong-hoc-que": [
-   222,
-   0,
-   76,
-   48
-  ],
-  "hau-giang/nga-bay": [
-   300,
-   0,
-   80,
-   46
-  ],
-  "hau-giang/tram-kiem-lam-lnh": [
-   382,
-   0,
-   60,
-   46
-  ],
   "hau-giang/vuon-chanh": [
-   444,
+   222,
    0,
    66,
    44
   ],
   "hau-giang/thien-vien-truc-lam-hg": [
+   290,
    0,
-   60,
    76,
    42
   ],
-  "hau-giang/nha-san-kenh": [
-   78,
-   60,
-   70,
+  "hau-giang/nha-tho-vi-hung": [
+   368,
+   0,
+   66,
    42
   ],
-  "hau-giang/lo-duong-thung": [
-   150,
+  "hau-giang/cho-noi-nga-bay": [
+   436,
+   0,
+   74,
+   40
+  ],
+  "hau-giang/can-cu-tinh-uy": [
+   0,
    60,
    70,
-   42
+   40
+  ],
+  "hau-giang/den-tho-bac-ho": [
+   72,
+   60,
+   76,
+   38
   ],
   "hau-giang/bg-nha-may-xa": [
-   222,
+   150,
    60,
    100,
    38
   ],
   "hau-giang/luoi-vo": [
-   324,
+   252,
    60,
    52,
    36
   ],
   "hau-giang/trai-ca-that-lat": [
-   378,
+   306,
    60,
    68,
    36
   ],
   "hau-giang/bg-thi-tran-xa": [
-   0,
-   104,
+   376,
+   60,
    90,
    36
   ],
-  "hau-giang/ben-pha": [
-   92,
-   104,
-   76,
+  "hau-giang/thap-canh-lnh": [
+   0,
+   102,
+   46,
+   34
+  ],
+  "hau-giang/tam-vu": [
+   48,
+   102,
+   50,
    34
   ],
   "hau-giang/bo-mia": [
-   170,
-   104,
+   100,
+   102,
    20,
    32
   ],
   "hau-giang/bg-dong-mia-xa": [
-   192,
-   104,
+   122,
+   102,
    86,
    32
   ],
   "hau-giang/bg-lung-ngoc-hoang": [
-   280,
-   104,
+   210,
+   102,
    66,
    32
   ],
   "hau-giang/bg-cau-xa-hg": [
-   348,
-   104,
+   278,
+   102,
    80,
    32
   ],
   "hau-giang/ruong-khom": [
-   430,
-   104,
+   360,
+   102,
    76,
    30
   ],
-  "hau-giang/xe-cho-mia": [
+  "hau-giang/bo-ke-xa-no": [
+   438,
+   102,
+   60,
+   28
+  ],
+  "hau-giang/cong-vien-xa-no": [
    0,
-   142,
-   52,
+   138,
+   46,
    28
   ],
   "hau-giang/ga-noi": [
-   54,
-   142,
+   48,
+   138,
    26,
    24
   ],
+  "hau-giang/cho-chom-hom": [
+   76,
+   138,
+   44,
+   24
+  ],
   "hau-giang/bong-lua": [
-   82,
-   142,
+   122,
+   138,
    32,
    24
   ],
   "hau-giang/khom": [
-   116,
-   142,
+   156,
+   138,
    38,
    24
   ],
   "hau-giang/bg-kenh-xa": [
-   156,
-   142,
+   196,
+   138,
    54,
    24
   ],
   "hau-giang/bg-dong-khom-xa": [
-   212,
-   142,
+   252,
+   138,
    68,
    24
   ],
   "hau-giang/bg-may-hg": [
-   282,
-   142,
+   322,
+   138,
    72,
    24
   ],
   "hau-giang/chanh-khong-hat": [
-   356,
-   142,
-   38,
-   20
-  ],
-  "hau-giang/duong-phen": [
    396,
-   142,
-   34,
-   20
-  ],
-  "hau-giang/dao-mia": [
-   432,
-   142,
+   138,
    38,
    20
   ],
   "hau-giang/cha-ca-that-lat": [
-   0,
-   172,
+   436,
+   138,
    46,
    20
   ],
   "hau-giang/ca-dong": [
-   48,
-   172,
+   0,
+   168,
    36,
    20
   ],
   "hau-giang/ghe-cho-khom": [
-   86,
-   172,
+   38,
+   168,
    58,
    20
   ],
   "hau-giang/bg-dong-lua-hg": [
-   146,
-   172,
+   98,
+   168,
    66,
    20
   ]
@@ -223,7 +223,7 @@
    "key": "hau-giang/chanh-khong-hat",
    "name": "Chanh không hạt",
    "row": "front",
-   "pos": 6
+   "pos": 9
   },
   {
    "key": "hau-giang/trai-ca-that-lat",
@@ -232,16 +232,16 @@
    "pos": 5
   },
   {
-   "key": "hau-giang/xe-cho-mia",
-   "name": "Xe chở mía",
+   "key": "hau-giang/bo-ke-xa-no",
+   "name": "Kênh xáng Xà No",
    "row": "front",
    "pos": 4
   },
   {
-   "key": "hau-giang/kho-mia",
-   "name": "Bãi mía",
+   "key": "hau-giang/den-tho-bac-ho",
+   "name": "Đền thờ Bác Hồ Lương Tâm",
    "row": "back",
-   "pos": 4
+   "pos": 11
   },
   {
    "key": "hau-giang/ga-noi",
@@ -250,32 +250,32 @@
    "pos": 7
   },
   {
-   "key": "hau-giang/nha-san-kenh",
-   "name": "Nhà sàn ven kênh",
+   "key": "hau-giang/nha-tho-vi-hung",
+   "name": "Nhà thờ Vị Hưng",
    "row": "back",
    "pos": 8
   },
   {
-   "key": "hau-giang/duong-phen",
-   "name": "Đường mía phên",
+   "key": "hau-giang/cong-vien-xa-no",
+   "name": "Công viên Xà No",
    "row": "front",
-   "pos": 3
+   "pos": 0
   },
   {
-   "key": "hau-giang/nga-bay",
-   "name": "Ngã Bảy",
+   "key": "hau-giang/cho-noi-nga-bay",
+   "name": "Chợ nổi Ngã Bảy",
    "row": "back",
    "pos": 3
   },
   {
-   "key": "hau-giang/dao-mia",
-   "name": "Dao chặt mía",
+   "key": "hau-giang/cho-chom-hom",
+   "name": "Chợ chồm hổm Vị Thanh",
    "row": "front",
    "pos": 8
   },
   {
-   "key": "hau-giang/truong-hoc-que",
-   "name": "Trường học nông thôn",
+   "key": "hau-giang/chua-aranhut",
+   "name": "Chùa Aranhứt",
    "row": "back",
    "pos": 9
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "hau-giang/tram-kiem-lam-lnh",
-   "name": "Trạm kiểm lâm Lung Ngọc Hoàng",
+   "key": "hau-giang/thap-canh-lnh",
+   "name": "Tháp canh Lung Ngọc Hoàng",
    "row": "back",
    "pos": 2
   },
@@ -295,11 +295,11 @@
    "key": "hau-giang/bong-lua",
    "name": "Bông lúa",
    "row": "front",
-   "pos": 9
+   "pos": 6
   },
   {
-   "key": "hau-giang/lo-duong-thung",
-   "name": "Lò nấu đường thủ công",
+   "key": "hau-giang/tam-vu",
+   "name": "Di tích Chiến thắng Tầm Vu",
    "row": "back",
    "pos": 10
   },
@@ -325,13 +325,13 @@
    "key": "hau-giang/vuon-chanh",
    "name": "Vườn chanh không hạt",
    "row": "back",
-   "pos": 11
+   "pos": 4
   },
   {
    "key": "hau-giang/khom",
    "name": "Khóm Cầu Đúc",
    "row": "front",
-   "pos": 0
+   "pos": 3
   },
   {
    "key": "hau-giang/nha-may-duong",
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "hau-giang/ben-pha",
-   "name": "Bến phà",
+   "key": "hau-giang/can-cu-tinh-uy",
+   "name": "Căn cứ Tỉnh ủy Cần Thơ",
    "row": "back",
    "pos": 12
   },

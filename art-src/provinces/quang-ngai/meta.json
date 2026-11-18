@@ -1,207 +1,207 @@
 {
  "img": "art/quang-ngai.png",
  "frames": {
-  "quang-ngai/ruong-mia": [
+  "quang-ngai/nui-thien-an": [
    0,
    0,
    60,
    62
   ],
-  "quang-ngai/son-my": [
+  "quang-ngai/ruong-mia": [
    62,
+   0,
+   60,
+   62
+  ],
+  "quang-ngai/son-my": [
+   124,
    0,
    76,
    54
   ],
   "quang-ngai/guong-nuoc": [
-   140,
+   202,
    0,
    80,
    54
   ],
-  "quang-ngai/chua-hang": [
-   222,
+  "quang-ngai/hai-dang-ba-lang-an": [
+   284,
    0,
-   76,
+   40,
    48
   ],
   "quang-ngai/chua-hang-ly-son": [
-   300,
+   326,
    0,
    80,
    48
   ],
-  "quang-ngai/tau-cau-muc": [
-   382,
-   0,
-   80,
-   46
-  ],
-  "quang-ngai/vach-da-nui-lua": [
-   0,
-   64,
-   76,
-   46
-  ],
   "quang-ngai/vuon-que": [
-   78,
-   64,
+   408,
+   0,
    60,
    44
   ],
-  "quang-ngai/quan-don": [
-   140,
+  "quang-ngai/benh-xa-dang-thuy-tram": [
+   0,
    64,
-   66,
+   70,
    42
   ],
-  "quang-ngai/mieng-nui-lua": [
-   208,
+  "quang-ngai/hang-cau": [
+   72,
    64,
-   80,
-   30
+   76,
+   38
+  ],
+  "quang-ngai/cau-co-luy": [
+   150,
+   64,
+   76,
+   36
+  ],
+  "quang-ngai/thoi-loi": [
+   228,
+   64,
+   76,
+   34
   ],
   "quang-ngai/mo-chum-sa-huynh": [
-   290,
+   306,
    64,
    60,
    30
   ],
-  "quang-ngai/ben-tau-ra-dao": [
-   352,
+  "quang-ngai/cong-to-vo": [
+   368,
    64,
-   80,
+   66,
    30
   ],
   "quang-ngai/xe-cong-nong": [
-   434,
+   436,
    64,
    58,
    28
   ],
   "quang-ngai/bg-nui-truong-son-qng": [
    0,
-   112,
+   108,
    126,
    26
   ],
   "quang-ngai/bg-cang-xa-qng": [
    128,
-   112,
+   108,
    110,
    26
   ],
   "quang-ngai/ruong-toi": [
    240,
-   112,
+   108,
    80,
    24
   ],
   "quang-ngai/bg-may-qng": [
    322,
-   112,
+   108,
    116,
    24
   ],
   "quang-ngai/bg-dao-ly-son-xa": [
    0,
-   140,
+   136,
    116,
    22
   ],
   "quang-ngai/muc-cau": [
    118,
-   140,
+   136,
    42,
    20
   ],
   "quang-ngai/bo-que": [
    162,
-   140,
+   136,
    44,
    20
   ],
   "quang-ngai/rong-bien": [
    208,
-   140,
+   136,
    46,
    20
   ],
   "quang-ngai/duong-phen": [
    256,
-   140,
+   136,
    22,
    20
   ],
-  "quang-ngai/phao-luoi": [
-   280,
-   140,
-   36,
-   20
-  ],
   "quang-ngai/ca-bong": [
-   318,
-   140,
+   280,
+   136,
    34,
    20
   ],
-  "quang-ngai/dua-hau": [
-   354,
-   140,
-   36,
+  "quang-ngai/dong-muoi-sa-huynh": [
+   316,
+   136,
+   52,
    20
   ],
   "quang-ngai/toi-ly-son": [
-   392,
-   140,
+   370,
+   136,
    34,
    20
   ],
   "quang-ngai/bg-nui-thien-an-xa": [
-   0,
-   164,
+   406,
+   136,
    100,
    20
   ],
   "quang-ngai/bg-song-tra-khuc": [
-   102,
-   164,
+   0,
+   160,
    126,
    18
   ],
   "quang-ngai/bg-ruong-qng": [
-   230,
-   164,
+   128,
+   160,
    116,
    18
   ],
   "quang-ngai/ghe-do": [
-   348,
-   164,
+   246,
+   160,
    36,
    16
   ],
   "quang-ngai/keo-guong": [
-   386,
-   164,
+   284,
+   160,
    28,
    16
   ],
   "quang-ngai/ghe-danh-ca": [
-   416,
-   164,
+   314,
+   160,
    60,
    16
   ],
   "quang-ngai/bg-bien-qng": [
-   0,
-   186,
+   376,
+   160,
    126,
    14
   ],
   "quang-ngai/bg-lang-qng": [
-   128,
-   186,
+   0,
+   180,
    90,
    14
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "quang-ngai/mieng-nui-lua",
-   "name": "Miệng núi lửa",
+   "key": "quang-ngai/thoi-loi",
+   "name": "Miệng núi lửa Thới Lới",
    "row": "back",
    "pos": 5
   },
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "quang-ngai/tau-cau-muc",
-   "name": "Tàu câu mực",
+   "key": "quang-ngai/hai-dang-ba-lang-an",
+   "name": "Hải đăng Ba Làng An",
    "row": "back",
    "pos": 7
   },
@@ -274,8 +274,8 @@
    "pos": 8
   },
   {
-   "key": "quang-ngai/chua-hang",
-   "name": "Chùa trong hang đá",
+   "key": "quang-ngai/nui-thien-an",
+   "name": "Chùa Thiên Ấn",
    "row": "back",
    "pos": 9
   },
@@ -292,16 +292,16 @@
    "pos": 2
   },
   {
-   "key": "quang-ngai/phao-luoi",
-   "name": "Phao lưới",
+   "key": "quang-ngai/cong-to-vo",
+   "name": "Cổng Tò Vò",
    "row": "front",
    "pos": 9
   },
   {
-   "key": "quang-ngai/ben-tau-ra-dao",
-   "name": "Bến tàu ra đảo",
+   "key": "quang-ngai/cau-co-luy",
+   "name": "Cầu Cổ Lũy",
    "row": "back",
-   "pos": 10
+   "pos": 12
   },
   {
    "key": "quang-ngai/ca-bong",
@@ -310,20 +310,20 @@
    "pos": 1
   },
   {
-   "key": "quang-ngai/vach-da-nui-lua",
-   "name": "Vách đá núi lửa",
+   "key": "quang-ngai/hang-cau",
+   "name": "Vách đá Hang Câu",
    "row": "back",
    "pos": 1
   },
   {
-   "key": "quang-ngai/dua-hau",
-   "name": "Dưa hấu",
+   "key": "quang-ngai/dong-muoi-sa-huynh",
+   "name": "Đồng muối Sa Huỳnh",
    "row": "front",
    "pos": 10
   },
   {
-   "key": "quang-ngai/quan-don",
-   "name": "Quán don",
+   "key": "quang-ngai/benh-xa-dang-thuy-tram",
+   "name": "Bệnh xá Đặng Thùy Trâm",
    "row": "back",
    "pos": 11
   },
@@ -349,7 +349,7 @@
    "key": "quang-ngai/ruong-mia",
    "name": "Ruộng mía",
    "row": "back",
-   "pos": 12
+   "pos": 10
   },
   {
    "key": "quang-ngai/guong-nuoc",
