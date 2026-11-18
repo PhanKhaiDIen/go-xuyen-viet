@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go tra-vinh p1",
+  "requestedSize": "1536x1024",
+  "promptSha256": "fc43863e6ccb3e2c25e8595dd2a0f298afe9e331e5fd846d932308be3045a572",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T03:15:21.273319+00:00",
+  "wallMs": 88736,
+  "threadId": "01a1eca6-df18-7e20-8b03-2ed16c76630c",
+  "source": "CODEX_HOME/generated_images/01a1eca6-df18-7e20-8b03-2ed16c76630c/exec-dbe8db22-ec2f-4e38-b872-c9959cba8f2f.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "4bbc983cfe0594e4001f61044394a3e68938d4b413ae88a6201edce22ee34e61",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

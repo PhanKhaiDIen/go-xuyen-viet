@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go hau-giang p1",
+  "requestedSize": "1536x1024",
+  "promptSha256": "fcec028888b926017333a88c12f5590046aeef50ca8b1015450f97c03410f3b4",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    }
+  ],
+  "startedAt": "2026-11-18T03:12:11.791547+00:00",
+  "wallMs": 96726,
+  "threadId": "01a1eca3-fb53-7281-ac7b-d1efae9f36f3",
+  "source": "CODEX_HOME/generated_images/01a1eca3-fb53-7281-ac7b-d1efae9f36f3/exec-7937b556-a03b-4ad9-b68f-823acd2739a6.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "463a9c63f7ef4be0aa933e4323aa5686f54be45e21c2407f17c0480adc61616f",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

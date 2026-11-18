@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of VINH LONG province (Mekong river islands, the red pottery and brick kilns of Mang Thit, An Binh fruit-orchard islet, Nam Roi pomelo, Binh Tan sweet potato, old French-era houses), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: terracotta brick red and kiln-smoke grey, deep orchard green, muddy Co Chien river brown, with yellow pomelo accents.
+
+Row 1, left to right:
+1. Pear-shaped yellow-green pomelos stacked on a bamboo tray (low: wider than tall).
+2. An orchard homestay: an open wooden house with hammocks on the veranda and fruit trees around (low: wider than tall).
+3. A basket of knobbly green-orange king oranges with leaves (low: wider than tall).
+4. An open red-clay pottery workshop with a tin roof, rows of unfired red pots and a potter wheel.
+
+Row 2, left to right:
+5. A heap of purple-skinned sweet potatoes in woven baskets (low: wider than tall).
+6. A woven hammock tied between two fruit trees with a straw hat on it (low: wider than tall).
+7. A small three-wheeled truck loaded with red bricks, facing right (low: wider than tall).
+8. A pomelo orchard: rows of round trees heavy with big yellow-green pomelos, a little irrigation ditch.
+
+Row 3, left to right:
+9. A black clay pot of caramelised braised fish with chilli and spring onion (low: wider than tall).
+10. A sandy sweet-potato field with green leafy mounds and a pile of purple sweet potatoes in baskets (low: wider than tall).
+11. Red clay flower pots with little bonsai and flowers on a wooden shelf (low: wider than tall).
+12. A mound of wet red clay with a shovel and a wooden wheelbarrow (low: wider than tall).
+
+Row 4, left to right:
+13. Big unglazed red-clay water jars of different sizes (low: wider than tall).
+14. A low round tray with sour soup, fried fish, rice and fruit for a homestay meal (low: wider than tall).
+15. Rambutan trees hung with bunches of hairy red fruit.
+16. Rows of fresh red bricks stacked to dry in criss-cross towers (low: wider than tall).

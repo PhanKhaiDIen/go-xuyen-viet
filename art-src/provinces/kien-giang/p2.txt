@@ -1,0 +1,32 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 4 columns x 4 rows (each cell 384x256 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one landmark, building or object of KIEN GIANG province (Phu Quoc pearl island: fish-sauce barrel houses, pepper gardens, Dinh Cau rock shrine, Hon Thom cable car, turquoise sea; Ha Tien: Thach Dong cave mountain and the Mac Cuu tombs; Rach Gia fishing port), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 16 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: turquoise sea and white sand, coral red shrine roofs, pepper-garden green, with sunset orange accents.
+
+Row 1, left to right:
+1. Bottles and a clay jar of amber fish sauce with a few anchovies (low: wider than tall).
+2. A fish-sauce factory hall full of huge round wooden barrels bound with rattan hoops (low: wider than tall).
+3. A bush of purple wild myrtle berries.
+4. A small white lighthouse on a rocky cape (TALL: clearly taller than wide).
+
+Row 2, left to right:
+5. Far green islands in a turquoise sea (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+6. Calm turquoise sea with tiny waves (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+7. Far forested hills of the island (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+8. A very long far cable car line over the sea between islands (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 3, left to right:
+9. A far small limestone hill by the sea (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+10. Far scattered rocky islets (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+11. A far tall sea stack rock (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+12. Far rooftops of a coastal town (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+
+Row 4, left to right:
+13. White clouds and a pale sky (low: wider than tall). FAR BACKGROUND scenery piece that sits far behind the village: softer, slightly desaturated colours and less detail than the other cells.
+14. Leave this cell completely empty magenta.
+15. Leave this cell completely empty magenta.
+16. Leave this cell completely empty magenta.

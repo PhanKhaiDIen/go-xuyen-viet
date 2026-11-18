@@ -1,0 +1,352 @@
+{
+ "id": "kien-giang",
+ "ground": {
+  "type": "beach"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "b": [
+   3,
+   3
+  ],
+  "p1": [
+   4,
+   4
+  ],
+  "p2": [
+   4,
+   4
+  ]
+ },
+ "buildings": [
+  {
+   "id": "goi-ca-trich",
+   "name": "Gỏi cá trích",
+   "sheet": "p1",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "lang-chai-ham-ninh",
+   "name": "Làng chài Hàm Ninh",
+   "sheet": "p1",
+   "cell": 1,
+   "row": "back",
+   "pos": 5,
+   "h": 20,
+   "w": 30
+  },
+  {
+   "id": "nhum-nuong",
+   "name": "Nhum nướng",
+   "sheet": "p1",
+   "cell": 2,
+   "row": "front",
+   "pos": 6,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "cho-dem",
+   "name": "Chợ đêm Phú Quốc",
+   "sheet": "p1",
+   "cell": 3,
+   "row": "back",
+   "pos": 7,
+   "h": 20,
+   "w": 30
+  },
+  {
+   "id": "cho-phu-quoc",
+   "name": "Chó Phú Quốc",
+   "sheet": "p1",
+   "cell": 4,
+   "row": "front",
+   "pos": 4,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "ga-cap-treo-hon-thom",
+   "name": "Ga cáp treo Hòn Thơm",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "ghe-cau-muc",
+   "name": "Ghe câu mực",
+   "sheet": "p1",
+   "cell": 5,
+   "row": "front",
+   "pos": 7,
+   "h": 12,
+   "w": 28
+  },
+  {
+   "id": "bungalow",
+   "name": "Khu nghỉ ven biển",
+   "sheet": "p1",
+   "cell": 6,
+   "row": "back",
+   "pos": 8,
+   "h": 20,
+   "w": 30
+  },
+  {
+   "id": "ruou-sim",
+   "name": "Rượu sim",
+   "sheet": "p1",
+   "cell": 7,
+   "row": "front",
+   "pos": 3,
+   "h": 12,
+   "w": 14
+  },
+  {
+   "id": "lang-mac-cuu",
+   "name": "Lăng Mạc Cửu",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "sao-bien",
+   "name": "Sao biển",
+   "sheet": "p1",
+   "cell": 8,
+   "row": "front",
+   "pos": 8,
+   "h": 8,
+   "w": 16
+  },
+  {
+   "id": "trai-ngoc-trai",
+   "name": "Trại ngọc trai",
+   "sheet": "p1",
+   "cell": 9,
+   "row": "back",
+   "pos": 9,
+   "h": 16,
+   "w": 30
+  },
+  {
+   "id": "ngoc-trai",
+   "name": "Ngọc trai",
+   "sheet": "p1",
+   "cell": 10,
+   "row": "front",
+   "pos": 2,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "thach-dong",
+   "name": "Thạch Động",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "thung-chai",
+   "name": "Thuyền thúng du lịch",
+   "sheet": "p1",
+   "cell": 11,
+   "row": "front",
+   "pos": 9,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "cang-rach-gia",
+   "name": "Cảng cá Rạch Giá",
+   "sheet": "p1",
+   "cell": 12,
+   "row": "back",
+   "pos": 10,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "tieu",
+   "name": "Tiêu Phú Quốc",
+   "sheet": "p1",
+   "cell": 13,
+   "row": "front",
+   "pos": 1,
+   "h": 10,
+   "w": 18
+  },
+  {
+   "id": "vuon-tieu",
+   "name": "Vườn tiêu Phú Quốc",
+   "sheet": "p1",
+   "cell": 14,
+   "row": "back",
+   "pos": 1,
+   "h": 26,
+   "w": 28
+  },
+  {
+   "id": "ghe-nam-bai-bien",
+   "name": "Ghế bãi biển",
+   "sheet": "p1",
+   "cell": 15,
+   "row": "front",
+   "pos": 10,
+   "h": 12,
+   "w": 22
+  },
+  {
+   "id": "tuong-nguyen-trung-truc",
+   "name": "Tượng đài Nguyễn Trung Trực",
+   "sheet": "b",
+   "cell": 2,
+   "row": "back",
+   "pos": 11,
+   "h": 34,
+   "w": 22
+  },
+  {
+   "id": "nuoc-mam",
+   "name": "Nước mắm Phú Quốc",
+   "sheet": "p2",
+   "cell": 0,
+   "row": "front",
+   "pos": 0,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "nha-thung-nuoc-mam",
+   "name": "Nhà thùng nước mắm",
+   "sheet": "p2",
+   "cell": 1,
+   "row": "back",
+   "pos": 0,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "sim-rung",
+   "name": "Sim rừng",
+   "sheet": "p2",
+   "cell": 2,
+   "row": "front",
+   "pos": 11,
+   "h": 12,
+   "w": 16
+  },
+  {
+   "id": "hai-dang-ganh-dau",
+   "name": "Hải đăng mũi đảo",
+   "sheet": "p2",
+   "cell": 3,
+   "row": "back",
+   "pos": 12,
+   "h": 34,
+   "w": 18
+  },
+  {
+   "id": "dinh-cau",
+   "name": "Dinh Cậu",
+   "sheet": "a",
+   "cell": 6,
+   "row": "back",
+   "pos": 6,
+   "h": 32,
+   "w": 30
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "dao-hon-thom",
+   "sheet": "p2",
+   "cell": 4,
+   "h": 16,
+   "w": 46,
+   "x": 20
+  },
+  {
+   "id": "bien-pq",
+   "sheet": "p2",
+   "cell": 5,
+   "h": 10,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "nui-ham-ninh",
+   "sheet": "p2",
+   "cell": 6,
+   "h": 22,
+   "w": 44,
+   "x": 95
+  },
+  {
+   "id": "cap-treo-xa",
+   "sheet": "p2",
+   "cell": 7,
+   "h": 20,
+   "w": 46,
+   "x": 132
+  },
+  {
+   "id": "nui-to-chau",
+   "sheet": "p2",
+   "cell": 8,
+   "h": 20,
+   "w": 44,
+   "x": 170
+  },
+  {
+   "id": "nam-du",
+   "sheet": "p2",
+   "cell": 9,
+   "h": 14,
+   "w": 46,
+   "x": 208
+  },
+  {
+   "id": "hon-phu-tu",
+   "sheet": "p2",
+   "cell": 10,
+   "h": 18,
+   "w": 30,
+   "x": 245
+  },
+  {
+   "id": "pho-rach-gia",
+   "sheet": "p2",
+   "cell": 11,
+   "h": 18,
+   "w": 40,
+   "x": 282
+  },
+  {
+   "id": "may-kg",
+   "sheet": "p2",
+   "cell": 12,
+   "h": 12,
+   "w": 46,
+   "x": 320
+  }
+ ]
+}

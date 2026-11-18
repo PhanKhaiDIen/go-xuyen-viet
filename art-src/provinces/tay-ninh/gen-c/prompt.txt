@@ -1,0 +1,23 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 3 columns x 3 rows (each cell 512x341 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers, no signs with writing anywhere.
+
+The attached image is the STYLE REFERENCE: match its art style exactly (detailed 2D game art in the look of the reference but CLOSE TO REALITY: realistic proportions and the true real-world colours and materials (no cartoon exaggeration, no squashed or chubby shapes, no candy colours); a clean medium dark outline (about 4 px) around the object; flat shading with 4 to 5 tones per material, light from the upper left; light texture on brick, stone, tile and wood is fine but no noise and no photo-like shading; it will be shown small (about 40 to 90 pixels wide), so keep the main masses, roof and openings clear with good light/dark contrast and leave out tiny clutter). Do not copy its buildings.
+
+Each cell holds exactly one street-life building or object of TAY NINH province (the Cao Dai Holy See and its dragon gates, Ba Den mountain with its pagoda, giant bronze Bodhisattva statue and cable car, Moc Bai border gate, Trang Bang dew-dried rice paper, shrimp salt, sugarcane and cassava fields, Dau Tieng lake), Vietnam, seen straight from the front (flat side-view elevation for a 2D side-scrolling game), standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No ground, no grass, no cast shadow, no people, nothing between cells. Vehicles and animals face RIGHT. Each must be instantly recognizable and authentic to this place, with its real signature silhouette and details. Follow each description closely and give every cell its own distinct shape: do NOT fall back on a generic orange-roofed temple look unless the description asks for it.
+Color direction for this place: Cao Dai temple colors: bright ochre-yellow and sky blue with pink and white trim, against dusty red laterite earth, sugarcane green and the dark blue-grey silhouette of Ba Den mountain.
+
+Row 1, left to right:
+1. A small charcoal grill with slices of young veal, a plate of rice paper, herbs and a dipping bowl (low: wider than tall).
+2. The thatched huts of the Central Office for South Vietnam base (low: wider than tall). REAL FAMOUS LANDMARK: draw the actual building faithfully as it looks in real life (true silhouette, proportions, materials, colors, number of floors or tiers, roof form and signature details) so Vietnamese people recognize it at first sight; do not invent, simplify into, or swap it for a generic building.
+3. A heap of freshly dug brown cassava roots on a woven mat with a hoe (low: wider than tall).
+
+Row 2, left to right:
+4. A square fishing lift net hung from crossed bamboo poles over shallow lake water, as a free-standing object with NO background and NO rectangular frame.
+5. A plate of soft rice-paper rolls with sliced boiled pork, a bunch of wild greens and a bowl of fish sauce (low: wider than tall).
+6. A simple open cattle shed with a tin roof and two young cows eating straw (low: wider than tall).
+
+Row 3, left to right:
+7. A small red two-wheel tractor ploughing reddish soil, facing right (low: wider than tall).
+8. Leave this cell completely empty magenta.
+9. Leave this cell completely empty magenta.

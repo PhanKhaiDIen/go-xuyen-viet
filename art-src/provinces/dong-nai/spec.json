@@ -1,0 +1,350 @@
+{
+ "id": "dong-nai",
+ "ground": {
+  "type": "river",
+  "water": "#5f8f86",
+  "ripple": "#8fb8ad"
+ },
+ "haze": "#dde6ea",
+ "hazeMix": 0.38,
+ "sheets": {
+  "a": [
+   3,
+   3
+  ],
+  "p1": [
+   4,
+   4
+  ],
+  "p2": [
+   4,
+   4
+  ]
+ },
+ "buildings": [
+  {
+   "id": "chom-chom",
+   "name": "Chôm chôm Long Khánh",
+   "sheet": "p1",
+   "cell": 0,
+   "row": "front",
+   "pos": 5,
+   "h": 10,
+   "w": 16
+  },
+  {
+   "id": "dai-thanh-dien",
+   "name": "Văn miếu Trấn Biên",
+   "sheet": "a",
+   "cell": 5,
+   "row": "back",
+   "pos": 5,
+   "h": 26,
+   "w": 32
+  },
+  {
+   "id": "kho-ca",
+   "name": "Khô cá Trị An",
+   "sheet": "p1",
+   "cell": 1,
+   "row": "front",
+   "pos": 6,
+   "h": 16,
+   "w": 24
+  },
+  {
+   "id": "da-buu-long",
+   "name": "Đá Bửu Long",
+   "sheet": "a",
+   "cell": 7,
+   "row": "back",
+   "pos": 7,
+   "h": 30,
+   "w": 26
+  },
+  {
+   "id": "ca-sau",
+   "name": "Cá sấu Bàu Sấu",
+   "sheet": "p1",
+   "cell": 2,
+   "row": "front",
+   "pos": 4,
+   "h": 8,
+   "w": 24
+  },
+  {
+   "id": "dinh-tan-lan",
+   "name": "Đình Tân Lân",
+   "sheet": "a",
+   "cell": 4,
+   "row": "back",
+   "pos": 4,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "long-be",
+   "name": "Lồng bè cá",
+   "sheet": "p1",
+   "cell": 3,
+   "row": "front",
+   "pos": 7,
+   "h": 12,
+   "w": 28
+  },
+  {
+   "id": "da-ba-chong",
+   "name": "Đá Ba Chồng",
+   "sheet": "a",
+   "cell": 8,
+   "row": "back",
+   "pos": 8,
+   "h": 34,
+   "w": 24
+  },
+  {
+   "id": "vooc",
+   "name": "Voọc chà vá chân đen",
+   "sheet": "p1",
+   "cell": 4,
+   "row": "front",
+   "pos": 3,
+   "h": 16,
+   "w": 16
+  },
+  {
+   "id": "thac-giang-dien",
+   "name": "Thác Giang Điền",
+   "sheet": "a",
+   "cell": 3,
+   "row": "back",
+   "pos": 3,
+   "h": 18,
+   "w": 32
+  },
+  {
+   "id": "may-bay",
+   "name": "Máy bay cất cánh",
+   "sheet": "p1",
+   "cell": 5,
+   "row": "front",
+   "pos": 8,
+   "h": 16,
+   "w": 32
+  },
+  {
+   "id": "nha-ga-san-bay",
+   "name": "Nhà ga sân bay mới",
+   "sheet": "p1",
+   "cell": 6,
+   "row": "back",
+   "pos": 9,
+   "h": 22,
+   "w": 32
+  },
+  {
+   "id": "gom-xanh-dong",
+   "name": "Gốm Biên Hòa",
+   "sheet": "p1",
+   "cell": 7,
+   "row": "front",
+   "pos": 2,
+   "h": 14,
+   "w": 18
+  },
+  {
+   "id": "nha-tho-xuan-loc",
+   "name": "Nhà thờ Chính tòa Xuân Lộc",
+   "sheet": "a",
+   "cell": 2,
+   "row": "back",
+   "pos": 2,
+   "h": 44,
+   "w": 24
+  },
+  {
+   "id": "trai-heo",
+   "name": "Trại heo",
+   "sheet": "p1",
+   "cell": 8,
+   "row": "front",
+   "pos": 9,
+   "h": 14,
+   "w": 22
+  },
+  {
+   "id": "lang-da",
+   "name": "Làng đá Bửu Long",
+   "sheet": "p1",
+   "cell": 9,
+   "row": "back",
+   "pos": 10,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "bo-tot",
+   "name": "Bò tót Cát Tiên",
+   "sheet": "p1",
+   "cell": 10,
+   "row": "front",
+   "pos": 1,
+   "h": 18,
+   "w": 26
+  },
+  {
+   "id": "thuy-dien-tri-an",
+   "name": "Thủy điện Trị An",
+   "sheet": "a",
+   "cell": 1,
+   "row": "back",
+   "pos": 1,
+   "h": 26,
+   "w": 28
+  },
+  {
+   "id": "ghe-cat",
+   "name": "Ghe chở cát",
+   "sheet": "p1",
+   "cell": 11,
+   "row": "front",
+   "pos": 10,
+   "h": 12,
+   "w": 28
+  },
+  {
+   "id": "vuon-buoi",
+   "name": "Vườn bưởi Tân Triều",
+   "sheet": "p1",
+   "cell": 12,
+   "row": "back",
+   "pos": 11,
+   "h": 26,
+   "w": 30
+  },
+  {
+   "id": "buoi",
+   "name": "Bưởi Tân Triều",
+   "sheet": "p1",
+   "cell": 13,
+   "row": "front",
+   "pos": 0,
+   "h": 12,
+   "w": 18
+  },
+  {
+   "id": "lo-gom-bien-hoa",
+   "name": "Lò gốm Biên Hòa",
+   "sheet": "p1",
+   "cell": 14,
+   "row": "back",
+   "pos": 0,
+   "h": 24,
+   "w": 30
+  },
+  {
+   "id": "nai",
+   "name": "Nai rừng",
+   "sheet": "p1",
+   "cell": 15,
+   "row": "front",
+   "pos": 11,
+   "h": 16,
+   "w": 18
+  },
+  {
+   "id": "cay-rung-cat-tien",
+   "name": "Cây cổ thụ Cát Tiên",
+   "sheet": "p2",
+   "cell": 0,
+   "row": "back",
+   "pos": 12,
+   "h": 46,
+   "w": 28
+  },
+  {
+   "id": "khue-van-cac",
+   "name": "Khuê Văn Các Trấn Biên",
+   "sheet": "a",
+   "cell": 6,
+   "row": "back",
+   "pos": 6,
+   "h": 40,
+   "w": 26
+  }
+ ],
+ "backdrop": [
+  {
+   "id": "ho-tri-an",
+   "sheet": "p2",
+   "cell": 1,
+   "h": 12,
+   "w": 46,
+   "x": 20
+  },
+  {
+   "id": "cau-ghenh",
+   "sheet": "p2",
+   "cell": 2,
+   "h": 16,
+   "w": 46,
+   "x": 58
+  },
+  {
+   "id": "nui-chua-chan",
+   "sheet": "p2",
+   "cell": 3,
+   "h": 26,
+   "w": 46,
+   "x": 95
+  },
+  {
+   "id": "rung-cat-tien",
+   "sheet": "p2",
+   "cell": 4,
+   "h": 24,
+   "w": 46,
+   "x": 132
+  },
+  {
+   "id": "song-dong-nai",
+   "sheet": "p2",
+   "cell": 5,
+   "h": 12,
+   "w": 46,
+   "x": 170
+  },
+  {
+   "id": "cu-lao-pho",
+   "sheet": "p2",
+   "cell": 6,
+   "h": 14,
+   "w": 44,
+   "x": 208
+  },
+  {
+   "id": "bien-hoa-xa",
+   "sheet": "p2",
+   "cell": 7,
+   "h": 22,
+   "w": 44,
+   "x": 245
+  },
+  {
+   "id": "dong-co-cat-tien",
+   "sheet": "p2",
+   "cell": 8,
+   "h": 12,
+   "w": 46,
+   "x": 282
+  },
+  {
+   "id": "may-dn",
+   "sheet": "p2",
+   "cell": 9,
+   "h": 12,
+   "w": 46,
+   "x": 320
+  }
+ ]
+}
