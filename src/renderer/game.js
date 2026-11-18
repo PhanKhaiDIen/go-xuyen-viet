@@ -833,6 +833,8 @@
       while (rt.smokeAcc >= 1) { rt.smokeAcc -= 1; siteSmoke(site, frac); }
     }
 
+    updateSeason(dt);
+
     for (const p of rt.particles) {
       if (p.wait > 0) { p.wait -= dt; continue; }
       p.life -= dt;
@@ -859,7 +861,8 @@
       const awake = rt.vill.filter((v) => v.state !== 'sleep');
       if (awake.length) {
         const h = new Date().getHours();
-        const lines = idle < 2.5 ? LINES_WORK : h >= 22 || h < 5 ? LINES_NIGHT : LINES_IDLE;
+        const sn = season();
+        const lines = sn && Math.random() < 0.5 ? seasonLines(sn) : idle < 2.5 ? LINES_WORK : h >= 22 || h < 5 ? LINES_NIGHT : LINES_IDLE;
         say(pick(awake), pick(lines), 3500);
       }
     }
@@ -1035,6 +1038,7 @@
       if (!viewing() && site.slot != null && SLOT_POS[site.slot].row === row) drawSite(ctx, site, frac, env);
     }
 
+    drawSeason(t, env);
     for (const dcr of S.decor) DECOR[dcr.id](ctx, dcr.x, GY, t, env);
     S.chests.forEach((c) => drawChest(ctx, c.x, GY, t + c.x, c.rare));
     for (const p of rt.pets) PETS[p.id](ctx, Math.round(p.x), GY, p.dir, t);
@@ -1064,6 +1068,135 @@
     R(ctx, cx - 10, base - h - 7, Math.round(20 * frac), 2, '#ffd84a');
   }
 
+  // ---------------- TRANG TRÍ THEO MÙA (vẽ bằng code, chỉ runtime; không đổi save ngoài `seasonSeen`) ----------------
+  // App không tính lịch âm → tra bảng ngày DƯƠNG của mùng 1 Tết và rằm tháng 8 (giờ Việt Nam). Hết bảng thì thêm năm.
+  const TET_DAY = { 2026: '02-17', 2027: '02-06', 2028: '01-26', 2029: '02-13', 2030: '02-02', 2031: '01-23', 2032: '02-11', 2033: '01-31', 2034: '02-19', 2035: '02-08' };
+  const RAM_T8 = { 2026: '09-25', 2027: '09-15', 2028: '10-03', 2029: '09-22', 2030: '09-12', 2031: '10-01', 2032: '09-19', 2033: '09-08', 2034: '09-27', 2035: '09-16' };
+  const NORTH = new Set(['db', 'tb', 'dbsh', 'btb']); // miền chơi đào; còn lại chơi mai
+  const SEASON_NAME = { tet: 'Tết Nguyên đán', trungthu: 'Tết Trung thu', le: 'Ngày lễ' };
+  function seasonOf(d) {
+    const y = d.getFullYear(), md = (d.getMonth() + 1) * 100 + d.getDate();
+    // số ngày CÒN LẠI tới ngày lễ (âm = đã qua)
+    const left = (mmdd) => (mmdd ? Math.round((new Date(y, +mmdd.slice(0, 2) - 1, +mmdd.slice(3)) - new Date(y, d.getMonth(), d.getDate())) / 864e5) : 99);
+    const t = left(TET_DAY[y]);
+    if (t <= 10 && t >= -7) return { id: 'tet', fw: t <= 1 && t >= -2 }; // 23 tháng Chạp → mùng 8; pháo hoa giao thừa → mùng 3
+    if (md === 430 || md === 501) return { id: 'le', what: '30/4', fw: md === 430 };
+    if (md >= 901 && md <= 903) return { id: 'le', what: '2/9', fw: md === 902 };
+    const m = left(RAM_T8[y]);
+    if (m <= 7 && m >= -1) return { id: 'trungthu' };
+    return null;
+  }
+  const seasonCache = { day: '', v: null };
+  function season() {
+    if (rt.seasonForce !== undefined) return rt.seasonForce;
+    const day = today();
+    if (seasonCache.day !== day) { seasonCache.day = day; seasonCache.v = seasonOf(new Date()); }
+    return seasonCache.v;
+  }
+  // thử: setSeason('tet' | 'trungthu' | 'le' | 'none'); setSeason() = theo lịch thật
+  function setSeason(id) {
+    rt.seasonForce = id === undefined ? undefined : SEASON_NAME[id] ? { id, what: '2/9', fw: id !== 'trungthu', test: true } : null;
+    rt.particles = rt.particles.filter((q) => q.type !== 'petal' && q.type !== 'fw');
+  }
+  const isNorth = () => { const pv = PV.BY_ID[viewProv() || S.journey.cur]; return !!pv && NORTH.has(pv.region); };
+  function seasonLines(sn) {
+    if (sn.id === 'tet') return ['Chúc mừng năm mới!', 'Năm mới gõ phím ra tiền nha!', isNorth() ? 'Nhà mình gói bánh chưng chưa?' : 'Nhà mình gói bánh tét chưa?', isNorth() ? 'Đào năm nay nở đẹp ghê!' : 'Mai năm nay nở đúng mùng Một!', 'Lì xì đâu, lì xì đâu?'];
+    if (sn.id === 'trungthu') return ['Rước đèn ông sao thôi!', 'Bánh trung thu nhân gì ngon nhất?', 'Trăng rằm tháng Tám sáng quá!', 'Tối nay phá cỗ nha!'];
+    return sn.what === '30/4' ? ['Mừng ngày thống nhất 30/4!', 'Nghỉ lễ rồi mà vẫn gõ hả?', 'Cờ treo khắp làng rồi!'] : ['Mừng Quốc khánh 2/9!', 'Nghỉ lễ rồi mà vẫn gõ hả?', 'Cờ treo khắp làng rồi!'];
+  }
+  // cọc treo đồ: 4 khe giữa các ô hàng trước
+  const POLE_X = [1, 4, 7, 10].map((i) => Math.round((slotX(i) + slotX(i + 1)) / 2));
+  const FW_C = ['#ff5a5a', '#ffd84a', '#7ee081', '#6fc3ff', '#ff9ec0', '#ffffff'];
+  function updateSeason(dt) {
+    const sn = season();
+    if (!sn || rt.train || rt.mini) return;
+    if (!sn.test && S.journey.cur) {
+      const key = sn.id + (sn.what || '') + '-' + new Date().getFullYear();
+      if (S.seasonSeen !== key) {
+        S.seasonSeen = key; dirty = true;
+        const sub = sn.id === 'tet' ? `Làng đã bày ${isNorth() ? 'đào' : 'mai'} và treo đèn lồng đỏ`
+          : sn.id === 'trungthu' ? 'Làng treo đèn ông sao, tối có trăng rằm' : `Làng treo cờ mừng ${sn.what}`;
+        toast({ title: sn.id === 'le' ? `Mừng ngày lễ ${sn.what}!` : `${SEASON_NAME[sn.id]} tới rồi!`, sub, color: '#e8b04a' });
+      }
+    }
+    if (sn.id === 'tet') {
+      rt.petalAcc = (rt.petalAcc || 0) + dt * 4;
+      const cs = isNorth() ? ['#ff9ec0', '#ffd0e0', '#ff7fae'] : ['#ffd84a', '#fff0a0', '#f5b82e'];
+      while (rt.petalAcc >= 1) {
+        rt.petalAcc -= 1;
+        rt.particles.push({ type: 'petal', x: rand(0, W + 20), y: -4, vx: rand(-7, 1), vy: rand(7, 13), g: 0, life: 7, max: 3, c: pick(cs) });
+      }
+    }
+    const hr = new Date().getHours();
+    if (sn.fw && (sn.test || hr >= 18 || hr < 6)) {
+      rt.fwNext = (rt.fwNext == null ? 1 : rt.fwNext) - dt;
+      if (rt.fwNext <= 0) {
+        rt.fwNext = rand(2.5, 6);
+        const x = rand(30, W - 30), y = rand(5, 20), c = pick(FW_C);
+        for (let i = 0; i < 22; i++) {
+          const a = (i / 22) * Math.PI * 2, sp = rand(16, 32);
+          rt.particles.push({ type: 'fw', x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.8, g: 20, drag: 1.6, life: rand(0.7, 1.1), max: 1.1, c: i % 5 ? c : '#ffffff' });
+        }
+      }
+    }
+  }
+  function drawLantern(x, y, body, lt, sway) {
+    R(ctx, x, y, 1, 2, '#3a2a1a');                       // dây
+    R(ctx, x - 1, y + 2, 3, 1, '#ffd84a');               // nắp
+    R(ctx, x - 1, y + 3, 3, 3, body); R(ctx, x - 1, y + 3, 1, 3, lt);
+    R(ctx, x - 1, y + 6, 3, 1, '#ffd84a');
+    R(ctx, x + sway, y + 7, 1, 2, '#ffd84a');            // tua
+  }
+  // chậu đào (hồng) / mai (vàng) cao ~16 px
+  const BLOSSOM = [[-4, -9], [-3, -11], [-2, -13], [-1, -10], [0, -15], [1, -12], [2, -14], [3, -10], [4, -12], [-5, -12], [5, -9], [0, -11], [-2, -8], [3, -7], [1, -16], [-3, -14]];
+  function drawBlossomTree(x, north) {
+    const a = north ? '#ff9ec0' : '#ffd84a', b = north ? '#ffd0e0' : '#fff0a0';
+    R(ctx, x - 3, GY - 4, 7, 4, '#b5523b'); R(ctx, x - 4, GY - 4, 9, 1, '#d77a5c'); R(ctx, x - 3, GY - 1, 7, 1, '#8e3d2c');
+    R(ctx, x, GY - 10, 1, 6, '#5a3a22');
+    for (const [dx, dy] of [[-1, -9], [-2, -10], [-3, -11], [1, -10], [2, -11], [3, -12], [0, -12], [0, -13], [-1, -13], [1, -14]]) R(ctx, x + dx, GY + dy + 1, 1, 1, '#5a3a22');
+    BLOSSOM.forEach(([dx, dy], i) => R(ctx, x + dx, GY + dy, 1, 1, i % 3 ? a : b));
+  }
+  const STAR = ['...#...', '..###..', '#######', '.#####.', '..###..', '.##.##.', '##...##'];
+  function drawSeason(t, env) {
+    const sn = season();
+    if (!sn) return;
+    const sway = Math.floor(t * 1.5) % 2 ? 0 : -1;
+    if (sn.id === 'tet') {
+      const north = isNorth();
+      drawBlossomTree(7, north); drawBlossomTree(W - 8, north);
+      for (const x of POLE_X) {
+        R(ctx, x, GY - 17, 1, 17, '#6b4a2b'); R(ctx, x - 3, GY - 17, 7, 1, '#6b4a2b');
+        drawLantern(x - 3, GY - 16, '#d8322b', '#ff7a6a', sway);
+        drawLantern(x + 3, GY - 16, '#d8322b', '#ff7a6a', sway ? 0 : 1);
+      }
+    } else if (sn.id === 'trungthu') {
+      const cols = [['#e8452f', '#ff8a6a'], ['#3fae6a', '#8fe0a8'], ['#3f8fd8', '#9ed4ff'], ['#e86aa8', '#ffb0d4']];
+      POLE_X.forEach((x, i) => {
+        R(ctx, x, GY - 18, 1, 18, '#6b4a2b'); R(ctx, x - 3, GY - 18, 7, 1, '#6b4a2b');
+        // đèn ông sao bên trái, đèn lồng màu bên phải
+        const sx = x - 6, sy = GY - 15 + (sway ? 0 : 1);
+        R(ctx, x - 3, GY - 17, 1, sy - (GY - 17), '#3a2a1a');
+        STAR.forEach((row, ry) => [...row].forEach((ch, rx) => { if (ch === '#') R(ctx, sx + rx, sy + ry, 1, 1, '#ffd84a'); }));
+        R(ctx, sx + 3, sy + 3, 1, 1, '#e8452f');
+        if (env.night && env.blink) { ctx.globalAlpha = 0.35; R(ctx, sx - 1, sy - 1, 9, 9, '#fff3b0'); ctx.globalAlpha = 1; }
+        const c = cols[i % cols.length];
+        drawLantern(x + 3, GY - 17, c[0], c[1], sway);
+      });
+      if (env.night) {
+        const mx = W - 24, my = 4;
+        [3, 5, 7, 7, 7, 5, 3].forEach((w, r) => R(ctx, mx + (7 - w) / 2, my + r, w, 1, '#fff3b0'));
+        R(ctx, mx + 2, my + 2, 2, 1, '#e6d48a'); R(ctx, mx + 4, my + 4, 1, 1, '#e6d48a');
+      }
+    } else {
+      const wave = Math.floor(t * 3) % 2;
+      for (const x of POLE_X) {
+        R(ctx, x, GY - 20, 1, 20, '#c9c9c9'); R(ctx, x, GY - 21, 1, 1, '#ffd84a');
+        R(ctx, x + 1, GY - 20, 4, 5, '#da251d'); R(ctx, x + 5, GY - 20 + wave, 4, 5, '#da251d');
+        R(ctx, x + 4, GY - 19 + (wave ? 0 : 0), 1, 3, '#ffd84a'); R(ctx, x + 3, GY - 18, 3, 1, '#ffd84a');
+      }
+    }
+  }
+
   function drawParticles() {
     for (const p of rt.particles) {
       if (p.wait > 0) continue;
@@ -1087,7 +1220,7 @@
       if (p.type === 'debris') { R(ctx, p.x, p.y - 1, 2, 1, p.c); continue; }
       if (p.type === 'z') {
         R(ctx, p.x, p.y, 3, 1, p.c); R(ctx, p.x + 1, p.y + 1, 1, 1, p.c); R(ctx, p.x, p.y + 2, 3, 1, p.c);
-      } else R(ctx, p.x, p.y, p.type === 'confetti' ? 2 : 1, 1, p.c);
+      } else R(ctx, p.x, p.y, p.type === 'confetti' || p.type === 'petal' ? 2 : 1, 1, p.c);
     }
     ctx.globalAlpha = 1;
   }
@@ -1439,6 +1572,7 @@
 
     const params = new URLSearchParams(location.search);
     if (params.has('xem') && S.journey.cur) openPreviewList();
+    if (params.has('mua')) setSeason(params.get('mua')); // ?mua=tet | trungthu | le: xem thử trang trí theo mùa
     const demo = Number(params.get('demo')) || 0;
     if (demo) setInterval(() => keyIn(Math.max(1, Math.round(demo / 10))), 100);
 
@@ -1447,7 +1581,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, openHomePick, openJourney, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, setSeason, season, seasonOf, openHomePick, openJourney, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
