@@ -7,201 +7,201 @@
    46,
    92
   ],
-  "ha-giang/cho-ngua": [
+  "ha-giang/hem-tu-san": [
    48,
    0,
-   54,
-   76
+   70,
+   54
   ],
   "ha-giang/bg-nui-tai-meo": [
-   104,
+   120,
    0,
    126,
    52
   ],
-  "ha-giang/deo-ma-pi-leng": [
-   232,
+  "ha-giang/ma-pi-leng": [
+   248,
    0,
    76,
    50
   ],
-  "ha-giang/truong-vung-cao": [
-   310,
+  "ha-giang/cho-dong-van": [
+   326,
    0,
    76,
    50
-  ],
-  "ha-giang/ruou-ngo": [
-   388,
-   0,
-   70,
-   48
-  ],
-  "ha-giang/homestay": [
-   0,
-   94,
-   70,
-   48
   ],
   "ha-giang/kho-ngo": [
-   72,
-   94,
+   404,
+   0,
    56,
    46
   ],
+  "ha-giang/nha-cua-pao": [
+   0,
+   94,
+   76,
+   46
+  ],
   "ha-giang/nha-trinh-tuong": [
-   130,
+   78,
    94,
    76,
    44
   ],
   "ha-giang/det-lanh": [
-   208,
+   156,
    94,
    76,
    42
   ],
+  "ha-giang/tuong-dai-tnxp": [
+   234,
+   94,
+   60,
+   42
+  ],
   "ha-giang/vuong": [
-   286,
+   296,
    94,
    80,
    42
   ],
   "ha-giang/bg-deo-xa": [
-   368,
+   378,
    94,
    98,
    40
   ],
   "ha-giang/nui-doi-quan-ba": [
    0,
-   144,
+   142,
    80,
    38
   ],
   "ha-giang/khen": [
    82,
-   144,
+   142,
    32,
    36
   ],
   "ha-giang/bg-nho-que": [
    116,
-   144,
+   142,
    94,
    36
   ],
   "ha-giang/bg-ban-xa": [
    212,
-   144,
+   142,
    90,
    34
   ],
   "ha-giang/xe-may-co": [
    304,
-   144,
+   142,
    50,
    32
   ],
   "ha-giang/doi-tam-giac-mach": [
    356,
-   144,
+   142,
    80,
    32
   ],
-  "ha-giang/ngua-tho": [
+  "ha-giang/moc-km0": [
    438,
-   144,
+   142,
+   36,
+   32
+  ],
+  "ha-giang/ngua-tho": [
+   0,
+   182,
    42,
    32
   ],
   "ha-giang/vay-xoe": [
-   0,
-   184,
+   44,
+   182,
    52,
    32
   ],
   "ha-giang/cho-phien": [
-   54,
-   184,
+   98,
+   182,
    60,
    32
   ],
   "ha-giang/bg-ruong-ngo": [
-   116,
-   184,
+   160,
+   182,
    70,
    32
   ],
-  "ha-giang/thang-co": [
-   188,
-   184,
-   52,
-   30
-  ],
   "ha-giang/bo-vang": [
-   242,
-   184,
+   232,
+   182,
    44,
    28
   ],
   "ha-giang/banh-tam-giac": [
-   288,
-   184,
+   278,
+   182,
    46,
    28
   ],
   "ha-giang/gui-ngo": [
-   336,
-   184,
+   326,
+   182,
    26,
    28
   ],
   "ha-giang/bg-may-nui": [
-   364,
-   184,
+   354,
+   182,
    84,
    28
   ],
   "ha-giang/bg-nui-doi": [
    0,
-   218,
+   216,
    100,
    26
   ],
   "ha-giang/bg-cot-co-xa": [
    102,
-   218,
+   216,
    56,
    26
   ],
   "ha-giang/de-nui": [
    160,
-   218,
+   216,
    44,
    24
   ],
   "ha-giang/cu-ngo": [
    206,
-   218,
+   216,
    30,
    24
   ],
   "ha-giang/bg-hoa-xa": [
    238,
-   218,
+   216,
    74,
    24
   ],
   "ha-giang/rao-da": [
    314,
-   218,
+   216,
    52,
    20
   ],
   "ha-giang/pho-co-dong-van": [
    368,
-   218,
+   216,
    80,
    18
   ]
@@ -214,7 +214,7 @@
    "pos": 11
   },
   {
-   "key": "ha-giang/deo-ma-pi-leng",
+   "key": "ha-giang/ma-pi-leng",
    "name": "Đèo Mã Pí Lèng",
    "row": "back",
    "pos": 3
@@ -235,7 +235,7 @@
    "key": "ha-giang/banh-tam-giac",
    "name": "Bánh tam giác mạch",
    "row": "front",
-   "pos": 9
+   "pos": 10
   },
   {
    "key": "ha-giang/det-lanh",
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "ha-giang/truong-vung-cao",
-   "name": "Trường vùng cao",
+   "key": "ha-giang/tuong-dai-tnxp",
+   "name": "Tượng đài TNXP mở đường Hạnh Phúc",
    "row": "back",
    "pos": 8
   },
@@ -280,14 +280,14 @@
    "pos": 9
   },
   {
-   "key": "ha-giang/thang-co",
-   "name": "Chảo thắng cố",
+   "key": "ha-giang/moc-km0",
+   "name": "Mốc Km0 Hà Giang",
    "row": "front",
    "pos": 2
   },
   {
-   "key": "ha-giang/ruou-ngo",
-   "name": "Lò rượu ngô",
+   "key": "ha-giang/cho-dong-van",
+   "name": "Chợ cổ Đồng Văn",
    "row": "back",
    "pos": 2
   },
@@ -298,8 +298,8 @@
    "pos": 4
   },
   {
-   "key": "ha-giang/cho-ngua",
-   "name": "Chòi ngắm cảnh đèo",
+   "key": "ha-giang/hem-tu-san",
+   "name": "Hẻm Tu Sản",
    "row": "back",
    "pos": 10
   },
@@ -319,11 +319,11 @@
    "key": "ha-giang/vay-xoe",
    "name": "Váy xòe phơi",
    "row": "front",
-   "pos": 10
+   "pos": 9
   },
   {
-   "key": "ha-giang/homestay",
-   "name": "Homestay đá",
+   "key": "ha-giang/nha-cua-pao",
+   "name": "Nhà của Pao",
    "row": "back",
    "pos": 11
   },

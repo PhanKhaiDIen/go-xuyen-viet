@@ -1,207 +1,207 @@
 {
  "img": "art/dien-bien.png",
  "frames": {
-  "dien-bien/thap-dieu-khien": [
+  "dien-bien/dai-khong-luu": [
    0,
    0,
-   44,
+   42,
    90
   ],
+  "dien-bien/thap-muong-luan": [
+   44,
+   0,
+   50,
+   80
+  ],
   "dien-bien/cay-hoa-ban": [
-   46,
+   96,
    0,
    60,
    72
   ],
   "dien-bien/tuong-dai-dbp": [
-   108,
+   158,
    0,
    60,
    68
   ],
-  "dien-bien/nha-may-xi-mang": [
-   170,
+  "dien-bien/muong-phang": [
+   220,
    0,
-   66,
-   54
+   70,
+   46
   ],
-  "dien-bien/hang-dong": [
-   238,
+  "dien-bien/doi-a1": [
+   292,
    0,
    76,
    46
   ],
-  "dien-bien/vuon-mac-ca": [
-   316,
+  "dien-bien/nghia-trang-a1": [
+   370,
    0,
+   66,
+   44
+  ],
+  "dien-bien/vuon-mac-ca": [
+   0,
+   92,
    76,
    44
   ],
   "dien-bien/bg-deo-pha-din": [
-   394,
-   0,
+   78,
+   92,
    116,
    44
   ],
-  "dien-bien/doi-xe-tang": [
-   0,
+  "dien-bien/tuong-dai-keo-phao": [
+   196,
    92,
    76,
    42
   ],
-  "dien-bien/ruong-muong-thanh": [
-   78,
+  "dien-bien/canh-dong-mt": [
+   274,
    92,
-   80,
-   38
+   76,
+   36
   ],
   "dien-bien/khung-cui-thai": [
-   160,
+   352,
    92,
    48,
    36
   ],
   "dien-bien/bg-doi-a1-xa": [
-   210,
+   402,
    92,
    96,
    36
   ],
-  "dien-bien/lan-trai": [
-   308,
-   92,
-   76,
-   34
-  ],
   "dien-bien/bao-tang-dbp": [
-   386,
-   92,
+   0,
+   138,
    80,
    32
   ],
   "dien-bien/san-phoi-lua": [
-   0,
-   136,
+   82,
+   138,
    80,
    32
   ],
   "dien-bien/xe-dap-tho": [
-   82,
-   136,
+   164,
+   138,
    50,
    32
   ],
   "dien-bien/bg-long-chao": [
-   134,
-   136,
+   216,
+   138,
    126,
    32
   ],
   "dien-bien/bg-ban-thai": [
-   262,
-   136,
+   344,
+   138,
    100,
    30
   ],
-  "dien-bien/khan-pieu": [
-   364,
-   136,
-   46,
-   28
-  ],
   "dien-bien/mu-coi": [
-   412,
-   136,
+   446,
+   138,
    50,
    28
   ],
   "dien-bien/quang-ganh": [
    0,
-   170,
+   172,
    50,
    28
   ],
   "dien-bien/gao-dien-bien": [
    52,
-   170,
+   172,
    46,
    28
   ],
   "dien-bien/thit-nuong": [
    100,
-   170,
+   172,
    46,
    28
   ],
   "dien-bien/phao-co": [
    148,
-   170,
+   172,
    60,
    28
   ],
   "dien-bien/bg-rung-ban": [
    210,
-   170,
+   172,
    100,
    28
   ],
   "dien-bien/mac-khen": [
    312,
-   170,
+   172,
    40,
    24
   ],
   "dien-bien/hang-rao-thep-gai": [
    354,
-   170,
+   172,
    56,
    24
   ],
   "dien-bien/bg-may-db": [
    412,
-   170,
+   172,
    74,
    24
   ],
   "dien-bien/com-lam": [
    0,
-   200,
+   202,
    50,
    22
   ],
   "dien-bien/ham-de-castries": [
    52,
-   200,
+   202,
    80,
    22
   ],
   "dien-bien/ga-den": [
    134,
-   200,
+   202,
    46,
    20
   ],
   "dien-bien/bg-ruong-xa-db": [
    182,
-   200,
+   202,
    86,
    20
   ],
   "dien-bien/bg-doi-tron": [
    270,
-   200,
+   202,
    90,
    20
   ],
   "dien-bien/bg-song-nam-rom": [
    362,
-   200,
+   202,
    72,
    20
   ],
   "dien-bien/cau-muong-thanh": [
    0,
-   224,
+   226,
    80,
    16
   ]
@@ -220,13 +220,13 @@
    "pos": 5
   },
   {
-   "key": "dien-bien/khan-pieu",
-   "name": "Khăn piêu",
+   "key": "dien-bien/nghia-trang-a1",
+   "name": "Nghĩa trang liệt sĩ A1",
    "row": "front",
-   "pos": 6
+   "pos": 8
   },
   {
-   "key": "dien-bien/ruong-muong-thanh",
+   "key": "dien-bien/canh-dong-mt",
    "name": "Cánh đồng Mường Thanh",
    "row": "back",
    "pos": 7
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "dien-bien/lan-trai",
-   "name": "Lán trại bộ đội",
+   "key": "dien-bien/muong-phang",
+   "name": "Sở chỉ huy Mường Phăng",
    "row": "back",
    "pos": 4
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "dien-bien/thap-dieu-khien",
-   "name": "Đài kiểm soát sân bay",
+   "key": "dien-bien/dai-khong-luu",
+   "name": "Đài kiểm soát không lưu Điện Biên",
    "row": "back",
    "pos": 8
   },
@@ -271,11 +271,11 @@
    "key": "dien-bien/mac-khen",
    "name": "Mắc khén",
    "row": "front",
-   "pos": 8
+   "pos": 9
   },
   {
-   "key": "dien-bien/hang-dong",
-   "name": "Cửa hang",
+   "key": "dien-bien/thap-muong-luan",
+   "name": "Tháp Mường Luân",
    "row": "back",
    "pos": 9
   },
@@ -289,17 +289,17 @@
    "key": "dien-bien/san-phoi-lua",
    "name": "Sân phơi lúa",
    "row": "back",
-   "pos": 2
+   "pos": 12
   },
   {
    "key": "dien-bien/thit-nuong",
    "name": "Thịt nướng mắc khén",
    "row": "front",
-   "pos": 9
+   "pos": 6
   },
   {
-   "key": "dien-bien/nha-may-xi-mang",
-   "name": "Nhà máy xi măng",
+   "key": "dien-bien/tuong-dai-keo-phao",
+   "name": "Tượng đài kéo pháo",
    "row": "back",
    "pos": 10
   },
@@ -346,10 +346,10 @@
    "pos": 11
   },
   {
-   "key": "dien-bien/doi-xe-tang",
-   "name": "Đồi xe tăng",
+   "key": "dien-bien/doi-a1",
+   "name": "Đồi A1",
    "row": "back",
-   "pos": 12
+   "pos": 2
   },
   {
    "key": "dien-bien/tuong-dai-dbp",
