@@ -64,8 +64,8 @@ LANDMARKS = [
      " between red pillars, a low grey-brown tiled roof whose ridge and eaves are crowded with rows of small intricate"
      " grey-green ceramic figures of people, dragons and houses; leave out the trees and pot plants"),
     ("da-buu-long", "File:Bửu Long, Bien Hoa, Dong Nai, Vietnam - panoramio (6).jpg",
-     "the Buu Long rocks: a cluster of jagged grey-brown stone pinnacles of different heights rising straight out of a"
-     " calm green lake, small shrubs growing on their tops, as a free-standing rock group with a little water at the base"),
+     "the Buu Long rocks (as in the photo): a steep grey-brown rocky cliff with jagged ledges and green shrubs on top,"
+     " rising from the edge of a calm green lake, as a free-standing rock piece with a little water at the base"),
     ("da-ba-chong", "File:Đá ba chồng - panoramio (1).jpg",
      "the Ba Chong rocks of Dinh Quan: three huge rounded grey granite boulders with dark streaks stacked one on top of"
      " another on a wide rocky base, the top boulder balanced at a tilt as if it could roll off; a few shrubs at the base"),
@@ -77,9 +77,8 @@ LANDMARKS = [
      "the Giang Dien waterfall: a wide low waterfall where many small white cascades pour side by side over a long dark"
      " rocky ledge into a shallow pool full of black boulders, a few green bushes at both ends; as a free-standing piece"),
     ("thuy-dien-tri-an", "File:Tri An Hydroelectric Dam.jpg",
-     "the Tri An hydropower dam intake: a sloping grey concrete dam face with a row of intake gates, and on top a tall"
-     " square concrete gantry frame on four legs carrying a white machinery cabin with a blue band, plus a small white"
-     " control house beside it"),
+     "the Tri An hydropower spillway (as in the photo): a long grey concrete spillway with a row of gates releasing"
+     " white foaming water, and on top orange steel gantry crane frames with a white cabin bearing a small blue logo"),
 ]
 
 NOTES = (
@@ -93,3 +92,5 @@ NOTES = (
 )
 
 NOTES += " | 18/11: san bay Long Thanh chi co anh flycam luc dang xay -> nha ga san bay khong ten"
+
+NOTES += " | 18/11: da-buu-long, thuy-dien-tri-an dung anh bao (mo ta sua theo anh); dinh-tan-lan, nha-tho-xuan-loc cho anh Commons"

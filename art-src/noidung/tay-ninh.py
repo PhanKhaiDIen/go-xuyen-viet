@@ -98,3 +98,5 @@ NOTES = (
 )
 
 NOTES += " | 18/11: bo bao-tang-ba-den (anh trong nhu chua, khong xac nhan duoc la bao tang) -> tram dung chan khong ten"
+
+NOTES += " | 18/11: bieu-tuong-moc-bai, cho-long-hoa chi co anh Commons (dang bi chan) -> cho"
