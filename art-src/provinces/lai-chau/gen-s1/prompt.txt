@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of LAI CHAU province (high northwest border mountains, Tam Duong Shan tea, Sin Ho plateau, Lu, Giay and Mang people, Na river), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Tac Tinh waterfall: a very tall thin white waterfall streaming down a steep dark mountain cliff, splitting into strands near the bottom, green bushes on the cliff (tall: clearly taller than wide).
+2. The landmark in attached image 3: the old Hang Tom suspension bridge: a long cable suspension bridge with two dark red steel A-shaped towers and a thin deck hung on many vertical cables, a strip of green river below (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the Le Loi stele pavilion: a small open square pavilion with four dark red wooden columns and a curved brown-tiled roof with upturned corners, sheltering a grey stone stele (blank), stone lions at its steps (tall: clearly taller than wide).
+4. The landmark in attached image 5: the Rong May glass bridge: a tall slim steel-and-glass elevator tower rising up a rocky mountainside, with a glass-floored walkway jutting out horizontally from its top over the drop (tall: clearly taller than wide).

@@ -7,201 +7,201 @@
    50,
    60
   ],
-  "dak-nong/rung-tre": [
+  "dak-nong/thac-dak-glun": [
    52,
    0,
-   60,
-   56
+   66,
+   58
   ],
-  "dak-nong/vuon-tieu": [
-   114,
+  "dak-nong/thien-vien-dao-nguyen": [
+   120,
    0,
-   56,
+   70,
    52
   ],
-  "dak-nong/vuon-macca": [
-   172,
+  "dak-nong/hang-chu-bluk": [
+   192,
    0,
-   66,
+   76,
+   52
+  ],
+  "dak-nong/tuong-dai-ntrang-long": [
+   270,
+   0,
+   70,
    50
   ],
   "dak-nong/nha-mnong": [
-   240,
+   342,
    0,
    80,
    48
   ],
-  "dak-nong/nha-may-alumin": [
-   322,
+  "dak-nong/chua-phap-hoa": [
+   424,
    0,
    76,
    48
   ],
   "dak-nong/vuon-sau-rieng": [
-   400,
    0,
+   62,
    66,
    46
   ],
-  "dak-nong/xuong-hat-dieu": [
-   0,
+  "dak-nong/ho-ta-dung": [
+   68,
    62,
    76,
    44
   ],
-  "dak-nong/hang-nui-lua": [
-   78,
+  "dak-nong/thac-lieng-nung": [
+   146,
    62,
-   76,
+   60,
    42
   ],
-  "dak-nong/mo-bo-xit": [
-   156,
+  "dak-nong/nui-lua-nam-kar": [
+   208,
    62,
-   80,
+   76,
    40
   ],
   "dak-nong/bg-thac-xa": [
-   238,
+   286,
    62,
    98,
    40
   ],
-  "dak-nong/tram-dia-chat": [
-   338,
+  "dak-nong/nha-nguc-dak-mil": [
+   386,
    62,
    70,
-   38
-  ],
-  "dak-nong/lo-say-tieu": [
-   410,
-   62,
-   78,
    36
   ],
   "dak-nong/dray-sap": [
    0,
-   108,
+   110,
    86,
    36
   ],
   "dak-nong/bg-rung-nui-lua": [
    88,
-   108,
+   110,
    116,
    36
   ],
   "dak-nong/bg-nui-nam-nung": [
    206,
-   108,
+   110,
    116,
    36
   ],
-  "dak-nong/bg-gia-nghia": [
+  "dak-nong/thac-gia-long": [
    324,
-   108,
+   110,
+   76,
+   34
+  ],
+  "dak-nong/bg-gia-nghia": [
+   402,
+   110,
    100,
    32
   ],
   "dak-nong/xe-ben": [
-   426,
-   108,
+   0,
+   148,
    48,
    28
   ],
   "dak-nong/gui-ong": [
-   476,
-   108,
+   50,
+   148,
    24,
    28
   ],
   "dak-nong/xe-may-tieu": [
-   0,
-   146,
+   76,
+   148,
    42,
    28
   ],
   "dak-nong/bg-ho-ta-dung": [
-   44,
-   146,
+   120,
+   148,
    90,
    28
   ],
   "dak-nong/bg-doi-dat-do": [
-   136,
-   146,
+   212,
+   148,
    84,
    28
   ],
   "dak-nong/tho-cam-mnong": [
-   222,
-   146,
+   298,
+   148,
    50,
    24
   ],
   "dak-nong/canh-thut": [
-   274,
-   146,
+   350,
+   148,
    14,
    24
   ],
   "dak-nong/da-bazan": [
-   290,
-   146,
-   46,
-   24
-  ],
-  "dak-nong/thung-ong": [
-   338,
-   146,
+   366,
+   148,
    46,
    24
   ],
   "dak-nong/sau-rieng": [
-   386,
-   146,
+   414,
+   148,
    34,
    24
   ],
   "dak-nong/bg-song-serepok-dn": [
-   422,
-   146,
+   0,
+   178,
    78,
    24
   ],
   "dak-nong/bg-may-dn": [
-   0,
-   176,
+   80,
+   178,
    100,
    24
   ],
   "dak-nong/bg-cot-dien": [
-   102,
-   176,
+   182,
+   178,
    76,
    24
   ],
   "dak-nong/dan-da": [
-   180,
-   176,
+   260,
+   178,
    44,
    20
   ],
   "dak-nong/ca-lang": [
-   226,
-   176,
+   306,
+   178,
    48,
    20
   ],
   "dak-nong/macca": [
-   276,
-   176,
+   356,
+   178,
    34,
    20
   ],
   "dak-nong/tieu-den": [
-   312,
-   176,
+   392,
+   178,
    32,
    20
   ]
@@ -226,8 +226,8 @@
    "pos": 6
   },
   {
-   "key": "dak-nong/vuon-macca",
-   "name": "Vườn mắc-ca",
+   "key": "dak-nong/thac-dak-glun",
+   "name": "Thác Đắk G'lun",
    "row": "back",
    "pos": 7
   },
@@ -247,11 +247,11 @@
    "key": "dak-nong/dan-da",
    "name": "Đàn đá",
    "row": "front",
-   "pos": 7
+   "pos": 8
   },
   {
-   "key": "dak-nong/xuong-hat-dieu",
-   "name": "Xưởng hạt điều",
+   "key": "dak-nong/thien-vien-dao-nguyen",
+   "name": "Thiền viện Trúc Lâm Đạo Nguyên",
    "row": "back",
    "pos": 8
   },
@@ -262,20 +262,20 @@
    "pos": 3
   },
   {
-   "key": "dak-nong/vuon-tieu",
-   "name": "Vườn tiêu",
+   "key": "dak-nong/thac-lieng-nung",
+   "name": "Thác Liêng Nung",
    "row": "back",
    "pos": 3
   },
   {
-   "key": "dak-nong/thung-ong",
-   "name": "Thùng ong",
+   "key": "dak-nong/nha-nguc-dak-mil",
+   "name": "Nhà ngục Đắk Mil",
    "row": "front",
-   "pos": 8
+   "pos": 7
   },
   {
-   "key": "dak-nong/lo-say-tieu",
-   "name": "Sân phơi tiêu",
+   "key": "dak-nong/thac-gia-long",
+   "name": "Thác Gia Long",
    "row": "back",
    "pos": 9
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "dak-nong/hang-nui-lua",
-   "name": "Hang núi lửa",
+   "key": "dak-nong/hang-chu-bluk",
+   "name": "Hang núi lửa Chư Bluk",
    "row": "back",
    "pos": 2
   },
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "dak-nong/tram-dia-chat",
-   "name": "Trạm công viên địa chất",
+   "key": "dak-nong/nui-lua-nam-kar",
+   "name": "Núi lửa Nâm Kar",
    "row": "back",
    "pos": 10
   },
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "dak-nong/mo-bo-xit",
-   "name": "Mỏ bô-xít",
+   "key": "dak-nong/ho-ta-dung",
+   "name": "Hồ Tà Đùng",
    "row": "back",
    "pos": 1
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "dak-nong/rung-tre",
-   "name": "Rừng tre nứa",
+   "key": "dak-nong/chua-phap-hoa",
+   "name": "Chùa Pháp Hoa",
    "row": "back",
    "pos": 11
   },
@@ -334,8 +334,8 @@
    "pos": 0
   },
   {
-   "key": "dak-nong/nha-may-alumin",
-   "name": "Nhà máy alumin",
+   "key": "dak-nong/tuong-dai-ntrang-long",
+   "name": "Tượng đài N'Trang Lơng",
    "row": "back",
    "pos": 0
   },

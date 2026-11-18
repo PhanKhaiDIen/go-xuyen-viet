@@ -1,207 +1,207 @@
 {
  "img": "art/lai-chau.png",
  "frames": {
-  "lai-chau/cot-phat-song": [
-   0,
-   0,
-   38,
-   92
-  ],
-  "lai-chau/cay-sa-mu": [
-   40,
-   0,
-   50,
-   88
-  ],
-  "lai-chau/thac-nuoc": [
-   92,
-   0,
-   66,
-   78
-  ],
   "lai-chau/che-co-thu": [
-   160,
+   0,
    0,
    60,
    72
   ],
+  "lai-chau/cau-kinh-rong-may": [
+   62,
+   0,
+   66,
+   60
+  ],
   "lai-chau/nha-lu": [
-   222,
+   130,
    0,
    76,
    58
   ],
-  "lai-chau/nha-may-che": [
-   300,
+  "lai-chau/den-le-thai-to": [
+   208,
    0,
-   76,
-   52
-  ],
-  "lai-chau/nha-van-hoa": [
-   378,
-   0,
-   76,
-   50
+   56,
+   56
   ],
   "lai-chau/tuong-dai-lc": [
+   266,
    0,
-   94,
    76,
    50
   ],
+  "lai-chau/thuy-dien-lai-chau": [
+   344,
+   0,
+   76,
+   48
+  ],
+  "lai-chau/thac-tac-tinh": [
+   422,
+   0,
+   56,
+   48
+  ],
   "lai-chau/bg-nui-cao": [
-   78,
-   94,
+   0,
+   74,
    126,
    48
   ],
-  "lai-chau/ruong-bac-thang": [
-   206,
-   94,
-   80,
+  "lai-chau/doi-che-tan-uyen": [
+   128,
+   74,
+   76,
    46
   ],
+  "lai-chau/thac-trai-tim": [
+   206,
+   74,
+   50,
+   46
+  ],
+  "lai-chau/dong-pu-sam-cap": [
+   258,
+   74,
+   58,
+   44
+  ],
   "lai-chau/bg-hem-nam-na": [
-   288,
-   94,
+   318,
+   74,
    110,
    44
   ],
+  "lai-chau/ban-sin-suoi-ho": [
+   430,
+   74,
+   76,
+   42
+  ],
+  "lai-chau/dinh-deo-van-long": [
+   0,
+   124,
+   76,
+   40
+  ],
   "lai-chau/nha-giay": [
-   400,
-   94,
+   78,
+   124,
    76,
    38
   ],
-  "lai-chau/trai-bo": [
-   0,
-   146,
-   76,
-   36
-  ],
-  "lai-chau/vuon-sam": [
-   78,
-   146,
-   80,
-   36
+  "lai-chau/cong-troi-o-quy-ho": [
+   156,
+   124,
+   56,
+   38
   ],
   "lai-chau/bg-ruong-xa": [
-   160,
-   146,
+   214,
+   124,
    96,
    36
   ],
   "lai-chau/bg-rung-che": [
-   258,
-   146,
+   312,
+   124,
    94,
    36
   ],
-  "lai-chau/luoi-ca": [
-   354,
-   146,
-   54,
-   32
+  "lai-chau/cau-hang-tom": [
+   408,
+   124,
+   76,
+   34
   ],
   "lai-chau/bg-cao-nguyen": [
-   410,
-   146,
+   0,
+   166,
    92,
    32
   ],
-  "lai-chau/cau-treo": [
-   0,
-   184,
-   80,
-   30
-  ],
   "lai-chau/bg-ban-xa-lc": [
-   82,
-   184,
+   94,
+   166,
    90,
    30
   ],
   "lai-chau/trau-den": [
-   174,
-   184,
+   186,
+   166,
    52,
    28
   ],
   "lai-chau/trang-suc-bac": [
-   228,
-   184,
+   240,
+   166,
    44,
    28
   ],
-  "lai-chau/may-cay": [
-   274,
-   184,
-   52,
-   28
-  ],
   "lai-chau/ca-suoi-nuong": [
-   328,
-   184,
+   286,
+   166,
    44,
    28
   ],
   "lai-chau/mang-chua": [
-   374,
-   184,
+   332,
+   166,
    44,
    28
   ],
   "lai-chau/bao-gao": [
-   420,
-   184,
+   378,
+   166,
    50,
    28
   ],
   "lai-chau/coi-gia-gao": [
-   0,
-   216,
+   430,
+   166,
    50,
    28
   ],
   "lai-chau/sap-sam": [
-   52,
-   216,
+   0,
+   200,
    50,
    28
   ],
   "lai-chau/dang-ong": [
-   104,
-   216,
+   52,
+   200,
    50,
    28
   ],
   "lai-chau/bg-bien-may-lc": [
-   156,
-   216,
+   104,
+   200,
    100,
    28
   ],
   "lai-chau/am-tra": [
-   258,
-   216,
+   206,
+   200,
    50,
    26
   ],
   "lai-chau/nam-huong": [
-   310,
-   216,
+   258,
+   200,
    48,
    24
   ],
   "lai-chau/bg-may-deo": [
-   360,
-   216,
+   308,
+   200,
    70,
    24
   ],
   "lai-chau/bg-ho-thuy-dien": [
-   432,
-   216,
+   380,
+   200,
    58,
    20
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "lai-chau/ruong-bac-thang",
-   "name": "Ruộng bậc thang",
+   "key": "lai-chau/doi-che-tan-uyen",
+   "name": "Đồi chè Tân Uyên",
    "row": "back",
    "pos": 5
   },
@@ -238,22 +238,22 @@
    "pos": 4
   },
   {
-   "key": "lai-chau/nha-van-hoa",
-   "name": "Nhà văn hóa bản",
+   "key": "lai-chau/den-le-thai-to",
+   "name": "Bia Lê Lợi",
    "row": "back",
    "pos": 4
   },
   {
-   "key": "lai-chau/may-cay",
-   "name": "Máy cày tay",
+   "key": "lai-chau/cong-troi-o-quy-ho",
+   "name": "Cổng trời Ô Quy Hồ",
    "row": "front",
    "pos": 7
   },
   {
-   "key": "lai-chau/nha-may-che",
-   "name": "Xưởng chè",
+   "key": "lai-chau/thuy-dien-lai-chau",
+   "name": "Thủy điện Lai Châu",
    "row": "back",
-   "pos": 8
+   "pos": 2
   },
   {
    "key": "lai-chau/ca-suoi-nuong",
@@ -262,20 +262,20 @@
    "pos": 3
   },
   {
-   "key": "lai-chau/thac-nuoc",
-   "name": "Thác nước vách đá",
+   "key": "lai-chau/thac-tac-tinh",
+   "name": "Thác Tác Tình",
    "row": "back",
    "pos": 3
   },
   {
-   "key": "lai-chau/luoi-ca",
-   "name": "Lưới đánh cá",
+   "key": "lai-chau/dong-pu-sam-cap",
+   "name": "Động Pu Sam Cáp",
    "row": "front",
    "pos": 8
   },
   {
-   "key": "lai-chau/cot-phat-song",
-   "name": "Trạm phát sóng",
+   "key": "lai-chau/cau-kinh-rong-may",
+   "name": "Cầu kính Rồng Mây",
    "row": "back",
    "pos": 9
   },
@@ -283,13 +283,13 @@
    "key": "lai-chau/nam-huong",
    "name": "Nấm hương",
    "row": "front",
-   "pos": 2
+   "pos": 11
   },
   {
    "key": "lai-chau/che-co-thu",
    "name": "Cây chè Shan cổ thụ",
    "row": "back",
-   "pos": 2
+   "pos": 8
   },
   {
    "key": "lai-chau/mang-chua",
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "lai-chau/trai-bo",
-   "name": "Chuồng bò cao nguyên",
+   "key": "lai-chau/dinh-deo-van-long",
+   "name": "Dinh thự Đèo Văn Long",
    "row": "back",
    "pos": 10
   },
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "lai-chau/vuon-sam",
-   "name": "Vườn sâm",
+   "key": "lai-chau/ban-sin-suoi-ho",
+   "name": "Bản Sin Suối Hồ",
    "row": "back",
    "pos": 1
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "lai-chau/cay-sa-mu",
-   "name": "Cây sa mu",
+   "key": "lai-chau/thac-trai-tim",
+   "name": "Thác Trái Tim",
    "row": "back",
    "pos": 11
   },
@@ -343,11 +343,11 @@
    "key": "lai-chau/dang-ong",
    "name": "Đõ ong",
    "row": "front",
-   "pos": 11
+   "pos": 2
   },
   {
-   "key": "lai-chau/cau-treo",
-   "name": "Cầu treo bản",
+   "key": "lai-chau/cau-hang-tom",
+   "name": "Cầu Hang Tôm",
    "row": "back",
    "pos": 12
   },

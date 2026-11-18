@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go gia-lai s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "42576dab0ad085dcfcd8f8882f125089893f677f77157d387f96d39179e412d7",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "34d6fc2acdb5313c04bed357b1faf9f48a06cee6de2723f7526a24064aa4965b",
+      "bytes": 158787
+    },
+    {
+      "sha256": "003206eb2f183ba3f1aa34b8382ad167beadbb0b4f794d0e82ef9494a6ed3a16",
+      "bytes": 201937
+    },
+    {
+      "sha256": "aa0e4f77f6182366e2e20bab26973706cc2cd5500e32f44f79953620d54783f5",
+      "bytes": 98360
+    },
+    {
+      "sha256": "c6a0a2f39b5cdb59c7e6e637ae017eb5a7de7d7e402072dba74e861e31eaae7d",
+      "bytes": 184802
+    }
+  ],
+  "startedAt": "2026-11-18T10:14:34.251887+00:00",
+  "wallMs": 72287,
+  "threadId": "01a1ee26-ad14-7162-a20f-a91ffc76ca65",
+  "source": "CODEX_HOME/generated_images/01a1ee26-ad14-7162-a20f-a91ffc76ca65/exec-9f3867da-cf9d-4b9e-b3bc-98dcc8af66de.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "71de5a04ab473c9b200c60abe059cd6b04ec140a390eaee997c57ed301d4d950",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

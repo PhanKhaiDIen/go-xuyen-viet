@@ -1,0 +1,33 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go bac-kan s3 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "2d0c6eff59e03e947d1e9e23c390c8d68765ff692d69f078df054642adbbd5df",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "7f755829de64be4c81cb9562faaf93f51c67c2e9f668ed08ecc56b6b8683ab6f",
+      "bytes": 267351
+    },
+    {
+      "sha256": "1027e023e9bbce58dc54b78a77c7158b6ba8ba3b1a3e52080596e3e72b46efb2",
+      "bytes": 146490
+    }
+  ],
+  "startedAt": "2026-11-18T09:46:52.019288+00:00",
+  "wallMs": 51915,
+  "threadId": "01a1ee0d-4fff-7300-afb3-f8dbc1640bb4",
+  "source": "CODEX_HOME/generated_images/01a1ee0d-4fff-7300-afb3-f8dbc1640bb4/exec-94e83756-a0ca-408b-af8d-755ba81c7391.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "b80c0ece93372a57d8e830effd2bff3516dae68683d9a4fbde59c037b8e1f25e",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

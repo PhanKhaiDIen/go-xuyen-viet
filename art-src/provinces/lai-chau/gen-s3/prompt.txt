@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 4 are real PHOTOGRAPHS of landmarks of LAI CHAU province (high northwest border mountains, Tam Duong Shan tea, Sin Ho plateau, Lu, Giay and Mang people, Na river), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: the Heart waterfall of Sin Suoi Ho: a white waterfall falling in one narrow stream that widens into a fan at the bottom, down a dark rock face deep in thick green forest (tall: clearly taller than wide).
+2. The landmark in attached image 3: the Heaven Gate marker of O Quy Ho pass: a grey stone pyramid-shaped milestone with a red-and-gold star emblem (no text), standing on a rough stone base beside a rustic railing of dark wooden logs (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the entrance of Pu Sam Cap cave: a tall jagged cave mouth in craggy grey limestone hung with ferns and stalactites, stone steps leading up into the dark opening (about as tall as wide).
+4. Leave this cell completely empty magenta.

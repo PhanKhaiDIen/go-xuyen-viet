@@ -27,18 +27,30 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
-   "id": "vit-bau",
-   "name": "Vịt bầu",
-   "sheet": "c",
+   "id": "atk-cho-don",
+   "name": "Lán ATK Chợ Đồn",
+   "sheet": "s3",
    "cell": 0,
    "row": "front",
    "pos": 5,
-   "h": 10,
-   "w": 18
+   "h": 18,
+   "w": 26
   },
   {
    "id": "lo-say-hong",
@@ -51,23 +63,23 @@
    "w": 28
   },
   {
-   "id": "bo-cui",
-   "name": "Bó củi",
-   "sheet": "c",
-   "cell": 1,
+   "id": "deo-giang",
+   "name": "Di tích đèo Giàng",
+   "sheet": "s2",
+   "cell": 2,
    "row": "front",
    "pos": 6,
-   "h": 10,
-   "w": 20
+   "h": 18,
+   "w": 28
   },
   {
-   "id": "mo-chi-kem",
-   "name": "Mỏ chì kẽm",
-   "sheet": "a",
-   "cell": 7,
+   "id": "dong-hua-ma",
+   "name": "Động Hua Mạ",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
-   "pos": 7,
-   "h": 32,
+   "pos": 11,
+   "h": 30,
    "w": 26
   },
   {
@@ -76,39 +88,39 @@
    "sheet": "b",
    "cell": 8,
    "row": "front",
-   "pos": 4,
+   "pos": 0,
    "h": 18,
    "w": 22
   },
   {
-   "id": "tram-kiem-lam",
-   "name": "Trạm kiểm lâm",
-   "sheet": "a",
-   "cell": 4,
+   "id": "thac-dau-dang",
+   "name": "Thác Đầu Đẳng",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 4,
-   "h": 22,
+   "h": 30,
    "w": 28
   },
   {
-   "id": "chuoi-rung",
-   "name": "Cây chuối rừng",
-   "sheet": "c",
-   "cell": 2,
+   "id": "ao-tien",
+   "name": "Ao Tiên",
+   "sheet": "s3",
+   "cell": 1,
    "row": "front",
    "pos": 7,
-   "h": 22,
-   "w": 20
+   "h": 16,
+   "w": 28
   },
   {
-   "id": "cau-treo",
-   "name": "Cầu treo bản",
-   "sheet": "a",
-   "cell": 8,
+   "id": "ban-pac-ngoi",
+   "name": "Bản Pác Ngòi",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
-   "pos": 8,
-   "h": 22,
-   "w": 32
+   "pos": 10,
+   "h": 24,
+   "w": 30
   },
   {
    "id": "banh-coong-phu",
@@ -121,24 +133,24 @@
    "w": 20
   },
   {
-   "id": "thuy-dien-nho",
-   "name": "Thủy điện nhỏ",
-   "sheet": "a",
+   "id": "thac-na-khoang",
+   "name": "Thác Nà Khoang",
+   "sheet": "s1",
    "cell": 3,
    "row": "back",
    "pos": 3,
-   "h": 24,
-   "w": 28
+   "h": 32,
+   "w": 26
   },
   {
-   "id": "ong-buong",
-   "name": "Ống bương lấy nước",
-   "sheet": "c",
+   "id": "na-tu",
+   "name": "Khu di tích Nà Tu",
+   "sheet": "s2",
    "cell": 3,
    "row": "front",
    "pos": 8,
-   "h": 12,
-   "w": 22
+   "h": 22,
+   "w": 24
   },
   {
    "id": "cay-nghien",
@@ -161,14 +173,14 @@
    "w": 22
   },
   {
-   "id": "dong-puong",
+   "id": "cua-dong-puong",
    "name": "Động Puông",
-   "sheet": "a",
-   "cell": 2,
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 2,
    "h": 32,
-   "w": 32
+   "w": 30
   },
   {
    "id": "mang-rung",
@@ -186,7 +198,7 @@
    "sheet": "b",
    "cell": 1,
    "row": "back",
-   "pos": 10,
+   "pos": 8,
    "h": 22,
    "w": 30
   },
@@ -201,14 +213,14 @@
    "w": 22
   },
   {
-   "id": "mieu-dao",
-   "name": "Miếu trên đảo nhỏ",
-   "sheet": "a",
-   "cell": 1,
+   "id": "dao-ba-goa",
+   "name": "Đảo Bà Góa",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 1,
-   "h": 24,
-   "w": 26
+   "h": 28,
+   "w": 28
   },
   {
    "id": "be-ca",
@@ -226,7 +238,7 @@
    "sheet": "b",
    "cell": 2,
    "row": "back",
-   "pos": 11,
+   "pos": 7,
    "h": 28,
    "w": 30
   },
@@ -236,7 +248,7 @@
    "sheet": "b",
    "cell": 4,
    "row": "front",
-   "pos": 0,
+   "pos": 4,
    "h": 10,
    "w": 26
   },
