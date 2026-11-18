@@ -37,6 +37,10 @@
   "s3": [
    2,
    2
+  ],
+  "s4": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -123,7 +127,7 @@
   {
    "id": "thang-hen",
    "name": "Hồ Thang Hen",
-   "sheet": "s3",
+   "sheet": "s4",
    "cell": 2,
    "row": "front",
    "pos": 3,
@@ -173,7 +177,7 @@
   {
    "id": "pac-bo",
    "name": "Suối Lê-nin — Pác Bó",
-   "sheet": "s2",
+   "sheet": "s4",
    "cell": 0,
    "row": "back",
    "pos": 2,
@@ -243,8 +247,8 @@
   {
    "id": "quay-son",
    "name": "Sông Quây Sơn",
-   "sheet": "s3",
-   "cell": 0,
+   "sheet": "s4",
+   "cell": 1,
    "row": "front",
    "pos": 0,
    "h": 14,

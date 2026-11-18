@@ -44,14 +44,18 @@
   "s4": [
    2,
    2
+  ],
+  "s5": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
    "id": "ho-ke-go",
    "name": "Hồ Kẻ Gỗ",
-   "sheet": "s3",
-   "cell": 2,
+   "sheet": "s5",
+   "cell": 0,
    "row": "front",
    "pos": 0,
    "h": 18,
@@ -70,8 +74,8 @@
   {
    "id": "bien-xuan-thanh",
    "name": "Biển Xuân Thành",
-   "sheet": "s3",
-   "cell": 3,
+   "sheet": "s5",
+   "cell": 1,
    "row": "front",
    "pos": 8,
    "h": 14,

@@ -71,13 +71,13 @@
    378,
    68,
    76,
-   40
+   34
   ],
   "bac-giang/ho-cam-son": [
    0,
    114,
    76,
-   38
+   34
   ],
   "bac-giang/bg-yen-tu-tay": [
    78,
@@ -117,91 +117,91 @@
   ],
   "bac-giang/bg-doi-thong-bg": [
    0,
-   154,
+   150,
    100,
    28
   ],
   "bac-giang/ganh-vai": [
    102,
-   154,
+   150,
    50,
    26
   ],
   "bac-giang/bg-nha-may-xa-bg": [
    154,
-   154,
+   150,
    90,
    26
   ],
   "bac-giang/bg-may-bg": [
    246,
-   154,
+   150,
    116,
    26
   ],
   "bac-giang/bg-lang-tho-ha": [
    364,
-   154,
+   150,
    100,
    26
   ],
   "bac-giang/ruou-lang-van": [
    466,
-   154,
+   150,
    36,
    24
   ],
   "bac-giang/mi-chu": [
    0,
-   184,
+   180,
    50,
    24
   ],
   "bac-giang/banh-da": [
    52,
-   184,
+   180,
    46,
    24
   ],
   "bac-giang/ga-doi": [
    100,
-   184,
+   180,
    44,
    24
   ],
   "bac-giang/bg-song-cau-bg": [
    146,
-   184,
+   180,
    100,
    24
   ],
   "bac-giang/bg-ruong-bg": [
    248,
-   184,
+   180,
    98,
    24
   ],
   "bac-giang/thuyen-nan": [
    348,
-   184,
+   180,
    54,
    20
   ],
   "bac-giang/ngan": [
    404,
-   184,
+   180,
    40,
    20
   ],
   "bac-giang/nong-vai-say": [
    446,
-   184,
+   180,
    48,
    20
   ],
   "bac-giang/bg-song-thuong": [
    0,
-   210,
+   206,
    116,
    20
   ]

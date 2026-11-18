@@ -67,141 +67,141 @@
    76,
    38
   ],
-  "ha-tinh/ho-ke-go": [
-   302,
-   76,
-   76,
-   36
-  ],
   "ha-tinh/bg-cang-xa": [
-   380,
+   302,
    76,
    110,
    36
   ],
   "ha-tinh/xe-tai": [
-   0,
-   122,
+   414,
+   76,
    60,
    32
   ],
+  "ha-tinh/ho-ke-go": [
+   0,
+   122,
+   76,
+   30
+  ],
   "ha-tinh/bg-nui-hong-linh": [
-   62,
+   78,
    122,
    126,
    30
   ],
   "ha-tinh/bien-xuan-thanh": [
-   190,
+   206,
    122,
-   58,
+   70,
    28
   ],
   "ha-tinh/cap-treo-huong-tich": [
-   250,
+   278,
    122,
    36,
    28
   ],
   "ha-tinh/ram-vuong": [
-   288,
+   316,
    122,
    50,
    28
   ],
   "ha-tinh/buoi": [
-   340,
+   368,
    122,
    48,
    28
   ],
   "ha-tinh/thien-cam": [
-   390,
+   418,
    122,
    80,
    26
   ],
   "ha-tinh/nhung-huou": [
-   472,
-   122,
+   0,
+   154,
    24,
    24
   ],
   "ha-tinh/sim": [
-   0,
-   156,
+   26,
+   154,
    44,
    24
   ],
   "ha-tinh/ruou-ke-go": [
-   46,
-   156,
+   72,
+   154,
    40,
    24
   ],
   "ha-tinh/bg-ho-ke-go": [
-   88,
-   156,
+   114,
+   154,
    110,
    24
   ],
   "ha-tinh/bg-may-ht": [
-   200,
-   156,
+   226,
+   154,
    98,
    24
   ],
   "ha-tinh/muoi": [
-   300,
-   156,
+   326,
+   154,
    46,
    22
   ],
   "ha-tinh/keo-cu-do": [
-   348,
-   156,
+   374,
+   154,
    50,
    22
   ],
   "ha-tinh/bg-ruong-ht": [
    0,
-   182,
+   180,
    116,
    22
   ],
   "ha-tinh/bg-doi-cat": [
    118,
-   182,
+   180,
    110,
    22
   ],
   "ha-tinh/ruong-muoi": [
    230,
-   182,
+   180,
    80,
    20
   ],
   "ha-tinh/ca-kho": [
    312,
-   182,
+   180,
    32,
    20
   ],
   "ha-tinh/bg-song-la": [
    346,
-   182,
+   180,
    116,
    20
   ],
   "ha-tinh/bg-lang-xa-ht": [
    0,
-   206,
+   204,
    90,
    16
   ],
   "ha-tinh/bg-bien-ht": [
    92,
-   206,
+   204,
    126,
    12
   ]

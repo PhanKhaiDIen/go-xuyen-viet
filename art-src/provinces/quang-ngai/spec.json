@@ -36,6 +36,10 @@
   "s3": [
    2,
    2
+  ],
+  "s4": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -212,7 +216,7 @@
   {
    "id": "hang-cau",
    "name": "Vách đá Hang Câu",
-   "sheet": "s2",
+   "sheet": "s4",
    "cell": 1,
    "row": "back",
    "pos": 1,
@@ -222,8 +226,8 @@
   {
    "id": "dong-muoi-sa-huynh",
    "name": "Đồng muối Sa Huỳnh",
-   "sheet": "s3",
-   "cell": 3,
+   "sheet": "s4",
+   "cell": 0,
    "row": "front",
    "pos": 10,
    "h": 10,

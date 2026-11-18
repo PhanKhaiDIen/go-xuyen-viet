@@ -55,47 +55,47 @@
    76,
    44
   ],
-  "phu-tho/quang-truong-hv": [
+  "phu-tho/doi-che-long-coc": [
    228,
    64,
    76,
    42
   ],
-  "phu-tho/doi-che-long-coc": [
+  "phu-tho/cau-di-bo-van-lang": [
    306,
    64,
-   76,
-   42
-  ],
-  "phu-tho/dam-ao-chau": [
-   384,
-   64,
-   76,
-   40
-  ],
-  "phu-tho/cau-di-bo-van-lang": [
-   0,
-   112,
    76,
    38
   ],
   "phu-tho/bao-tang-hung-vuong": [
-   78,
-   112,
+   384,
+   64,
    76,
    36
   ],
   "phu-tho/kieu-ruoc": [
-   156,
+   0,
    112,
    56,
    36
   ],
+  "phu-tho/quang-truong-hv": [
+   58,
+   112,
+   76,
+   36
+  ],
   "phu-tho/bg-doi-co-xa": [
-   214,
+   136,
    112,
    110,
    36
+  ],
+  "phu-tho/dam-ao-chau": [
+   248,
+   112,
+   76,
+   32
   ],
   "phu-tho/thac-xuan-son": [
    326,
@@ -111,97 +111,97 @@
   ],
   "phu-tho/bg-rung-xuan-son": [
    0,
-   152,
+   150,
    110,
    30
   ],
   "phu-tho/quat-co": [
    112,
-   152,
+   150,
    30,
    28
   ],
   "phu-tho/trong-xoan": [
    144,
-   152,
+   150,
    42,
    28
   ],
   "phu-tho/ganh-buoi": [
    188,
-   152,
+   150,
    50,
    28
   ],
   "phu-tho/sap-buoi": [
    240,
-   152,
+   150,
    54,
    28
   ],
   "phu-tho/bg-vuon-buoi-xa": [
    296,
-   152,
+   150,
    82,
    28
   ],
   "phu-tho/bg-viet-tri": [
    380,
-   152,
+   150,
    110,
    26
   ],
   "phu-tho/bg-ong-khoi-xa": [
    0,
-   184,
+   182,
    76,
    26
   ],
   "phu-tho/bg-ngai-ba-song": [
    78,
-   184,
+   182,
    112,
    24
   ],
   "phu-tho/bg-may-pt": [
    192,
-   184,
+   182,
    116,
    24
   ],
   "phu-tho/bg-ruong-pt": [
    310,
-   184,
+   182,
    100,
    24
   ],
   "phu-tho/banh-chung": [
    412,
-   184,
+   182,
    46,
    22
   ],
   "phu-tho/thit-chua": [
    460,
-   184,
+   182,
    46,
    20
   ],
   "phu-tho/non-co": [
    0,
-   212,
+   210,
    38,
    20
   ],
   "phu-tho/ca-anh-vu": [
    40,
-   212,
+   210,
    46,
    20
   ],
   "phu-tho/banh-giay": [
    88,
-   212,
+   210,
    46,
    16
   ]

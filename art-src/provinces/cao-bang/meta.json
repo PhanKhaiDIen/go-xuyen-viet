@@ -13,52 +13,52 @@
    76,
    50
   ],
-  "cao-bang/pac-bo": [
-   160,
-   0,
-   76,
-   50
-  ],
   "cao-bang/khau-coc-cha": [
-   238,
+   160,
    0,
    70,
    50
   ],
   "cao-bang/nui-mat-than": [
-   310,
+   232,
    0,
    76,
    48
   ],
   "cao-bang/rung-truc": [
-   388,
+   310,
    0,
    66,
    48
   ],
   "cao-bang/lo-ren": [
+   378,
    0,
-   68,
    76,
    48
   ],
   "cao-bang/bg-nui-karst": [
-   78,
+   0,
    68,
    126,
    48
   ],
-  "cao-bang/thang-hen": [
-   206,
-   68,
-   76,
-   46
-  ],
   "cao-bang/chua-truc-lam-ban-gioc": [
-   284,
+   128,
    68,
    80,
+   44
+  ],
+  "cao-bang/thang-hen": [
+   210,
+   68,
+   76,
+   44
+  ],
+  "cao-bang/pac-bo": [
+   288,
+   68,
+   76,
    44
   ],
   "cao-bang/nha-dat-nung": [
@@ -130,29 +130,29 @@
   "cao-bang/quay-son": [
    78,
    160,
-   62,
+   58,
    28
   ],
   "cao-bang/bg-thung-lung": [
-   142,
+   138,
    160,
    90,
    28
   ],
   "cao-bang/bg-may-cb": [
-   234,
+   230,
    160,
    78,
    28
   ],
   "cao-bang/bg-bien-gioi": [
-   314,
+   310,
    160,
    110,
    28
   ],
   "cao-bang/cuoc-xeng": [
-   426,
+   422,
    160,
    46,
    26

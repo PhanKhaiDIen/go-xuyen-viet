@@ -133,6 +133,10 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   Địa danh KHÔNG có ảnh → THAY bằng địa danh khác có ảnh, hoặc cảnh đời thường tiêu biểu không mang tên công trình cụ thể
   (`swap_dbsh.py`, tấm `s1`). ⚠️ KHÔNG chạy lại make_prompts.py cho tỉnh đã có tấm r*/s*: nó ghi đè spec.json và mất
   phần trỏ sang tấm vẽ theo ảnh.
+- Ô PHONG CẢNH (hồ, vịnh, suối, đồng muối, thung lũng, quảng trường) KHÔNG để Codex vẽ thành miếng chữ nhật kiểu
+  bưu thiếp (người dùng 18/11/2026 chê "cắt khúc ô vuông, lạc quẻ"): mô tả phải thêm chỉ dẫn vignette — viền ngoài là
+  đá / bờ cây / mép cỏ loang tự nhiên, cấm cạnh cắt thẳng, cấm vẽ trời trong hình (magenta lộ phía trên). Câu mẫu
+  VIGNETTE ở scratchpad dd/sua_vuong.py; 18 ô của 8 tỉnh đợt 18/11 đã vẽ lại theo cách này.
 - NHÌN LÀ BIẾT TỈNH NÀO (người dùng 17/11/2026: "các địa danh nổi tiếng và không khí ở đó chính xác tới mức nhìn là biết
   ở tỉnh nào"): `art-src/swaps_nhan_dien.py` (SWAP: tỉnh → [(id cũ, id mới, tên, cao, rộng, "File:...", mô tả)]) thay
   món chung chung (đồ ăn, nhà chung, dịch vụ) bằng địa danh thật có ảnh đã soát, cùng hàng / vị trí / thứ tự xây →
