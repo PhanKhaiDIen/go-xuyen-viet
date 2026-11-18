@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of QUANG BINH province (Phong Nha - Ke Bang caves, Dong Hoi, Tam Toa church ruins, Nhat Le river, sand dunes), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Nhat Le beach: a long curve of flat white sand with lines of low foamy waves rolling in from a turquoise sea, a small thatched gazebo and a row of green coastal trees along the back edge. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sky inside the shape. (low: wider than tall).
+2. The landmark in attached image 3: the Me Suot monument in Dong Hoi: a grey carved stone statue of a standing woman ferry rower leaning back and holding a long oar, on a carved wave-shaped stone base over a dark plinth, by a riverside promenade (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Mooc spring: a clear stream tumbling over big rounded grey-brown boulders into a deep turquoise-green pool, crossed by a low wooden plank footbridge, with thatched hut roofs and lush green trees around. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sky inside the shape. (low: wider than tall).
+4. The landmark in attached image 5: Vung Chua bay with Yen island: a rounded green island rising from a calm two-tone blue sea, a pale sandy shallow in front and a band of low green coastal trees at the bottom. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sky inside the shape. (low: wider than tall).

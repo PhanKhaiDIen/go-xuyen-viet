@@ -31,193 +31,193 @@
    76,
    52
   ],
-  "quang-tri/nha-tranh-van-kieu": [
+  "quang-tri/truong-son": [
    332,
+   0,
+   66,
+   46
+  ],
+  "quang-tri/nha-tranh-van-kieu": [
+   400,
    0,
    70,
    46
   ],
-  "quang-tri/nhan-dan-loa": [
-   404,
+  "quang-tri/vinh-moc": [
    0,
-   20,
-   44
+   58,
+   70,
+   42
   ],
   "quang-tri/dao-con-co": [
-   426,
-   0,
+   72,
+   58,
    76,
    42
   ],
   "quang-tri/nha-may-go": [
-   0,
+   150,
    58,
    76,
    38
   ],
   "quang-tri/xuong-ca-phe": [
-   78,
+   228,
    58,
    70,
    38
   ],
+  "quang-tri/la-vang": [
+   300,
+   58,
+   40,
+   38
+  ],
+  "quang-tri/cho-dong-ha": [
+   342,
+   58,
+   58,
+   36
+  ],
   "quang-tri/cho-phien-qt": [
-   150,
+   402,
    58,
    76,
    36
   ],
   "quang-tri/doi-ca-phe": [
-   228,
-   58,
+   0,
+   102,
    76,
    36
   ],
-  "quang-tri/bo-doi-xe": [
-   306,
-   58,
-   50,
-   32
-  ],
   "quang-tri/bg-nui-truong-son": [
-   358,
-   58,
+   78,
+   102,
    126,
    32
   ],
-  "quang-tri/dia-dao": [
-   0,
-   98,
-   70,
+  "quang-tri/ta-con": [
+   206,
+   102,
+   76,
    30
   ],
-  "quang-tri/chao-bot": [
-   72,
-   98,
-   46,
+  "quang-tri/ben-tha-hoa": [
+   284,
+   102,
+   58,
    28
   ],
   "quang-tri/cot-moc-km-qt": [
-   120,
-   98,
+   344,
+   102,
    22,
    28
   ],
   "quang-tri/bao-ca-phe": [
-   144,
-   98,
+   368,
+   102,
    46,
    28
   ],
   "quang-tri/bg-doi-khe-sanh": [
-   192,
-   98,
+   0,
+   140,
    116,
    28
   ],
-  "quang-tri/hoa-sim": [
-   310,
-   98,
-   38,
-   24
-  ],
   "quang-tri/bg-song-thach-han": [
-   350,
-   98,
+   118,
+   140,
    104,
    24
   ],
   "quang-tri/bg-song-ben-hai": [
-   0,
-   130,
+   224,
+   140,
    82,
    24
   ],
   "quang-tri/bg-ruong-qt": [
-   84,
-   130,
+   308,
+   140,
    114,
    24
   ],
   "quang-tri/bg-may-qt": [
-   200,
-   130,
+   0,
+   170,
    96,
    24
   ],
   "quang-tri/thuyen-ben-hai": [
-   298,
-   130,
+   98,
+   170,
    38,
    20
   ],
-  "quang-tri/banh-bot-loc": [
-   338,
-   130,
+  "quang-tri/gieng-gio-an": [
+   138,
+   170,
    38,
    20
   ],
   "quang-tri/ca-phe-phin": [
-   378,
-   130,
+   178,
+   170,
    28,
    20
   ],
   "quang-tri/non-qt": [
-   408,
-   130,
+   208,
+   170,
    28,
    20
   ],
   "quang-tri/bg-bien-cua-tung": [
-   0,
-   156,
+   238,
+   170,
    110,
    20
   ],
   "quang-tri/bg-cat-trang": [
-   112,
-   156,
+   350,
+   170,
    110,
    18
   ],
-  "quang-tri/mu-tai-beo": [
-   224,
-   156,
-   22,
-   16
-  ],
   "quang-tri/den-hoa-dang": [
-   248,
-   156,
+   462,
+   170,
    40,
    16
   ],
   "quang-tri/bg-lang-qt": [
-   290,
-   156,
+   0,
+   196,
    90,
    16
   ],
   "quang-tri/hien-luong": [
-   382,
-   156,
+   92,
+   196,
    80,
    12
   ]
  },
  "buildings": [
   {
-   "key": "quang-tri/chao-bot",
-   "name": "Cháo bột",
+   "key": "quang-tri/cho-dong-ha",
+   "name": "Chợ Đông Hà",
    "row": "front",
    "pos": 5
   },
   {
-   "key": "quang-tri/dia-dao",
-   "name": "Lối vào địa đạo",
+   "key": "quang-tri/vinh-moc",
+   "name": "Địa đạo Vịnh Mốc",
    "row": "back",
-   "pos": 5
+   "pos": 0
   },
   {
    "key": "quang-tri/thuyen-ben-hai",
@@ -232,8 +232,8 @@
    "pos": 7
   },
   {
-   "key": "quang-tri/banh-bot-loc",
-   "name": "Bánh bột lọc",
+   "key": "quang-tri/ben-tha-hoa",
+   "name": "Bến thả hoa sông Thạch Hãn",
    "row": "front",
    "pos": 4
   },
@@ -244,8 +244,8 @@
    "pos": 4
   },
   {
-   "key": "quang-tri/hoa-sim",
-   "name": "Hoa sim",
+   "key": "quang-tri/ta-con",
+   "name": "Sân bay Tà Cơn",
    "row": "front",
    "pos": 7
   },
@@ -256,8 +256,8 @@
    "pos": 8
   },
   {
-   "key": "quang-tri/bo-doi-xe",
-   "name": "Xe đạp thồ hàng",
+   "key": "quang-tri/truong-son",
+   "name": "Nghĩa trang liệt sĩ Trường Sơn",
    "row": "front",
    "pos": 8
   },
@@ -268,8 +268,8 @@
    "pos": 3
   },
   {
-   "key": "quang-tri/mu-tai-beo",
-   "name": "Mũ tai bèo",
+   "key": "quang-tri/gieng-gio-an",
+   "name": "Giếng cổ Gio An",
    "row": "front",
    "pos": 3
   },
@@ -316,8 +316,8 @@
    "pos": 1
   },
   {
-   "key": "quang-tri/nhan-dan-loa",
-   "name": "Loa kẽm",
+   "key": "quang-tri/la-vang",
+   "name": "Tháp cổ La Vang",
    "row": "front",
    "pos": 10
   },
@@ -337,7 +337,7 @@
    "key": "quang-tri/doi-ca-phe",
    "name": "Đồi cà phê Khe Sanh",
    "row": "back",
-   "pos": 0
+   "pos": 5
   },
   {
    "key": "quang-tri/non-qt",

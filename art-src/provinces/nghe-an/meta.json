@@ -13,195 +13,195 @@
    66,
    56
   ],
-  "nghe-an/thanh-co-vinh": [
+  "nghe-an/thac-khe-kem": [
    112,
+   0,
+   66,
+   56
+  ],
+  "nghe-an/thanh-co-vinh": [
+   180,
    0,
    80,
    54
   ],
   "nghe-an/kim-lien": [
-   194,
+   262,
    0,
    80,
    52
   ],
-  "nghe-an/nha-san-thai-na": [
-   276,
+  "nghe-an/chua-dai-tue": [
+   344,
+   0,
+   70,
+   48
+  ],
+  "nghe-an/dao-che-thanh-chuong": [
+   416,
    0,
    76,
    48
   ],
-  "nghe-an/nha-may-bia": [
-   354,
-   0,
-   76,
-   44
-  ],
-  "nghe-an/cot-co-cua-lo": [
-   432,
-   0,
-   40,
-   44
-  ],
-  "nghe-an/san-khau-vi-giam": [
+  "nghe-an/nha-san-thai-na": [
    0,
    94,
    76,
+   48
+  ],
+  "nghe-an/nha-may-bia": [
+   78,
+   94,
+   76,
+   44
+  ],
+  "nghe-an/den-ong-hoang-muoi": [
+   156,
+   94,
+   68,
+   44
+  ],
+  "nghe-an/ga-vinh": [
+   226,
+   94,
+   64,
    40
   ],
   "nghe-an/xuong-dong": [
-   78,
+   292,
    94,
    70,
    40
   ],
+  "nghe-an/dao-lan-chau": [
+   364,
+   94,
+   76,
+   40
+  ],
   "nghe-an/cot-den-lang": [
-   150,
+   442,
    94,
    20,
    40
   ],
-  "nghe-an/doi-che-thanh-chuong": [
-   172,
-   94,
-   80,
-   36
+  "nghe-an/den-cuong": [
+   0,
+   144,
+   60,
+   38
   ],
   "nghe-an/nha-tranh": [
-   254,
-   94,
+   62,
+   144,
    76,
    36
   ],
+  "nghe-an/cau-ben-thuy": [
+   140,
+   144,
+   72,
+   32
+  ],
   "nghe-an/bg-rung-na": [
-   332,
-   94,
+   214,
+   144,
    110,
    30
   ],
   "nghe-an/cam-vinh": [
-   444,
-   94,
+   326,
+   144,
    42,
    28
   ],
   "nghe-an/tuong-nam-dan": [
-   0,
-   136,
+   370,
+   144,
    44,
    28
   ],
   "nghe-an/chao-luon": [
-   46,
-   136,
+   416,
+   144,
    50,
    28
   ],
-  "nghe-an/ganh-nuoc": [
-   98,
-   136,
-   46,
-   26
-  ],
   "nghe-an/trau-cay": [
-   146,
-   136,
+   0,
+   184,
    60,
    26
   ],
-  "nghe-an/ao-sen": [
-   208,
-   136,
-   80,
-   26
-  ],
   "nghe-an/ruong-lac": [
-   290,
-   136,
+   62,
+   184,
    76,
    26
   ],
   "nghe-an/bg-lang-sen": [
-   368,
-   136,
+   140,
+   184,
    100,
    26
   ],
   "nghe-an/bg-thanh-pho-vinh": [
-   0,
-   166,
+   242,
+   184,
    100,
    26
   ],
-  "nghe-an/bep-rom": [
-   102,
-   166,
-   42,
-   24
-  ],
   "nghe-an/bg-nui-dai-hue": [
-   146,
-   166,
+   344,
+   184,
    116,
    24
   ],
   "nghe-an/bg-doi-che-xa-na": [
-   264,
-   166,
+   0,
+   212,
    110,
    22
   ],
   "nghe-an/bg-ruong-na": [
-   376,
-   166,
+   112,
+   212,
    116,
    22
   ],
   "nghe-an/ga-chuc": [
-   0,
-   194,
+   230,
+   212,
    40,
    20
   ],
   "nghe-an/non-la": [
-   42,
-   194,
+   272,
+   212,
    36,
    20
   ],
   "nghe-an/keo-lac": [
-   80,
-   194,
+   310,
+   212,
    48,
    20
   ],
-  "nghe-an/me-xung": [
-   130,
-   194,
-   44,
-   20
-  ],
   "nghe-an/bg-bien-cua-lo": [
-   176,
-   194,
+   360,
+   212,
    126,
    20
   ],
   "nghe-an/bg-may-na": [
-   304,
-   194,
+   0,
+   236,
    116,
    20
   ],
-  "nghe-an/guot-moc": [
-   422,
-   194,
-   40,
-   16
-  ],
   "nghe-an/bg-song-lam": [
-   0,
-   216,
+   118,
+   236,
    126,
    16
   ]
@@ -211,7 +211,7 @@
    "key": "nghe-an/ga-chuc",
    "name": "Gà đồi",
    "row": "front",
-   "pos": 5
+   "pos": 9
   },
   {
    "key": "nghe-an/rung-pu-mat",
@@ -220,14 +220,14 @@
    "pos": 5
   },
   {
-   "key": "nghe-an/guot-moc",
-   "name": "Guốc mộc",
+   "key": "nghe-an/ga-vinh",
+   "name": "Ga Vinh",
    "row": "front",
-   "pos": 6
+   "pos": 1
   },
   {
-   "key": "nghe-an/san-khau-vi-giam",
-   "name": "Sân hát ví giặm",
+   "key": "nghe-an/chua-dai-tue",
+   "name": "Chùa Đại Tuệ",
    "row": "back",
    "pos": 7
   },
@@ -235,7 +235,7 @@
    "key": "nghe-an/cam-vinh",
    "name": "Cam Vinh",
    "row": "front",
-   "pos": 4
+   "pos": 10
   },
   {
    "key": "nghe-an/xuong-dong",
@@ -244,8 +244,8 @@
    "pos": 4
   },
   {
-   "key": "nghe-an/bep-rom",
-   "name": "Bếp rơm",
+   "key": "nghe-an/cau-ben-thuy",
+   "name": "Cầu Bến Thủy",
    "row": "front",
    "pos": 7
   },
@@ -262,14 +262,14 @@
    "pos": 3
   },
   {
-   "key": "nghe-an/doi-che-thanh-chuong",
-   "name": "Đồi chè Thanh Chương",
+   "key": "nghe-an/dao-che-thanh-chuong",
+   "name": "Đảo chè Thanh Chương",
    "row": "back",
    "pos": 3
   },
   {
-   "key": "nghe-an/ganh-nuoc",
-   "name": "Gánh nước",
+   "key": "nghe-an/den-cuong",
+   "name": "Đền Cuông",
    "row": "front",
    "pos": 8
   },
@@ -295,11 +295,11 @@
    "key": "nghe-an/trau-cay",
    "name": "Trâu kéo cày",
    "row": "front",
-   "pos": 9
+   "pos": 5
   },
   {
-   "key": "nghe-an/cot-co-cua-lo",
-   "name": "Hải đăng Cửa Lò",
+   "key": "nghe-an/dao-lan-chau",
+   "name": "Đảo Lan Châu (Cửa Lò)",
    "row": "back",
    "pos": 10
   },
@@ -307,19 +307,19 @@
    "key": "nghe-an/tuong-nam-dan",
    "name": "Tương Nam Đàn",
    "row": "front",
-   "pos": 1
+   "pos": 6
   },
   {
-   "key": "nghe-an/ao-sen",
-   "name": "Ao sen",
+   "key": "nghe-an/thac-khe-kem",
+   "name": "Thác Khe Kèm",
    "row": "back",
    "pos": 1
   },
   {
-   "key": "nghe-an/me-xung",
-   "name": "Kẹo cu đơ Nghệ",
+   "key": "nghe-an/den-ong-hoang-muoi",
+   "name": "Đền ông Hoàng Mười",
    "row": "front",
-   "pos": 10
+   "pos": 4
   },
   {
    "key": "nghe-an/ruong-lac",

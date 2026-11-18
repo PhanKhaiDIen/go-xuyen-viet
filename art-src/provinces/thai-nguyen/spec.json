@@ -28,6 +28,14 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -37,7 +45,7 @@
    "sheet": "c",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 8,
    "h": 12,
    "w": 20
   },
@@ -52,34 +60,34 @@
    "w": 28
   },
   {
-   "id": "thep-cuon",
-   "name": "Thép cuộn",
-   "sheet": "c",
-   "cell": 1,
+   "id": "tnxp-915",
+   "name": "Khu di tích TNXP Đại đội 915 Gia Sàng",
+   "sheet": "s3",
+   "cell": 0,
    "row": "front",
-   "pos": 6,
-   "h": 12,
-   "w": 22
+   "pos": 5,
+   "h": 20,
+   "w": 28
   },
   {
-   "id": "xuong-can-thep",
-   "name": "Xưởng cán thép",
-   "sheet": "a",
-   "cell": 7,
+   "id": "chua-hang",
+   "name": "Chùa Hang (Kim Sơn Tự)",
+   "sheet": "s2",
+   "cell": 2,
    "row": "back",
    "pos": 7,
-   "h": 24,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
-   "id": "xe-dap-sv",
-   "name": "Xe đạp sinh viên",
-   "sheet": "b",
-   "cell": 8,
+   "id": "nang-cong",
+   "name": "Tượng nàng Công chàng Cốc",
+   "sheet": "s3",
+   "cell": 1,
    "row": "front",
-   "pos": 4,
-   "h": 14,
-   "w": 20
+   "pos": 10,
+   "h": 18,
+   "w": 22
   },
   {
    "id": "thap-nuoc",
@@ -102,14 +110,14 @@
    "w": 24
   },
   {
-   "id": "nha-may-che",
-   "name": "Nhà máy chè",
-   "sheet": "a",
-   "cell": 8,
+   "id": "den-duom",
+   "name": "Đền Đuổm",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 8,
-   "h": 24,
-   "w": 30
+   "h": 30,
+   "w": 26
   },
   {
    "id": "am-tra",
@@ -137,7 +145,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 8,
+   "pos": 6,
    "h": 14,
    "w": 22
   },
@@ -172,24 +180,24 @@
    "w": 30
   },
   {
-   "id": "ke-sach",
-   "name": "Kệ sách cũ",
-   "sheet": "c",
-   "cell": 4,
+   "id": "quang-truong-vng",
+   "name": "Quảng trường Võ Nguyên Giáp",
+   "sheet": "s3",
+   "cell": 2,
    "row": "front",
    "pos": 9,
-   "h": 16,
-   "w": 22
+   "h": 14,
+   "w": 30
   },
   {
-   "id": "san-van-dong",
-   "name": "Sân vận động",
-   "sheet": "b",
-   "cell": 1,
+   "id": "thac-mua-roi",
+   "name": "Thác Mưa Rơi (Thần Sa)",
+   "sheet": "s2",
+   "cell": 3,
    "row": "back",
    "pos": 10,
-   "h": 26,
-   "w": 32
+   "h": 34,
+   "w": 26
   },
   {
    "id": "nong-che",
@@ -202,24 +210,24 @@
    "w": 24
   },
   {
-   "id": "khu-cong-nghiep",
-   "name": "Khu công nghiệp",
-   "sheet": "a",
-   "cell": 1,
+   "id": "ho-nui-coc",
+   "name": "Hồ Núi Cốc",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 1,
    "h": 24,
-   "w": 32
+   "w": 30
   },
   {
-   "id": "ong-mat",
-   "name": "Thùng ong",
-   "sheet": "c",
-   "cell": 5,
+   "id": "hang-phuong-hoang",
+   "name": "Hang Phượng Hoàng — suối Mỏ Gà",
+   "sheet": "s3",
+   "cell": 3,
    "row": "front",
-   "pos": 10,
-   "h": 10,
-   "w": 16
+   "pos": 4,
+   "h": 18,
+   "w": 28
   },
   {
    "id": "ong-khoi",
