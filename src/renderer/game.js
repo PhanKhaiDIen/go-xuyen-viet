@@ -263,6 +263,7 @@
   function finishProvince() {
     const J = S.journey;
     J.stamps[J.cur] = { day: today(), keys: J.keysHere };
+    celebrate(8);
     const n = Object.keys(J.stamps).length;
     if (J.visited.length >= PV.LIST.length) {
       J.done = true;
@@ -517,6 +518,10 @@
   function keyIn(n) {
     rollDay();
     const now = performance.now();
+    if (Math.floor((S.totalKeys + n) / KEY_MILE) > Math.floor(S.totalKeys / KEY_MILE) && S.journey.cur) {
+      celebrate(4);
+      toast({ title: `Mốc ${fmt(Math.floor((S.totalKeys + n) / KEY_MILE) * KEY_MILE)} phím!`, sub: 'Cả làng bắn pháo hoa mừng bạn', color: '#ffd57a' });
+    }
     S.totalKeys += n;
     S.keysToday += n;
     S.progress += n;
@@ -847,6 +852,7 @@
     }
 
     updateSeason(dt);
+    updateEvents(dt, now);
 
     for (const p of rt.particles) {
       if (p.wait > 0) { p.wait -= dt; continue; }
@@ -875,7 +881,7 @@
       if (awake.length) {
         const h = new Date().getHours();
         const sn = season();
-        const lines = sn && Math.random() < 0.5 ? seasonLines(sn) : idle < 2.5 ? LINES_WORK : h >= 22 || h < 5 ? LINES_NIGHT : LINES_IDLE;
+        const lines = raining() ? RAIN_LINES : sn && Math.random() < 0.5 ? seasonLines(sn) : idle < 2.5 ? LINES_WORK : h >= 22 || h < 5 ? LINES_NIGHT : LINES_IDLE;
         say(pick(awake), pick(lines), 3500);
       }
     }
@@ -1035,6 +1041,7 @@
     const site = currentSite();
     const frac = Math.min(1, S.progress / cost());
     if (viewProv()) ART.drawBackdrop(ctx, viewProv(), GY - BACK_DY + 1);
+    drawRainbow(now);
 
     for (const row of ['back', 'front']) {
       for (const b of viewBuildings()) {
@@ -1060,6 +1067,7 @@
       const lift = moving ? Math.floor(t * 6 + n.phase) % 2 : (Math.floor(t * 1.5 + n.phase) % 4 === 0 ? 1 : 0);
       ART.drawNpc(ctx, n.key, Math.round(n.x), GY, n.dir, lift);
     }
+    drawGuest(t);
     for (const v of rt.vill)
       drawVillager(ctx, { x: v.x, dir: v.dir, shirt: v.ref.shirt, hair: v.ref.hair, skin: v.ref.skin, hat: v.ref.hat, state: v.state, phase: v.phase, swing: v.swing }, GY, t);
   }
@@ -1120,6 +1128,13 @@
   // cọc treo đồ: 4 khe giữa các ô hàng trước
   const POLE_X = [1, 4, 7, 10].map((i) => Math.round((slotX(i) + slotX(i + 1)) / 2));
   const FW_C = ['#ff5a5a', '#ffd84a', '#7ee081', '#6fc3ff', '#ff9ec0', '#ffffff'];
+  function firework() {
+    const x = rand(30, W - 30), y = rand(5, 20), c = pick(FW_C);
+    for (let i = 0; i < 22; i++) {
+      const a = (i / 22) * Math.PI * 2, sp = rand(16, 32);
+      rt.particles.push({ type: 'fw', x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.8, g: 20, drag: 1.6, life: rand(0.7, 1.1), max: 1.1, c: i % 5 ? c : '#ffffff' });
+    }
+  }
   function updateSeason(dt) {
     const sn = season();
     if (!sn || rt.train || rt.mini) return;
@@ -1145,11 +1160,7 @@
       rt.fwNext = (rt.fwNext == null ? 1 : rt.fwNext) - dt;
       if (rt.fwNext <= 0) {
         rt.fwNext = rand(2.5, 6);
-        const x = rand(30, W - 30), y = rand(5, 20), c = pick(FW_C);
-        for (let i = 0; i < 22; i++) {
-          const a = (i / 22) * Math.PI * 2, sp = rand(16, 32);
-          rt.particles.push({ type: 'fw', x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 0.8, g: 20, drag: 1.6, life: rand(0.7, 1.1), max: 1.1, c: i % 5 ? c : '#ffffff' });
-        }
+        firework();
       }
     }
   }
@@ -1210,6 +1221,124 @@
     }
   }
 
+  // ---------------- SỰ KIỆN BẤT NGỜ (chỉ runtime: mưa → cầu vồng, pháo hoa mừng mốc, khách phương xa) ----------------
+  // Mục đích: làng không ngày nào giống ngày nào, có khoảnh khắc đáng chụp. Giờ hẹn tính bằng performance.now().
+  const EV = { rainUntil: 0, rainbowUntil: 0, nextRain: 0, nextGuest: 0, guest: null, fwLeft: 0, fwWait: 0, rainAcc: 0 };
+  const MIN = 60000;
+  const RAIN_LINES = ['Mưa rồi, mát quá!', 'Ai phơi đồ thì cất nha!', 'Mưa thế này lúa tốt lắm.', 'Nghe mưa gõ phím cho vui tai.'];
+  const KEY_MILE = 10000; // cứ 10.000 phím bắn pháo hoa một lần
+  const raining = () => performance.now() < EV.rainUntil;
+  function celebrate(n) { EV.fwLeft += n; }
+  function startRain(now, secs) {
+    EV.rainUntil = now + (secs || rand(90, 180)) * 1000;
+    EV.rainbowUntil = 0;
+    const awake = rt.vill.filter((v) => v.state !== 'sleep');
+    if (awake.length) say(pick(awake), 'Mưa rồi!', 3500);
+  }
+  function startRainbow(now) {
+    EV.rainbowUntil = now + 75000;
+    toast({ title: 'Cầu vồng sau mưa', sub: 'Chụp hộ chiếu lúc này cho đẹp', color: '#6fc3ff' });
+  }
+  function startGuest() {
+    const J = S.journey;
+    const pool = PV.LIST.filter((q) => q.id !== J.cur && ART.npcList(q.id).some((n) => n.walk));
+    if (!pool.length) return false;
+    const pv = pick(pool), n = pick(ART.npcList(pv.id).filter((q) => q.walk));
+    const [w, h] = ART.npcSize(n.key);
+    EV.guest = { ...n, w, h, x: -w, dir: 1, phase: rand(0, 10), guest: true, gift: true, prov: pv.name, stopUntil: 0 };
+    toast({ title: 'Khách phương xa ghé làng', sub: `${n.name} từ ${pv.name} · bấm vào để nhận quà`, color: '#e8b04a' });
+    return true;
+  }
+  function clickGuest(g) {
+    g.stopUntil = performance.now() + 4000; // đứng lại nói chuyện
+    if (g.gift) {
+      g.gift = false;
+      const before = S.chests.length;
+      spawnChest(true);
+      say(g, S.chests.length > before ? `Mình từ ${g.prov} tới, tặng làng chiếc rương!` : `Mình từ ${g.prov} tới chơi, làng đẹp quá!`, 4000);
+      burst(g.x, GY - g.h, 14, ['#ffd84a', '#fff3b0', '#ffffff'], 'confetti');
+    } else {
+      g.line = ((g.line == null ? -1 : g.line) + 1) % g.lines.length;
+      say(g, g.lines[g.line], 3500);
+    }
+  }
+  function updateEvents(dt, now) {
+    if (rt.mini) return;
+    // pháo hoa mừng (xong tỉnh, đạt mốc phím): bắn lần lượt, cách nhau chưa tới 1 giây
+    if (EV.fwLeft > 0 && !rt.train) {
+      EV.fwWait -= dt;
+      if (EV.fwWait <= 0) { EV.fwWait = rand(0.35, 0.9); EV.fwLeft--; firework(); }
+    }
+    if (!S.journey.cur) return;
+    // mưa: 25-60 phút một trận, kéo 1,5-3 phút; tạnh mà còn sáng trời thì có cầu vồng
+    if (!EV.nextRain) EV.nextRain = now + rand(25, 60) * MIN;
+    if (now > EV.nextRain && !rt.train) { EV.nextRain = now + rand(25, 60) * MIN; startRain(now); }
+    if (EV.rainUntil) {
+      if (now < EV.rainUntil) {
+        if (!rt.train) {
+          EV.rainAcc += dt * 70;
+          while (EV.rainAcc >= 1) {
+            EV.rainAcc -= 1;
+            rt.particles.push({ type: 'rain', x: rand(0, W + 14), y: -4, vx: -26, vy: rand(140, 170), g: 0, life: 0.6, max: 0.6, c: '#9ed4ff' });
+          }
+        }
+      } else {
+        EV.rainUntil = 0;
+        const hr = new Date().getHours();
+        if (hr >= 6 && hr < 18 && !rt.train) startRainbow(now);
+      }
+    }
+    // khách phương xa: 15-40 phút một người, đi ngang làng từ trái sang phải
+    if (!EV.nextGuest) EV.nextGuest = now + rand(15, 40) * MIN;
+    if (now > EV.nextGuest && !EV.guest && !rt.train && !viewing()) { EV.nextGuest = now + rand(15, 40) * MIN; startGuest(); }
+    const g = EV.guest;
+    if (g && !rt.train) {
+      if (now > g.stopUntil) g.x += 7 * dt;
+      if (g.x > W + g.w) {
+        rt.bubbles = rt.bubbles.filter((b) => { if (b.v === g) { b.el.remove(); return false; } return true; });
+        EV.guest = null;
+      }
+    }
+  }
+  const RAINBOW = ['#ff6b6b', '#ffa94d', '#ffe066', '#8ce99a', '#74c0fc', '#b197fc'];
+  // cầu vồng nằm SAU hàng nhà (vẽ ngay sau cảnh xa), mờ dần lúc hiện và lúc tan
+  function drawRainbow(now) {
+    if (!EV.rainbowUntil) return;
+    const left = EV.rainbowUntil - now;
+    if (left <= 0) { EV.rainbowUntil = 0; return; }
+    const age = 75000 - left;
+    ctx.globalAlpha = 0.6 * Math.min(1, age / 4000, left / 6000);
+    const cx = Math.round(W * 0.7), base = GY - BACK_DY;
+    RAINBOW.forEach((c, i) => {
+      const r = 44 - i;
+      for (let k = 0; k <= r * 4; k++) {
+        const a = Math.PI * (k / (r * 4));
+        R(ctx, cx + Math.round(Math.cos(a) * r), base - Math.round(Math.sin(a) * r), 1, 1, c);
+      }
+    });
+    ctx.globalAlpha = 1;
+  }
+  function drawGuest(t) {
+    const g = EV.guest;
+    if (!g) return;
+    const moving = performance.now() > g.stopUntil;
+    ART.drawNpc(ctx, g.key, Math.round(g.x), GY, 1, moving ? Math.floor(t * 6 + g.phase) % 2 : 0);
+    if (g.gift) { // dấu chấm than vàng nhấp nháy: còn quà
+      const y = GY - g.h - 7 + (Math.floor(t * 3) % 2);
+      R(ctx, Math.round(g.x) - 1, y - 1, 3, 6, '#2b2118');
+      R(ctx, Math.round(g.x), y, 1, 2, '#ffd84a'); R(ctx, Math.round(g.x), y + 3, 1, 1, '#ffd84a');
+    }
+  }
+  // thử: event('rain' | 'rainbow' | 'guest' | 'fw')
+  function testEvent(kind) {
+    const now = performance.now();
+    if (kind === 'rain') startRain(now, 20);
+    else if (kind === 'rainbow') { EV.rainUntil = 0; startRainbow(now); }
+    else if (kind === 'guest') { EV.guest = null; return startGuest(); }
+    else if (kind === 'fw') celebrate(6);
+    return EV;
+  }
+
   function drawParticles() {
     for (const p of rt.particles) {
       if (p.wait > 0) continue;
@@ -1231,6 +1360,7 @@
       }
       ctx.globalAlpha = Math.max(0, Math.min(1, p.life / (p.max * 0.5)));
       if (p.type === 'debris') { R(ctx, p.x, p.y - 1, 2, 1, p.c); continue; }
+      if (p.type === 'rain') { ctx.globalAlpha = 0.75; R(ctx, p.x, p.y, 1, 2, p.c); continue; }
       if (p.type === 'z') {
         R(ctx, p.x, p.y, 3, 1, p.c); R(ctx, p.x + 1, p.y + 1, 1, 1, p.c); R(ctx, p.x, p.y + 2, 3, 1, p.c);
       } else R(ctx, p.x, p.y, p.type === 'confetti' || p.type === 'petal' ? 2 : 1, 1, p.c);
@@ -1266,6 +1396,7 @@
       if (Math.abs(lx - c.x) <= 6 && ly >= GY - 11 && ly <= GY + 1) return { type: 'chest', i, x: c.x };
     }
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
+    if (EV.guest && Math.abs(lx - EV.guest.x) <= EV.guest.w / 2 + 1 && ly >= GY - EV.guest.h - 8 && ly <= GY) return { type: 'npc', n: EV.guest };
     for (const n of rt.npcs) if (Math.abs(lx - n.x) <= n.w / 2 && ly >= GY - n.h - 1 && ly <= GY) return { type: 'npc', n };
     const site = currentSite();
     for (const row of ['front', 'back']) {
@@ -1308,7 +1439,7 @@
       const left = Math.max(0, cost() - S.progress);
       showTooltip(`${site.kind === 'upgrade' ? 'Nâng cấp' : 'Đang xây'} ${BUILDINGS[site.type].name} · còn ${fmt(left)} phím`, hit.x, hit.base - hit.h - 8);
     } else if (hit && hit.type === 'npc') {
-      showTooltip(`${hit.n.name} · người ${provName(rt.npcFor)}`, hit.n.x, GY - hit.n.h - 2);
+      showTooltip(hit.n.guest ? `${hit.n.name} · khách từ ${hit.n.prov}${hit.n.gift ? ' · bấm nhận quà' : ''}` : `${hit.n.name} · người ${provName(rt.npcFor)}`, hit.n.x, GY - hit.n.h - 2);
     } else if (hit && hit.type === 'chest') {
       showTooltip(S.chests[hit.i].rare ? 'Rương quý · bấm để mở' : 'Rương · bấm để mở', hit.x, GY - 12);
     } else $('tooltip').hidden = true;
@@ -1336,8 +1467,11 @@
     else if (searchQuery(hit)) { api.searchImages(searchQuery(hit)); $('tooltip').hidden = true; }
     if (hit.type === 'npc') {
       const n = hit.n;
-      n.line = ((n.line == null ? -1 : n.line) + 1) % n.lines.length;
-      say(n, n.lines[n.line], 3500);
+      if (n.guest) clickGuest(n);
+      else {
+        n.line = ((n.line == null ? -1 : n.line) + 1) % n.lines.length;
+        say(n, n.lines[n.line], 3500);
+      }
       $('tooltip').hidden = true;
     }
     if (hit.type === 'villager') {
@@ -1712,7 +1846,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, setSeason, season, seasonOf, openHomePick, openJourney, openPassport, drawPassport, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
