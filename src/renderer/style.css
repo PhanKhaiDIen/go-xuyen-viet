@@ -224,3 +224,10 @@ body.mini #mini {
 .station > div { padding-right: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .station .smk { color: var(--ink-mid); }
 .station .skm { color: var(--stamp); }
+
+/* ---------- Hộ chiếu: ảnh thu nhỏ bên trái, nút lưu / chép bên phải ---------- */
+#travelBody.passport { display: flex; gap: 10px; align-items: center; overflow: hidden; }
+.ppPic { height: 100%; aspect-ratio: 1; flex: none; box-shadow: var(--out); }
+.ppSide { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.ppNote { color: var(--paper); line-height: 1.3; }
+.ppRow { display: flex; gap: 8px; flex-wrap: wrap; }

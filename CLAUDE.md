@@ -63,7 +63,13 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   liệt kê tỉnh đã đóng dấu → `boardTrain(id, 'visit')`; `rt.visit` (chỉ runtime, không lưu) → `viewProv()` /
   `viewBuildings()` dựng lại đủ 25 công trình theo kế hoạch tỉnh (không lưu nhà của tỉnh cũ). Khi ghé thăm: không vẽ
   công trường, cư dân không đi làm, phím vẫn xây tỉnh `cur`; nút "Về <tỉnh>" = `boardTrain(cur, 'return')`.
-- Chưa làm: hộ chiếu (trang dấu + xuất ảnh chia sẻ).
+- HỘ CHIẾU (người dùng 18/11/2026: cần thứ để người chơi khoe → game lan truyền): nút "Hộ chiếu" trong bảng Hành trình
+  → `openPassport` → `drawPassport()` vẽ canvas ẩn 1080×1080 (khung gỗ + giấy, số liệu, ảnh làng đang hiện chép từ
+  `#village`, 63 ô dấu 7×9 theo thứ tự `PV.LIST`: đỏ = đã đóng dấu + ngày, vàng = đang xây). "Lưu ảnh" → IPC
+  `save-passport` (hộp thoại lưu, mặc định thư mục Ảnh), "Chép ảnh" → `copy-passport`. main.js chỉ nhận data URL PNG,
+  giải mã lại bằng nativeImage. Ảnh KHÔNG gửi đi đâu (giữ cam kết riêng tư). Electron 45 không còn
+  `clipboard.writeImage` → dùng `clipboard.write([new ClipboardItem({'image/png': Blob})])`.
+  Thử: `__langgo.openPassport()`, `__langgo.drawPassport()`.
 - BẤM CÔNG TRÌNH ĐÃ XÂY (người dùng chọn "Wiki, không có thì Google"): chỉ công trình riêng của tỉnh (key `<tỉnh>/<id>`).
   Có bài trong `window.WIKI` (`src/renderer/wiki.js`, SINH bởi `art-src/make_wiki.py` — chỉ kiến trúc / món ăn, bài
   CÓ THẬT trên vi.wikipedia; sửa `TITLE` / `SKIP` trong script rồi chạy lại, soát `art-src/wiki-review.txt`) →

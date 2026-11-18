@@ -82,6 +82,19 @@
     showWindow() { this.miniCb && this.miniCb(false); },
     openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
     searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
+    // bản thử trên trình duyệt: lưu = tải file xuống, chép = clipboard của trình duyệt
+    async savePassport(url) {
+      const el = document.createElement('a');
+      el.href = url; el.download = 'ho-chieu-lang-go.png'; el.click();
+      return 'thư mục Tải xuống';
+    },
+    async copyPassport(url) {
+      try {
+        const blob = await (await fetch(url)).blob();
+        await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+        return true;
+      } catch { return false; }
+    },
   };
   // công trình / món ăn có bài Wikipedia tiếng Việt (art-src/make_wiki.py) → bấm để mở
   const wikiOf = (b) => (window.WIKI || {})[b.type] || null;
@@ -1451,6 +1464,13 @@
     pv.title = 'Xem làng đủ 25 công trình của bất kỳ tỉnh nào (không đổi tiến độ)';
     pv.style.margin = '2px 8px 8px 0';
     pv.addEventListener('click', openPreviewList);
+    const pp = document.createElement('button');
+    pp.className = 'key gold';
+    pp.innerHTML = pxIcon('book') + '<span>Hộ chiếu</span>';
+    pp.title = 'Ảnh ghi lại hành trình: dấu các tỉnh, số phím, làng đang xây — lưu hoặc gửi bạn bè';
+    pp.style.margin = '2px 8px 8px 0';
+    pp.addEventListener('click', openPassport);
+    body.appendChild(pp);
     body.appendChild(pv);
     const head = document.createElement('div');
     head.className = 'region';
@@ -1472,6 +1492,117 @@
     }
     body.appendChild(row);
   }
+  // ---------------- HỘ CHIẾU (ảnh chia sẻ, vẽ ra canvas ẩn 1080×1080; không gửi đi đâu) ----------------
+  const dmy = (day) => day.split('-').reverse().join('/');
+  async function drawPassport() {
+    try { await Promise.all([16, 24, 48].map((n) => document.fonts.load(n + "px 'Tiny5'", 'Hộ chiếu'))); } catch {}
+    const J = S.journey;
+    const PW = 1080, PH = 1080;
+    const src = $('village'); // canvas làng thật 850×132
+    const c = document.createElement('canvas');
+    c.width = PW; c.height = PH;
+    const g = c.getContext('2d');
+    g.imageSmoothingEnabled = false;
+    const css = getComputedStyle(document.documentElement);
+    const col = (n) => css.getPropertyValue('--' + n).trim();
+    const box = (x, y, w, h, fill) => { g.fillStyle = fill; g.fillRect(x, y, w, h); };
+    const frame = (x, y, w, h, t, color) => {
+      box(x, y, w, t, color); box(x, y + h - t, w, t, color); box(x, y, t, h, color); box(x + w - t, y, t, h, color);
+    };
+    const text = (str, x, y, size, color, align = 'left', maxW) => {
+      g.font = size + "px 'Tiny5', monospace";
+      g.fillStyle = color; g.textAlign = align; g.textBaseline = 'top';
+      g.fillText(str, x, y, maxW);
+    };
+    // khung gỗ nổi khối + ruột giấy
+    box(0, 0, PW, PH, col('line'));
+    box(3, 3, PW - 6, PH - 6, col('wood'));
+    box(3, 3, PW - 6, 6, col('wood-lt')); box(3, 3, 6, PH - 6, col('wood-lt'));
+    box(3, PH - 9, PW - 6, 6, col('wood-sh')); box(PW - 9, 3, 6, PH - 6, col('wood-sh'));
+    box(24, 24, PW - 48, PH - 48, col('line'));
+    box(27, 27, PW - 54, PH - 54, col('paper'));
+    box(27, 27, PW - 54, 6, col('paper-lt')); box(27, PH - 33, PW - 54, 6, col('paper-dk'));
+
+    const done = Object.keys(J.stamps).length;
+    const view = viewProv();
+    text('HỘ CHIẾU LÀNG GÕ', 57, 52, 48, col('ink'));
+    text(`${done}/${PV.LIST.length}`, PW - 57, 52, 48, col('stamp'), 'right');
+    text(`Quê ${provName(J.home || J.cur)} · ${fmt(S.totalKeys)} phím · kỷ lục ngày ${fmt(S.bestDay)} · chuỗi ${S.streak} ngày`,
+      57, 114, 24, col('ink-mid'), 'left', PW - 114);
+
+    // làng đang hiện trên màn hình (nền canvas trong suốt → lót trời)
+    const vx = (PW - src.width) / 2, vy = 158, sky = 28;
+    const hr = new Date().getHours(), night = hr >= 18 || hr < 6;
+    box(vx - 3, vy - 3, src.width + 6, src.height + sky + 6, col('line'));
+    box(vx, vy, src.width, src.height + sky, night ? '#27336b' : '#bfe6f7');
+    box(vx, vy, src.width, 10, night ? '#1e2857' : '#a9dbf2');
+    g.drawImage(src, vx, vy + sky);
+    text(`Làng ${provName(view)} · ${viewBuildings().length}/${SLOTS} công trình · ${PV.BY_ID[view].mark}`,
+      PW / 2, vy + src.height + sky + 12, 16, col('ink-mid'), 'center', PW - 114);
+
+    // 63 ô dấu, 7 cột × 9 hàng theo thứ tự Bắc → Nam
+    const gy = 404, COLS = 7, cw = 138, ch = 64, gx = (PW - COLS * cw) / 2;
+    text('Dấu đóng khi xây xong 25 công trình của tỉnh', 57, gy - 34, 24, col('ink'));
+    PV.LIST.forEach((p, i) => {
+      const x = gx + (i % COLS) * cw + 4, y = gy + Math.floor(i / COLS) * ch + 4, w = cw - 8, h = ch - 8;
+      const st = J.stamps[p.id];
+      if (st) {
+        box(x, y, w, h, col('paper-lt'));
+        frame(x, y, w, h, 3, col('stamp')); frame(x + 5, y + 5, w - 10, h - 10, 1, col('stamp'));
+        text(p.name, x + w / 2, y + 11, 16, col('stamp'), 'center', w - 16);
+        text((p.id === J.home ? 'quê · ' : '') + dmy(st.day), x + w / 2, y + 31, 16, col('ink-mid'), 'center', w - 16);
+      } else if (p.id === J.cur) {
+        box(x, y, w, h, col('paper-lt'));
+        frame(x, y, w, h, 3, col('gold'));
+        text(p.name, x + w / 2, y + 11, 16, col('ink'), 'center', w - 16);
+        text(`đang xây ${S.buildings.length}/${SLOTS}`, x + w / 2, y + 31, 16, col('ink-mid'), 'center', w - 16);
+      } else {
+        frame(x, y, w, h, 2, col('paper-dk'));
+        text(p.name, x + w / 2, y + 20, 16, col('paper-dk'), 'center', w - 16);
+      }
+    });
+    text('Làng Gõ · gõ phím xây làng qua 63 tỉnh thành', 57, PH - 66, 16, col('ink-mid'));
+    text(dmy(today()), PW - 57, PH - 66, 16, col('ink-mid'), 'right');
+    return c;
+  }
+  async function openPassport() {
+    const J = S.journey;
+    if (!J.cur || rt.train) return;
+    const body = travelPanel('Hộ chiếu', 'Ảnh hành trình của bạn · chỉ nằm trên máy, bạn tự lưu hoặc dán vào chỗ muốn gửi', true);
+    body.className = 'passport';
+    const pic = await drawPassport();
+    if (body.className !== 'passport' || body.firstChild || $('travel').hidden) return; // đã đóng / mở bảng khác trong lúc vẽ
+    pic.className = 'ppPic';
+    const side = document.createElement('div');
+    side.className = 'ppSide';
+    const note = document.createElement('div');
+    note.className = 'ppNote';
+    note.textContent = `Ảnh 1080×1080: ${Object.keys(J.stamps).length}/${PV.LIST.length} dấu tỉnh, ${fmt(S.totalKeys)} phím và làng ${provName(viewProv())} lúc này.`;
+    const mk = (cls, icon, label, fn) => {
+      const b = document.createElement('button');
+      b.className = cls;
+      b.innerHTML = pxIcon(icon) + '<span></span>';
+      b.querySelector('span').textContent = label;
+      b.addEventListener('click', async () => { note.textContent = await fn(pic.toDataURL('image/png')); });
+      return b;
+    };
+    const row = document.createElement('div');
+    row.className = 'ppRow';
+    row.appendChild(mk('key gold', 'book', 'Lưu ảnh', async (url) => {
+      const where = await api.savePassport(url);
+      return where ? `Đã lưu vào ${where}` : 'Chưa lưu (bạn đã huỷ).';
+    }));
+    row.appendChild(mk('key', 'check', 'Chép ảnh', async (url) =>
+      (await api.copyPassport(url)) ? 'Đã chép ảnh. Mở Zalo / Facebook rồi bấm Ctrl+V để dán.' : 'Không chép được, hãy dùng Lưu ảnh.'));
+    const back = document.createElement('button');
+    back.className = 'key';
+    back.textContent = 'Quay lại';
+    back.addEventListener('click', openJourney);
+    row.appendChild(back);
+    side.appendChild(note); side.appendChild(row);
+    body.appendChild(pic); body.appendChild(side);
+  }
+
   // ---------------- XEM THỬ CÁC TỈNH (chỉ để soát hình, không đổi tiến độ thật) ----------------
   function openPreviewList() {
     if (rt.train) return;
@@ -1581,7 +1712,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, setSeason, season, seasonOf, openHomePick, openJourney, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, setSeason, season, seasonOf, openHomePick, openJourney, openPassport, drawPassport, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
