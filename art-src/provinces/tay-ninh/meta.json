@@ -19,189 +19,189 @@
    74,
    92
   ],
-  "tay-ninh/cong-toa-thanh": [
+  "tay-ninh/tuong-dai-junction-city": [
    144,
+   0,
+   46,
+   88
+  ],
+  "tay-ninh/cong-toa-thanh": [
+   192,
    0,
    80,
    64
   ],
-  "tay-ninh/nha-nghi-ba-den": [
-   226,
+  "tay-ninh/tuong-dai-tua-hai": [
+   274,
    0,
-   76,
+   70,
    52
   ],
   "tay-ninh/chua-ba": [
-   304,
+   346,
    0,
    76,
    52
   ],
   "tay-ninh/lo-banh-trang": [
-   382,
+   424,
    0,
    76,
    50
   ],
-  "tay-ninh/nha-may-duong": [
+  "tay-ninh/thap-ho-dau-tieng": [
    0,
    94,
-   76,
+   70,
    48
   ],
-  "tay-ninh/xuong-bot-mi": [
-   78,
+  "tay-ninh/nha-may-duong": [
+   72,
    94,
    76,
    48
   ],
   "tay-ninh/bg-cap-treo-xa": [
-   156,
+   150,
    94,
    116,
    48
   ],
   "tay-ninh/cua-khau-moc-bai": [
-   274,
+   268,
    94,
    80,
    46
   ],
   "tay-ninh/ga-cap-treo": [
-   356,
+   350,
    94,
    80,
    46
   ],
-  "tay-ninh/cong-thuy-loi": [
-   0,
-   144,
-   76,
-   46
-  ],
   "tay-ninh/bg-nui-ba-den": [
-   78,
+   0,
    144,
    116,
    46
   ],
   "tay-ninh/cho-long-hoa": [
-   196,
+   118,
    144,
    80,
    40
   ],
   "tay-ninh/bg-rung-xa-mat": [
-   278,
+   200,
    144,
    110,
    40
   ],
   "tay-ninh/can-cu-tw-cuc": [
-   390,
+   312,
    144,
    70,
    36
   ],
   "tay-ninh/vo-ca": [
-   0,
-   192,
+   384,
+   144,
    54,
    36
   ],
   "tay-ninh/xe-cho-mia": [
-   56,
-   192,
+   440,
+   144,
    56,
    32
   ],
   "tay-ninh/chuong-bo": [
-   114,
+   0,
    192,
    58,
    32
   ],
   "tay-ninh/banh-canh": [
-   174,
+   60,
    192,
    48,
    28
   ],
   "tay-ninh/may-cay": [
-   224,
+   110,
    192,
    56,
    28
   ],
   "tay-ninh/bg-dong-mia-xa": [
-   282,
+   168,
    192,
    96,
    28
   ],
   "tay-ninh/bg-nui-heo-phung": [
-   380,
+   266,
    192,
    110,
    28
   ],
   "tay-ninh/banh-trang-phoi": [
-   0,
-   230,
+   378,
+   192,
    66,
    26
   ],
   "tay-ninh/bo-to": [
-   68,
-   230,
+   446,
+   192,
    44,
    24
   ],
   "tay-ninh/khoai-mi": [
-   114,
-   230,
+   0,
+   226,
    42,
    24
   ],
   "tay-ninh/mang-cau": [
-   158,
-   230,
+   44,
+   226,
    36,
    24
   ],
   "tay-ninh/muoi-tom": [
-   196,
-   230,
+   82,
+   226,
    44,
    24
   ],
   "tay-ninh/bg-ho-dau-tieng": [
-   242,
-   230,
+   128,
+   226,
    86,
    24
   ],
   "tay-ninh/bg-song-vam-co": [
-   330,
-   230,
+   216,
+   226,
    72,
    24
   ],
   "tay-ninh/bg-may-tn": [
-   404,
-   230,
+   290,
+   226,
    60,
    24
   ],
   "tay-ninh/banh-trang-cuon": [
-   466,
-   230,
+   352,
+   226,
    32,
    20
   ],
   "tay-ninh/bg-kenh-dong": [
-   0,
-   258,
+   386,
+   226,
    68,
    20
   ]
@@ -274,8 +274,8 @@
    "pos": 5
   },
   {
-   "key": "tay-ninh/nha-nghi-ba-den",
-   "name": "Trạm dừng chân núi Bà Đen",
+   "key": "tay-ninh/tuong-dai-tua-hai",
+   "name": "Tượng đài Chiến thắng Tua Hai",
    "row": "back",
    "pos": 9
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "tay-ninh/cong-thuy-loi",
-   "name": "Cống thủy lợi kênh Đông",
+   "key": "tay-ninh/thap-ho-dau-tieng",
+   "name": "Tháp điều áp hồ Dầu Tiếng",
    "row": "back",
    "pos": 11
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "tay-ninh/xuong-bot-mi",
-   "name": "Xưởng bột khoai mì",
+   "key": "tay-ninh/tuong-dai-junction-city",
+   "name": "Tượng đài Chiến thắng Junction City",
    "row": "back",
    "pos": 12
   },

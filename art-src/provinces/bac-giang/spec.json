@@ -40,6 +40,10 @@
   "s3": [
    2,
    2
+  ],
+  "s4": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -54,14 +58,14 @@
    "w": 22
   },
   {
-   "id": "nha-co-tho-ha",
-   "name": "Nhà cổ gạch",
-   "sheet": "a",
-   "cell": 5,
+   "id": "tuong-hoang-hoa-tham",
+   "name": "Tượng đài Hoàng Hoa Thám",
+   "sheet": "s4",
+   "cell": 0,
    "row": "back",
    "pos": 5,
-   "h": 24,
-   "w": 30
+   "h": 40,
+   "w": 28
   },
   {
    "id": "ruou-lang-van",
@@ -114,13 +118,13 @@
    "w": 26
   },
   {
-   "id": "banh-da-ke",
-   "name": "Xưởng bánh đa",
-   "sheet": "a",
-   "cell": 8,
+   "id": "dam-ha-bac",
+   "name": "Nhà máy Đạm Hà Bắc",
+   "sheet": "s4",
+   "cell": 1,
    "row": "back",
    "pos": 8,
-   "h": 22,
+   "h": 44,
    "w": 30
   },
   {

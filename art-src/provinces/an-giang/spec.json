@@ -36,6 +36,10 @@
   "r3": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -105,7 +109,7 @@
    "sheet": "p1",
    "cell": 3,
    "row": "front",
-   "pos": 7,
+   "pos": 2,
    "h": 14,
    "w": 24
   },
@@ -115,7 +119,7 @@
    "sheet": "p1",
    "cell": 4,
    "row": "back",
-   "pos": 8,
+   "pos": 1,
    "h": 46,
    "w": 24
   },
@@ -140,14 +144,14 @@
    "w": 30
   },
   {
-   "id": "bong-dien-dien",
-   "name": "Bông điên điển",
-   "sheet": "p1",
-   "cell": 6,
+   "id": "cho-tinh-bien",
+   "name": "Chợ Tịnh Biên",
+   "sheet": "s1",
+   "cell": 2,
    "row": "front",
-   "pos": 8,
-   "h": 12,
-   "w": 18
+   "pos": 7,
+   "h": 22,
+   "w": 30
   },
   {
    "id": "nha-bac-ton",
@@ -165,7 +169,7 @@
    "sheet": "p1",
    "cell": 7,
    "row": "front",
-   "pos": 2,
+   "pos": 8,
    "h": 12,
    "w": 16
   },
@@ -205,7 +209,7 @@
    "sheet": "p1",
    "cell": 10,
    "row": "front",
-   "pos": 1,
+   "pos": 10,
    "h": 14,
    "w": 22
   },
@@ -215,7 +219,7 @@
    "sheet": "r1",
    "cell": 2,
    "row": "back",
-   "pos": 1,
+   "pos": 8,
    "h": 34,
    "w": 30
   },
@@ -225,18 +229,18 @@
    "sheet": "p1",
    "cell": 11,
    "row": "front",
-   "pos": 10,
+   "pos": 11,
    "h": 12,
    "w": 20
   },
   {
-   "id": "nha-san-cham",
-   "name": "Nhà sàn người Chăm",
-   "sheet": "p1",
-   "cell": 12,
+   "id": "cap-treo-nui-cam",
+   "name": "Cáp treo núi Cấm",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 11,
-   "h": 30,
+   "h": 40,
    "w": 28
   },
   {
@@ -260,23 +264,23 @@
    "w": 26
   },
   {
-   "id": "banh-xeo-rau-rung",
-   "name": "Bánh xèo rau rừng",
-   "sheet": "p1",
-   "cell": 14,
+   "id": "bao-tang-an-giang",
+   "name": "Bảo tàng An Giang",
+   "sheet": "s1",
+   "cell": 3,
    "row": "front",
-   "pos": 11,
-   "h": 12,
-   "w": 20
+   "pos": 1,
+   "h": 24,
+   "w": 28
   },
   {
-   "id": "nha-may-ca-tra",
-   "name": "Nhà máy chế biến cá tra",
-   "sheet": "p1",
-   "cell": 15,
+   "id": "ho-da-ta-pa",
+   "name": "Hồ đá Tà Pạ",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 12,
-   "h": 32,
+   "h": 26,
    "w": 30
   },
   {

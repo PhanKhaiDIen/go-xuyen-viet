@@ -33,6 +33,10 @@
   "r3": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -87,14 +91,14 @@
    "w": 28
   },
   {
-   "id": "lang-hoa-sa-dec",
+   "id": "lang-hoa-tan-quy-dong",
    "name": "Làng hoa Sa Đéc",
-   "sheet": "p1",
-   "cell": 3,
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 4,
-   "h": 22,
-   "w": 32
+   "h": 38,
+   "w": 30
   },
   {
    "id": "quyt-hong",
@@ -107,14 +111,14 @@
    "w": 18
   },
   {
-   "id": "thap-quan-sat-chim",
-   "name": "Tháp ngắm chim",
-   "sheet": "p1",
-   "cell": 5,
+   "id": "cong-tram-chim",
+   "name": "Cổng Vườn quốc gia Tràm Chim",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 8,
-   "h": 44,
-   "w": 22
+   "h": 30,
+   "w": 30
   },
   {
    "id": "chuot-dong-nuong",
@@ -162,7 +166,7 @@
    "sheet": "p1",
    "cell": 8,
    "row": "front",
-   "pos": 8,
+   "pos": 9,
    "h": 22,
    "w": 24
   },
@@ -182,7 +186,7 @@
    "sheet": "p1",
    "cell": 9,
    "row": "front",
-   "pos": 9,
+   "pos": 8,
    "h": 14,
    "w": 24
   },
@@ -192,7 +196,7 @@
    "sheet": "r1",
    "cell": 2,
    "row": "back",
-   "pos": 10,
+   "pos": 12,
    "h": 32,
    "w": 32
   },
@@ -207,14 +211,14 @@
    "w": 18
   },
   {
-   "id": "dam-sen",
-   "name": "Đầm sen",
-   "sheet": "p1",
-   "cell": 11,
+   "id": "dong-sen-thap-muoi",
+   "name": "Đồng sen Tháp Mười",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 1,
    "h": 24,
-   "w": 32
+   "w": 30
   },
   {
    "id": "xoai-cao-lanh",
@@ -272,7 +276,7 @@
    "sheet": "p1",
    "cell": 15,
    "row": "back",
-   "pos": 12,
+   "pos": 10,
    "h": 28,
    "w": 28
   },

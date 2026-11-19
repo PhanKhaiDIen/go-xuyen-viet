@@ -49,23 +49,29 @@
    76,
    52
   ],
-  "an-giang/nha-san-cham": [
-   196,
-   90,
-   70,
-   52
-  ],
   "an-giang/lang-thoai-ngoc-hau": [
-   268,
+   196,
    90,
    80,
    50
   ],
   "an-giang/lo-duong-thot-not": [
-   350,
+   278,
    90,
    76,
    48
+  ],
+  "an-giang/bao-tang-an-giang": [
+   356,
+   90,
+   70,
+   48
+  ],
+  "an-giang/cap-treo-nui-cam": [
+   428,
+   90,
+   70,
+   46
   ],
   "an-giang/bg-nui-sam": [
    0,
@@ -91,117 +97,111 @@
    80,
    42
   ],
-  "an-giang/nha-may-ca-tra": [
+  "an-giang/cho-tinh-bien": [
    416,
    146,
    76,
-   38
+   40
+  ],
+  "an-giang/ho-da-ta-pa": [
+   0,
+   192,
+   76,
+   40
   ],
   "an-giang/lua-tan-chau": [
-   0,
+   78,
    192,
    60,
    36
   ],
   "an-giang/bo-dua": [
-   62,
+   140,
    192,
    66,
    36
   ],
   "an-giang/be-ca": [
-   130,
+   208,
    192,
    70,
    36
   ],
   "an-giang/bg-ho-ta-pa": [
-   202,
+   280,
    192,
    76,
    36
   ],
   "an-giang/bg-thi-xa-chau-doc": [
-   280,
+   358,
    192,
    68,
    36
   ],
   "an-giang/nha-bac-ton": [
-   350,
+   428,
    192,
    76,
    34
   ],
   "an-giang/ga-dot-la-chuc": [
-   428,
-   192,
+   0,
+   234,
    62,
    32
   ],
   "an-giang/bg-bay-nui": [
-   0,
-   230,
+   64,
+   234,
    116,
    32
   ],
   "an-giang/det-tho-cam-cham": [
-   118,
-   230,
+   182,
+   234,
    40,
    28
   ],
   "an-giang/ca-linh": [
-   160,
-   230,
+   224,
+   234,
    44,
    28
   ],
   "an-giang/mam-chau-doc": [
-   206,
-   230,
+   270,
+   234,
    40,
    28
   ],
   "an-giang/bg-dong-lua-thot-not": [
-   248,
-   230,
+   312,
+   234,
    58,
    28
   ],
-  "an-giang/bong-dien-dien": [
-   308,
-   230,
-   40,
-   24
-  ],
   "an-giang/duong-thot-not": [
-   350,
-   230,
+   372,
+   234,
    34,
    24
   ],
   "an-giang/ca-tra": [
-   386,
-   230,
+   408,
+   234,
    50,
-   24
-  ],
-  "an-giang/banh-xeo-rau-rung": [
-   438,
-   230,
-   38,
    24
   ],
   "an-giang/bg-song-hau-chau-doc": [
    0,
-   264,
+   268,
    86,
    24
   ],
   "an-giang/bun-ca": [
    88,
-   264,
+   268,
    46,
    22
   ]
@@ -247,13 +247,13 @@
    "key": "an-giang/ca-linh",
    "name": "Lưới cá linh mùa nước nổi",
    "row": "front",
-   "pos": 7
+   "pos": 2
   },
   {
    "key": "an-giang/cay-thot-not",
    "name": "Hàng thốt nốt",
    "row": "back",
-   "pos": 8
+   "pos": 1
   },
   {
    "key": "an-giang/bo-dua",
@@ -268,10 +268,10 @@
    "pos": 3
   },
   {
-   "key": "an-giang/bong-dien-dien",
-   "name": "Bông điên điển",
+   "key": "an-giang/cho-tinh-bien",
+   "name": "Chợ Tịnh Biên",
    "row": "front",
-   "pos": 8
+   "pos": 7
   },
   {
    "key": "an-giang/nha-bac-ton",
@@ -283,7 +283,7 @@
    "key": "an-giang/duong-thot-not",
    "name": "Đường thốt nốt",
    "row": "front",
-   "pos": 2
+   "pos": 8
   },
   {
    "key": "an-giang/lo-duong-thot-not",
@@ -307,23 +307,23 @@
    "key": "an-giang/mam-chau-doc",
    "name": "Sạp mắm Châu Đốc",
    "row": "front",
-   "pos": 1
+   "pos": 10
   },
   {
    "key": "an-giang/thanh-duong-jamiul-azhar",
    "name": "Thánh đường Jamiul Azhar",
    "row": "back",
-   "pos": 1
+   "pos": 8
   },
   {
    "key": "an-giang/ca-tra",
    "name": "Thúng cá tra",
    "row": "front",
-   "pos": 10
+   "pos": 11
   },
   {
-   "key": "an-giang/nha-san-cham",
-   "name": "Nhà sàn người Chăm",
+   "key": "an-giang/cap-treo-nui-cam",
+   "name": "Cáp treo núi Cấm",
    "row": "back",
    "pos": 11
   },
@@ -340,14 +340,14 @@
    "pos": 0
   },
   {
-   "key": "an-giang/banh-xeo-rau-rung",
-   "name": "Bánh xèo rau rừng",
+   "key": "an-giang/bao-tang-an-giang",
+   "name": "Bảo tàng An Giang",
    "row": "front",
-   "pos": 11
+   "pos": 1
   },
   {
-   "key": "an-giang/nha-may-ca-tra",
-   "name": "Nhà máy chế biến cá tra",
+   "key": "an-giang/ho-da-ta-pa",
+   "name": "Hồ đá Tà Pạ",
    "row": "back",
    "pos": 12
   },

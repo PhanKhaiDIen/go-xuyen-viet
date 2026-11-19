@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 3 are real PHOTOGRAPHS of landmarks of BAC GIANG province (Luc Ngan lychee, Vinh Nghiem pagoda, Tho Ha pottery village, Ke rice crackers, Yen The hill chickens), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Bronze statue of a standing Vietnamese rebel leader in a wrapped turban and long knee-length tunic, right fist at his chest and left hand on his hip, on a tall plain dark grey-black polished granite pedestal block, flanked by low grey granite wing walls with short stone staircases on both sides and a wide stepped granite base in front; statue and pedestal only, no flags (no text). (tall: clearly taller than wide).
+2. The landmark in attached image 3: Fertilizer chemical plant: a cluster of four very tall slender silver-white steel process columns of different heights ringed with yellow railed service platforms and ladders, thin pipes running up their sides, standing behind a low weathered yellow two-storey factory block with louvered windows and a grey steel pipe rack bridge to the side, trimmed green shrubs at the base (no text). (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. Leave this cell completely empty magenta.
+4. Leave this cell completely empty magenta.

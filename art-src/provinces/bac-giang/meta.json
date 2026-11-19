@@ -13,59 +13,59 @@
    80,
    56
   ],
-  "bac-giang/cay-da-huong": [
+  "bac-giang/tuong-hoang-hoa-tham": [
    160,
+   0,
+   70,
+   54
+  ],
+  "bac-giang/dam-ha-bac": [
+   232,
+   0,
+   76,
+   54
+  ],
+  "bac-giang/cay-da-huong": [
+   310,
    0,
    76,
    52
   ],
   "bac-giang/chua-bo-da": [
-   238,
+   388,
    0,
    76,
    48
   ],
   "bac-giang/lo-gom-tho-ha": [
-   316,
    0,
+   68,
    76,
    48
   ],
   "bac-giang/dinh-tho-ha": [
-   394,
-   0,
+   78,
+   68,
    76,
    46
   ],
-  "bac-giang/banh-da-ke": [
-   0,
-   68,
-   76,
-   44
-  ],
   "bac-giang/doi-vai": [
-   78,
+   156,
    68,
    76,
    44
   ],
   "bac-giang/tay-yen-tu": [
-   156,
+   234,
    68,
    70,
    44
   ],
   "bac-giang/lang-dinh-huong": [
-   228,
+   306,
    68,
    70,
    44
-  ],
-  "bac-giang/nha-co-tho-ha": [
-   300,
-   68,
-   76,
-   42
   ],
   "bac-giang/dong-cao": [
    378,
@@ -75,133 +75,133 @@
   ],
   "bac-giang/ho-cam-son": [
    0,
-   114,
+   118,
    76,
    34
   ],
   "bac-giang/bg-yen-tu-tay": [
    78,
-   114,
+   118,
    126,
    32
   ],
   "bac-giang/bg-doi-vai-xa": [
    206,
-   114,
+   118,
    116,
    30
   ],
   "bac-giang/chum-gom": [
    324,
-   114,
+   118,
    56,
    28
   ],
   "bac-giang/coi-xay-thoc": [
    382,
-   114,
+   118,
    40,
    28
   ],
   "bac-giang/can-vai": [
    424,
-   114,
+   118,
    24,
    28
   ],
   "bac-giang/sot-vai": [
    450,
-   114,
+   118,
    52,
    28
   ],
   "bac-giang/bg-doi-thong-bg": [
    0,
-   150,
+   154,
    100,
    28
   ],
   "bac-giang/ganh-vai": [
    102,
-   150,
+   154,
    50,
    26
   ],
   "bac-giang/bg-nha-may-xa-bg": [
    154,
-   150,
+   154,
    90,
    26
   ],
   "bac-giang/bg-may-bg": [
    246,
-   150,
+   154,
    116,
    26
   ],
   "bac-giang/bg-lang-tho-ha": [
    364,
-   150,
+   154,
    100,
    26
   ],
   "bac-giang/ruou-lang-van": [
    466,
-   150,
+   154,
    36,
    24
   ],
   "bac-giang/mi-chu": [
    0,
-   180,
+   184,
    50,
    24
   ],
   "bac-giang/banh-da": [
    52,
-   180,
+   184,
    46,
    24
   ],
   "bac-giang/ga-doi": [
    100,
-   180,
+   184,
    44,
    24
   ],
   "bac-giang/bg-song-cau-bg": [
    146,
-   180,
+   184,
    100,
    24
   ],
   "bac-giang/bg-ruong-bg": [
    248,
-   180,
+   184,
    98,
    24
   ],
   "bac-giang/thuyen-nan": [
    348,
-   180,
+   184,
    54,
    20
   ],
   "bac-giang/ngan": [
    404,
-   180,
+   184,
    40,
    20
   ],
   "bac-giang/nong-vai-say": [
    446,
-   180,
+   184,
    48,
    20
   ],
   "bac-giang/bg-song-thuong": [
    0,
-   206,
+   210,
    116,
    20
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "bac-giang/nha-co-tho-ha",
-   "name": "Nhà cổ gạch",
+   "key": "bac-giang/tuong-hoang-hoa-tham",
+   "name": "Tượng đài Hoàng Hoa Thám",
    "row": "back",
    "pos": 5
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "bac-giang/banh-da-ke",
-   "name": "Xưởng bánh đa",
+   "key": "bac-giang/dam-ha-bac",
+   "name": "Nhà máy Đạm Hà Bắc",
    "row": "back",
    "pos": 8
   },
