@@ -96,6 +96,13 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   → mở lại đúng chỗ cũ (`fullPos`). Khay: bấm biểu tượng / "Hiện / Thu nhỏ làng" đổi qua lại, "Ẩn hẳn" mới ẩn cửa sổ;
   mở lại app từ Start menu (second-instance) cũng hiện làng.
 
+- ÂM THANH (người dùng 19/11/2026 chọn trong danh sách gameplay): `src/renderer/sound.js` = `window.SFX`, tổng hợp bằng
+  WebAudio (sóng vuông / tam giác + tiếng ồn lọc, thang ngũ cung), KHÔNG có file âm thanh. Nút loa `#btnSound` trên HUD đổi
+  Tắt → Nhỏ → Vừa, lưu `S.sound` (0/1/2, MẶC ĐỊNH TẮT vì app chạy cả ngày). Âm: `click` (mọi nút), `build`, `chest(bậc)`,
+  `stamp`, `train` / `arrive`, `firework(far)` (pháo mùa lễ nhỏ hơn), `guest`, `talk` (bấm cư dân / NPC), `rainbow`,
+  `chime`; mưa = `SFX.setRain` gọi mỗi khung trong `updateEvents`. KHÔNG phát tiếng theo từng phím gõ (gõ cả ngày sẽ phiền).
+  Thử: `SFX.play('chest', 5)`, `__langgo.sfx`.
+
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
 - Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~15.000 phím/tỉnh (`cost` = 300 + 25 × số nhà),
