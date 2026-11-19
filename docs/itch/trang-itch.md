@@ -94,7 +94,8 @@ full release.
 
 ## Ảnh cho trang (thư mục `docs/itch/`)
 
-- **Cover image** (630×500): `cover.png`
+- **Cover image** (630×500): `cover.png` (logo LÀNG GÕ + làng Hà Nội)
+- **Ảnh đại diện / logo trong mô tả**: `logo.png` (nền trong suốt); icon vuông `../../assets/icon-512.png`
 - **Screenshots** (theo thứ tự):
   1. `anh-1-ha-noi.png` — làng Hà Nội đủ 25 công trình
   2. `anh-2-da-nang-dem.png` — Đà Nẵng ban đêm
