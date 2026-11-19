@@ -27,6 +27,7 @@
   const CHEST_CHANCE = 0.3;  // 30% ra rương
   const DAILY_GOAL = 200;    // gõ đủ 200 phím/ngày để giữ chuỗi
   const DUPE_BONUS = 60;
+  const CHEST_BANK = 30;     // làng đầy rương thì để dành tối đa 30 cái, mở bớt là rơi tiếp
   const MAX_CARRY = 1200;     // tiến độ tối đa mang sang tỉnh mới / giữ khi chờ tàu (= giá nâng cấp sau khi xong 63 tỉnh)
 
   const RARITY = [
@@ -274,7 +275,7 @@
     burst(cx, GY - 18, 26, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
     if (site.slot != null && site.type && !viewing()) buildPoof(site.type, site.lvl, site.slot);
     const dropped = spawnChest(true);
-    toast({ title: msg, sub: dropped ? 'Một chiếc rương vừa rơi xuống làng' : 'Làng đầy rương rồi, mở bớt để nhận thêm', color: '#ffd57a', icon: (c) => iconBuilding(c, site.type || 'nhatranh', site.ref ? site.ref.lvl : 1) });
+    toast({ title: msg, sub: dropped === true ? 'Một chiếc rương vừa rơi xuống làng' : dropped ? `Làng đầy rương, đã để dành (${S.chestBank} rương chờ mở)` : 'Làng đầy rương rồi, mở bớt để nhận thêm', color: '#ffd57a', icon: (c) => iconBuilding(c, site.type || 'nhatranh', site.ref ? site.ref.lvl : 1) });
     checkVillagers();
     flashHud();
     if (site.kind === 'new' && S.buildings.length >= SLOTS && !S.journey.done) finishProvince();
@@ -325,6 +326,7 @@
     save();
     updateHud();
     if (rt.vill[0]) say(rt.vill[0], `Quê mình ở ${provName(id)}! Gõ phím ở Word, Zalo... là làng tự xây nhé!`, 7000);
+    if (api.firstRun) Promise.resolve(api.firstRun()).then((f) => { if (f) toast({ title: 'Làng sẽ tự mở mỗi khi bật máy', sub: 'Không muốn thì chuột phải ngôi nhà cạnh đồng hồ, bỏ chọn Khởi động cùng Windows', color: '#7ee081' }); }).catch(() => {});
   }
 
   const TRAIN_MS = 7000;
@@ -470,8 +472,13 @@
   }
 
   // ---------------- RƯƠNG & VẬT PHẨM ----------------
+  // trả về true = rơi xuống làng, 'bank' = làng đầy nên để dành, false = kho để dành cũng đầy
   function spawnChest(guaranteed, rare) {
-    if (S.chests.length >= (guaranteed ? 6 : 4)) return false;
+    if (S.chests.length >= (guaranteed ? 6 : 4)) {
+      if ((S.chestBank || 0) >= CHEST_BANK) return false;
+      S.chestBank = (S.chestBank || 0) + 1; dirty = true;
+      return 'bank';
+    }
     let x = 0;
     for (let tries = 0; tries < 20; tries++) {
       x = Math.round(rand(14, W - 14));
@@ -497,6 +504,7 @@
     const c = S.chests[idx];
     if (!c) return;
     S.chests.splice(idx, 1);
+    if (S.chestBank > 0) { S.chestBank--; spawnChest(true); } // rương để dành rơi tiếp
     const item = rollItem(c.rare);
     const had = S.inventory[item.id] || 0;
     S.inventory[item.id] = had + 1;
@@ -513,7 +521,7 @@
     } else {
       const bonus = DUPE_BONUS * (1 + item.r); // món càng hiếm, trùng càng được nhiều
       S.progress += bonus;
-      sub = `Trùng! +${bonus} tiến độ xây`;
+      sub = `Đã có món này · +${bonus} tiến độ xây · để dành đổi ở chợ phiên`;
     }
     const col = RARITY[item.r].color;
     chestFx(c.x, item.r, col);
@@ -632,7 +640,7 @@
     S.weekSeen = mon; dirty = true;
     const last = weekStats(addDays(mon, -7));
     if (had && last.k > 0)
-      { SFX.play('chime'); toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · mở Hành trình, bấm Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame }); }
+      { SFX.play('chime'); toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · bấm tên tỉnh trên thanh gỗ, chọn Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame }); }
   }
   const streakNow = () => (S.lastGoalDay === S.day || S.lastGoalDay === yesterdayOf(S.day) ? S.streak : 0);
 
@@ -877,7 +885,7 @@
     $('hud').classList.toggle('preview', !!rt.preview);
     if (rt.preview) {
       const i = PV.LIST.findIndex((p) => p.id === rt.preview.id);
-      $('pvInfo').textContent = `${i + 1}/${PV.LIST.length} · ${ART.provinceArt(rt.preview.id) ? 'hình riêng' : 'nhà chung'} · ${rt.preview.step}/${SLOTS}`;
+      $('pvInfo').textContent = `${i + 1}/${PV.LIST.length} · ${rt.preview.step}/${SLOTS} công trình`;
       $('pvStep').classList.toggle('on', !!rt.preview.auto);
     }
     $('btnBack').hidden = !(rt.visit && !rt.train);
@@ -887,7 +895,7 @@
     $('btnTrain').hidden = !(J.pending && !rt.train && !rt.visit);
     const site = currentSite();
     if (site.kind === 'station' || site.kind === 'train') {
-      $('buildLabel').textContent = site.kind === 'train' ? 'Tàu đang chạy' : 'Xong làng';
+      $('buildLabel').textContent = site.kind === 'train' ? 'Tàu đang chạy' : 'Xong tỉnh · bấm Lên tàu';
       $('buildPct').textContent = '';
       $('build').title = $('buildLabel').textContent;
       $('barFill').style.width = '100%';
@@ -1427,7 +1435,7 @@
   function startRainbow(now) {
     EV.rainbowUntil = now + 75000;
     SFX.play('rainbow');
-    toast({ title: 'Cầu vồng sau mưa', sub: 'Chụp hộ chiếu lúc này cho đẹp', color: '#6fc3ff' });
+    toast({ title: 'Cầu vồng sau mưa', sub: 'Bấm tên tỉnh, chọn Hộ chiếu để chụp lúc này cho đẹp', color: '#6fc3ff' });
   }
   function startGuest() {
     const J = S.journey;
@@ -1716,18 +1724,20 @@
       }
     }
   }
+  const lionGift = () => { const sn = season(); return sn && sn.id === 'tet' ? 'lì xì' : 'quà'; };
   function startLion() {
     EV.lion = { x: -12, dir: 1, gift: true, stopUntil: 0, nextStop: rand(60, 140), beat: 0, n: 0 };
-    toast({ title: 'Đoàn lân về làng!', sub: 'Bấm vào lân để nhận lì xì', color: '#e74c3c' });
+    toast({ title: 'Đoàn lân về làng!', sub: `Bấm vào lân để nhận ${lionGift()}`, color: '#e74c3c' });
   }
   function clickLion() {
     const L = EV.lion;
     L.stopUntil = performance.now() + 3000; // dừng lại múa
     if (!L.gift) return;
-    if (!spawnChest(true, true)) { say(L, 'Làng đầy rương rồi, mở bớt rồi mình lì xì!', 3500); return; }
+    const got = spawnChest(true, true);
+    if (!got) { say(L, 'Làng nhiều rương quá, mở bớt rồi mình tặng!', 3500); return; }
     L.gift = false;
     burst(L.x, GY - 10, 22, ['#e74c3c', '#ffd84a', '#ffffff'], 'confetti');
-    toast({ title: 'Lì xì từ đoàn lân', sub: 'Một rương quý vừa rơi xuống làng · chúc làng phát tài!', color: '#e74c3c' });
+    toast({ title: lionGift() === 'lì xì' ? 'Lì xì từ đoàn lân' : 'Quà của đoàn lân', sub: (got === true ? 'Một rương quý vừa rơi xuống làng' : 'Một rương quý được để dành') + ' · chúc làng phát tài!', color: '#e74c3c' });
     dirty = true;
   }
   function updateLion(dt, now) {
@@ -1937,9 +1947,9 @@
     } else if (hit && hit.type === 'stall') {
       showTooltip(`${hit.s.name} · bấm vào chợ`, hit.s.x, H - 17);
     } else if (hit && hit.type === 'lion') {
-      showTooltip(EV.lion.gift ? 'Đoàn lân · bấm nhận lì xì' : 'Đoàn lân · bấm xem múa', EV.lion.x, GY - 24);
+      showTooltip(EV.lion.gift ? `Đoàn lân · bấm nhận ${lionGift()}` : 'Đoàn lân · bấm xem múa', EV.lion.x, GY - 24);
     } else if (hit && hit.type === 'chest') {
-      showTooltip(S.chests[hit.i].rare ? 'Rương quý · bấm để mở' : 'Rương · bấm để mở', hit.x, GY - 12);
+      showTooltip((S.chests[hit.i].rare ? 'Rương quý · bấm để mở' : 'Rương · bấm để mở') + (S.chestBank ? ` · còn ${S.chestBank} rương để dành` : ''), hit.x, GY - 12);
     } else $('tooltip').hidden = true;
   });
   document.addEventListener('mouseleave', () => {
@@ -2014,8 +2024,16 @@
   $('btnSound').addEventListener('contextmenu', (e) => { e.preventDefault(); setSound(S.sound === 2 ? 1 : 2); SFX.play('chime'); });
   // khay / phím nhanh: tắt hết tiếng một lần, bấm lại là trả về như cũ
   function toggleMute() {
-    if (S.sound || (S.music && !MUSIC.info().paused)) { S.muteWas = [S.sound, S.music]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bật lại: chuột phải biểu tượng ngôi nhà cạnh đồng hồ, chọn Tắt / bật tiếng', color: '#b8c4b0' }); }
-    else if (Array.isArray(S.muteWas)) { const [a, b] = S.muteWas; S.muteWas = null; setSound([1, 2].includes(a) ? a : 0); setMusic([1, 2].includes(b) ? b : 0); toast({ title: 'Đã bật lại tiếng', color: '#b8c4b0' }); }
+    const musicOn = S.music && !(rt.mini ? rt.musicWasPaused : MUSIC.info().paused);
+    if (S.sound || musicOn) { S.muteWas = [S.sound, S.music, !musicOn]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bật lại: chuột phải biểu tượng ngôi nhà cạnh đồng hồ, chọn Tắt / bật tiếng', color: '#b8c4b0' }); }
+    else if (Array.isArray(S.muteWas)) {
+      const [a, b, p] = S.muteWas; S.muteWas = null;
+      setSound([1, 2].includes(a) ? a : 0);
+      const lv = [1, 2].includes(b) ? b : 0;
+      if (rt.mini) { S.music = lv; if (lv) S.musicLv = lv; rt.musicWasPaused = !!p; } // mở lại làng mới phát
+      else { setMusic(lv); if (p) MUSIC.pause(); }
+      toast({ title: 'Đã bật lại tiếng', color: '#b8c4b0' });
+    }
     else toast({ title: 'Làng đang im lặng sẵn', sub: 'Bật tiếng bằng nút loa / nốt nhạc trên làng', color: '#b8c4b0' });
     dirty = true;
   }
@@ -2073,7 +2091,7 @@
   function setMini(on) {
     rt.mini = on;
     if (on) { rt.musicWasPaused = MUSIC.info().paused; MUSIC.pause(); } // thu nhỏ = im lặng tạm, mở lại phát tiếp đúng chỗ
-    else if (!rt.musicWasPaused) MUSIC.resume();
+    else { if (MUSIC.info().level !== S.music) MUSIC.setLevel(S.music); if (!rt.musicWasPaused) MUSIC.resume(); else MUSIC.pause(); }
     SFX.setLevel(on ? 0 : S.sound);
     document.body.classList.toggle('mini', on);
     $('tooltip').hidden = true;
@@ -2130,7 +2148,7 @@
         b.className = 'key pv';
         b.textContent = p.name;
         b.title = p.mark;
-        b.addEventListener('click', () => { closeTravel(); startJourney(p.id); });
+        b.addEventListener('click', () => { startJourney(p.id); closeTravel(); });
         row.appendChild(b);
       }
       body.appendChild(row);
@@ -2411,7 +2429,7 @@
     other.textContent = toLast ? 'Tuần trước' : 'Tuần này';
     other.addEventListener('click', () => openWeekly(toLast ? last : cur));
     picPanel(body, pic, `Ảnh 1080×1080 tuần ${dm(mon)} – ${dm(addDays(mon, 6))}: ${fmt(w.k)} phím, ${w.b} công trình, ${w.c} rương.`
-      + (S.days[addDays(mon, -1)] || mon === cur ? '' : ' Làng Gõ bắt đầu đếm theo ngày từ bản này, nên tuần đầu có thể thiếu.'), 'week', [other]);
+      + (S.days[addDays(mon, -1)] || mon === cur ? '' : ' Bạn bắt đầu chơi giữa tuần nên tuần này chưa đủ 7 ngày.'), 'week', [other]);
   }
   async function openPassport() {
     const J = S.journey;
@@ -2426,8 +2444,7 @@
   // ---------------- XEM THỬ CÁC TỈNH (chỉ để soát hình, không đổi tiến độ thật) ----------------
   function openPreviewList() {
     if (rt.train) return;
-    const n = PV.LIST.filter((p) => ART.provinceArt(p.id)).length;
-    const body = travelPanel('Xem thử các tỉnh', `${n}/${PV.LIST.length} tỉnh đã có hình riêng · chỉ xem, không đổi tiến độ`, true);
+    const body = travelPanel('Xem thử các tỉnh', `Xem trước làng của ${PV.LIST.length} tỉnh · chỉ xem, không đổi tiến độ`, true);
     body.className = 'homePick';
     for (const [rid, rname] of Object.entries(PV.REGIONS)) {
       const head = document.createElement('div');
@@ -2440,8 +2457,8 @@
         const b = document.createElement('button');
         b.className = 'key pv' + (ART.provinceArt(p.id) ? ' has' : '');
         b.textContent = p.name;
-        b.title = ART.provinceArt(p.id) ? `${p.mark} · đã có hình riêng` : 'chưa có hình riêng (dùng nhà chung)';
-        b.addEventListener('click', () => { closeTravel(); startPreview(p.id); });
+        b.title = p.mark;
+        b.addEventListener('click', () => { startPreview(p.id); closeTravel(); });
         row.appendChild(b);
       }
       body.appendChild(row);
@@ -2486,8 +2503,9 @@
   $('travelClose').addEventListener('click', closeTravel);
 
   // ---------------- LƯU ----------------
+  let stateReady = false;
   function save() {
-    if (!dirty) return;
+    if (!dirty || !stateReady) return;
     dirty = false;
     Promise.resolve(api.saveState(S)).then((ok) => { if (ok === false) dirty = true; }).catch(() => { dirty = true; });
   }
@@ -2539,7 +2557,12 @@
     for (const v of Object.values(S.days)) for (const k of ['k', 'b', 'c', 'n', 'p']) if (k in v) v[k] = num(v[k], 0, BIG);
     S.soundLv = [1, 2].includes(S.soundLv) ? S.soundLv : 1; S.musicLv = [1, 2].includes(S.musicLv) ? S.musicLv : 1;
     S.musicPaused = !!S.musicPaused; S.muteWas = Array.isArray(S.muteWas) ? S.muteWas : null;
-    if (J.cur && !J.done && S.buildings.length >= SLOTS) J.pending = true; // không bao giờ kẹt ở 25 nhà
+    if (J.cur && !J.done && S.buildings.length >= SLOTS) { // không bao giờ kẹt ở 25 nhà
+      if (!J.stamps[J.cur]) J.stamps[J.cur] = { day: today(), keys: J.keysHere };
+      J.done = Object.keys(J.stamps).length >= PV.LIST.length;
+      J.pending = !J.done;
+    }
+    S.chestBank = num(S.chestBank, 0, CHEST_BANK);
     S.order = S.order && ITEM[S.order.id] && !S.inventory[S.order.id] ? { id: S.order.id, need: num(S.order.need, 1, 1e6, 1000), got: num(S.order.got, 0, 1e6) } : null;
     S.sound = [0, 1, 2].includes(S.sound) ? S.sound : 0;
     S.music = [0, 1, 2].includes(S.music) ? S.music : 0;
@@ -2577,11 +2600,13 @@
       note = 'corrupt';
     }
     if (note === 'corrupt' && loaded && api.quarantineSave) { try { await api.quarantineSave(); } catch {} } // giữ file cũ, không ghi đè
+    stateReady = true;
     SFX.setLevel(S.sound);
     updateSoundBtn();
     MUSIC.setSong(S.musicSong); // bật app thì phát tiếp bài đang nghe dở
+    const wasPaused = S.musicPaused;
     MUSIC.setLevel(S.music);
-    if (S.musicPaused) MUSIC.pause();
+    if (wasPaused) MUSIC.pause();
     updateMusicBtn();
     rollDay();
     pruneDays();
