@@ -26,7 +26,7 @@ const settingsFile = () => path.join(app.getPath('userData'), 'settings.json');
 
 // Chỉ cho chạy một bản duy nhất
 if (!app.requestSingleInstanceLock()) {
-  app.quit();
+  app.exit(0); // bản thứ hai: thoát ngay (quit() vẫn chạy tiếp code bên dưới)
 }
 // Hồ sơ chuyển vùng (roaming): cache của Chromium không nên đi theo %APPDATA% giữa các máy
 try {
@@ -133,26 +133,29 @@ function createWindow() {
 
 // ---- bộ đếm phím ----
 // Đếm lúc NHẢ phím (keyup): giữ phím không bị lặp tự động; vẫn không đọc mã phím.
-// Bộ gõ tiếng Việt (Unikey / EVKey) bỏ dấu bằng cách bơm thêm Backspace + ký tự giả: phím bơm có nhấn → nhả gần như
-// 0 ms, phím người thật ≥ 30 ms. Mỗi lần nhả ghép với lần nhấn CŨ NHẤT chưa ghép (gõ chồng phím vẫn đủ); cặp nào
-// nhấn → nhả < 8 ms thì không tính. Thời gian lấy từ chính sự kiện (e.time = lúc phím xảy ra, mili giây hệ thống),
-// không lấy lúc JS xử lý: main đang bận lưu file thì sự kiện xếp hàng, đo theo giờ xử lý sẽ mất phím thật.
-const MIN_HOLD_MS = 8;
-const downs = []; // mốc nhấn chưa được nhả (không biết phím nào — chỉ thời gian)
+// Bộ gõ tiếng Việt (Unikey / EVKey) bỏ dấu bằng cách bơm thêm Backspace + ký tự giả, LỒNG trong lúc phím thật đang giữ:
+// cặp nhấn → nhả của phím bơm (1) cùng hoặc kề bước đồng hồ sự kiện (e.time nhảy ~15,6 ms) VÀ (2) tới JS sát nhau
+// < 2 ms (đo bằng đồng hồ chính xác lúc nhận). Phím người thật giữ ≥ 30 ms nên luôn trượt ít nhất một điều kiện.
+// Mỗi lần nhả xét lần nhấn MỚI NHẤT trước (phím bơm), không phải thì ghép với lần nhấn CŨ NHẤT (gõ chồng phím vẫn đủ).
+// Mô phỏng: docs/sim-dem-phim.js (quy tắc B, `node docs/sim-dem-phim.js`) — đúng 100 % khi main rảnh; ghi save đã chuyển sang bất đồng bộ
+// để main hầu như không bận.
+const { performance } = require('perf_hooks');
+const downs = []; // mốc nhấn chưa được nhả: {t: e.time, r: lúc nhận} (không biết phím nào — chỉ thời gian)
 const evTime = (e) => (e && Number.isFinite(e.time) ? e.time : Date.now());
 function startKeyHook() {
   try {
     uIOhook = require('uiohook-napi').uIOhook;
     uIOhook.on('keydown', (e) => {
-      downs.push(evTime(e));
+      downs.push({ t: evTime(e), r: performance.now() });
       if (downs.length > 8) downs.shift(); // giữ phím lặp tự động: chỉ giữ các mốc mới
     });
     uIOhook.on('keyup', (e) => {
-      const t = evTime(e);
-      while (downs.length && (t - downs[0] > 1500 || t - downs[0] < -1000)) downs.shift(); // mốc quá cũ / đồng hồ quay vòng
-      const d = downs.shift();
+      const t = evTime(e), r = performance.now();
+      while (downs.length && (t - downs[0].t > 1500 || t - downs[0].t < -1000)) downs.shift(); // mốc quá cũ / đồng hồ quay vòng
+      const last = downs[downs.length - 1];
+      if (last && t - last.t >= 0 && t - last.t <= 16 && r - last.r < 2) { downs.pop(); return; } // phím bơm của bộ gõ
+      downs.shift(); // phím người thật: ghép với lần nhấn cũ nhất
       if (downs.length > 3) downs.length = 0; // còn > 3 mốc chưa nhả = mốc lặp của phím vừa giữ, bỏ hết
-      if (d !== undefined && t - d >= 0 && t - d < MIN_HOLD_MS) return; // phím bơm của bộ gõ
       pendingKeys++;
     });
     uIOhook.start();
@@ -260,24 +263,25 @@ ipcMain.handle('load-state', () => {
 });
 
 // Ghi save: ghi file tạm + fsync, giữ bản cũ làm .bak rồi mới đổi tên (mất điện giữa chừng vẫn còn một bản lành)
+// Bất đồng bộ: ghi + fsync không chặn tiến trình chính (bộ đếm phím chạy ở đây, chặn thì sự kiện phím bị dồn)
+let saving = Promise.resolve();
 ipcMain.handle('save-state', (_e, state) => {
-  try {
+  const job = saving.then(async () => {
     const tmp = saveFile() + '.tmp';
-    const fd = fs.openSync(tmp, 'w');
+    const fh = await fs.promises.open(tmp, 'w');
     try {
-      fs.writeSync(fd, JSON.stringify(state));
-      fs.fsyncSync(fd);
+      await fh.writeFile(JSON.stringify(state));
+      await fh.sync();
     } finally {
-      fs.closeSync(fd);
+      await fh.close();
     }
-    if (fs.existsSync(saveFile())) fs.copyFileSync(saveFile(), bakFile());
-    fs.renameSync(tmp, saveFile());
+    if (fs.existsSync(saveFile())) await fs.promises.copyFile(saveFile(), bakFile());
+    await fs.promises.rename(tmp, saveFile());
     if (flushResolve) flushResolve();
     return true;
-  } catch (err) {
-    console.error(err);
-    return false;
-  }
+  }).catch((err) => { console.error(err); return false; });
+  saving = job; // lần lưu sau đợi lần trước xong (không ghi chồng file tạm)
+  return job;
 });
 
 ipcMain.handle('hook-status', () => hookOk);
