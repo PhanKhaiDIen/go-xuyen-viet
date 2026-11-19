@@ -108,7 +108,17 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   tiếng vang (convolver), rung băng cát-xét (LFO vào detune), đĩa than rè. Xếp lịch trước 1,2 s (hẹn giờ 200 ms).
   Nút nốt nhạc `#btnMusic` đổi Tắt / Nhỏ / Vừa, lưu `S.music` (mặc định tắt), độc lập với `S.sound`. `updateEvents` gọi
   `MUSIC.setMood({night: 20-6 giờ, rain})`: đêm 62 bpm, bỏ trống, mờ hơn; mưa lọc thấp + vang hơn.
-  Nghe thử không cần app: `await MUSIC.renderWav(giây, {night, rain})` → Blob WAV (OfflineAudioContext).
+  Nghe thử không cần app: `await MUSIC.renderWav(giây, {song, night, rain, songSec})` → Blob WAV (OfflineAudioContext;
+  xuất dài > 60 s rất chậm, muốn nghe chỗ chuyển bài thì rút `songSec`).
+- 10 BÀI LUÂN PHIÊN + MÁY HÁT (người dùng 19/11/2026: "làm thêm 7 bản, chạy luân phiên, có nút skip, pause, tắt"):
+  bảng `SONGS` trong music.js — mỗi bài một bộ {giọng `key`, `bpm` [ngày, đêm], `swing`, đàn đệm `keys` ep / pluck (đàn
+  tranh) / bell / organ, kiểu đệm `comp` block / arp / bossa / hold, giai điệu `lead` flute / whistle / bau (đàn bầu, luyến
+  + rung) / bell, `drums` swing / boom / half / bossa / brush / shuffle / none, `bass` root / long / bossa / walk, thang
+  `scale`, vòng hợp âm `progs`}. Bài ~3 phút (`SONG_SEC`), 2 ô nhịp cuối nhỏ dần, nghỉ 1,6 s rồi sang bài kế. Mỗi bài có
+  cặp nút âm lượng riêng (`newFade`) nên bỏ qua bài thì chỉ bài cũ nhỏ đi. Thêm bài = thêm một dòng vào `SONGS`.
+  Nút nốt nhạc mở máy hát `#radio` (đang tắt thì bật luôn mức Nhỏ): ⏮ / ⏸▶ / ⏭ / Nhỏ–Vừa / Tắt, tự cất sau 5 s không rê
+  chuột hoặc khi bấm ra ngoài. Tạm dừng chỉ trong lúc chạy; `S.musicSong` lưu bài đang nghe để mở app phát tiếp.
+  API: `MUSIC.next() / prev() / setSong(i) / pause() / resume() / toggle() / info() / onChange(fn)`.
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
