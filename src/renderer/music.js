@@ -7,7 +7,7 @@
 // · onChange(fn) báo đổi bài / trạng thái · setMood({night, rain}): đêm thì chậm, bỏ trống; mưa thì mờ, vang hơn.
 (() => {
   'use strict';
-  const VOL = [0, 0.35, 0.7];
+  const VOL = [0, 0.24, 0.48]; // thấp hơn hiệu ứng một chút; có nén ở đầu ra nên không méo
   const LOOK = 1.2; // xếp lịch trước 1,2 giây: hẹn giờ có bị chậm (cửa sổ nền) cũng không hụt nhịp
   const SONG_SEC = 180; // độ dài một bài (làm tròn tới 8 ô nhịp)
   let songSec = SONG_SEC; // xuất thử có thể rút ngắn để nghe chỗ chuyển bài
@@ -99,7 +99,9 @@
   }
   // dựng chuỗi xử lý trên context `ac` hiện tại (thật hoặc OfflineAudioContext khi xuất thử)
   function build() {
-    out = ac.createGain(); out.gain.value = 0; out.connect(ac.destination);
+    out = ac.createGain(); out.gain.value = 0;
+    const comp = ac.createDynamicsCompressor(); comp.threshold.value = -18; comp.knee.value = 12; comp.ratio.value = 4; comp.attack.value = 0.01; comp.release.value = 0.25;
+    out.connect(comp).connect(ac.destination);
     lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600; lp.Q.value = 0.3; lp.connect(out);
     const rev = ac.createConvolver(); rev.buffer = impulse(3);
     revG = ac.createGain(); revG.gain.value = 0.32; rev.connect(revG).connect(lp);
@@ -391,7 +393,10 @@
     if (!ac || rendering) return;
     if (stopAt && ac.currentTime > stopAt) { clearInterval(timer); timer = null; stopAt = 0; return; }
     if (stopAt) return;
-    while (nextT < ac.currentTime + LOOK) schedule();
+    if (ac.state !== 'running' && !paused) ac.resume().catch(() => {}); // thiết bị âm thanh đổi / máy vừa dậy
+    if (nextT < ac.currentTime - 1) nextT = ac.currentTime + 0.1; // JS bị đóng băng lâu: không dồn nốt cũ
+    let n = 0;
+    while (nextT < ac.currentTime + LOOK && n++ < 64) schedule();
   }
 
   function applyMood() {
