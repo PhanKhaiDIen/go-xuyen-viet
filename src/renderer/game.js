@@ -139,6 +139,7 @@
       completed: 0, progress: 0, buildings: [], nextBlueprint: null,
       villagers: [a, b], inventory: {}, decor: [], pets: [], chests: [], chestMeter: 0,
       journey: freshJourney(),
+      music: 0, // nhạc nền lo-fi: 0 tắt (mặc định) · 1 nhỏ · 2 vừa
       sound: 0, // âm thanh: 0 tắt (mặc định) · 1 nhỏ · 2 vừa
       days: {}, weekSeen: null, // tổng kết tuần: {ngày: {k phím, b công trình, c rương, n kỷ vật mới, p tỉnh}}
     };
@@ -1422,6 +1423,8 @@
   }
   function updateEvents(dt, now) {
     SFX.setRain(!rt.mini && !rt.train && now < EV.rainUntil); // tiếng mưa theo trận mưa
+    const hr = new Date().getHours();
+    MUSIC.setMood({ night: hr >= 20 || hr < 6, rain: now < EV.rainUntil }); // nhạc chậm lại ban đêm, mờ khi mưa
     if (rt.mini) return;
     // pháo hoa mừng (xong tỉnh, đạt mốc phím): bắn lần lượt, cách nhau chưa tới 1 giây
     if (EV.fwLeft > 0 && !rt.train) {
@@ -1672,6 +1675,19 @@
     SFX.setLevel(S.sound);
     SFX.play('chime');
     updateSoundBtn();
+    dirty = true;
+  });
+  // nhạc nền: bấm đổi Tắt → Nhỏ → Vừa → Tắt
+  const MUSIC_NAME = ['Nhạc nền: tắt', 'Nhạc nền: nhỏ', 'Nhạc nền: vừa'];
+  function updateMusicBtn() {
+    const b = $('btnMusic');
+    b.title = MUSIC_NAME[S.music] + ' (bấm để đổi)';
+    b.classList.toggle('off', !S.music);
+  }
+  $('btnMusic').addEventListener('click', () => {
+    S.music = (S.music + 1) % 3;
+    MUSIC.setLevel(S.music);
+    updateMusicBtn();
     dirty = true;
   });
   // tiếng "tách" khi bấm nút giao diện (trừ nút âm thanh, đã có tiếng riêng)
@@ -2109,6 +2125,9 @@
     S.sound = [0, 1, 2].includes(S.sound) ? S.sound : 0;
     SFX.setLevel(S.sound);
     updateSoundBtn();
+    S.music = [0, 1, 2].includes(S.music) ? S.music : 0;
+    MUSIC.setLevel(S.music);
+    updateMusicBtn();
     rollDay();
     pruneDays();
     checkWeek();
@@ -2139,7 +2158,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, sfx: SFX, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, sfx: SFX, music: MUSIC, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();

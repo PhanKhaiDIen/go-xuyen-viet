@@ -152,5 +152,7 @@
     if (!level) setRain(false);
   }
 
-  window.SFX = { play, setLevel, setRain, get level() { return level; }, get raining() { return !!rain; } };
+  // nhạc nền (music.js) dùng chung AudioContext + tiếng ồn, nhưng đi thẳng ra loa (không qua mức âm hiệu ứng)
+  const audio = () => (ctx() ? { ac, noise: noiseBuf } : null);
+  window.SFX = { play, setLevel, setRain, audio, get level() { return level; }, get raining() { return !!rain; } };
 })();
