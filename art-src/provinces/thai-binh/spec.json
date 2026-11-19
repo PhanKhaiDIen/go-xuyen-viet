@@ -29,6 +29,14 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -38,19 +46,19 @@
    "sheet": "c",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 0,
    "h": 15,
    "w": 24
   },
   {
-   "id": "kho-thoc",
-   "name": "Kho thóc hợp tác xã",
-   "sheet": "a",
-   "cell": 5,
+   "id": "choi-dong-chau",
+   "name": "Chòi canh ngao biển Đồng Châu",
+   "sheet": "s3",
+   "cell": 0,
    "row": "back",
    "pos": 5,
-   "h": 22,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
    "id": "bu-nhin",
@@ -58,7 +66,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 0,
+   "pos": 2,
    "h": 20,
    "w": 16
   },
@@ -103,14 +111,14 @@
    "w": 22
   },
   {
-   "id": "tram-bom",
-   "name": "Trạm bơm thủy lợi",
-   "sheet": "a",
-   "cell": 8,
+   "id": "tuong-dai-bac-ho",
+   "name": "Tượng đài Bác Hồ với nông dân Việt Nam",
+   "sheet": "s3",
+   "cell": 1,
    "row": "back",
    "pos": 8,
-   "h": 24,
-   "w": 28
+   "h": 28,
+   "w": 30
   },
   {
    "id": "may-cay",
@@ -118,7 +126,7 @@
    "sheet": "b",
    "cell": 7,
    "row": "front",
-   "pos": 3,
+   "pos": 5,
    "h": 14,
    "w": 22
   },
@@ -148,7 +156,7 @@
    "sheet": "b",
    "cell": 0,
    "row": "back",
-   "pos": 9,
+   "pos": 11,
    "h": 30,
    "w": 26
   },
@@ -158,7 +166,7 @@
    "sheet": "b",
    "cell": 6,
    "row": "front",
-   "pos": 2,
+   "pos": 3,
    "h": 18,
    "w": 22
   },
@@ -183,14 +191,14 @@
    "w": 22
   },
   {
-   "id": "cho-que",
-   "name": "Chợ quê",
-   "sheet": "b",
+   "id": "cho-bo",
+   "name": "Chợ Bo",
+   "sheet": "s2",
    "cell": 1,
    "row": "back",
    "pos": 7,
-   "h": 20,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
    "id": "det-chieu",
@@ -223,12 +231,12 @@
    "w": 12
   },
   {
-   "id": "lau-bach-thuan",
-   "name": "Làng vườn Bách Thuận",
-   "sheet": "b",
+   "id": "cong-bach-thuan",
+   "name": "Cổng làng vườn Bách Thuận",
+   "sheet": "s2",
    "cell": 2,
    "row": "back",
-   "pos": 11,
+   "pos": 9,
    "h": 26,
    "w": 28
   },
@@ -243,13 +251,13 @@
    "w": 22
   },
   {
-   "id": "nha-may-dien",
-   "name": "Nhà máy điện Thái Bình",
-   "sheet": "a",
+   "id": "nhiet-dien-tb",
+   "name": "Nhà máy Nhiệt điện Thái Bình",
+   "sheet": "s2",
    "cell": 0,
    "row": "back",
    "pos": 0,
-   "h": 38,
+   "h": 42,
    "w": 26
   },
   {
@@ -263,14 +271,14 @@
    "w": 28
   },
   {
-   "id": "truong-lang",
-   "name": "Trường làng xưa",
-   "sheet": "b",
+   "id": "den-tran",
+   "name": "Đền Trần Thái Bình",
+   "sheet": "s2",
    "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 22,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
    "id": "chua-keo",

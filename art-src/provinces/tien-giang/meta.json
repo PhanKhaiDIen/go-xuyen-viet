@@ -31,128 +31,128 @@
    70,
    50
   ],
-  "tien-giang/vua-trai-cay": [
+  "tien-giang/vuon-sau-rieng": [
    352,
    0,
-   80,
-   48
-  ],
-  "tien-giang/trai-ran": [
-   434,
-   0,
-   76,
-   46
-  ],
-  "tien-giang/vuon-sau-rieng": [
-   0,
-   90,
    70,
    46
   ],
-  "tien-giang/nha-co-ven-song": [
-   72,
-   90,
-   80,
-   46
-  ],
   "tien-giang/dinh-chanh-tham-go-cong": [
-   154,
-   90,
+   424,
+   0,
    80,
    44
   ],
-  "tien-giang/vua-ca": [
-   236,
+  "tien-giang/lang-hoang-gia": [
+   0,
+   90,
+   64,
+   44
+  ],
+  "tien-giang/bao-tang-tien-giang": [
+   66,
    90,
    76,
    44
   ],
   "tien-giang/chua-vinh-trang": [
-   314,
+   144,
    90,
    80,
    44
   ],
+  "tien-giang/nha-doc-phu-hai": [
+   226,
+   90,
+   70,
+   42
+  ],
+  "tien-giang/nha-co-ong-kiet": [
+   298,
+   90,
+   76,
+   42
+  ],
   "tien-giang/bg-my-tho-xa": [
-   396,
+   376,
    90,
    96,
    40
   ],
-  "tien-giang/xe-ngua": [
+  "tien-giang/trai-ran-dong-tam": [
    0,
-   138,
+   136,
+   76,
+   38
+  ],
+  "tien-giang/xe-ngua": [
+   78,
+   136,
    68,
    36
   ],
+  "tien-giang/cang-du-thuyen-my-tho": [
+   148,
+   136,
+   76,
+   36
+  ],
   "tien-giang/nha-ven-song": [
-   70,
-   138,
+   226,
+   136,
    76,
    36
   ],
   "tien-giang/bg-hang-dua-xa": [
-   148,
-   138,
+   304,
+   136,
    106,
    36
   ],
   "tien-giang/cau-khi": [
-   256,
-   138,
+   412,
+   136,
    72,
    32
   ],
   "tien-giang/bg-cu-lao-xa": [
-   330,
-   138,
+   0,
+   176,
    112,
    32
   ],
   "tien-giang/bg-vuon-cay-xa": [
-   0,
+   114,
    176,
    98,
    32
   ],
   "tien-giang/bg-cao-toc-xa": [
-   100,
+   214,
    176,
    94,
    32
   ],
   "tien-giang/xuong-dong-ghe": [
-   196,
+   310,
    176,
    66,
    30
   ],
   "tien-giang/ca-tai-tuong": [
-   264,
+   378,
    176,
    48,
    28
   ],
-  "tien-giang/lu-nuoc-mua": [
-   314,
-   176,
-   42,
-   28
-  ],
-  "tien-giang/mam-tom-cha": [
-   358,
-   176,
-   40,
-   24
-  ],
   "tien-giang/tran-trai-ran": [
-   400,
+   428,
    176,
    42,
    24
   ],
   "tien-giang/sau-rieng": [
-   444,
+   472,
    176,
    36,
    24
@@ -223,7 +223,7 @@
    "key": "tien-giang/so-ri",
    "name": "Sơ ri Gò Công",
    "row": "front",
-   "pos": 6
+   "pos": 2
   },
   {
    "key": "tien-giang/tuong-dai-rach-gam",
@@ -232,22 +232,22 @@
    "pos": 7
   },
   {
-   "key": "tien-giang/mam-tom-cha",
-   "name": "Mắm tôm chà Gò Công",
+   "key": "tien-giang/nha-doc-phu-hai",
+   "name": "Nhà Đốc phủ Hải (Gò Công)",
    "row": "front",
    "pos": 4
   },
   {
-   "key": "tien-giang/trai-ran",
-   "name": "Trại rắn",
+   "key": "tien-giang/trai-ran-dong-tam",
+   "name": "Trại rắn Đồng Tâm",
    "row": "back",
-   "pos": 4
+   "pos": 3
   },
   {
    "key": "tien-giang/tran-trai-ran",
    "name": "Trăn ở trại rắn",
    "row": "front",
-   "pos": 7
+   "pos": 10
   },
   {
    "key": "tien-giang/vuon-vu-sua",
@@ -265,7 +265,7 @@
    "key": "tien-giang/vuon-sau-rieng",
    "name": "Vườn sầu riêng Cai Lậy",
    "row": "back",
-   "pos": 3
+   "pos": 4
   },
   {
    "key": "tien-giang/xe-ngua",
@@ -274,16 +274,16 @@
    "pos": 8
   },
   {
-   "key": "tien-giang/vua-trai-cay",
-   "name": "Vựa trái cây",
+   "key": "tien-giang/cang-du-thuyen-my-tho",
+   "name": "Cảng du thuyền Mỹ Tho",
    "row": "back",
-   "pos": 9
+   "pos": 11
   },
   {
    "key": "tien-giang/sau-rieng",
    "name": "Sầu riêng Cai Lậy",
    "row": "front",
-   "pos": 2
+   "pos": 6
   },
   {
    "key": "tien-giang/dinh-chanh-tham-go-cong",
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "tien-giang/nha-co-ven-song",
-   "name": "Nhà cổ ven sông",
+   "key": "tien-giang/nha-co-ong-kiet",
+   "name": "Nhà cổ ông Kiệt (Cái Bè)",
    "row": "back",
    "pos": 10
   },
@@ -319,19 +319,19 @@
    "key": "tien-giang/cau-khi",
    "name": "Cầu khỉ",
    "row": "front",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "tien-giang/ben-cu-lao",
    "name": "Bến du lịch cù lao",
    "row": "back",
-   "pos": 11
+   "pos": 9
   },
   {
    "key": "tien-giang/ca-tai-tuong",
    "name": "Cá tai tượng chiên xù",
    "row": "front",
-   "pos": 0
+   "pos": 11
   },
   {
    "key": "tien-giang/nha-ven-song",
@@ -340,14 +340,14 @@
    "pos": 0
   },
   {
-   "key": "tien-giang/lu-nuoc-mua",
-   "name": "Lu nước mưa",
+   "key": "tien-giang/lang-hoang-gia",
+   "name": "Lăng Hoàng Gia (Gò Công)",
    "row": "front",
-   "pos": 11
+   "pos": 0
   },
   {
-   "key": "tien-giang/vua-ca",
-   "name": "Vựa cá Mỹ Tho",
+   "key": "tien-giang/bao-tang-tien-giang",
+   "name": "Bảo tàng Tiền Giang",
    "row": "back",
    "pos": 12
   },

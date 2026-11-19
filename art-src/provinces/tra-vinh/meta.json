@@ -1,195 +1,195 @@
 {
  "img": "art/tra-vinh.png",
  "frames": {
-  "tra-vinh/cay-dau-co-thu": [
+  "tra-vinh/nha-tho-mac-bac": [
    0,
+   0,
+   66,
+   76
+  ],
+  "tra-vinh/cay-dau-co-thu": [
+   68,
    0,
    66,
    60
   ],
   "tra-vinh/chua-hang": [
-   68,
+   136,
    0,
    76,
    56
   ],
-  "tra-vinh/vuon-dua-sap": [
-   146,
-   0,
-   60,
-   54
-  ],
-  "tra-vinh/nha-van-hoa-phum": [
-   208,
-   0,
-   76,
-   52
-  ],
   "tra-vinh/nha-khmer-tv": [
-   286,
+   214,
    0,
    70,
    52
   ],
   "tra-vinh/bao-tang-khmer": [
-   358,
+   286,
    0,
    76,
    52
   ],
   "tra-vinh/ao-ba-om": [
+   364,
    0,
-   62,
    80,
    52
   ],
   "tra-vinh/chua-ang": [
-   82,
-   62,
+   0,
+   78,
    76,
    52
   ],
   "tra-vinh/den-tho-bac-tv": [
-   160,
-   62,
+   78,
+   78,
    76,
    50
   ],
-  "tra-vinh/cho-tra-vinh": [
-   238,
-   62,
+  "tra-vinh/nhiet-dien-duyen-hai": [
+   156,
+   78,
    76,
    50
   ],
-  "tra-vinh/nha-may-dien-duyen-hai": [
-   316,
-   62,
-   76,
-   48
+  "tra-vinh/dien-gio-duyen-hai": [
+   234,
+   78,
+   66,
+   46
   ],
   "tra-vinh/bg-rung-dau-xa": [
-   394,
-   62,
+   302,
+   78,
    116,
    44
   ],
   "tra-vinh/bg-dien-xa": [
    0,
-   116,
+   132,
    94,
    44
   ],
   "tra-vinh/bg-chua-khmer-xa": [
    96,
-   116,
+   132,
    92,
    44
   ],
-  "tra-vinh/cang-dinh-an": [
+  "tra-vinh/dai-hoc-tra-vinh": [
    190,
-   116,
+   132,
+   76,
+   40
+  ],
+  "tra-vinh/cang-dinh-an": [
+   268,
+   132,
    76,
    38
   ],
-  "tra-vinh/dam-tom-tv": [
-   268,
-   116,
-   72,
-   36
-  ],
   "tra-vinh/bg-dua-xa": [
-   342,
-   116,
+   346,
+   132,
    44,
    36
   ],
+  "tra-vinh/bien-ba-dong-ke": [
+   392,
+   132,
+   76,
+   30
+  ],
   "tra-vinh/trong-chhay-dam": [
-   388,
-   116,
+   470,
+   132,
    26,
    28
   ],
   "tra-vinh/ao-ca-sa": [
-   416,
-   116,
+   0,
+   178,
    56,
    28
   ],
   "tra-vinh/xe-dap-tho": [
-   0,
-   162,
+   58,
+   178,
    48,
    28
   ],
   "tra-vinh/tuong-naga": [
-   50,
-   162,
+   108,
+   178,
    24,
    28
   ],
   "tra-vinh/bg-thi-xa-tv": [
-   76,
-   162,
+   134,
+   178,
    100,
    28
   ],
   "tra-vinh/bg-may-tv": [
+   236,
    178,
-   162,
    80,
    24
   ],
   "tra-vinh/banh-canh-ben-co": [
-   260,
-   162,
+   318,
+   178,
    32,
    20
   ],
   "tra-vinh/chu-u-rang-me": [
-   294,
-   162,
+   352,
+   178,
    40,
    20
   ],
   "tra-vinh/tom-kho-tv": [
-   336,
-   162,
+   394,
+   178,
    42,
    20
   ],
   "tra-vinh/dau-phong-tv": [
-   380,
-   162,
+   438,
+   178,
    30,
    20
   ],
   "tra-vinh/bun-nuoc-leo": [
-   412,
-   162,
+   470,
+   178,
    30,
    20
   ],
   "tra-vinh/banh-tet-tra-cuon": [
-   444,
-   162,
+   0,
+   208,
    36,
    20
   ],
   "tra-vinh/khan-ran": [
-   482,
-   162,
+   38,
+   208,
    30,
    20
   ],
   "tra-vinh/dua-sap": [
-   0,
-   192,
+   70,
+   208,
    30,
    20
   ],
   "tra-vinh/bg-dam-tom-xa": [
-   32,
-   192,
+   102,
+   208,
    22,
    20
   ]
@@ -199,11 +199,11 @@
    "key": "tra-vinh/banh-canh-ben-co",
    "name": "Bánh canh Bến Có",
    "row": "front",
-   "pos": 5
+   "pos": 11
   },
   {
-   "key": "tra-vinh/nha-van-hoa-phum",
-   "name": "Nhà văn hóa phum sóc",
+   "key": "tra-vinh/nha-tho-mac-bac",
+   "name": "Nhà thờ Mặc Bắc",
    "row": "back",
    "pos": 5
   },
@@ -226,8 +226,8 @@
    "pos": 4
   },
   {
-   "key": "tra-vinh/vuon-dua-sap",
-   "name": "Vườn dừa sáp",
+   "key": "tra-vinh/dien-gio-duyen-hai",
+   "name": "Điện gió Duyên Hải",
    "row": "back",
    "pos": 4
   },
@@ -286,7 +286,7 @@
    "pos": 9
   },
   {
-   "key": "tra-vinh/nha-may-dien-duyen-hai",
+   "key": "tra-vinh/nhiet-dien-duyen-hai",
    "name": "Nhiệt điện Duyên Hải",
    "row": "back",
    "pos": 10
@@ -310,8 +310,8 @@
    "pos": 10
   },
   {
-   "key": "tra-vinh/dam-tom-tv",
-   "name": "Đầm tôm",
+   "key": "tra-vinh/bien-ba-dong-ke",
+   "name": "Kè biển Ba Động",
    "row": "back",
    "pos": 11
   },
@@ -331,11 +331,11 @@
    "key": "tra-vinh/tuong-naga",
    "name": "Tượng rắn thần Naga",
    "row": "front",
-   "pos": 11
+   "pos": 5
   },
   {
-   "key": "tra-vinh/cho-tra-vinh",
-   "name": "Chợ Trà Vinh",
+   "key": "tra-vinh/dai-hoc-tra-vinh",
+   "name": "Đại học Trà Vinh",
    "row": "back",
    "pos": 12
   },

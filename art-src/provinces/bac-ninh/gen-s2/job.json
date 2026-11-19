@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go bac-ninh s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "f08fe43876b03f592eb280659a33f62dc415a930aabf47a29ee8d5e86c802f0e",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "a53de787d5c69bafdc99267e0b598a98c395fb18f59224bdac1d64dea536e8bc",
+      "bytes": 131570
+    },
+    {
+      "sha256": "98c90f47ee741c5d8ec55634bf1a4c75ec73ba8d41dcc835e2ca41b8f63c7ea7",
+      "bytes": 125340
+    },
+    {
+      "sha256": "9bdafd2da70ae79b2155569a66880032cd9e29a87a4e058fdcb1daa380cf1779",
+      "bytes": 429900
+    },
+    {
+      "sha256": "435649c02b73e2fbaa1e0fc8ba6f2a378cb34636499b2d7a5e6639f72abff192",
+      "bytes": 327198
+    }
+  ],
+  "startedAt": "2026-11-19T04:11:53.337701+00:00",
+  "wallMs": 601142,
+  "threadId": "01a1f200-fd65-7f31-ad1c-bfcd3c395792",
+  "source": "CODEX_HOME/generated_images/01a1f200-fd65-7f31-ad1c-bfcd3c395792/exec-c57a6155-e37d-4d9f-a5c5-ced6b5ca3a2d.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "1a3dd6015427ab3f59fe20755e814ba2a53042fa36aa5e2aa78efb8a3380db2e",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
