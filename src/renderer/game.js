@@ -1917,7 +1917,10 @@
     const grab = !slow || nowH - rt.hoverSince >= 200;
     clearTimeout(rt.hoverT);
     // đứng yên trên công trình / NPC: không có mousemove mới nên tự bắt chuột khi đủ 200 ms
-    if (slow && !grab) rt.hoverT = setTimeout(() => { if (rt.hoverSince && !rt.mini) setInteractive(true); }, 200 - (nowH - rt.hoverSince));
+    if (slow && !grab) { // khi bắn thì xét lại chỗ chuột: NPC có thể đã đi khỏi
+      const cx = e.clientX, cy = e.clientY;
+      rt.hoverT = setTimeout(() => { if (rt.hoverSince && !rt.mini && hitTest(cx, cy)) setInteractive(true); }, 200 - (nowH - rt.hoverSince));
+    }
     setInteractive(panelOpen || overUi || (!!hit && grab));
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'stall' || hit.type === 'lion' || hit.type === 'villager' || hit.type === 'npc' || searchQuery(hit)) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
