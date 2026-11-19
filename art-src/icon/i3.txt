@@ -1,0 +1,20 @@
+Create one image, 1024x1024 pixels, square.
+
+A sheet of 4 different GAME LOGO designs laid out as an exact grid of 2 columns x 2 rows (each cell 512x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, and NO text other than the exact words specified for each cell.
+
+Style: a festive Vietnamese casual-game logo in the style of Vietnamese mobile game title logos for Lunar New Year (Tết). Big, bold, chunky rounded 3D lettering with a bright golden-yellow face, a lighter yellow top highlight, a thick dark brown outline and a thick red-orange extruded side and drop outline, slightly playful and bouncy (letters a bit tilted, different heights). Behind the letters: a red Vietnamese folding fan with gold pattern, branches of pink peach blossoms (hoa đào) on one side and yellow apricot blossoms (hoa mai) on the other side, one or two small red lanterns with gold tassels. Clean, saturated, high contrast, crisp edges, cartoon game art (not pixel art), no photographic texture. Everything compact and centered, filling about 85 % of its cell, with magenta margin around.
+
+The game is "LÀNG GÕ" (Vietnamese for "Typing Village"): a cozy village that grows as you type on your keyboard. Add a clear KEYBOARD element to every design (cream keyboard keycaps).
+
+VERY IMPORTANT lettering: Vietnamese with diacritics, spelled EXACTLY, in capital letters:
+- "LÀNG" = L, A with a grave accent (À), N, G.
+- "GÕ" = G, O with a tilde (Õ).
+The grave accent on À and the tilde on Õ must be clearly drawn above the letters, as part of the golden 3D lettering. Do not add any other letters, words, numbers or subtitles.
+
+Row 1, left to right (full logo):
+1. "LÀNG GÕ" on one line in the big golden 3D lettering, over a wide red folding fan, peach blossoms on the left, apricot blossoms on the right, a red lantern hanging at one end, and a short row of three small cream keyboard keycaps tucked under the word "GÕ" like a little stage.
+2. "LÀNG" on the top line and "GÕ" on a second line slightly larger, in the golden 3D lettering, the "Õ" drawn on a big cream keyboard keycap, over a round red fan, with peach and apricot blossom branches curving around both sides and a small red-orange curved Vietnamese tiled roof peeking above the fan.
+
+Row 2, left to right (compact square app icons, must stay readable at 32 x 32 and 16 x 16 pixels, so very bold and simple):
+3. A rounded-square red tile with a thin gold border, and on it a big cream keyboard keycap with "GÕ" in the bold golden 3D lettering with dark outline, one small pink peach blossom at a corner.
+4. A round red fan shape with gold rim, and in front of it "GÕ" in huge bold golden 3D lettering with thick dark outline, one small yellow apricot blossom at the side.

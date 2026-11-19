@@ -1,0 +1,20 @@
+Create one image, 1024x1024 pixels, square.
+
+A sheet of 4 different LOGO / APP ICON designs laid out as an exact grid of 2 columns x 2 rows (each cell 512x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, and NO text other than the exact words specified for each cell.
+
+The attached image is the STYLE REFERENCE: match its charming pixel-art game style, warm colors, clean dark outline, light from the upper left. Do not copy its objects.
+
+The game is "LÀNG GÕ" (Vietnamese for "Typing Village"): a cozy pixel village on the Windows taskbar that grows as you type on your keyboard, travelling across Vietnam. Every design must feel unmistakably Vietnamese (red-orange curved tiled roofs, conical nón lá hat, bamboo, red lanterns, warm yellow) AND clearly about typing on a keyboard (keycaps). Chunky pixel art with large pixels, thick dark outline, few big shapes, strong contrast, no gradients, no glow, no drop shadow, no background scene. Each design fills about 85 % of its cell, centered.
+
+VERY IMPORTANT about lettering: the words are Vietnamese with diacritics. Spell them EXACTLY, letter by letter, in bold blocky pixel capital letters:
+- "LÀNG" = L, A with a grave accent (À), N, G.
+- "GÕ" = G, O with a tilde (Õ).
+The accent marks (the grave on À and the tilde on Õ) must be clearly drawn above the letters. Do not add any other letters, words or numbers.
+
+Row 1, left to right (full name, for the app file and store page):
+1. The two words "LÀNG GÕ" stacked on two lines, each letter printed on its own chunky cream keyboard keycap (like a row of keys on a keyboard): top row L-À-N-G, bottom row G-Õ. On top of the keycap row sits a small red-orange curved Vietnamese tiled roof eave like a village gate, with one small red lantern hanging under it.
+2. A wooden village gate sign (cổng làng style) with a red-orange curved tiled roof on top and two small posts, the plank board in the middle shows "LÀNG GÕ" in big cream blocky pixel letters on dark wood, and a pale yellow nón lá hat hanging on one post.
+
+Row 2, left to right (compact, must stay readable when shrunk to 32 x 32 and 16 x 16 pixels):
+3. One single big square cream keyboard keycap with the word "GÕ" in huge dark brown blocky pixel letters filling the keycap face, and a small red-orange curved Vietnamese tiled roof sitting on top of the keycap like a hat.
+4. A pale yellow Vietnamese conical nón lá hat seen from the front, and on the hat a big bold red "GÕ" in blocky pixel letters, with a small cream keyboard keycap under the hat brim.

@@ -33,7 +33,7 @@
       "!**/*.map"
     ],
     "win": {
-      "icon": "assets/icon.png",
+      "icon": "assets/icon.ico",
       "signAndEditExecutable": true,
       "target": [
         "zip",
