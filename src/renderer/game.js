@@ -139,6 +139,7 @@
       completed: 0, progress: 0, buildings: [], nextBlueprint: null,
       villagers: [a, b], inventory: {}, decor: [], pets: [], chests: [], chestMeter: 0,
       journey: freshJourney(),
+      sound: 0, // âm thanh: 0 tắt (mặc định) · 1 nhỏ · 2 vừa
       days: {}, weekSeen: null, // tổng kết tuần: {ngày: {k phím, b công trình, c rương, n kỷ vật mới, p tỉnh}}
     };
   }
@@ -262,6 +263,7 @@
       msg = 'Lễ hội làng! Nhận thêm 1 rương.';
     }
     rt.cheerUntil = performance.now() + 2200;
+    SFX.play('build');
     const cx = site.slot != null ? slotX(site.slot) : W / 2;
     burst(cx, GY - 18, 26, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
     if (site.slot != null && site.type && !viewing()) buildPoof(site.type, site.lvl, site.slot);
@@ -281,6 +283,7 @@
     J.stamps[J.cur] = { day: today(), keys: J.keysHere };
     bumpDay('p');
     celebrate(8);
+    SFX.play('stamp');
     const n = Object.keys(J.stamps).length;
     if (J.visited.length >= PV.LIST.length) {
       J.done = true;
@@ -327,6 +330,7 @@
     const from = viewProv();
     const km = PV.distKm(PV.BY_ID[from], PV.BY_ID[toId]);
     rt.train = { t0: performance.now(), from, to: toId, swapped: false, mode };
+    SFX.play('train');
     ART.provAtlas(toId); // nạp sẵn ảnh tỉnh tới trong lúc tàu chạy, tới nơi là có hình ngay
     const sub = mode === 'visit' ? `${fmt(km)} km · ghé thăm làng cũ, phím gõ vẫn xây ${provName(J.cur)}`
       : mode === 'return' ? `${fmt(km)} km · về lại công trường` : `${fmt(km)} km · cả làng cùng lên tàu`;
@@ -390,6 +394,7 @@
     if (k >= 1) {
       rt.train = null;
       rt.cheerUntil = now + 2200;
+      SFX.play('arrive');
       burst(W / 2, GY - 18, 30, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
       const p = PV.BY_ID[tr.to];
       const st = S.journey.stamps[tr.to];
@@ -503,6 +508,7 @@
     }
     const col = RARITY[item.r].color;
     chestFx(c.x, item.r, col);
+    SFX.play('chest', item.r);
     toast({ title: item.name, rarity: item.r, sub, color: col, icon: (cv) => iconItem(cv, item, false) });
     while (canBuild() && S.progress >= cost()) completeBuild();
     if (!canBuild()) S.progress = Math.min(S.progress, cost());
@@ -617,7 +623,7 @@
     S.weekSeen = mon; dirty = true;
     const last = weekStats(addDays(mon, -7));
     if (had && last.k > 0)
-      toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · mở Hành trình → Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame });
+      { SFX.play('chime'); toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · mở Hành trình → Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame }); }
   }
   const streakNow = () => (S.lastGoalDay === S.day || S.lastGoalDay === yesterdayOf(S.day) ? S.streak : 0);
 
@@ -1275,7 +1281,9 @@
   // cọc treo đồ: 4 khe giữa các ô hàng trước
   const POLE_X = [1, 4, 7, 10].map((i) => Math.round((slotX(i) + slotX(i + 1)) / 2));
   const FW_C = ['#ff5a5a', '#ffd84a', '#7ee081', '#6fc3ff', '#ff9ec0', '#ffffff'];
-  function firework() {
+  // far = pháo mùa lễ bắn suốt đêm: tiếng nhỏ như ở xa
+  function firework(far) {
+    SFX.play('firework', far);
     const x = rand(30, W - 30), y = rand(5, 20), c = pick(FW_C);
     for (let i = 0; i < 22; i++) {
       const a = (i / 22) * Math.PI * 2, sp = rand(16, 32);
@@ -1291,6 +1299,7 @@
         S.seasonSeen = key; dirty = true;
         const sub = sn.id === 'tet' ? `Làng đã bày ${isNorth() ? 'đào' : 'mai'} và treo đèn lồng đỏ`
           : sn.id === 'trungthu' ? 'Làng treo đèn ông sao, tối có trăng rằm' : `Làng treo cờ mừng ${sn.what}`;
+        SFX.play('chime');
         toast({ title: sn.id === 'le' ? `Mừng ngày lễ ${sn.what}!` : `${SEASON_NAME[sn.id]} tới rồi!`, sub, color: '#e8b04a' });
       }
     }
@@ -1307,7 +1316,7 @@
       rt.fwNext = (rt.fwNext == null ? 1 : rt.fwNext) - dt;
       if (rt.fwNext <= 0) {
         rt.fwNext = rand(2.5, 6);
-        firework();
+        firework(true);
       }
     }
   }
@@ -1384,6 +1393,7 @@
   }
   function startRainbow(now) {
     EV.rainbowUntil = now + 75000;
+    SFX.play('rainbow');
     toast({ title: 'Cầu vồng sau mưa', sub: 'Chụp hộ chiếu lúc này cho đẹp', color: '#6fc3ff' });
   }
   function startGuest() {
@@ -1392,6 +1402,7 @@
     if (!pool.length) return false;
     const pv = pick(pool), n = pick(ART.npcList(pv.id).filter((q) => q.walk));
     const [w, h] = ART.npcSize(n.key);
+    SFX.play('guest');
     EV.guest = { ...n, w, h, x: -w, dir: 1, phase: rand(0, 10), guest: true, gift: true, prov: pv.name, stopUntil: 0 };
     toast({ title: 'Khách phương xa ghé làng', sub: `${n.name} từ ${pv.name} · bấm vào để nhận quà`, color: '#e8b04a' });
     return true;
@@ -1410,6 +1421,7 @@
     }
   }
   function updateEvents(dt, now) {
+    SFX.setRain(!rt.mini && !rt.train && now < EV.rainUntil); // tiếng mưa theo trận mưa
     if (rt.mini) return;
     // pháo hoa mừng (xong tỉnh, đạt mốc phím): bắn lần lượt, cách nhau chưa tới 1 giây
     if (EV.fwLeft > 0 && !rt.train) {
@@ -1613,6 +1625,7 @@
     // có bài Wikipedia thì mở Wikipedia, chưa có thì tìm ảnh Google ("Wiki, không có thì Google")
     if (hit.type === 'building' && wikiOf(hit.b)) { api.openWiki(wikiOf(hit.b)); $('tooltip').hidden = true; }
     else if (searchQuery(hit)) { api.searchImages(searchQuery(hit)); $('tooltip').hidden = true; }
+    if (hit.type === 'npc' || hit.type === 'villager') SFX.play('talk');
     if (hit.type === 'npc') {
       const n = hit.n;
       if (n.guest) clickGuest(n);
@@ -1646,6 +1659,26 @@
 
   // nút bấm
   $('btnCollection').addEventListener('click', openCollection);
+  // âm thanh: bấm đổi Tắt → Nhỏ → Vừa → Tắt
+  const SOUND_NAME = ['Âm thanh: tắt', 'Âm thanh: nhỏ', 'Âm thanh: vừa'];
+  function updateSoundBtn() {
+    const b = $('btnSound');
+    b.title = SOUND_NAME[S.sound] + ' (bấm để đổi)';
+    b.innerHTML = pxIcon(['mute', 'sound1', 'sound2'][S.sound]);
+    b.classList.toggle('off', !S.sound);
+  }
+  $('btnSound').addEventListener('click', () => {
+    S.sound = (S.sound + 1) % 3;
+    SFX.setLevel(S.sound);
+    SFX.play('chime');
+    updateSoundBtn();
+    dirty = true;
+  });
+  // tiếng "tách" khi bấm nút giao diện (trừ nút âm thanh, đã có tiếng riêng)
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (b && b.id !== 'btnSound') SFX.play('click');
+  }, true);
   // Thu nhỏ: main co cửa sổ còn 48×48 ở góc phải dưới và báo 'mini'; bấm nút ngôi nhà để mở lại.
   function setMini(on) {
     rt.mini = on;
@@ -2073,6 +2106,9 @@
       S.v = 3;
     }
     S.days = S.days || {};
+    S.sound = [0, 1, 2].includes(S.sound) ? S.sound : 0;
+    SFX.setLevel(S.sound);
+    updateSoundBtn();
     rollDay();
     pruneDays();
     checkWeek();
@@ -2103,7 +2139,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, sfx: SFX, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
