@@ -30,7 +30,7 @@
     ],
     "win": {
       "icon": "assets/icon.png",
-      "signAndEditExecutable": false
+      "signAndEditExecutable": true
     }
   }
 }
