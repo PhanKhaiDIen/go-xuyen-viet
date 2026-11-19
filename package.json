@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "description": "Làng Gõ - ngôi làng pixel nhỏ trên taskbar, lớn lên theo từng phím bạn gõ",
   "main": "src/main.js",
-  "author": "Le & Tran Law Corporation",
-  "license": "UNLICENSED",
+  "author": "PhanKhaiDIen",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "electron .",
     "dist:win": "electron-builder --win zip --x64"
@@ -18,13 +18,15 @@
     "electron-builder": "^26.0.0"
   },
   "build": {
-    "appId": "com.letranlaw.langgo",
+    "appId": "com.phankhaidien.langgo",
+    "copyright": "© 2026 PhanKhaiDIen. Bảo lưu mọi quyền.",
     "productName": "Lang Go",
     "npmRebuild": false,
     "files": [
       "src/**/*",
       "assets/**/*",
-      "package.json"
+      "package.json",
+      "LICENSE"
     ],
     "win": {
       "icon": "assets/icon.png",

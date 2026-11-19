@@ -39,3 +39,9 @@ npm run dist:win    # đóng gói bản Windows (zip)
 - Có thể mở thẳng `src/renderer/index.html?demo=200` trong trình duyệt để xem thử. Trang sẽ giả lập 200 phím mỗi giây.
 
 Các thông số cân bằng game (giá xây, tỉ lệ rơi rương, độ hiếm) nằm ở đầu file `game.js`.
+
+## Bản quyền
+
+© 2026 PhanKhaiDIen. Bảo lưu mọi quyền. Làng Gõ được tải và dùng miễn phí cho mục đích cá nhân; không được sao chép, sửa đổi hay phát hành lại khi chưa có sự đồng ý của tác giả. Xem [LICENSE](LICENSE).
+
+Phông chữ Tiny5 dùng giấy phép SIL Open Font License (`src/renderer/fonts/OFL-Tiny5.txt`).

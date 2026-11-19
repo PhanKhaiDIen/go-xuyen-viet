@@ -237,7 +237,7 @@ ipcMain.on('drag-by', (_e, dx, dy) => {
 });
 
 app.whenReady().then(() => {
-  if (process.platform === 'win32') app.setAppUserModelId('com.letranlaw.langgo');
+  if (process.platform === 'win32') app.setAppUserModelId('com.phankhaidien.langgo');
   createWindow();
   createTray();
   startKeyHook();
