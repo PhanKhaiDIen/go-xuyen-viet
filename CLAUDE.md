@@ -46,6 +46,29 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   60% công trình bị giới hạn bởi chiều RỘNG ô nên khổ rộng làm chúng to ra; tháp / tượng (giới hạn chiều cao) thì không.
 - Biểu tượng (toast, bộ sưu tập) dùng `prepIcon()` cũng 2x.
 - `?demo=200` giả lập 200 phím/giây; `window.__langgo` (keyIn, openChest, openCollection, state, rt, spawnChest) để thử.
+  `keyIn(n)` kẹp n ≤ 60 mỗi lô (một lô 50 ms của main không thể có hơn 60 phím người thật) — thử với số lớn thì gọi nhiều lần.
+- TRƯỚC KHI PHÁT HÀNH (19/11/2026, hai đợt thử 600 người chơi giả + bot, báo cáo `docs/thu-nghiem-11-2026.md`, nhánh
+  `fix/truoc-khi-phat-hanh`):
+  - ĐẾM PHÍM: main.js đếm lúc NHẢ phím, bỏ keyup cách keydown gần nhất < 8 ms (Unikey / EVKey bơm Backspace + ký tự
+    giả có nhấn→nhả ≈ 0 ms; giữ phím lặp chỉ 1). Vì thế số đếm ít hơn keydown ~30 % với người gõ tiếng Việt → `cost` =
+    230 + 20n (≈ 11.500 / tỉnh), sau 63 tỉnh 1.200; `MAX_CARRY` 1.200 giữ tiến độ khi chờ tàu / sang tỉnh mới;
+    `KEY_MILE` 8.000; `ORDER_NEED` [600, 1200, 2000, 3200]. Hook gắn lại ở `powerMonitor` resume / unlock-screen.
+  - SAVE: ghi tạm + fsync, giữ `.bak.json`; file hỏng → đổi tên `.hong-<ts>.json` rồi đọc `.bak`; `load-state` trả
+    `{state, note}` (note: null | 'bak' | 'corrupt' | 'missing'); save JSON hợp lệ nhưng sai kiểu → renderer gọi
+    `quarantine-save` rồi làng mới. `sanitize(S)` trong game.js ép kiểu / kẹp số / bỏ id lạ MỌI trường; init đăng ký
+    nút Xây lại + bộ đếm TRƯỚC khi đọc save; `frame()` có try/catch. Thoát: main chờ renderer `flush` ≤ 800 ms.
+  - CỬA SỔ: `focusable: false` (bấm làng không cướp bàn phím), chặn `will-navigate` + cửa sổ mới, `spellcheck: false`,
+    vị trí lưu `settings.json` (userData) và kẹp vào màn hình gần nhất (`clampBounds`); cache Chromium ở LocalAppData;
+    `setContentProtection` theo tuỳ chọn khay "Ẩn làng khi chia sẻ / chụp màn hình" (MẶC ĐỊNH TẮT — bật thì Snipping
+    Tool / OBS cũng không chụp được làng). Công trình / NPC / gian chợ chỉ bắt chuột sau khi rê ≥ 200 ms (bấm nhanh vào
+    Excel phía sau không bị nuốt); rương / cư dân bắt ngay.
+  - CHƯA CHỌN QUÊ: `keyIn` chỉ đếm, không xây (bản cũ đóng dấu tỉnh "null"); mọi lối đóng bảng đều quay về chọn quê.
+  - NGỦ MÁY: `afterSleep(gap)` khi đồng hồ tường nhảy > 30 s dời hẹn giờ EV / tàu / trò chuyện, không dồn sự kiện.
+  - TIẾNG: nút loa bấm = bật / tắt (chuột phải đổi mức), nút nốt nhạc bấm = phát / tạm dừng (chuột phải mở máy hát);
+    khay "Tắt / bật tiếng" (`toggleMute`, `S.muteWas`); thu nhỏ / ẩn hẳn thì `MUSIC.pause()` tạm, mở lại phát tiếp;
+    `S.musicPaused` giữ qua lần mở sau. SFX có lowpass 4,2 kHz; nhạc có compressor.
+  - Toast: trần 8, gộp trùng, bấm để bỏ qua (`#toast.hit`). Rương đầy: không báo "rương rơi", lân giữ lì xì.
+  - Chợ: `S.market.maxDay` chặn họp lại phiên cũ khi đổi giờ máy lùi. Lân không đi / không bấm được khi ghé thăm.
 
 ## Hành trình 63 tỉnh
 
@@ -122,7 +145,7 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
-- Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~15.000 phím/tỉnh (`cost` = 300 + 25 × số nhà),
+- Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~11.500 phím/tỉnh (`cost` = 230 + 20 × số nhà, hạ từ 300 + 25n khi đổi sang đếm keyup 11/2026),
   thử Hà Nội trước rồi mới chạy loạt. Save v3 (`migrateRows` xếp save v2 vào 2 hàng).
 - Ô 0-11 hàng TRƯỚC (`x = (17 + 28i) × WIDE`, đáy GY, nhà thấp ≤ 26), ô 12-24 hàng SAU (`x = (14 + 26j) × WIDE`, đáy GY − `BACK_DY` 5,
   công trình cao ≤ 46). Vẽ: cảnh xa → hàng sau → hàng trước; hitTest hàng trước trước.
