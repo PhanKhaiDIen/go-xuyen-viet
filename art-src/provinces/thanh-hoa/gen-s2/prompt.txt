@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of THANH HOA province (Ho dynasty stone citadel, Ham Rong bridge, Sam Son beach, Nga Son sedge mats, nem chua), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Huge modern oil refinery complex seen from afar in daylight: a skyline of tall slender pale grey distillation columns and chimneys of different heights with red-white striped tips, steel pipe racks and lattice frames, a few round white storage tanks and low blue-roofed sheds in front (no text). (about as tall as wide).
+2. The landmark in attached image 3: Weathered grey stone gate of Lady Trieu temple: a tall central gate tower with a big arched dark wooden double door, an upper tier with a small arched opening and two stacked curved tiled roofs with dragon ridge ornaments, square carved pillars topped with stone lotus finials, and lower side gates with arched doorways under terracotta tile roofs, green forested hill behind (no text). (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Wide ochre-yellow temple gate front of Song Son temple: three tall square bell-tower pavilions (one in the middle, one at each end) each with an arched opening and a small curved grey tiled roof with upturned corners, linked by a white balustrade over a row of arched doorways with red couplet pillars, orange tiled hall roofs visible behind (no text). (about as tall as wide).
+4. The landmark in attached image 5: Monument shaped like a giant pale grey stone ship bow rising from carved white stone waves, with a railing along the deck, a small bridge house at the stern, an anchor chain, a long relief of crowds carved on its hull and a small red flag with yellow star on the bow, on a curved stepped light-grey plaza with a small statue group of a family beside it (no text). (about as tall as wide).
