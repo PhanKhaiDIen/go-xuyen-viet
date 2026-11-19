@@ -40,6 +40,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 }
 .key:hover { filter: brightness(1.12); }
 .key:active { transform: translateY(var(--u)); box-shadow: inset var(--u) var(--u) 0 var(--wood), var(--out); }
+.key.off .ic { opacity: 0.55; }
 .key.gold { background: var(--gold); color: var(--gold-ink); --ic2: var(--gold-lt);
   box-shadow: inset calc(var(--u) * -1) calc(var(--u) * -1) 0 var(--gold-dk), inset var(--u) var(--u) 0 var(--gold-lt), var(--out); }
 .key.gold:active { box-shadow: inset var(--u) var(--u) 0 var(--gold-dk), var(--out); }
