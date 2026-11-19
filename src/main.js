@@ -113,6 +113,27 @@ function makeTrayIcon() {
   return img.isEmpty() ? nativeImage.createEmpty() : img;
 }
 
+// Giới thiệu: phiên bản, tác giả, bản quyền, cam kết riêng tư
+function showAbout() {
+  dialog.showMessageBox({
+    type: 'info',
+    title: 'Giới thiệu Làng Gõ',
+    message: `Làng Gõ ${app.getVersion()}`,
+    detail: [
+      'Ngôi làng pixel trên taskbar, lớn lên theo từng phím bạn gõ.',
+      '',
+      'Tác giả: PhanKhaiDIen',
+      '© 2026 PhanKhaiDIen. Bảo lưu mọi quyền.',
+      'Được tải và dùng miễn phí cho mục đích cá nhân. Không được sao chép, sửa đổi hay phát hành lại khi chưa có sự đồng ý của tác giả.',
+      '',
+      'Quyền riêng tư: Làng Gõ chỉ ĐẾM số lần nhấn phím, không đọc phím nào được bấm, không lưu nội dung bạn gõ và không gửi dữ liệu đi đâu. Tiến độ lưu trong máy bạn.',
+      '',
+      'Phông chữ Tiny5 (SIL Open Font License).',
+    ].join('\n'),
+    buttons: ['Đóng'],
+  });
+}
+
 function createTray() {
   tray = new Tray(makeTrayIcon());
   tray.setToolTip('Làng Gõ');
@@ -133,6 +154,7 @@ function createTray() {
       },
       { label: 'Xây lại làng từ đầu', click: send('reset-request') },
       { type: 'separator' },
+      { label: 'Giới thiệu Làng Gõ', click: showAbout },
       { label: 'Thoát', click: () => app.quit() },
     ])
   );
