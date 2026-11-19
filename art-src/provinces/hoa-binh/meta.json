@@ -13,195 +13,195 @@
    76,
    92
   ],
-  "hoa-binh/nha-may-duong": [
+  "hoa-binh/nha-san-muong": [
    130,
    0,
    76,
-   56
+   54
   ],
-  "hoa-binh/nha-san-muong": [
+  "hoa-binh/nha-may-in-tien": [
    208,
    0,
    76,
-   54
-  ],
-  "hoa-binh/deo-thung-khe": [
-   286,
-   0,
-   80,
-   54
-  ],
-  "hoa-binh/ruong-mia": [
-   368,
-   0,
-   76,
    50
-  ],
-  "hoa-binh/vuon-cam": [
-   0,
-   94,
-   76,
-   50
-  ],
-  "hoa-binh/xuong-tho-cam": [
-   78,
-   94,
-   76,
-   48
   ],
   "hoa-binh/rung-vau": [
-   156,
-   94,
+   286,
+   0,
    66,
    48
   ],
-  "hoa-binh/nha-san-mai-chau": [
-   224,
-   94,
+  "hoa-binh/quang-truong-hoa-binh": [
+   354,
+   0,
    76,
    46
   ],
+  "hoa-binh/nha-san-mai-chau": [
+   432,
+   0,
+   76,
+   46
+  ],
+  "hoa-binh/den-chua-thac-bo": [
+   0,
+   94,
+   70,
+   46
+  ],
   "hoa-binh/bg-nui-da-hb": [
-   302,
+   72,
    94,
    116,
    46
   ],
+  "hoa-binh/thung-nai": [
+   190,
+   94,
+   76,
+   42
+  ],
+  "hoa-binh/deo-thung-khe-that": [
+   268,
+   94,
+   76,
+   42
+  ],
   "hoa-binh/lo-ruou-can": [
-   420,
+   346,
    94,
    70,
    42
   ],
   "hoa-binh/nha-may-thuy-dien": [
-   0,
-   146,
+   418,
+   94,
    80,
    40
   ],
+  "hoa-binh/suoi-khoang-kim-boi": [
+   0,
+   142,
+   76,
+   36
+  ],
   "hoa-binh/dieu-cay": [
-   82,
-   146,
+   78,
+   142,
    22,
    32
   ],
+  "hoa-binh/coi-xay-gio-thung-nai": [
+   102,
+   142,
+   46,
+   32
+  ],
   "hoa-binh/binh-ruou-can": [
-   106,
-   146,
+   150,
+   142,
    20,
    32
   ],
   "hoa-binh/den-long-tre": [
-   128,
-   146,
+   172,
+   142,
    20,
    32
   ],
   "hoa-binh/cong-chieng": [
-   150,
-   146,
+   194,
+   142,
    50,
    30
   ],
   "hoa-binh/bg-dap-xa": [
-   202,
-   146,
+   246,
+   142,
    116,
    30
   ],
   "hoa-binh/vay-muong": [
-   320,
-   146,
+   364,
+   142,
    56,
    28
   ],
   "hoa-binh/gui-muong": [
-   378,
-   146,
+   422,
+   142,
    26,
    28
   ],
-  "hoa-binh/bo-mia": [
-   406,
-   146,
-   28,
-   28
-  ],
   "hoa-binh/xe-dap-homestay": [
-   436,
-   146,
+   450,
+   142,
    40,
    28
   ],
-  "hoa-binh/ben-thuyen-ho": [
-   0,
-   188,
-   80,
-   28
-  ],
   "hoa-binh/sap-cam": [
-   82,
-   188,
+   0,
+   180,
    44,
    28
   ],
   "hoa-binh/cho-xoi": [
-   128,
-   188,
+   46,
+   180,
    20,
    28
   ],
   "hoa-binh/bg-ho-hoa-binh": [
-   150,
-   188,
+   68,
+   180,
    106,
    28
   ],
   "hoa-binh/bg-thung-lung-mai-chau": [
-   258,
-   188,
+   176,
+   180,
    106,
    28
   ],
   "hoa-binh/bg-doi-cam-xa": [
-   366,
-   188,
+   284,
+   180,
    100,
    28
   ],
   "hoa-binh/bg-rung-hb": [
-   0,
-   218,
+   386,
+   180,
    100,
    26
   ],
   "hoa-binh/bg-ruong-mia-xa": [
-   102,
-   218,
+   0,
+   210,
    86,
    24
   ],
   "hoa-binh/bg-ban-muong": [
-   190,
-   218,
+   88,
+   210,
    90,
    24
   ],
   "hoa-binh/bg-may-hb": [
-   282,
-   218,
+   180,
+   210,
    94,
    24
   ],
   "hoa-binh/lon-man": [
-   378,
-   218,
+   276,
+   210,
    34,
    20
   ],
   "hoa-binh/mam-co-la": [
-   414,
-   218,
+   312,
+   210,
    48,
    20
   ]
@@ -223,11 +223,11 @@
    "key": "hoa-binh/vay-muong",
    "name": "Váy Mường phơi",
    "row": "front",
-   "pos": 6
+   "pos": 3
   },
   {
-   "key": "hoa-binh/ruong-mia",
-   "name": "Ruộng mía tím",
+   "key": "hoa-binh/suoi-khoang-kim-boi",
+   "name": "Khu tắm khoáng Kim Bôi",
    "row": "back",
    "pos": 7
   },
@@ -235,11 +235,11 @@
    "key": "hoa-binh/lon-man",
    "name": "Lợn mán",
    "row": "front",
-   "pos": 4
+   "pos": 8
   },
   {
-   "key": "hoa-binh/xuong-tho-cam",
-   "name": "Xưởng dệt thổ cẩm",
+   "key": "hoa-binh/quang-truong-hoa-binh",
+   "name": "Quảng trường Hòa Bình",
    "row": "back",
    "pos": 4
   },
@@ -247,7 +247,7 @@
    "key": "hoa-binh/gui-muong",
    "name": "Gùi Mường",
    "row": "front",
-   "pos": 7
+   "pos": 0
   },
   {
    "key": "hoa-binh/nha-san-mai-chau",
@@ -256,10 +256,10 @@
    "pos": 11
   },
   {
-   "key": "hoa-binh/bo-mia",
-   "name": "Bó mía tím",
+   "key": "hoa-binh/coi-xay-gio-thung-nai",
+   "name": "Cối xay gió Thung Nai",
    "row": "front",
-   "pos": 3
+   "pos": 6
   },
   {
    "key": "hoa-binh/nha-may-thuy-dien",
@@ -271,11 +271,11 @@
    "key": "hoa-binh/xe-dap-homestay",
    "name": "Xe đạp du lịch",
    "row": "front",
-   "pos": 8
+   "pos": 4
   },
   {
-   "key": "hoa-binh/ben-thuyen-ho",
-   "name": "Bến thuyền lòng hồ",
+   "key": "hoa-binh/thung-nai",
+   "name": "Lòng hồ Thung Nai",
    "row": "back",
    "pos": 9
   },
@@ -295,11 +295,11 @@
    "key": "hoa-binh/cho-xoi",
    "name": "Chõ đồ xôi",
    "row": "front",
-   "pos": 9
+   "pos": 10
   },
   {
-   "key": "hoa-binh/deo-thung-khe",
-   "name": "Đèo đá trắng",
+   "key": "hoa-binh/deo-thung-khe-that",
+   "name": "Đèo Thung Khe (đèo Đá Trắng)",
    "row": "back",
    "pos": 10
   },
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "hoa-binh/vuon-cam",
-   "name": "Vườn cam Cao Phong",
+   "key": "hoa-binh/nha-may-in-tien",
+   "name": "Nhà máy in tiền Chi Nê",
    "row": "back",
    "pos": 1
   },
@@ -319,7 +319,7 @@
    "key": "hoa-binh/mam-co-la",
    "name": "Mâm cỗ lá",
    "row": "front",
-   "pos": 10
+   "pos": 9
   },
   {
    "key": "hoa-binh/lo-ruou-can",
@@ -331,11 +331,11 @@
    "key": "hoa-binh/binh-ruou-can",
    "name": "Bình rượu cần",
    "row": "front",
-   "pos": 0
+   "pos": 7
   },
   {
-   "key": "hoa-binh/nha-may-duong",
-   "name": "Nhà máy đường",
+   "key": "hoa-binh/den-chua-thac-bo",
+   "name": "Đền Chúa Thác Bờ",
    "row": "back",
    "pos": 0
   },
