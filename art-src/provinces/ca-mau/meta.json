@@ -7,201 +7,201 @@
    76,
    68
   ],
-  "ca-mau/rung-duoc": [
+  "ca-mau/bieu-tuong-con-tom": [
    78,
+   0,
+   66,
+   64
+  ],
+  "ca-mau/dai-quan-sat-u-minh": [
+   146,
+   0,
+   46,
+   54
+  ],
+  "ca-mau/rung-duoc": [
+   194,
    0,
    76,
    54
   ],
-  "ca-mau/cho-cua": [
-   156,
+  "ca-mau/chua-monivongsa": [
+   272,
    0,
    76,
-   48
+   50
   ],
   "ca-mau/khi-dien-dam": [
-   234,
+   350,
    0,
    80,
    48
   ],
   "ca-mau/cang-song-doc": [
-   316,
+   432,
    0,
    76,
    46
   ],
   "ca-mau/hai-dang-hon-khoai": [
-   394,
    0,
+   70,
    46,
    46
   ],
-  "ca-mau/cho-ca-mau": [
-   0,
+  "ca-mau/den-lac-long-quan": [
+   48,
    70,
    76,
    44
   ],
   "ca-mau/bg-khi-dien-dam-xa": [
-   78,
+   126,
    70,
    100,
    44
   ],
   "ca-mau/cot-co-mui-ca-mau": [
-   180,
+   228,
    70,
    46,
    42
   ],
-  "ca-mau/lo-than-duoc": [
-   228,
+  "ca-mau/cot-moc-gps": [
+   276,
    70,
-   76,
-   42
-  ],
-  "ca-mau/nha-san-ca-mau": [
-   306,
-   70,
-   70,
-   42
-  ],
-  "ca-mau/vuon-ong-u-minh": [
-   378,
-   70,
-   66,
+   54,
    40
   ],
   "ca-mau/dam-tom-cm": [
-   0,
-   116,
+   332,
+   70,
    72,
    36
   ],
   "ca-mau/vo-be": [
-   74,
-   116,
+   406,
+   70,
    56,
    36
   ],
   "ca-mau/bg-u-minh-tram": [
-   132,
-   116,
+   0,
+   118,
    84,
    36
   ],
   "ca-mau/hon-da-bac": [
-   218,
-   116,
+   86,
+   118,
    76,
    34
   ],
   "ca-mau/bg-rung-duoc-xa": [
-   296,
-   116,
+   164,
+   118,
    116,
    32
   ],
+  "ca-mau/km-2436": [
+   282,
+   118,
+   40,
+   30
+  ],
   "ca-mau/bg-dao-hon-khoai": [
-   0,
-   154,
+   324,
+   118,
    100,
    30
   ],
   "ca-mau/mat-ong-u-minh": [
-   102,
-   154,
+   426,
+   118,
    34,
    24
   ],
   "ca-mau/bg-mui-dat": [
-   138,
-   154,
+   0,
+   156,
    58,
    24
   ],
   "ca-mau/bg-song-ganh-hao": [
-   198,
-   154,
+   60,
+   156,
    78,
    24
   ],
   "ca-mau/bg-cau-tau-xa": [
-   278,
-   154,
+   140,
+   156,
    78,
    24
   ],
   "ca-mau/bg-may-cm": [
-   358,
-   154,
+   220,
+   156,
    52,
    24
   ],
   "ca-mau/tom-kho-cm": [
-   412,
-   154,
+   274,
+   156,
    40,
    20
   ],
-  "ca-mau/than-duoc": [
-   454,
-   154,
-   44,
-   20
-  ],
   "ca-mau/kho-ca-boi": [
-   0,
-   186,
+   316,
+   156,
    36,
    20
   ],
   "ca-mau/ba-khia": [
-   38,
-   186,
+   354,
+   156,
    18,
    20
   ],
   "ca-mau/oc-len": [
-   58,
-   186,
+   374,
+   156,
    40,
    20
   ],
   "ca-mau/cua-ca-mau": [
-   100,
-   186,
+   416,
+   156,
    36,
    20
   ],
   "ca-mau/chim-bien": [
-   138,
-   186,
+   454,
+   156,
    36,
    20
   ],
   "ca-mau/bg-bien-tay-cm": [
-   176,
-   186,
+   0,
+   182,
    60,
    20
   ],
   "ca-mau/vo-lai": [
-   238,
-   186,
+   62,
+   182,
    70,
    18
   ],
   "ca-mau/xuong-ba-la": [
-   310,
-   186,
+   134,
+   182,
    66,
    18
   ],
   "ca-mau/ca-thoi-loi": [
-   378,
-   186,
+   202,
+   182,
    44,
    16
   ]
@@ -238,16 +238,16 @@
    "pos": 4
   },
   {
-   "key": "ca-mau/vuon-ong-u-minh",
-   "name": "Gác kèo ong U Minh",
+   "key": "ca-mau/dai-quan-sat-u-minh",
+   "name": "Đài quan sát rừng U Minh Hạ",
    "row": "back",
    "pos": 4
   },
   {
-   "key": "ca-mau/than-duoc",
-   "name": "Bao than đước",
+   "key": "ca-mau/cot-moc-gps",
+   "name": "Mốc tọa độ quốc gia GPS 0001",
    "row": "front",
-   "pos": 7
+   "pos": 5
   },
   {
    "key": "ca-mau/dam-tom-cm",
@@ -259,11 +259,11 @@
    "key": "ca-mau/vo-lai",
    "name": "Vỏ lãi",
    "row": "front",
-   "pos": 3
+   "pos": 8
   },
   {
-   "key": "ca-mau/lo-than-duoc",
-   "name": "Lò than đước",
+   "key": "ca-mau/bieu-tuong-con-tom",
+   "name": "Biểu tượng con tôm Cà Mau",
    "row": "back",
    "pos": 3
   },
@@ -271,11 +271,11 @@
    "key": "ca-mau/vo-be",
    "name": "Vó bè",
    "row": "front",
-   "pos": 8
+   "pos": 3
   },
   {
-   "key": "ca-mau/cho-cua",
-   "name": "Vựa cua",
+   "key": "ca-mau/km-2436",
+   "name": "Cột mốc Km 2436 đường Hồ Chí Minh",
    "row": "back",
    "pos": 9
   },
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "ca-mau/nha-san-ca-mau",
-   "name": "Nhà sàn ven rạch",
+   "key": "ca-mau/den-lac-long-quan",
+   "name": "Đền thờ Lạc Long Quân (Đất Mũi)",
    "row": "back",
    "pos": 2
   },
@@ -295,7 +295,7 @@
    "key": "ca-mau/kho-ca-boi",
    "name": "Khô cá bổi",
    "row": "front",
-   "pos": 5
+   "pos": 7
   },
   {
    "key": "ca-mau/hon-da-bac",
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "ca-mau/cho-ca-mau",
-   "name": "Chợ Cà Mau",
+   "key": "ca-mau/chua-monivongsa",
+   "name": "Chùa Monivongsa Bopharam",
    "row": "back",
    "pos": 11
   },

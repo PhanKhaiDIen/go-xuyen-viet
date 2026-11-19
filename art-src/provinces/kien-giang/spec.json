@@ -21,18 +21,26 @@
   "p3": [
    4,
    4
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
-   "id": "goi-ca-trich",
-   "name": "Gỏi cá trích",
-   "sheet": "p1",
+   "id": "dinh-nguyen-trung-truc",
+   "name": "Đình Nguyễn Trung Trực (Rạch Giá)",
+   "sheet": "s2",
    "cell": 0,
    "row": "front",
    "pos": 5,
-   "h": 10,
-   "w": 18
+   "h": 22,
+   "w": 28
   },
   {
    "id": "lang-chai-ham-ninh",
@@ -50,7 +58,7 @@
    "sheet": "p1",
    "cell": 2,
    "row": "front",
-   "pos": 6,
+   "pos": 10,
    "h": 10,
    "w": 16
   },
@@ -65,14 +73,14 @@
    "w": 30
   },
   {
-   "id": "cho-phu-quoc",
-   "name": "Chó Phú Quốc",
-   "sheet": "p1",
-   "cell": 4,
+   "id": "trai-giam-phu-quoc",
+   "name": "Nhà tù Phú Quốc (trại Cây Dừa)",
+   "sheet": "s2",
+   "cell": 1,
    "row": "front",
    "pos": 4,
-   "h": 12,
-   "w": 18
+   "h": 26,
+   "w": 22
   },
   {
    "id": "ga-cap-treo-hon-thom",
@@ -95,13 +103,13 @@
    "w": 28
   },
   {
-   "id": "bungalow",
-   "name": "Khu nghỉ ven biển",
-   "sheet": "p1",
-   "cell": 6,
+   "id": "kenh-venice-grand-world",
+   "name": "Kênh Venice Grand World",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 8,
-   "h": 20,
+   "h": 28,
    "w": 30
   },
   {
@@ -135,13 +143,13 @@
    "w": 16
   },
   {
-   "id": "trai-ngoc-trai",
-   "name": "Trại ngọc trai",
-   "sheet": "p1",
-   "cell": 9,
+   "id": "huyen-thoai-tre",
+   "name": "Huyền thoại Tre (Grand World)",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 4,
-   "h": 16,
+   "h": 26,
    "w": 30
   },
   {
@@ -195,34 +203,34 @@
    "w": 18
   },
   {
-   "id": "vuon-tieu",
-   "name": "Vườn tiêu Phú Quốc",
-   "sheet": "p1",
-   "cell": 14,
-   "row": "back",
-   "pos": 1,
-   "h": 26,
-   "w": 28
-  },
-  {
-   "id": "ghe-nam-bai-bien",
-   "name": "Ghế bãi biển",
-   "sheet": "p1",
-   "cell": 15,
-   "row": "front",
-   "pos": 10,
-   "h": 12,
-   "w": 22
-  },
-  {
-   "id": "rang-dua-bien",
-   "name": "Rặng dừa ven biển",
-   "sheet": "p3",
+   "id": "chua-ho-quoc",
+   "name": "Chùa Hộ Quốc (Phú Quốc)",
+   "sheet": "s1",
    "cell": 0,
    "row": "back",
+   "pos": 1,
+   "h": 30,
+   "w": 30
+  },
+  {
+   "id": "cong-tam-quan-rach-gia",
+   "name": "Cổng Tam Quan Rạch Giá",
+   "sheet": "s2",
+   "cell": 2,
+   "row": "front",
+   "pos": 6,
+   "h": 22,
+   "w": 30
+  },
+  {
+   "id": "thap-dong-ho-sunset",
+   "name": "Tháp đồng hồ Sunset Town",
+   "sheet": "s1",
+   "cell": 1,
+   "row": "back",
    "pos": 11,
-   "h": 34,
-   "w": 22
+   "h": 46,
+   "w": 16
   },
   {
    "id": "nuoc-mam",
