@@ -8,7 +8,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "electron .",
-    "dist:win": "electron-builder --win zip --x64"
+    "dist:win": "electron-builder --win zip nsis --x64"
   },
   "dependencies": {
     "uiohook-napi": "^1.5.5"
@@ -26,11 +26,36 @@
       "src/**/*",
       "assets/**/*",
       "package.json",
-      "LICENSE"
+      "LICENSE",
+      "!node_modules/uiohook-napi/prebuilds/{darwin,linux}-*/**",
+      "!node_modules/uiohook-napi/libuiohook/**",
+      "!node_modules/uiohook-napi/src/**",
+      "!**/*.map"
     ],
     "win": {
       "icon": "assets/icon.png",
-      "signAndEditExecutable": true
+      "signAndEditExecutable": true,
+      "target": [
+        "zip",
+        "nsis"
+      ],
+      "artifactName": "Lang-Go-${version}-win.${ext}"
+    },
+    "electronLanguages": [
+      "vi",
+      "en-US"
+    ],
+    "compression": "maximum",
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowElevation": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Làng Gõ",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Lang-Go-${version}-cai-dat.${ext}"
     }
   }
 }
