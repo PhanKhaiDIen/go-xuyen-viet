@@ -70,7 +70,14 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   - TIẾNG: nút loa bấm = bật / tắt (chuột phải đổi mức), nút nốt nhạc bấm = phát / tạm dừng (chuột phải mở máy hát);
     khay "Tắt / bật tiếng" (`toggleMute`, `S.muteWas`); thu nhỏ / ẩn hẳn thì `MUSIC.pause()` tạm, mở lại phát tiếp;
     `S.musicPaused` giữ qua lần mở sau. SFX có lowpass 4,2 kHz; nhạc có compressor.
-  - Toast: trần 8, gộp trùng, bấm để bỏ qua (`#toast.hit`). Rương đầy: không báo "rương rơi", lân giữ lì xì.
+  - Toast: trần 8, gộp trùng, bấm để bỏ qua (`#toast.hit`); bảng (`#panel/#travel/#confirm`) z-index 3 nằm trên toast
+    và máy hát. Rương đầy: `spawnChest` trả `'bank'` và để dành vào `S.chestBank` (tối đa `CHEST_BANK` 30), mở một rương
+    là rơi tiếp một rương để dành. Lân: Tết gọi "lì xì", ngày thường gọi "quà".
+  - LẦN ĐẦU CHẠY (chưa có file lưu): main bật "Khởi động cùng Windows" (bản zip không có lối tắt, tắt máy là quên game),
+    `settings.startupSet` để chỉ làm một lần; renderer hỏi `first-run` sau khi chọn quê để báo bằng toast.
+  - Chọn quê / chọn tỉnh xem thử: gọi startJourney / startPreview TRƯỚC `closeTravel()` (closeTravel mở lại bảng chọn
+    quê khi chưa có quê). Thoát app: chỉ lần lưu xếp hàng sau khi gửi `flush` mới báo xong; bấm Thoát lần hai khi đang
+    chờ thì bỏ qua. `save()` không chạy trước khi init đọc xong save (`stateReady`).
   - Chợ: `S.market.maxDay` chặn họp lại phiên cũ khi đổi giờ máy lùi. Lân không đi / không bấm được khi ghé thăm.
 
 ## Hành trình 63 tỉnh

@@ -17,7 +17,9 @@ dân làng lại gõ búa xây nhà. Xây xong một tỉnh thì cả làng lên
 3. Windows SmartScreen có thể cảnh báo vì ứng dụng chưa được ký số: bấm **Thông tin thêm → Vẫn chạy**
    (bản tiếng Anh: **More info → Run anyway**).
 4. Chọn quê của bạn. Làng hiện ở góc phải dưới màn hình, ngay trên taskbar.
-5. Muốn làng tự mở mỗi khi bật máy: chuột phải biểu tượng ngôi nhà cạnh đồng hồ, chọn **Khởi động cùng Windows**.
+5. Lần đầu chạy, làng tự bật **Khởi động cùng Windows** để tắt máy rồi mở lại vẫn còn. Không muốn thì chuột phải biểu
+   tượng ngôi nhà cạnh đồng hồ và bỏ chọn. Không thấy biểu tượng ngôi nhà: bấm mũi tên **^** cạnh đồng hồ.
+6. Muốn có lối tắt ngoài màn hình nền: chuột phải `Lang Go.exe` → **Gửi tới → Màn hình nền (tạo lối tắt)**.
 
 ## Cách chơi
 
@@ -25,7 +27,7 @@ dân làng lại gõ búa xây nhà. Xây xong một tỉnh thì cả làng lên
   của tỉnh đó. Rê chuột lên công trình đã xây để xem tên, bấm vào để mở bài Wikipedia hoặc xem ảnh.
 - **Xây đủ 25 công trình** thì tỉnh được đóng dấu hộ chiếu. Bấm nút **Lên tàu**, chọn ga tiếp theo, cả làng đi tàu sang
   tỉnh mới. Tỉnh đã đi có thể quay lại ghé thăm bất cứ lúc nào.
-- **Rương** rơi khi xây xong công trình và rơi ngẫu nhiên khi gõ. Bấm để mở: đồ trang trí, thú nuôi, mũ cho dân làng và
+- **Rương** rơi khi xây xong công trình và rơi ngẫu nhiên khi gõ. Làng đầy rương thì rương được để dành, mở bớt là rơi tiếp. Bấm để mở: đồ trang trí, thú nuôi, mũ cho dân làng và
   hơn 100 kỷ vật đặc sản các tỉnh. Có 6 bậc hiếm, bậc càng cao hiệu ứng càng đẹp.
 - **Chợ phiên** họp 5 ngày một lần: đổi đồ trùng lấy rương quý, xin chữ ông đồ, đặt mua đặc sản. Ngày chợ có đoàn lân
   ghé làng, bấm vào lân để nhận lì xì.
@@ -42,12 +44,13 @@ dân làng lại gõ búa xây nhà. Xây xong một tỉnh thì cả làng lên
 | Sách | Bộ sưu tập | |
 | Nốt nhạc | Bật / tạm dừng nhạc nền | Máy hát: đổi bài, âm lượng, tắt |
 | Loa | Bật / tắt tiếng hiệu ứng | Đổi mức Nhỏ / Vừa |
-| Mũi tên xuống | Thu làng thành nút ngôi nhà nhỏ ở góc màn hình | |
+| Mũi tên xuống | Thu làng thành nút ngôi nhà nhỏ (ở góc phải dưới chỗ làng đang đứng) | |
 
 Kéo tay cầm ở đầu thanh gỗ để dời làng; lần sau mở app, làng vẫn ở chỗ đó. Âm thanh và nhạc mặc định tắt.
 
-Menu khay (chuột phải biểu tượng ngôi nhà cạnh đồng hồ): hiện / thu nhỏ làng, ẩn hẳn, tắt / bật tiếng, đưa làng về góc
-phải, khởi động cùng Windows, ẩn làng khi chia sẻ / chụp màn hình, xây lại từ đầu, giới thiệu, thoát.
+Menu khay (chuột phải biểu tượng ngôi nhà cạnh đồng hồ, hoặc trong mũi tên **^**): hiện / thu nhỏ làng, ẩn hẳn, tắt /
+bật tiếng, bộ sưu tập, xem thử các tỉnh, đưa làng về góc phải, khởi động cùng Windows, ẩn làng khi chia sẻ / chụp màn
+hình, xây lại từ đầu, giới thiệu, thoát.
 
 ## Mẹo
 

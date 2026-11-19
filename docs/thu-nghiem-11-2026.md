@@ -133,3 +133,17 @@ Chữ nghĩa nhìn chung rất chắc (504 câu NPC, 1.575 tên công trình g�
 Khởi động cùng Windows ghi đường dẫn thư mục giải nén / OneDrive / AppLocker / S mode (cần NSIS, ghi README); SFX bị nhạc
 nuốt, click chói, đổi ngày-đêm giữa bài (đợi người thật nghe); thẻ công trình, khổ 9:16, hashtag, thành tựu, tooltip
 native, nhãn Nhỏ/Vừa, icon eye/hide, câu NPC "Chào bạn đến…"; Admin focus (đã ghi Giới thiệu).
+
+---
+
+# Vòng 4–5
+
+- Vòng 4 (soát cuối): đồng hồ sự kiện phím nhảy ~15,6 ms → đổi quy tắc nhận phím bơm (cùng bước `e.time` VÀ tới JS
+  sát nhau < 2 ms), lưu save bất đồng bộ, bản thứ hai `app.exit(0)`. Mô phỏng: `node docs/sim-dem-phim.js`.
+- Vòng 5 (soát toàn nhánh + 150 người chơi thử kín): 2 lỗi do vòng 2 sinh ra — chọn quê xong bảng hiện lại (đã tái hiện),
+  tạm dừng nhạc không được nhớ khi mở app; cùng các mục: lưu khi thoát có thể bị lần lưu định kỳ chen, toast / máy hát
+  nằm trên bảng, tắt tiếng khi đang thu nhỏ, lưu trước khi đọc xong save, rương tràn bị vứt (giờ để dành), chữ nghĩa cho
+  người mới ("Xong làng", "Trùng!", "Hành trình", hộp "Xây lại" xoá làng, chữ kỹ thuật trong Xem thử), lần đầu bật
+  khởi động cùng Windows. Đã sửa hết; bot đi hết 63 tỉnh sạch.
+- Còn để sau bản thử kín: bảng chọn quê có ô tìm / lọc vùng; Xem thử chỉ cho xem tỉnh đã tới; icon Hộ chiếu trùng icon
+  Bộ sưu tập; nút "Khoe" trong toast đóng dấu; tuỳ chọn chữ to cho màn 125 %.
