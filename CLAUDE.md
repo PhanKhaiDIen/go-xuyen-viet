@@ -70,6 +70,14 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   giải mã lại bằng nativeImage. Ảnh KHÔNG gửi đi đâu (giữ cam kết riêng tư). Electron 45 không còn
   `clipboard.writeImage` → dùng `clipboard.write([new ClipboardItem({'image/png': Blob})])`.
   Thử: `__langgo.openPassport()`, `__langgo.drawPassport()`.
+- TỔNG KẾT TUẦN (người dùng 19/11/2026, trong danh sách tính năng lan truyền): save có `S.days {ngày: {k phím, b công
+  trình, c rương, n món mới, p tỉnh đóng dấu}}` (chỉ SỐ ĐẾM, giữ 35 ngày — `pruneDays`) và `S.weekSeen` (thứ Hai đã báo).
+  `bumpDay(f)` gọi ở keyIn / completeBuild / openChest / finishProvince. Sang tuần mới (`checkWeek` lúc khởi động và khi
+  đổi ngày) mà tuần trước có gõ → toast một lần. Nút "Tổng kết tuần" trong bảng Hành trình → `openWeekly(mon)` (mặc định
+  tuần trước nếu có số liệu, nút đổi Tuần này / Tuần trước) → `drawWeekly` vẽ thẻ 1080×1080: 4 ô số (phím + % so với
+  tuần trước, công trình, tỉnh, rương), biểu đồ cột 7 ngày (ngày cao nhất màu vàng), ngày chăm nhất, quy ra trang A4, ảnh
+  làng. Khung thẻ dùng chung `paperCard()` với hộ chiếu, bảng nút dùng chung `picPanel()`; lưu ảnh qua `save-passport`
+  với `kind = 'week'` (tên file `tong-ket-tuan-lang-go-<ngày>.png`). Thử: `__langgo.openWeekly()`, `weekStats(thứ Hai)`.
 - BẤM CÔNG TRÌNH ĐÃ XÂY (người dùng chọn "Wiki, không có thì Google"): chỉ công trình riêng của tỉnh (key `<tỉnh>/<id>`).
   Có bài trong `window.WIKI` (`src/renderer/wiki.js`, SINH bởi `art-src/make_wiki.py` — chỉ kiến trúc / món ăn, bài
   CÓ THẬT trên vi.wikipedia; sửa `TITLE` / `SKIP` trong script rồi chạy lại, soát `art-src/wiki-review.txt`) →
