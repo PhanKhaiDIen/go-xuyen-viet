@@ -226,6 +226,12 @@ body.mini #mini {
 .station .smk { color: var(--ink-mid); }
 .station .skm { color: var(--stamp); }
 
+/* chợ phiên: thẻ gian hàng dùng chung kiểu vé, dải màu trái theo gian (--sc); hết lượt thì giấy xám */
+.market .station { box-shadow: inset calc(var(--u) * 3) 0 0 var(--sc), var(--bevel-paper), var(--out); }
+.market .station.dis { background: var(--paper-dk); cursor: default; }
+.market .station.dis:hover { transform: none; }
+.market .station.dis .skm { color: var(--ink-mid); }
+
 /* ---------- Hộ chiếu: ảnh thu nhỏ bên trái, nút lưu / chép bên phải ---------- */
 #travelBody.passport { display: flex; gap: 10px; align-items: center; overflow: hidden; }
 .ppPic { height: 100%; aspect-ratio: 1; flex: none; box-shadow: var(--out); }

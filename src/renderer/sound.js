@@ -110,10 +110,16 @@
     },
     // cầu vồng
     rainbow() { [0, 2, 4, 7, 9, 12, 16].forEach((s, i) => tone(N(s + 12), i * 0.08, 0.3, 0.12, 'triangle')); },
+    // trống múa lân: "tùng" trầm, cac = tiếng gõ tang trống "cắc"
+    drum(cac) {
+      if (cac) { noise(0, 0.04, 0.35, 2600, 3, 'bandpass'); tone(N(19), 0, 0.03, 0.12, 'square'); return; }
+      tone(150, 0, 0.18, 0.55, 'sine', 70);
+      noise(0, 0.08, 0.3, 400, 0.8, 'lowpass');
+    },
     // thông báo nhỏ (tổng kết tuần, mùa lễ)
     chime() { tone(N(12), 0, 0.2, 0.18, 'triangle'); tone(N(19), 0.09, 0.3, 0.16, 'triangle'); },
   };
-  const GAP = { firework: 250, talk: 120, click: 40 }; // khoảng cách tối thiểu (ms) giữa hai lần cùng âm
+  const GAP = { firework: 250, talk: 120, click: 40, drum: 90 }; // khoảng cách tối thiểu (ms) giữa hai lần cùng âm
 
   function play(name, ...args) {
     if (!level || !SOUNDS[name]) return;
