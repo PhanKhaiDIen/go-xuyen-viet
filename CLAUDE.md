@@ -102,6 +102,23 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `stamp`, `train` / `arrive`, `firework(far)` (pháo mùa lễ nhỏ hơn), `guest`, `talk` (bấm cư dân / NPC), `rainbow`,
   `chime`; mưa = `SFX.setRain` gọi mỗi khung trong `updateEvents`. KHÔNG phát tiếng theo từng phím gõ (gõ cả ngày sẽ phiền).
   Thử: `SFX.play('chest', 5)`, `__langgo.sfx`.
+- NHẠC NỀN LO-FI TỰ SINH (người dùng 19/11/2026: "nhạc nền chill kiểu indie", chọn tự code thay vì tải nhạc vì nhẹ):
+  `src/renderer/music.js` = `window.MUSIC`, máy tự soạn khi chạy (không file nhạc, không lặp y hệt): 6 vòng hợp âm jazz
+  Đô trưởng đổi mỗi 8 ô nhịp, piano điện + nền êm + bass + trống swing nhỏ + giai điệu ngũ cung theo mô-típ 2 ô nhịp,
+  tiếng vang (convolver), rung băng cát-xét (LFO vào detune), đĩa than rè. Xếp lịch trước 1,2 s (hẹn giờ 200 ms).
+  Nút nốt nhạc `#btnMusic` đổi Tắt / Nhỏ / Vừa, lưu `S.music` (mặc định tắt), độc lập với `S.sound`. `updateEvents` gọi
+  `MUSIC.setMood({night: 20-6 giờ, rain})`: đêm 62 bpm, bỏ trống, mờ hơn; mưa lọc thấp + vang hơn.
+  Nghe thử không cần app: `await MUSIC.renderWav(giây, {song, night, rain, songSec})` → Blob WAV (OfflineAudioContext;
+  xuất dài > 60 s rất chậm, muốn nghe chỗ chuyển bài thì rút `songSec`).
+- 10 BÀI LUÂN PHIÊN + MÁY HÁT (người dùng 19/11/2026: "làm thêm 7 bản, chạy luân phiên, có nút skip, pause, tắt"):
+  bảng `SONGS` trong music.js — mỗi bài một bộ {giọng `key`, `bpm` [ngày, đêm], `swing`, đàn đệm `keys` ep / pluck (đàn
+  tranh) / bell / organ, kiểu đệm `comp` block / arp / bossa / hold, giai điệu `lead` flute / whistle / bau (đàn bầu, luyến
+  + rung) / bell, `drums` swing / boom / half / bossa / brush / shuffle / none, `bass` root / long / bossa / walk, thang
+  `scale`, vòng hợp âm `progs`}. Bài ~3 phút (`SONG_SEC`), 2 ô nhịp cuối nhỏ dần, nghỉ 1,6 s rồi sang bài kế. Mỗi bài có
+  cặp nút âm lượng riêng (`newFade`) nên bỏ qua bài thì chỉ bài cũ nhỏ đi. Thêm bài = thêm một dòng vào `SONGS`.
+  Nút nốt nhạc mở máy hát `#radio` (đang tắt thì bật luôn mức Nhỏ): ⏮ / ⏸▶ / ⏭ / Nhỏ–Vừa / Tắt, tự cất sau 5 s không rê
+  chuột hoặc khi bấm ra ngoài. Tạm dừng chỉ trong lúc chạy; `S.musicSong` lưu bài đang nghe để mở app phát tiếp.
+  API: `MUSIC.next() / prev() / setSong(i) / pause() / resume() / toggle() / info() / onChange(fn)`.
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
@@ -231,6 +248,16 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   người: NPC biết đi của tỉnh KHÁC (`ART.npcList`) đi ngang làng trái → phải, có dấu "!" vàng; bấm lần đầu tặng rương
   (`spawnChest(true)`), bấm tiếp thì nói câu của NPC đó; hitTest trả về như NPC (`n.guest`). Không chạy khi thu nhỏ;
   trên tàu thì tạm dừng. Thử: `__langgo.event('rain' | 'rainbow' | 'guest' | 'fw')`.
+- CHỢ PHIÊN + ĐOÀN LÂN (người dùng 19/11/2026 chọn trong danh sách gameplay): khối "CHỢ PHIÊN" trong game.js.
+  Chợ họp 5 ngày một lần (`isMarketDay`: số ngày kể từ 1/1/2026 chia hết cho 5), cả ngày, chỉ ở tỉnh đang xây (không khi
+  ghé thăm / xem thử / trên tàu). 3 gian vẽ bằng code ở độ phân giải 2x (`px()` = 1 điểm ảnh thật) ở MÉP ĐƯỜNG, vẽ SAU cư
+  dân / rương (gần mắt nhất); `moveChests` / `spawnChest` tránh chỗ đặt gian. Bấm gian → `openMarket` (thẻ kiểu vé, lớp
+  `.market`): ĐỔI ĐỒ CŨ 3 món trùng → 1 rương quý (3 lượt / phiên), ÔNG ĐỒ CHO CHỮ (`CHU`, +100 tiến độ, 1 lần / phiên),
+  ĐẶC SẢN = đặt một kỷ vật chưa có (tỉnh này → cùng vùng → bất kỳ, CHỈ tới bậc Huyền thoại), gõ `ORDER_NEED[bậc]` phím
+  là hàng về (`S.order`, giữ qua ngày). Save: `S.market {day, trades, ordered, chu, lion, offer}`, `S.order`.
+  ĐOÀN LÂN (sprite thú `lan`): mỗi phiên một lượt 3-15 phút sau khi mở chợ, mùa Tết thêm 20-40 phút một lượt; đi ngang,
+  dừng múa, trống `SFX.play('drum')`; bấm lần đầu được rương quý (lì xì). Thử: `__langgo.event('market' | 'lion')`,
+  `openMarket()`, `__langgo.ev`, `__langgo.render()`.
 - KỶ VẬT + 6 BẬC HIẾM (người dùng 18/11/2026: "thêm tầm 100 bộ sưu tập, càng hiếm hiệu ứng càng đẹp" → chọn đặc sản /
   kỷ vật vẽ bằng Codex, 6 bậc, chỉ hiện trong bảng Bộ sưu tập): `art-src/kyvat.py` = 112 món (id, tên, tỉnh, bậc, mô
   tả), mỗi tỉnh ít nhất một món; THỨ TỰ danh sách = thứ tự ô trên tấm, chỉ thêm vào CUỐI. `make_kyvat.py` → 7 prompt

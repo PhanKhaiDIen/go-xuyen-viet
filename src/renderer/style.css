@@ -121,6 +121,20 @@ body.mini #mini {
 #hud.preview .sign { background: var(--sky); }
 #pvStep.on { background: var(--leaf); color: var(--ink); }
 .key.pv.has { background: var(--leaf-dk); }
+/* máy hát: tấm gỗ nhỏ treo dưới HUD, góc phải (nút nốt nhạc mở / đóng); z-index để nằm TRÊN canvas làng */
+#radio {
+  position: absolute; z-index: 3; top: 34px; right: 8px; height: 26px; display: flex; align-items: center; gap: 6px; padding: 0 5px 0 7px;
+  background: var(--wood); box-shadow: var(--bevel-wood), var(--out); animation: radioIn .18s steps(3);
+}
+#radio[hidden] { display: none; }
+#radio > .ic { color: var(--gold-lt); }
+#radioName { cursor: default; min-width: 150px; }
+#radioName:hover { background: var(--paper); }
+#radioNo { font-size: inherit; color: var(--ink-mid); }
+#radio .key { padding: 0 6px; }
+#radio.off #radioName { background: var(--paper-dk); }
+#btnMusic.on .ic { color: var(--gold-lt); }
+@keyframes radioIn { from { transform: translateY(-4px); opacity: 0; } }
 #hookWarn {
   width: 16px; height: 16px; background: var(--stamp); color: var(--paper-lt); flex: none;
   display: flex; align-items: center; justify-content: center; box-shadow: var(--out);
@@ -225,6 +239,12 @@ body.mini #mini {
 .station > div { padding-right: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .station .smk { color: var(--ink-mid); }
 .station .skm { color: var(--stamp); }
+
+/* chợ phiên: thẻ gian hàng dùng chung kiểu vé, dải màu trái theo gian (--sc); hết lượt thì giấy xám */
+.market .station { box-shadow: inset calc(var(--u) * 3) 0 0 var(--sc), var(--bevel-paper), var(--out); }
+.market .station.dis { background: var(--paper-dk); cursor: default; }
+.market .station.dis:hover { transform: none; }
+.market .station.dis .skm { color: var(--ink-mid); }
 
 /* ---------- Hộ chiếu: ảnh thu nhỏ bên trái, nút lưu / chép bên phải ---------- */
 #travelBody.passport { display: flex; gap: 10px; align-items: center; overflow: hidden; }

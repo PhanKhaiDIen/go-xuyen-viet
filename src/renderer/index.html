@@ -22,6 +22,7 @@
       <button id="btnTrain" class="key gold" hidden><i data-ic="train"></i>Lên tàu</button>
       <button id="btnPreview" class="key" title="Xem thử các tỉnh"><i data-ic="eye"></i></button>
       <button id="btnCollection" class="key" title="Bộ sưu tập"><i data-ic="book"></i><span id="colCount"></span></button>
+      <button id="btnMusic" class="key off" title="Nhạc nền: tắt (bấm để đổi)"><i data-ic="note"></i></button>
       <button id="btnSound" class="key off" title="Âm thanh: tắt (bấm để đổi)"><i data-ic="mute"></i></button>
       <button id="btnHide" class="key" title="Thu nhỏ làng thành nút ngôi nhà ở góc (vẫn đếm phím)"><i data-ic="hide"></i></button>
       <div id="pvBar">
@@ -33,6 +34,17 @@
         <button id="pvExit" class="key gold" title="Về làng đang xây">Thoát</button>
       </div>
       <div id="hookWarn" title="Chưa bật được bộ đếm phím toàn hệ thống. Làng chỉ lớn khi cửa sổ này đang được chọn." hidden>!</div>
+    </div>
+
+    <!-- máy hát: bấm nút nốt nhạc để mở; 10 bài lo-fi tự sinh chạy luân phiên -->
+    <div id="radio" class="hit" hidden>
+      <i data-ic="note"></i>
+      <span id="radioName" class="sign"><small id="radioNo"></small><span id="radioTitle"></span></span>
+      <button id="radioPrev" class="key" title="Bài trước"><i data-ic="prev"></i></button>
+      <button id="radioPlay" class="key gold" title="Tạm dừng"><i data-ic="pause"></i></button>
+      <button id="radioNext" class="key" title="Bỏ qua, sang bài kế"><i data-ic="next"></i></button>
+      <button id="radioVol" class="key" title="Âm lượng nhạc nền">Nhỏ</button>
+      <button id="radioOff" class="key danger" title="Tắt hẳn nhạc nền">Tắt</button>
     </div>
 
     <div id="stage">
@@ -78,9 +90,11 @@
   <script src="npc.js"></script>
   <script src="wiki.js"></script>
   <script src="kyvat.js"></script>
+  <script src="cho.js"></script>
   <script src="provinces.js"></script>
   <script src="art.js"></script>
   <script src="sound.js"></script>
+  <script src="music.js"></script>
   <script src="game.js"></script>
 </body>
 </html>
