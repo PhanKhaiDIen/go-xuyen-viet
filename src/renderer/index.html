@@ -36,6 +36,17 @@
       <div id="hookWarn" title="Chưa bật được bộ đếm phím toàn hệ thống. Làng chỉ lớn khi cửa sổ này đang được chọn." hidden>!</div>
     </div>
 
+    <!-- máy hát: bấm nút nốt nhạc để mở; 10 bài lo-fi tự sinh chạy luân phiên -->
+    <div id="radio" class="hit" hidden>
+      <i data-ic="note"></i>
+      <span id="radioName" class="sign"><small id="radioNo"></small><span id="radioTitle"></span></span>
+      <button id="radioPrev" class="key" title="Bài trước"><i data-ic="prev"></i></button>
+      <button id="radioPlay" class="key gold" title="Tạm dừng"><i data-ic="pause"></i></button>
+      <button id="radioNext" class="key" title="Bỏ qua, sang bài kế"><i data-ic="next"></i></button>
+      <button id="radioVol" class="key" title="Âm lượng nhạc nền">Nhỏ</button>
+      <button id="radioOff" class="key danger" title="Tắt hẳn nhạc nền">Tắt</button>
+    </div>
+
     <div id="stage">
       <canvas id="village" width="850" height="132"></canvas>
       <div id="bubbles"></div>

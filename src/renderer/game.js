@@ -1957,19 +1957,44 @@
     updateSoundBtn();
     dirty = true;
   });
-  // nhạc nền: bấm đổi Tắt → Nhỏ → Vừa → Tắt
-  const MUSIC_NAME = ['Nhạc nền: tắt', 'Nhạc nền: nhỏ', 'Nhạc nền: vừa'];
+  // nhạc nền: 10 bài chạy luân phiên. Nút nốt nhạc mở / đóng máy hát (#radio); đang tắt thì bấm là bật luôn (Nhỏ).
+  // Máy hát: bài trước · tạm dừng / phát · bỏ qua · Nhỏ / Vừa · Tắt. Tạm dừng chỉ trong lúc chạy, Tắt thì lưu.
+  let radioHide = 0;
   function updateMusicBtn() {
-    const b = $('btnMusic');
-    b.title = MUSIC_NAME[S.music] + ' (bấm để đổi)';
-    b.classList.toggle('off', !S.music);
+    const m = MUSIC.info(), b = $('btnMusic'), on = m.level && !m.paused;
+    b.title = !m.level ? 'Nhạc nền: tắt (bấm để bật)' : `Nhạc nền: ${m.name}${m.paused ? ' (tạm dừng)' : ''} · bấm mở máy hát`;
+    b.classList.toggle('off', !on);
+    b.classList.toggle('on', !!on);
+    $('radio').classList.toggle('off', !on);
+    $('radioNo').textContent = `${m.song + 1}/${m.count}`;
+    $('radioTitle').textContent = m.name;
+    const p = $('radioPlay');
+    p.innerHTML = pxIcon(on ? 'pause' : 'play');
+    p.title = on ? 'Tạm dừng' : 'Phát';
+    $('radioVol').textContent = m.level === 2 ? 'Vừa' : 'Nhỏ';
+    $('radioOff').hidden = !m.level;
+    if (S.musicSong !== m.song) { S.musicSong = m.song; dirty = true; }
   }
+  MUSIC.onChange(updateMusicBtn);
+  function setMusic(lv) { S.music = lv; MUSIC.setLevel(lv); dirty = true; }
+  // máy hát tự cất sau 5 giây không rê chuột (đỡ che nóc nhà)
+  function radioIdle() { clearTimeout(radioHide); radioHide = setTimeout(() => { $('radio').hidden = true; }, 5000); }
+  $('radio').addEventListener('mouseenter', () => clearTimeout(radioHide));
+  $('radio').addEventListener('mouseleave', radioIdle);
   $('btnMusic').addEventListener('click', () => {
-    S.music = (S.music + 1) % 3;
-    MUSIC.setLevel(S.music);
-    updateMusicBtn();
-    dirty = true;
+    const r = $('radio');
+    if (!S.music) { setMusic(1); r.hidden = false; }
+    else r.hidden = !r.hidden;
+    if (!r.hidden) radioIdle();
   });
+  $('radioPlay').addEventListener('click', () => { if (!S.music) setMusic(1); else MUSIC.toggle(); });
+  $('radioNext').addEventListener('click', () => { if (!S.music) setMusic(1); MUSIC.next(); });
+  $('radioPrev').addEventListener('click', () => { if (!S.music) setMusic(1); MUSIC.prev(); });
+  $('radioVol').addEventListener('click', () => { setMusic(S.music === 2 ? 1 : 2); MUSIC.resume(); });
+  $('radioOff').addEventListener('click', () => setMusic(0));
+  document.addEventListener('mousedown', (e) => { // bấm ra ngoài thì cất máy hát
+    if (!e.target.closest('#radio, #btnMusic')) $('radio').hidden = true;
+  }, true);
   // tiếng "tách" khi bấm nút giao diện (trừ nút âm thanh, đã có tiếng riêng)
   document.addEventListener('click', (e) => {
     const b = e.target.closest('button');
@@ -2407,6 +2432,8 @@
     SFX.setLevel(S.sound);
     updateSoundBtn();
     S.music = [0, 1, 2].includes(S.music) ? S.music : 0;
+    S.musicSong = Number.isInteger(S.musicSong) ? S.musicSong : 0;
+    MUSIC.setSong(S.musicSong); // bật app thì phát tiếp bài đang nghe dở
     MUSIC.setLevel(S.music);
     updateMusicBtn();
     rollDay();
