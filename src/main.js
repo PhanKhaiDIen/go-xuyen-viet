@@ -195,14 +195,14 @@ const pngOf = (dataUrl) => {
   const img = nativeImage.createFromDataURL(dataUrl);
   return img.isEmpty() ? null : img;
 };
-ipcMain.handle('save-passport', async (_e, dataUrl) => {
+ipcMain.handle('save-passport', async (_e, dataUrl, kind) => {
   const img = pngOf(dataUrl);
   if (!img || !win) return null;
   const d = new Date();
   const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
   const r = await dialog.showSaveDialog(win, {
-    title: 'Lưu ảnh hộ chiếu Làng Gõ',
-    defaultPath: path.join(app.getPath('pictures'), `ho-chieu-lang-go-${ymd}.png`),
+    title: kind === 'week' ? 'Lưu ảnh tổng kết tuần Làng Gõ' : 'Lưu ảnh hộ chiếu Làng Gõ',
+    defaultPath: path.join(app.getPath('pictures'), `${kind === 'week' ? 'tong-ket-tuan' : 'ho-chieu'}-lang-go-${ymd}.png`),
     filters: [{ name: 'Ảnh PNG', extensions: ['png'] }],
   });
   if (r.canceled || !r.filePath) return null;

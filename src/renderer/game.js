@@ -89,9 +89,9 @@
     openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
     searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
     // bản thử trên trình duyệt: lưu = tải file xuống, chép = clipboard của trình duyệt
-    async savePassport(url) {
+    async savePassport(url, kind) {
       const el = document.createElement('a');
-      el.href = url; el.download = 'ho-chieu-lang-go.png'; el.click();
+      el.href = url; el.download = (kind === 'week' ? 'tong-ket-tuan' : 'ho-chieu') + '-lang-go.png'; el.click();
       return 'thư mục Tải xuống';
     },
     async copyPassport(url) {
@@ -117,6 +117,14 @@
     const [y, m, d] = s.split('-').map(Number);
     return dayStr(new Date(y, m - 1, d - 1));
   };
+  const addDays = (s, n) => {
+    const [y, m, d] = s.split('-').map(Number);
+    return dayStr(new Date(y, m - 1, d + n));
+  };
+  const weekStart = (s) => { // thứ Hai của tuần chứa ngày s
+    const [y, m, d] = s.split('-').map(Number);
+    return addDays(s, -((new Date(y, m - 1, d).getDay() + 6) % 7));
+  };
 
   function newVillager(used) {
     const free = NAMES.filter((n) => !used.includes(n));
@@ -131,6 +139,7 @@
       completed: 0, progress: 0, buildings: [], nextBlueprint: null,
       villagers: [a, b], inventory: {}, decor: [], pets: [], chests: [], chestMeter: 0,
       journey: freshJourney(),
+      days: {}, weekSeen: null, // tổng kết tuần: {ngày: {k phím, b công trình, c rương, n kỷ vật mới, p tỉnh}}
     };
   }
   // hành trình: home = quê, cur = tỉnh đang xây, visited = các tỉnh đã đặt chân (gồm cur),
@@ -235,6 +244,7 @@
     const site = currentSite();
     S.progress -= cost();
     S.completed++;
+    bumpDay('b');
     let msg;
     if (site.kind === 'new') {
       S.buildings.push({ slot: site.slot, type: site.type, lvl: 1 });
@@ -269,6 +279,7 @@
   function finishProvince() {
     const J = S.journey;
     J.stamps[J.cur] = { day: today(), keys: J.keysHere };
+    bumpDay('p');
     celebrate(8);
     const n = Object.keys(J.stamps).length;
     if (J.visited.length >= PV.LIST.length) {
@@ -475,6 +486,8 @@
     const item = rollItem(c.rare);
     const had = S.inventory[item.id] || 0;
     S.inventory[item.id] = had + 1;
+    bumpDay('c');
+    if (!had) bumpDay('n');
     let sub;
     if (had === 0) {
       sub = 'Vật phẩm mới!';
@@ -577,7 +590,34 @@
   // ---------------- GÕ PHÍM ----------------
   function rollDay() {
     const t = today();
-    if (S.day !== t) { S.day = t; S.keysToday = 0; dirty = true; }
+    if (S.day !== t) { S.day = t; S.keysToday = 0; dirty = true; pruneDays(); checkWeek(); }
+  }
+  // ---------------- TỔNG KẾT TUẦN: đếm theo ngày (chỉ số đếm, không lưu phím nào) ----------------
+  function bumpDay(f, n = 1) {
+    const d = S.days[S.day] || (S.days[S.day] = { k: 0, b: 0, c: 0, n: 0, p: 0 });
+    d[f] = (d[f] || 0) + n;
+  }
+  function pruneDays() {
+    const keep = addDays(S.day, -35);
+    for (const d of Object.keys(S.days)) if (d < keep) delete S.days[d];
+  }
+  function weekStats(mon) {
+    const days = [...Array(7)].map((_, i) => {
+      const day = addDays(mon, i);
+      return { day, k: 0, b: 0, c: 0, n: 0, p: 0, ...(S.days[day] || {}) };
+    });
+    const sum = (f) => days.reduce((a, d) => a + d[f], 0);
+    return { mon, days, k: sum('k'), b: sum('b'), c: sum('c'), n: sum('n'), p: sum('p'), active: days.filter((d) => d.k > 0).length };
+  }
+  // sang tuần mới: báo một lần nếu tuần trước có gõ
+  function checkWeek() {
+    const mon = weekStart(today());
+    if (S.weekSeen === mon) return;
+    const had = S.weekSeen != null;
+    S.weekSeen = mon; dirty = true;
+    const last = weekStats(addDays(mon, -7));
+    if (had && last.k > 0)
+      toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · mở Hành trình → Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame });
   }
   const streakNow = () => (S.lastGoalDay === S.day || S.lastGoalDay === yesterdayOf(S.day) ? S.streak : 0);
 
@@ -590,6 +630,7 @@
     }
     S.totalKeys += n;
     S.keysToday += n;
+    bumpDay('k', n);
     S.progress += n;
     S.journey.keysHere += n;
     S.chestMeter += n;
@@ -1712,6 +1753,13 @@
     pp.style.margin = '2px 8px 8px 0';
     pp.addEventListener('click', openPassport);
     body.appendChild(pp);
+    const wk = document.createElement('button');
+    wk.className = 'key';
+    wk.innerHTML = pxIcon('chart') + '<span>Tổng kết tuần</span>';
+    wk.title = 'Tuần này / tuần trước bạn gõ bao nhiêu phím, xây bao nhiêu công trình — lưu thành ảnh để khoe';
+    wk.style.margin = '2px 8px 8px 0';
+    wk.addEventListener('click', () => openWeekly());
+    body.appendChild(wk);
     body.appendChild(pv);
     const head = document.createElement('div');
     head.className = 'region';
@@ -1735,11 +1783,10 @@
   }
   // ---------------- HỘ CHIẾU (ảnh chia sẻ, vẽ ra canvas ẩn 1080×1080; không gửi đi đâu) ----------------
   const dmy = (day) => day.split('-').reverse().join('/');
-  async function drawPassport() {
-    try { await Promise.all([16, 24, 48].map((n) => document.fonts.load(n + "px 'Tiny5'", 'Hộ chiếu'))); } catch {}
-    const J = S.journey;
+  // thẻ ảnh 1080×1080: khung gỗ nổi khối + ruột giấy, vẽ bằng màu của giao diện
+  async function paperCard() {
+    try { await Promise.all([16, 24, 48, 72].map((n) => document.fonts.load(n + "px 'Tiny5'", 'Hộ chiếu'))); } catch {}
     const PW = 1080, PH = 1080;
-    const src = $('village'); // canvas làng thật 850×132
     const c = document.createElement('canvas');
     c.width = PW; c.height = PH;
     const g = c.getContext('2d');
@@ -1755,7 +1802,6 @@
       g.fillStyle = color; g.textAlign = align; g.textBaseline = 'top';
       g.fillText(str, x, y, maxW);
     };
-    // khung gỗ nổi khối + ruột giấy
     box(0, 0, PW, PH, col('line'));
     box(3, 3, PW - 6, PH - 6, col('wood'));
     box(3, 3, PW - 6, 6, col('wood-lt')); box(3, 3, 6, PH - 6, col('wood-lt'));
@@ -1763,6 +1809,21 @@
     box(24, 24, PW - 48, PH - 48, col('line'));
     box(27, 27, PW - 54, PH - 54, col('paper'));
     box(27, 27, PW - 54, 6, col('paper-lt')); box(27, PH - 33, PW - 54, 6, col('paper-dk'));
+    // dán ảnh làng đang hiện (canvas trong suốt → lót trời) vào thẻ
+    const village = (vy) => {
+      const src = $('village'), vx = (PW - src.width) / 2, sky = 28;
+      const hr = new Date().getHours(), night = hr >= 18 || hr < 6;
+      box(vx - 3, vy - 3, src.width + 6, src.height + sky + 6, col('line'));
+      box(vx, vy, src.width, src.height + sky, night ? '#27336b' : '#bfe6f7');
+      box(vx, vy, src.width, 10, night ? '#1e2857' : '#a9dbf2');
+      g.drawImage(src, vx, vy + sky);
+      return vy + src.height + sky;
+    };
+    return { c, g, PW, PH, col, box, frame, text, village };
+  }
+  async function drawPassport() {
+    const J = S.journey;
+    const { c, PW, PH, col, box, frame, text, village } = await paperCard();
 
     const done = Object.keys(J.stamps).length;
     const view = viewProv();
@@ -1771,15 +1832,10 @@
     text(`Quê ${provName(J.home || J.cur)} · ${fmt(S.totalKeys)} phím · kỷ lục ngày ${fmt(S.bestDay)} · chuỗi ${S.streak} ngày`,
       57, 114, 24, col('ink-mid'), 'left', PW - 114);
 
-    // làng đang hiện trên màn hình (nền canvas trong suốt → lót trời)
-    const vx = (PW - src.width) / 2, vy = 158, sky = 28;
-    const hr = new Date().getHours(), night = hr >= 18 || hr < 6;
-    box(vx - 3, vy - 3, src.width + 6, src.height + sky + 6, col('line'));
-    box(vx, vy, src.width, src.height + sky, night ? '#27336b' : '#bfe6f7');
-    box(vx, vy, src.width, 10, night ? '#1e2857' : '#a9dbf2');
-    g.drawImage(src, vx, vy + sky);
+    // làng đang hiện trên màn hình
+    const vb = village(158);
     text(`Làng ${provName(view)} · ${viewBuildings().length}/${SLOTS} công trình · ${PV.BY_ID[view].mark}`,
-      PW / 2, vy + src.height + sky + 12, 16, col('ink-mid'), 'center', PW - 114);
+      PW / 2, vb + 12, 16, col('ink-mid'), 'center', PW - 114);
 
     // 63 ô dấu, 7 cột × 9 hàng theo thứ tự Bắc → Nam
     const gy = 404, COLS = 7, cw = 138, ch = 64, gx = (PW - COLS * cw) / 2;
@@ -1806,19 +1862,81 @@
     text(dmy(today()), PW - 57, PH - 66, 16, col('ink-mid'), 'right');
     return c;
   }
-  async function openPassport() {
+  // ---------------- THẺ TỔNG KẾT TUẦN (ảnh 1080×1080 để khoe; số liệu từ S.days) ----------------
+  const THU = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
+  const THU_DAI = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
+  const dm = (day) => day.slice(8) + '/' + day.slice(5, 7);
+  async function drawWeekly(mon) {
     const J = S.journey;
-    if (!J.cur || rt.train) return;
-    const body = travelPanel('Hộ chiếu', 'Ảnh hành trình của bạn · chỉ nằm trên máy, bạn tự lưu hoặc dán vào chỗ muốn gửi', true);
-    body.className = 'passport';
-    const pic = await drawPassport();
-    if (body.className !== 'passport' || body.firstChild || $('travel').hidden) return; // đã đóng / mở bảng khác trong lúc vẽ
+    const w = weekStats(mon), prev = weekStats(addDays(mon, -7));
+    const { c, PW, PH, col, box, frame, text, village } = await paperCard();
+    const thisWeek = mon === weekStart(today());
+    text('TỔNG KẾT TUẦN', 57, 52, 48, col('ink'));
+    text(`${dm(mon)} – ${dm(addDays(mon, 6))}/${addDays(mon, 6).slice(0, 4)}`, PW - 57, 60, 32, col('stamp'), 'right');
+    text((thisWeek ? 'Tuần này (đang chạy) · ' : '') + `Quê ${provName(J.home || J.cur)} · đang xây ${provName(J.cur)} · gõ ${w.active}/7 ngày`,
+      57, 114, 24, col('ink-mid'), 'left', PW - 114);
+
+    // 4 ô số lớn
+    const pct = prev.k > 0 ? Math.round((w.k - prev.k) / prev.k * 100) : null;
+    const cards = [
+      ['Phím đã gõ', fmt(w.k), pct == null ? 'tuần đầu tiên' : (pct >= 0 ? '▲ ' : '▼ ') + Math.abs(pct) + '% so với tuần trước', pct == null || pct >= 0 ? col('leaf') : col('stamp')],
+      ['Công trình', fmt(w.b), 'xây xong trong tuần', col('ink-mid')],
+      ['Tỉnh đóng dấu', fmt(w.p), `tổng ${Object.keys(J.stamps).length}/${PV.LIST.length} tỉnh`, col('ink-mid')],
+      ['Rương mở', fmt(w.c), w.n ? `${w.n} kỷ vật / vật phẩm mới` : 'chưa có món mới', col('ink-mid')],
+    ];
+    const cy = 168, cw = 234, chh = 150, cg = (PW - 114 - cw * 4) / 3;
+    cards.forEach(([lab, val, sub, sc], i) => {
+      const x = 57 + i * (cw + cg);
+      box(x, cy, cw, chh, col('paper-lt')); frame(x, cy, cw, chh, 3, i ? col('paper-dk') : col('gold'));
+      text(lab, x + 16, cy + 14, 24, col('ink-mid'), 'left', cw - 32);
+      text(val, x + 16, cy + 48, i ? 48 : 48, i ? col('ink') : col('stamp'), 'left', cw - 32);
+      text(sub, x + 16, cy + 110, 16, sc, 'left', cw - 32);
+    });
+
+    // biểu đồ cột 7 ngày
+    const gy = 360, gh = 250, bx = 57, bw = PW - 114;
+    text('Phím mỗi ngày', bx, gy, 24, col('ink'));
+    const max = Math.max(1, ...w.days.map((d) => d.k));
+    const best = w.days.reduce((a, d) => (d.k > a.k ? d : a), w.days[0]);
+    const colW = bw / 7, base = gy + 40 + gh;
+    box(bx, base, bw, 3, col('line'));
+    w.days.forEach((d, i) => {
+      const x = bx + i * colW + colW * 0.2, ww = colW * 0.6;
+      const h = d.k ? Math.max(6, Math.round(d.k / max * (gh - 40))) : 0;
+      const isBest = d.k > 0 && d === best, future = d.day > today();
+      if (h) {
+        box(x, base - h, ww, h, col('line'));
+        box(x + 3, base - h + 3, ww - 6, h - 3, isBest ? col('gold') : col('leaf'));
+        box(x + 3, base - h + 3, ww - 6, 6, isBest ? col('paper-lt') : col('paper-lt'));
+        text(fmt(d.k), x + ww / 2, base - h - 26, 16, col('ink'), 'center', colW);
+      } else text(future ? '·' : '0', x + ww / 2, base - 26, 16, col('paper-dk'), 'center', colW);
+      text(THU[i], x + ww / 2, base + 12, 24, d.day === today() ? col('stamp') : col('ink-mid'), 'center', colW);
+    });
+
+    // vài dòng vui
+    const fy = base + 56;
+    const pages = Math.round(w.k / 3000);
+    const lines = [
+      best.k ? `Ngày chăm nhất: ${THU_DAI[w.days.indexOf(best)]} ${dm(best.day)} · ${fmt(best.k)} phím` : 'Tuần này chưa gõ phím nào',
+      `≈ ${fmt(pages)} trang giấy A4 chữ (3.000 ký tự / trang) · chuỗi hiện tại ${streakNow()} ngày`,
+    ];
+    lines.forEach((l, i) => text(l, 57, fy + i * 34, 24, col('ink'), 'left', PW - 114));
+
+    // làng đang hiện
+    const vb = village(fy + 82);
+    text(`Làng ${provName(viewProv())} · ${viewBuildings().length}/${SLOTS} công trình`, PW / 2, vb + 10, 16, col('ink-mid'), 'center', PW - 114);
+    text('Làng Gõ · gõ phím xây làng qua 63 tỉnh thành', 57, PH - 66, 16, col('ink-mid'));
+    text(dmy(today()), PW - 57, PH - 66, 16, col('ink-mid'), 'right');
+    return c;
+  }
+  // bảng ảnh chung: ảnh bên trái, ghi chú + nút Lưu / Chép / (thêm) / Quay lại bên phải
+  function picPanel(body, pic, noteText, kind, extra) {
     pic.className = 'ppPic';
     const side = document.createElement('div');
     side.className = 'ppSide';
     const note = document.createElement('div');
     note.className = 'ppNote';
-    note.textContent = `Ảnh 1080×1080: ${Object.keys(J.stamps).length}/${PV.LIST.length} dấu tỉnh, ${fmt(S.totalKeys)} phím và làng ${provName(viewProv())} lúc này.`;
+    note.textContent = noteText;
     const mk = (cls, icon, label, fn) => {
       const b = document.createElement('button');
       b.className = cls;
@@ -1830,11 +1948,12 @@
     const row = document.createElement('div');
     row.className = 'ppRow';
     row.appendChild(mk('key gold', 'book', 'Lưu ảnh', async (url) => {
-      const where = await api.savePassport(url);
+      const where = await api.savePassport(url, kind);
       return where ? `Đã lưu vào ${where}` : 'Chưa lưu (bạn đã huỷ).';
     }));
     row.appendChild(mk('key', 'check', 'Chép ảnh', async (url) =>
       (await api.copyPassport(url)) ? 'Đã chép ảnh. Mở Zalo / Facebook rồi bấm Ctrl+V để dán.' : 'Không chép được, hãy dùng Lưu ảnh.'));
+    for (const b of extra || []) row.appendChild(b);
     const back = document.createElement('button');
     back.className = 'key';
     back.textContent = 'Quay lại';
@@ -1842,6 +1961,34 @@
     row.appendChild(back);
     side.appendChild(note); side.appendChild(row);
     body.appendChild(pic); body.appendChild(side);
+  }
+  // mặc định: tuần trước nếu có số liệu, không thì tuần này
+  async function openWeekly(mon) {
+    const J = S.journey;
+    if (!J.cur || rt.train) return;
+    const cur = weekStart(today()), last = addDays(cur, -7);
+    if (!mon) mon = weekStats(last).k > 0 ? last : cur;
+    const body = travelPanel('Tổng kết tuần', 'Số liệu tuần của bạn · chỉ nằm trên máy, bạn tự lưu hoặc dán vào chỗ muốn gửi', true);
+    body.className = 'passport';
+    const pic = await drawWeekly(mon);
+    if (body.className !== 'passport' || body.firstChild || $('travel').hidden) return;
+    const w = weekStats(mon);
+    const other = document.createElement('button');
+    other.className = 'key';
+    const toLast = mon === cur;
+    other.textContent = toLast ? 'Tuần trước' : 'Tuần này';
+    other.addEventListener('click', () => openWeekly(toLast ? last : cur));
+    picPanel(body, pic, `Ảnh 1080×1080 tuần ${dm(mon)} – ${dm(addDays(mon, 6))}: ${fmt(w.k)} phím, ${w.b} công trình, ${w.c} rương.`
+      + (S.days[addDays(mon, -1)] || mon === cur ? '' : ' Làng Gõ bắt đầu đếm theo ngày từ bản này, nên tuần đầu có thể thiếu.'), 'week', [other]);
+  }
+  async function openPassport() {
+    const J = S.journey;
+    if (!J.cur || rt.train) return;
+    const body = travelPanel('Hộ chiếu', 'Ảnh hành trình của bạn · chỉ nằm trên máy, bạn tự lưu hoặc dán vào chỗ muốn gửi', true);
+    body.className = 'passport';
+    const pic = await drawPassport();
+    if (body.className !== 'passport' || body.firstChild || $('travel').hidden) return; // đã đóng / mở bảng khác trong lúc vẽ
+    picPanel(body, pic, `Ảnh 1080×1080: ${Object.keys(J.stamps).length}/${PV.LIST.length} dấu tỉnh, ${fmt(S.totalKeys)} phím và làng ${provName(viewProv())} lúc này.`, 'passport');
   }
 
   // ---------------- XEM THỬ CÁC TỈNH (chỉ để soát hình, không đổi tiến độ thật) ----------------
@@ -1925,7 +2072,10 @@
       trimVillagers();
       S.v = 3;
     }
+    S.days = S.days || {};
     rollDay();
+    pruneDays();
+    checkWeek();
     if (S.journey.cur) ART.provAtlas(S.journey.cur);
     buildRuntime();
     checkVillagers();
@@ -1953,7 +2103,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
