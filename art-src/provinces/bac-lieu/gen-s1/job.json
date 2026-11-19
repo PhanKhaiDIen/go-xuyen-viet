@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go bac-lieu s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "8026bf84c31290ed636976842c3e7357289b944d0a1851d9b1f568e57ede4ab4",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "227e7199f3471e7a82732856553c74afbb34aa891f82ec4d4c1a02e6171960c9",
+      "bytes": 143172
+    },
+    {
+      "sha256": "6644461350d39c82bd9ad305fb372329ae57263074de159d9b70e333f6d9154c",
+      "bytes": 102405
+    },
+    {
+      "sha256": "6c5f80f06ce2e08bb5adb19eeb1c4ecdb5197fd34f6178210a80841f15fc92e7",
+      "bytes": 113080
+    },
+    {
+      "sha256": "eb765e3b03c2ccc7681048f0fb57c853fb8befd6e4d9f95025c3639255eb434a",
+      "bytes": 108730
+    }
+  ],
+  "startedAt": "2026-11-19T04:25:49.715805+00:00",
+  "wallMs": 76035,
+  "threadId": "01a1f20d-c075-79e1-9984-94cd8118f4fd",
+  "source": "CODEX_HOME/generated_images/01a1f20d-c075-79e1-9984-94cd8118f4fd/exec-8b63c51c-207f-4887-993f-aacec8b5f005.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "ae2cc15469628ee56b9180b0352cf4a875f9861d79adb511d1dbc7eb9096e315",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

@@ -30,6 +30,10 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 - `nha-tu-con-dao`: [Nhà tù Côn Đảo.JPG](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_t%C3%B9_C%C3%B4n_%C4%90%E1%BA%A3o.JPG) — Tycho (shansov.net) — CC BY-SA 3.0
 - `hon-ba`: [Vung Tau islet.jpg](https://commons.wikimedia.org/wiki/File%3AVung_Tau_islet.jpg) — Alexis Lê-Quôc from New York, United States — CC BY 2.0
 - `nha-lon-long-son`: [Nhà Lớn Long Sơn.jpg](https://commons.wikimedia.org/wiki/File%3ANh%C3%A0_L%E1%BB%9Bn_Long_S%C6%A1n.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
+- `dinh-chua-dao`: [https://mia.vn/media/uploads/blog-du-lich/kham-pha-dinh-chua-dao-noi-bao-ton-gia-tri-lich-su-dan-toc-01-1656000835.jpg](https://mia.vn/cam-nang-du-lich/kham-pha-dinh-chua-dao-noi-bao-ton-gia-tri-lich-su-dan-toc-6847) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `bao-tang-vu-khi-co`: [https://static.vinwonders.com/production/2025/06/dia-chi-bao-tang-vu-khi-co-robert-taylor.jpg](https://vinwonders.com/vi/wonderpedia/news/bao-tang-vu-khi-co-robert-taylor-vung-tau/) — vinwonders.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cau-tau-914`: [https://mia.vn/media/uploads/blog-du-lich/cau-tau-914-con-dao-chung-tich-lich-su-cua-nhung-anh-hung-dat-viet-01-1655912153.jpeg](https://mia.vn/cam-nang-du-lich/cau-tau-914-con-dao-chung-tich-lich-su-cua-nhung-anh-hung-dat-viet-6829) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `tran-dia-phao-nui-lon`: [https://nqs.1cdn.vn/2024/11/01/statictttc.kinhtedothi.vn-zoom-1000-uploaded-duongnhatlinh-2024_10_28-_tran-dia-phao-dong-duong-11-1068x801_pgow.jpg](https://nguoiquansat.vn/toan-canh-tran-dia-phao-co-lon-nhat-dong-duong-tren-ngon-nui-cao-245m-di-tich-quoc-gia-luu-giu-nhieu-hien-vat-lich-su-hao-hung-173764.html) — nguoiquansat.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## bac-giang
 
@@ -488,6 +492,10 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `su-pham`: [Pedagogical College of Da Lat 2025.jpg](https://commons.wikimedia.org/wiki/File:Pedagogical_College_of_Da_Lat_2025.jpg) — MinhVN123 — CC BY-SA 4.0
 - `hang-nga`: [HangNgaCrazyHouse2.jpg](https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse2.jpg) — Kelisi — CC BY-SA 3.0
 - `truc-lam`: [Zen Monastery Truc Lam Da Lat.JPG](https://commons.wikimedia.org/wiki/File:Zen_Monastery_Truc_Lam_Da_Lat.JPG) — The original uploader was Liftold at Vietnamese Wikipedia. — CC BY-SA 3.0
+- `cho-da-lat`: [https://mia.vn/media/uploads/blog-du-lich/cho-da-lat-1-1786347868.jpg](https://mia.vn/cam-nang-du-lich/kham-pha-cho-da-lat-khu-cho-sam-uat-hang-dau-thanh-pho-ngan-hoa-1331) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `atiso-lam-vien`: [https://mia.vn/media/uploads/blog-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-03-1634561346.jpeg](https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `doi-che-cau-dat`: [https://mia.vn/media/uploads/blog-du-lich/doi-che-cau-dat-ve-dep-ngut-ngan-giua-thien-nhien-da-lat-1661876231.jpg](https://mia.vn/cam-nang-du-lich/doi-che-cau-dat-ve-dep-ngut-ngan-giua-thien-nhien-da-lat-9205) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `dinh-toan-quyen`: [https://mia.vn/media/uploads/blog-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-04-1634461103.jpg](https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## lang-son
 
@@ -657,6 +665,11 @@ Feel free to use any of my images, but please mention me as the author an — CC
 - `yen-tu`: [Vườn tháp Huệ Quang, chùa Đồng, Yên Tử.jpg](https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_th%C3%A1p_Hu%E1%BB%87_Quang,_ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD.jpg) — Thang Nguyen from Nottingham, United Kingdom — CC BY-SA 2.0
 - `hon-ga-choi`: [Ha Long bay The Kissing Rocks.jpg](https://commons.wikimedia.org/wiki/File:Ha_Long_bay_The_Kissing_Rocks.jpg) — Nguyễn Thanh Quang — CC BY-SA 3.0
 - `chua-dong-yen-tu`: [Chùa Đồng, Yên Tử 3.jpg](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD_3.jpg) — Imgcloud — CC BY-SA 4.0
+- `chua-ba-vang`: [https://mia.vn/media/uploads/blog-du-lich/chua-ba-vang-diem-du-lich-tam-linh-hang-dau-tai-quang-ninh-1-1642547936.jpg](https://mia.vn/cam-nang-du-lich/chua-ba-vang-diem-du-lich-tam-linh-hang-dau-tai-quang-ninh-3491) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `nha-tho-tra-co`: [https://mia.vn/media/uploads/blog-du-lich/nha-tho-giao-xu-tra-co-1-1785110831.jpg](https://mia.vn/cam-nang-du-lich/nha-tho-tra-co-ha-long-16059) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cung-ca-heo`: [https://nqs.1cdn.vn/2024/07/14/i.ex-cdn.com-chatluongvacuocsong.vn-files-content-2024-07-14-_cung-ca-heo-toa-do-song-ao-doc-nhat-vo-nhi-khien-gioi-tre-phat-sot-01-1642584973-1448.jpeg](https://nguoiquansat.vn/cong-trinh-ca-heo-chau-ngoc-hon-1-000-ty-dong-o-viet-nam-nam-ngay-ben-bo-vinh-di-san-duoc-unesco-cong-nhan-143033.html) — nguoiquansat.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `tuong-dai-tho-mo`: [https://static.vinwonders.com/production/2025/03/quang-truong-12-11-cam-pha.jpg](https://vinwonders.com/vi/wonderpedia/news/quang-truong-12-11-cam-pha-quang-ninh/) — vinwonders.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `cot-dong-ho`: [https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunParadiseLandQuangNinh/google-doc/post_id_21346/AD_4nXcTRi2PXgepiCP3veGc1q3_w6bpm-ZEfsTuWg9QSbeC2UInnQjhDSFFipH8n_HCxtr5DvFpqKU-NiTGvGTAj3xq9PznQ_6mF4b1Im4Q4BvVQL3tyh3HdtJYHyPq7-UZy8Ox4UbzuIVDzvB81WAOvdGOGZGsRnqML04kiQPGGYmeviUizIuP%3Ds2048.webp](https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/cot-dong-ho-quang-ninh-bieu-tuong-dac-biet-cua-ha-long-21346) — sunparadiseland.com — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## quang-tri
 
