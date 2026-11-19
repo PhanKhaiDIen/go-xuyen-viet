@@ -215,7 +215,7 @@ function createTray() {
   tray.setContextMenu(
     Menu.buildFromTemplate([
       { label: 'Hiện / Thu nhỏ làng', click: toggleVillage },
-      { label: 'Ẩn hẳn (bấm biểu tượng này để hiện lại)', click: () => { if (!mini) setMini(true); win.hide(); } },
+      { label: 'Ẩn hẳn (bấm ngôi nhà cạnh đồng hồ để hiện lại)', click: () => { if (!mini) setMini(true); win.hide(); } },
       { label: 'Tắt / bật tiếng', click: send('toggle-mute') },
       { label: 'Bộ sưu tập', click: () => { setMini(false); send('open-collection')(); } },
       { label: 'Xem thử các tỉnh', click: () => { setMini(false); send('open-preview')(); } },
@@ -266,6 +266,7 @@ ipcMain.handle('load-state', () => {
 // Bất đồng bộ: ghi + fsync không chặn tiến trình chính (bộ đếm phím chạy ở đây, chặn thì sự kiện phím bị dồn)
 let saving = Promise.resolve();
 ipcMain.handle('save-state', (_e, state) => {
+  const myFlush = flushResolve; // lần lưu cuối khi thoát (null với lần lưu định kỳ)
   const job = saving.then(async () => {
     const tmp = saveFile() + '.tmp';
     const fh = await fs.promises.open(tmp, 'w');
@@ -277,7 +278,7 @@ ipcMain.handle('save-state', (_e, state) => {
     }
     if (fs.existsSync(saveFile())) await fs.promises.copyFile(saveFile(), bakFile());
     await fs.promises.rename(tmp, saveFile());
-    if (flushResolve) flushResolve();
+    if (myFlush) myFlush();
     return true;
   }).catch((err) => { console.error(err); return false; });
   saving = job; // lần lưu sau đợi lần trước xong (không ghi chồng file tạm)
@@ -285,6 +286,7 @@ ipcMain.handle('save-state', (_e, state) => {
 });
 
 ipcMain.handle('hook-status', () => hookOk);
+ipcMain.handle('first-run', () => { const f = !!settings.firstRun; settings.firstRun = false; saveSettings(); return f; });
 
 // Save đọc được JSON nhưng nội dung không dùng được: đổi tên giữ lại trước khi renderer lưu làng mới đè lên
 ipcMain.handle('quarantine-save', () => {
@@ -379,6 +381,12 @@ ipcMain.on('drag-by', (_e, dx, dy) => {
 
 app.whenReady().then(() => {
   if (process.platform === 'win32') app.setAppUserModelId('com.phankhaidien.langgo');
+  if (!settings.startupSet && !fs.existsSync(saveFile()) && !fs.existsSync(bakFile())) { // lần đầu: bản zip không có lối tắt, tắt máy là quên game
+    try { app.setLoginItemSettings({ openAtLogin: true }); } catch {}
+    settings.firstRun = true;
+  }
+  settings.startupSet = true;
+  saveSettings();
   createWindow();
   createTray();
   startKeyHook();
@@ -395,14 +403,18 @@ app.on('second-instance', () => setMini(false));
 // Thoát: bảo renderer lưu lần cuối (tối đa 800 ms) rồi mới đóng, để không mất 10 giây phím cuối
 let flushed = false;
 let flushResolve = null;
+let flushing = false;
 app.on('before-quit', (e) => {
+  if (flushing) { e.preventDefault(); return; } // bấm Thoát lần nữa khi đang chờ lưu
   if (flushed || !win || win.isDestroyed()) return;
   e.preventDefault();
   flushed = true;
+  flushing = true;
   const done = new Promise((res) => { flushResolve = res; setTimeout(res, 800); });
   try { win.webContents.send('flush'); } catch {}
   done.then(() => {
     flushResolve = null;
+    flushing = false;
     try { uIOhook && uIOhook.stop(); } catch {}
     app.quit();
   });

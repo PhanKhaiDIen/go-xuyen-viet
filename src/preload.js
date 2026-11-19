@@ -12,6 +12,7 @@ contextBridge.exposeInMainWorld('langgo', {
   saveState: (s) => ipcRenderer.invoke('save-state', s),
   hookStatus: () => ipcRenderer.invoke('hook-status'),
   quarantineSave: () => ipcRenderer.invoke('quarantine-save'),
+  firstRun: () => ipcRenderer.invoke('first-run'), // lần đầu chạy: main đã bật khởi động cùng Windows
   setMouse: (interactive) => ipcRenderer.send('set-mouse', interactive),
   dragBy: (dx, dy) => ipcRenderer.send('drag-by', dx, dy),
   hideWindow: () => ipcRenderer.send('hide-window'),
