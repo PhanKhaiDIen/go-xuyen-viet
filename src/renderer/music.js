@@ -256,7 +256,8 @@
   const rim = (t0, v) => noiseHit(t0, 0.025, v, 'bandpass', 2600, 4);
   const shaker = (t0, v) => noiseHit(t0, 0.05, v, 'bandpass', 6500, 1.2);
   const brush = (t0, v) => noiseHit(t0, 0.2, v, 'bandpass', 3200, 0.4);
-  const crackle = (t0) => noiseHit(t0, 0.004, 0.06 + Math.random() * 0.1, 'highpass', 2500, 0.7, lp); // chung, không theo bài
+  let noVinyl = false; // xuất video: bỏ tiếng đĩa than lách tách + tiếng xì (nghe qua loa ngoài dễ tưởng là rè)
+  const crackle = (t0) => noVinyl || noiseHit(t0, 0.004, 0.06 + Math.random() * 0.1, 'highpass', 2500, 0.7, lp); // chung, không theo bài
 
   // ---- soạn nhạc ----
   // giai điệu: một mô-típ 2 ô nhịp (16 móc đơn, null = nghỉ) lặp lại có biến tấu
@@ -404,7 +405,7 @@
     const now = ac.currentTime;
     lp.frequency.setTargetAtTime(mood.rain ? 1200 : mood.night ? 1700 : 2600, now, 1.5);
     revG.gain.setTargetAtTime(mood.rain ? 0.55 : 0.32, now, 1.5);
-    hiss.gain.setTargetAtTime(mood.rain ? 0.004 : 0.012, now, 1.5); // mưa đã có tiếng rì rào riêng
+    hiss.gain.setTargetAtTime(noVinyl ? 0 : mood.rain ? 0.004 : 0.012, now, 1.5); // mưa đã có tiếng rì rào riêng
   }
 
   // bật / tắt / tạm dừng: `fresh` = bật lại từ tắt hẳn → phát bài hiện tại từ đầu; tạm dừng thì đi tiếp chỗ cũ
@@ -466,7 +467,7 @@
   function emit() { const s = info(); subs.forEach((f) => { try { f(s); } catch (e) { console.error(e); } }); }
   const onChange = (f) => { subs.push(f); };
 
-  // XUẤT THỬ: soạn `sec` giây từ bài `m.song` (`m.songSec` = độ dài bài, để nghe chỗ chuyển) vào OfflineAudioContext rồi trả về file WAV (Blob) — nghe mà không cần app
+  // XUẤT THỬ: soạn `sec` giây từ bài `m.song` (`m.songSec` = độ dài bài, để nghe chỗ chuyển; `m.clean` = bỏ tiếng đĩa than cho video) vào OfflineAudioContext rồi trả về file WAV (Blob) — nghe mà không cần app
   async function renderWav(sec = 90, m = {}) {
     if (rendering) throw new Error('đang xuất');
     rendering = true;
@@ -477,8 +478,10 @@
     const d = nb.getChannelData(0);
     for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     Object.assign(mood, { night: false, rain: false }, m);
+    noVinyl = !!m.clean;
     build();
     applyMood();
+    if (noVinyl) { hiss.gain.cancelScheduledValues(0); hiss.gain.value = 0; }
     out.gain.value = VOL[2];
     fade = null; nextT = 0.1; songSec = m.songSec || SONG_SEC;
     startSong(m.song | 0, nextT);
@@ -488,6 +491,7 @@
       ({ ac, nb, out, lp, bus, revG, lfoG, hiss, fade, W, DRY, nextT, step, bars, prog, mel, motif, lastBau, cur, song } = keep);
       Object.assign(mood, keep.mood);
       songSec = SONG_SEC;
+      noVinyl = false;
       rendering = false;
     }
     if (m.buffer) return buf;

@@ -141,7 +141,8 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   tiếng vang (convolver), rung băng cát-xét (LFO vào detune), đĩa than rè. Xếp lịch trước 1,2 s (hẹn giờ 200 ms).
   Nút nốt nhạc `#btnMusic` đổi Tắt / Nhỏ / Vừa, lưu `S.music` (mặc định tắt), độc lập với `S.sound`. `updateEvents` gọi
   `MUSIC.setMood({night: 20-6 giờ, rain})`: đêm 62 bpm, bỏ trống, mờ hơn; mưa lọc thấp + vang hơn.
-  Nghe thử không cần app: `await MUSIC.renderWav(giây, {song, night, rain, songSec})` → Blob WAV (OfflineAudioContext;
+  Nghe thử không cần app: `await MUSIC.renderWav(giây, {song, night, rain, songSec, clean})` (`clean` = bỏ tiếng đĩa than
+  lách tách + tiếng xì, dùng khi làm video vì qua loa ngoài nghe như rè) → Blob WAV (OfflineAudioContext;
   xuất dài > 60 s rất chậm, muốn nghe chỗ chuyển bài thì rút `songSec`).
 - 10 BÀI LUÂN PHIÊN + MÁY HÁT (người dùng 19/11/2026: "làm thêm 7 bản, chạy luân phiên, có nút skip, pause, tắt"):
   bảng `SONGS` trong music.js — mỗi bài một bộ {giọng `key`, `bpm` [ngày, đêm], `swing`, đàn đệm `keys` ep / pluck (đàn
