@@ -46,6 +46,39 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   60% công trình bị giới hạn bởi chiều RỘNG ô nên khổ rộng làm chúng to ra; tháp / tượng (giới hạn chiều cao) thì không.
 - Biểu tượng (toast, bộ sưu tập) dùng `prepIcon()` cũng 2x.
 - `?demo=200` giả lập 200 phím/giây; `window.__langgo` (keyIn, openChest, openCollection, state, rt, spawnChest) để thử.
+  `keyIn(n)` kẹp n ≤ 60 mỗi lô (một lô 50 ms của main không thể có hơn 60 phím người thật) — thử với số lớn thì gọi nhiều lần.
+- TRƯỚC KHI PHÁT HÀNH (19/11/2026, hai đợt thử 600 người chơi giả + bot, báo cáo `docs/thu-nghiem-11-2026.md`, nhánh
+  `fix/truoc-khi-phat-hanh`):
+  - ĐẾM PHÍM: main.js đếm lúc NHẢ phím (giữ phím lặp chỉ 1). Phím bơm của Unikey / EVKey (Backspace + ký tự giả, lồng
+    trong lúc phím thật đang giữ) = cặp nhấn→nhả MỚI NHẤT cùng / kề bước `e.time` (đồng hồ sự kiện nhảy ~15,6 ms) VÀ tới JS
+    sát nhau < 2 ms (`performance.now` lúc nhận) → bỏ; còn lại ghép với lần nhấn CŨ NHẤT (gõ chồng phím đủ). Mô phỏng
+    `node docs/sim-dem-phim.js`. Ghi save bất đồng bộ (`fs.promises`, nối tiếp) để main không bận làm dồn sự kiện phím.
+    Phím do phần mềm gửi (SendKeys, AutoHotkey) cũng bị coi là phím bơm, không tính. Vì thế số đếm ít hơn keydown ~30 % với người gõ tiếng Việt → `cost` =
+    230 + 20n (≈ 11.500 / tỉnh; tỉnh ĐẦU 120 + 9n ≈ 5.700 cho người gõ ít), sau 63 tỉnh 1.200; `MAX_CARRY` 1.200 giữ tiến độ khi chờ tàu / sang tỉnh mới;
+    `KEY_MILE` 8.000; `ORDER_NEED` [600, 1200, 2000, 3200]. Hook gắn lại ở `powerMonitor` resume / unlock-screen.
+  - SAVE: ghi tạm + fsync, giữ `.bak.json`; file hỏng → đổi tên `.hong-<ts>.json` rồi đọc `.bak`; `load-state` trả
+    `{state, note}` (note: null | 'bak' | 'corrupt' | 'missing'); save JSON hợp lệ nhưng sai kiểu → renderer gọi
+    `quarantine-save` rồi làng mới. `sanitize(S)` trong game.js ép kiểu / kẹp số / bỏ id lạ MỌI trường; init đăng ký
+    nút Xây lại + bộ đếm TRƯỚC khi đọc save; `frame()` có try/catch. Thoát: main chờ renderer `flush` ≤ 800 ms.
+  - CỬA SỔ: `focusable: false` (bấm làng không cướp bàn phím), chặn `will-navigate` + cửa sổ mới, `spellcheck: false`,
+    vị trí lưu `settings.json` (userData) và kẹp vào màn hình gần nhất (`clampBounds`); cache Chromium ở LocalAppData;
+    `setContentProtection` theo tuỳ chọn khay "Ẩn làng khi chia sẻ / chụp màn hình" (MẶC ĐỊNH TẮT — bật thì Snipping
+    Tool / OBS cũng không chụp được làng). Công trình / NPC / gian chợ chỉ bắt chuột sau khi rê ≥ 200 ms (bấm nhanh vào
+    Excel phía sau không bị nuốt); rương / cư dân bắt ngay.
+  - CHƯA CHỌN QUÊ: `keyIn` chỉ đếm, không xây (bản cũ đóng dấu tỉnh "null"); mọi lối đóng bảng đều quay về chọn quê.
+  - NGỦ MÁY: `afterSleep(gap)` khi đồng hồ tường nhảy > 30 s dời hẹn giờ EV / tàu / trò chuyện, không dồn sự kiện.
+  - TIẾNG: nút loa bấm = bật / tắt (chuột phải đổi mức), nút nốt nhạc bấm = phát / tạm dừng (chuột phải mở máy hát);
+    khay "Tắt / bật tiếng" (`toggleMute`, `S.muteWas`); thu nhỏ / ẩn hẳn thì `MUSIC.pause()` tạm, mở lại phát tiếp;
+    `S.musicPaused` giữ qua lần mở sau. SFX có lowpass 4,2 kHz; nhạc có compressor.
+  - Toast: trần 8, gộp trùng, bấm để bỏ qua (`#toast.hit`); bảng (`#panel/#travel/#confirm`) z-index 3 nằm trên toast
+    và máy hát. Rương đầy: `spawnChest` trả `'bank'` và để dành vào `S.chestBank` (tối đa `CHEST_BANK` 30), mở một rương
+    là rơi tiếp một rương để dành. Lân: Tết gọi "lì xì", ngày thường gọi "quà".
+  - LẦN ĐẦU CHẠY (chưa có file lưu): main bật "Khởi động cùng Windows" (bản zip không có lối tắt, tắt máy là quên game),
+    `settings.startupSet` để chỉ làm một lần; renderer hỏi `first-run` sau khi chọn quê để báo bằng toast.
+  - Chọn quê / chọn tỉnh xem thử: gọi startJourney / startPreview TRƯỚC `closeTravel()` (closeTravel mở lại bảng chọn
+    quê khi chưa có quê). Thoát app: chỉ lần lưu xếp hàng sau khi gửi `flush` mới báo xong; bấm Thoát lần hai khi đang
+    chờ thì bỏ qua. `save()` không chạy trước khi init đọc xong save (`stateReady`).
+  - Chợ: `S.market.maxDay` chặn họp lại phiên cũ khi đổi giờ máy lùi. Lân không đi / không bấm được khi ghé thăm.
 
 ## Hành trình 63 tỉnh
 
@@ -122,7 +155,7 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
-- Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~15.000 phím/tỉnh (`cost` = 300 + 25 × số nhà),
+- Người dùng chọn: MỖI tỉnh 25 công trình RIÊNG (Codex), 2 hàng, ~11.500 phím/tỉnh (`cost` = 230 + 20 × số nhà, hạ từ 300 + 25n khi đổi sang đếm keyup 11/2026),
   thử Hà Nội trước rồi mới chạy loạt. Save v3 (`migrateRows` xếp save v2 vào 2 hàng).
 - Ô 0-11 hàng TRƯỚC (`x = (17 + 28i) × WIDE`, đáy GY, nhà thấp ≤ 26), ô 12-24 hàng SAU (`x = (14 + 26j) × WIDE`, đáy GY − `BACK_DY` 5,
   công trình cao ≤ 46). Vẽ: cảnh xa → hàng sau → hàng trước; hitTest hàng trước trước.
@@ -244,7 +277,7 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 - SỰ KIỆN BẤT NGỜ (người dùng 18/11/2026: cần khoảnh khắc đáng quay / chụp): khối `EV` trong game.js, CHỈ runtime,
   hẹn giờ bằng performance.now(). MƯA 25-60 phút một trận, kéo 1,5-3 phút (hạt `rain`), tạnh lúc 6-18 giờ thì có CẦU
   VỒNG 75 giây vẽ sau hàng nhà (`drawRainbow`) + toast gợi ý chụp hộ chiếu. PHÁO HOA mừng: `celebrate(n)` khi xong tỉnh
-  (8 quả) và mỗi `KEY_MILE` = 10.000 phím (4 quả), dùng chung `firework()` với mùa lễ. KHÁCH PHƯƠNG XA 15-40 phút một
+  (8 quả) và mỗi `KEY_MILE` = 8.000 phím (4 quả), dùng chung `firework()` với mùa lễ. KHÁCH PHƯƠNG XA 15-40 phút một
   người: NPC biết đi của tỉnh KHÁC (`ART.npcList`) đi ngang làng trái → phải, có dấu "!" vàng; bấm lần đầu tặng rương
   (`spawnChest(true)`), bấm tiếp thì nói câu của NPC đó; hitTest trả về như NPC (`n.guest`). Không chạy khi thu nhỏ;
   trên tàu thì tạm dừng. Thử: `__langgo.event('rain' | 'rainbow' | 'guest' | 'fw')`.

@@ -15,7 +15,9 @@
       ac = new AC();
       master = ac.createGain();
       master.gain.value = VOL[level];
-      master.connect(ac.destination);
+      // lọc bớt tiếng chói (sóng vuông) để nghe cả ngày đỡ mệt tai
+      const soft = ac.createBiquadFilter(); soft.type = 'lowpass'; soft.frequency.value = 4200; soft.Q.value = 0.5;
+      master.connect(soft).connect(ac.destination);
       // 1 giây tiếng ồn trắng dùng chung cho mưa / pháo / bánh tàu
       noiseBuf = ac.createBuffer(1, ac.sampleRate, ac.sampleRate);
       const d = noiseBuf.getChannelData(0);
@@ -62,7 +64,7 @@
 
   const SOUNDS = {
     // bấm nút giao diện
-    click() { tone(N(12), 0, 0.05, 0.25, 'square'); },
+    click() { tone(N(12), 0, 0.04, 0.16, 'triangle'); },
     // xây xong một công trình: rải 4 nốt đi lên
     build() {
       noise(0, 0.18, 0.35, 300, 0.7, 'lowpass');

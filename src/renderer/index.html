@@ -27,13 +27,13 @@
       <button id="btnHide" class="key" title="Thu nhỏ làng thành nút ngôi nhà ở góc (vẫn đếm phím)"><i data-ic="hide"></i></button>
       <div id="pvBar">
         <span id="pvInfo"></span>
-        <button id="pvPrev" class="key" title="Tỉnh trước">◀</button>
-        <button id="pvNext" class="key" title="Tỉnh sau">▶</button>
+        <button id="pvPrev" class="key" title="Tỉnh trước"><i data-ic="prev"></i></button>
+        <button id="pvNext" class="key" title="Tỉnh sau"><i data-ic="next"></i></button>
         <button id="pvStep" class="key" title="Xem thứ tự xây từ 0 đến 25">Xây từng bước</button>
         <button id="pvList" class="key" title="Danh sách 63 tỉnh">Danh sách</button>
         <button id="pvExit" class="key gold" title="Về làng đang xây">Thoát</button>
       </div>
-      <div id="hookWarn" title="Chưa bật được bộ đếm phím toàn hệ thống. Làng chỉ lớn khi cửa sổ này đang được chọn." hidden>!</div>
+      <div id="hookWarn" title="Chưa bật được bộ đếm phím toàn hệ thống (bị phần mềm bảo mật chặn?). Thử thoát rồi mở lại Làng Gõ." hidden>!</div>
     </div>
 
     <!-- máy hát: bấm nút nốt nhạc để mở; 10 bài lo-fi tự sinh chạy luân phiên -->
@@ -53,7 +53,7 @@
       <div id="tooltip" hidden></div>
     </div>
 
-    <div id="toast" hidden></div>
+    <div id="toast" class="hit" hidden></div>
 
     <div id="panel" class="hit" hidden>
       <div class="panelHead">
@@ -75,10 +75,10 @@
 
     <div id="confirm" class="hit" hidden>
       <div class="confirmBox">
-        <div>Xây lại làng từ đầu? Toàn bộ nhà cửa, cư dân và bộ sưu tập sẽ mất.</div>
+        <div>Xoá hết làng và chơi lại từ đầu? Nhà cửa, cư dân, bộ sưu tập và mọi dấu hộ chiếu sẽ mất, không lấy lại được.</div>
         <div class="row">
           <button class="key" data-close="confirm">Huỷ</button>
-          <button class="key danger" id="btnReset">Xây lại</button>
+          <button class="key danger" id="btnReset">Xoá hết, chơi lại</button>
         </div>
       </div>
     </div>
