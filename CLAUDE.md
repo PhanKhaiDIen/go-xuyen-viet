@@ -102,6 +102,13 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `stamp`, `train` / `arrive`, `firework(far)` (pháo mùa lễ nhỏ hơn), `guest`, `talk` (bấm cư dân / NPC), `rainbow`,
   `chime`; mưa = `SFX.setRain` gọi mỗi khung trong `updateEvents`. KHÔNG phát tiếng theo từng phím gõ (gõ cả ngày sẽ phiền).
   Thử: `SFX.play('chest', 5)`, `__langgo.sfx`.
+- NHẠC NỀN LO-FI TỰ SINH (người dùng 19/11/2026: "nhạc nền chill kiểu indie", chọn tự code thay vì tải nhạc vì nhẹ):
+  `src/renderer/music.js` = `window.MUSIC`, máy tự soạn khi chạy (không file nhạc, không lặp y hệt): 6 vòng hợp âm jazz
+  Đô trưởng đổi mỗi 8 ô nhịp, piano điện + nền êm + bass + trống swing nhỏ + giai điệu ngũ cung theo mô-típ 2 ô nhịp,
+  tiếng vang (convolver), rung băng cát-xét (LFO vào detune), đĩa than rè. Xếp lịch trước 1,2 s (hẹn giờ 200 ms).
+  Nút nốt nhạc `#btnMusic` đổi Tắt / Nhỏ / Vừa, lưu `S.music` (mặc định tắt), độc lập với `S.sound`. `updateEvents` gọi
+  `MUSIC.setMood({night: 20-6 giờ, rain})`: đêm 62 bpm, bỏ trống, mờ hơn; mưa lọc thấp + vang hơn.
+  Nghe thử không cần app: `await MUSIC.renderWav(giây, {night, rain})` → Blob WAV (OfflineAudioContext).
 
 ## Làng 25 công trình, 2 hàng + hình riêng từng tỉnh (11/2026)
 
