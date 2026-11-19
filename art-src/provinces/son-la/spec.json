@@ -32,18 +32,30 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
+  ],
+  "s4": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
-   "id": "nem-con",
-   "name": "Ném còn",
-   "sheet": "c",
-   "cell": 0,
+   "id": "nga-ba-co-noi",
+   "name": "Tượng đài Ngã ba Cò Nòi",
+   "sheet": "s3",
+   "cell": 1,
    "row": "front",
-   "pos": 8,
-   "h": 24,
-   "w": 16
+   "pos": 10,
+   "h": 26,
+   "w": 24
   },
   {
    "id": "cau-pa-uon",
@@ -56,24 +68,24 @@
    "w": 32
   },
   {
-   "id": "con-nuoc",
-   "name": "Cọn nước",
-   "sheet": "c",
-   "cell": 1,
+   "id": "tuong-dai-tay-bac",
+   "name": "Tượng đài Tây Bắc",
+   "sheet": "s2",
+   "cell": 3,
    "row": "front",
-   "pos": 3,
+   "pos": 11,
    "h": 24,
-   "w": 22
+   "w": 26
   },
   {
-   "id": "song-lung-khung-long",
-   "name": "Sống lưng khủng long",
-   "sheet": "a",
-   "cell": 7,
+   "id": "ta-xua",
+   "name": "Sống lưng khủng long Tà Xùa",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 7,
-   "h": 22,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
    "id": "thit-trau-gac-bep",
@@ -86,14 +98,14 @@
    "w": 20
   },
   {
-   "id": "san-ca-phe",
-   "name": "Sân phơi cà phê",
-   "sheet": "a",
-   "cell": 4,
+   "id": "thac-dai-yem",
+   "name": "Thác Dải Yếm",
+   "sheet": "s2",
+   "cell": 2,
    "row": "back",
    "pos": 4,
-   "h": 22,
-   "w": 30
+   "h": 28,
+   "w": 28
   },
   {
    "id": "man-hau",
@@ -121,19 +133,19 @@
    "sheet": "b",
    "cell": 7,
    "row": "front",
-   "pos": 10,
+   "pos": 8,
    "h": 14,
    "w": 22
   },
   {
-   "id": "dap-thuy-dien",
-   "name": "Đập thủy điện",
-   "sheet": "a",
-   "cell": 3,
+   "id": "thuy-dien-son-la",
+   "name": "Thủy điện Sơn La",
+   "sheet": "s4",
+   "cell": 0,
    "row": "back",
    "pos": 3,
    "h": 30,
-   "w": 32
+   "w": 30
   },
   {
    "id": "thuyen-may",
@@ -146,14 +158,14 @@
    "w": 26
   },
   {
-   "id": "doi-hoa-cai",
-   "name": "Đồi hoa cải",
-   "sheet": "b",
+   "id": "thung-lung-na-ka",
+   "name": "Thung lũng mận Nà Ka",
+   "sheet": "s3",
    "cell": 0,
    "row": "back",
-   "pos": 9,
-   "h": 20,
-   "w": 32
+   "pos": 5,
+   "h": 26,
+   "w": 30
   },
   {
    "id": "banh-sua",
@@ -171,19 +183,19 @@
    "sheet": "a",
    "cell": 2,
    "row": "back",
-   "pos": 5,
+   "pos": 9,
    "h": 28,
    "w": 30
   },
   {
-   "id": "bao-ca-phe",
-   "name": "Bao cà phê",
-   "sheet": "c",
-   "cell": 4,
+   "id": "den-le-thai-tong",
+   "name": "Đền thờ vua Lê Thái Tông",
+   "sheet": "s3",
+   "cell": 2,
    "row": "front",
    "pos": 9,
-   "h": 14,
-   "w": 20
+   "h": 22,
+   "w": 26
   },
   {
    "id": "vuon-dao",
@@ -261,7 +273,7 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 3,
    "h": 12,
    "w": 20
   },
