@@ -83,3 +83,53 @@ Chữ nghĩa nhìn chung rất chắc (504 câu NPC, 1.575 tên công trình g�
 - Chạy 3 tuần liên tục: không thấy rò bộ nhớ mới (particles trần 300, bubbles dọn, LFO gỡ `onended`).
 - Bấm 2 rương nhanh, bấm Lên tàu 2 lần, đổi tên thư mục khi chạy, 2 bản app: an toàn.
 - Bot đi hết 63 tỉnh (753.546 phím, 63 ngày ảo): 0 lỗi; save ~10 KB; 0,4 ms/khung.
+
+---
+
+# Sau vòng sửa 1–2 (nhánh fix/truoc-khi-phat-hanh, tới commit 816dd05)
+
+Đã sửa: toàn bộ mục A (13 lỗi phải sửa) và phần lớn B hệ thống / âm thanh / giao diện (xem CLAUDE.md mục
+"TRƯỚC KHI PHÁT HÀNH"). Bot đi hết 63 tỉnh trên bản đã sửa: 0 lỗi; app Electron khởi động sạch.
+
+## Vòng 3 phát hiện (CHƯA sửa — làm tiếp từ đây)
+
+### Phải sửa
+1. **Đếm phím đo bằng thời điểm JS xử lý** (main.js `startKeyHook`): main thread bận (đang fsync save) thì keydown +
+   keyup thật xếp hàng rồi xử lý liền nhau → hiệu ≈ 0 ms → mất phím. Dùng `e.time` của sự kiện uiohook (mili-giây lúc phím
+   xảy ra) thay `performance.now()`.
+2. **Gõ chồng phím (rollover) mất ~5–10 %**: `lastDown` là một mốc chung; A xuống, B xuống, nhả A < 8 ms sau B-down → A
+   không tính. Sửa: hàng đợi mốc keydown, mỗi keyup lấy mốc CŨ NHẤT; xoá hàng đợi khi > 8 mốc (giữ phím lặp).
+3. **Hover 200 ms không có hẹn giờ** (game.js mousemove): rê tới công trình / NPC / gian chợ rồi ĐỨNG YÊN > 200 ms và
+   bấm → chưa `setInteractive` → click xuyên xuống app dưới; con trỏ không đổi. Sửa: `setTimeout` đặt interactive khi vẫn
+   trúng; `rt.hoverSince = 0` ở mouseleave.
+4. **Tooltip công trình bên phải lệch tới 190 px**: `Math.min(620, x*2)` là trần của khổ 680 → `W*2 - 60`.
+5. **Toast "Đã tắt tiếng" chỉ sai đường**: bấm biểu tượng khay = thu nhỏ / hiện làng; phải CHUỘT PHẢI → "Tắt / bật tiếng".
+6. **README lỗi thời** (người thử trên itch đọc đầu tiên): 7 cư dân, 10 công trình, 4 bậc hiếm, emoji; thiếu 63 tỉnh / chợ
+   phiên / hộ chiếu; thiếu Windows 10 x64, không Mac, không S mode, SmartScreen tiếng Việt "Thông tin thêm → Vẫn chạy",
+   cửa sổ Admin không đếm, "thu nhỏ trước khi chơi game toàn màn hình".
+7. `init`: `.bak` đọc được nhưng thiếu `v` → note vẫn 'bak' → toast "khôi phục" trong khi là làng mới; đặt 'corrupt'.
+
+### Nên sửa (nhỏ)
+- Tổng kết tuần in "Khoảng 0 trang giấy A4" khi tuần < 1.500 phím → ẩn.
+- `TET_DAY` 2030: ghi 02-02, một nguồn nói 03-02 — tra lịch âm giờ Việt Nam rồi chốt.
+- `NORTH` bỏ `btb` nhưng chú thích ghi "từ Thanh Hoá trở ra" → chọn một: tách Thanh Hoá / Nghệ An / Hà Tĩnh (đào) khỏi
+  Quảng Bình trở vào (mai).
+- "Ẩn hẳn" khi đã mini: `setMini(true)` gọi `win.show()` rồi `hide()` → nháy một khung; `if (!mini) setMini(true)`.
+- CLAUDE.md mục Sự kiện còn ghi KEY_MILE 10.000 (code 8.000).
+- `#provName` 120 px cắt "Bà Rịa – Vũng Tàu"; `#btnTrain` nháy vô hạn; tương phản `ink-mid` / `paper-dk`.
+- Toast đè giữa làng (che công trình biểu tượng): dời / rút ngắn.
+- Tỉnh ĐẦU rẻ hơn (vd 120 + 10n ≈ 6.000) cho người gõ ít — ngày 4–8 đóng băng là lý do bỏ game số 1.
+- Nội dung: NPC binh-dinh/vo-su "tượng võ sĩ bờ biển Quy Nhơn"; wiki Vĩnh Nghiêm "(Bắc Ninh)"; sơ ri "Hồng ngọc mai";
+  Ninh Bình "Làng thổ dân Kong"; "Hoà / Hòa".
+
+### Cần chạy app thật để biết
+- `dialog.showSaveDialog(win)` / `showMessageBox(win)` với cửa sổ `focusable:false` + always-on-top: hộp thoại có lên
+  trước, nhận bàn phím không; "Giới thiệu" khi đã "Ẩn hẳn" (owner đang hide).
+- `uIOhook.stop()` → `start()` sau mỗi lần mở khoá có gắn lại được không.
+- `signAndEditExecutable: true` → `npm run dist:win` có chạy được trên máy này không (trước đây tắt, chưa rõ vì sao).
+- Bật "Ẩn làng khi chia sẻ màn hình": cửa sổ trong suốt có bị đen trên máy Windows 10 cũ không.
+
+### Bỏ qua cho bản thử kín
+Khởi động cùng Windows ghi đường dẫn thư mục giải nén / OneDrive / AppLocker / S mode (cần NSIS, ghi README); SFX bị nhạc
+nuốt, click chói, đổi ngày-đêm giữa bài (đợi người thật nghe); thẻ công trình, khổ 9:16, hashtag, thành tựu, tooltip
+native, nhãn Nhỏ/Vừa, icon eye/hide, câu NPC "Chào bạn đến…"; Admin focus (đã ghi Giới thiệu).

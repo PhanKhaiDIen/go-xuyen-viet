@@ -49,9 +49,10 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `keyIn(n)` kẹp n ≤ 60 mỗi lô (một lô 50 ms của main không thể có hơn 60 phím người thật) — thử với số lớn thì gọi nhiều lần.
 - TRƯỚC KHI PHÁT HÀNH (19/11/2026, hai đợt thử 600 người chơi giả + bot, báo cáo `docs/thu-nghiem-11-2026.md`, nhánh
   `fix/truoc-khi-phat-hanh`):
-  - ĐẾM PHÍM: main.js đếm lúc NHẢ phím, bỏ keyup cách keydown gần nhất < 8 ms (Unikey / EVKey bơm Backspace + ký tự
-    giả có nhấn→nhả ≈ 0 ms; giữ phím lặp chỉ 1). Vì thế số đếm ít hơn keydown ~30 % với người gõ tiếng Việt → `cost` =
-    230 + 20n (≈ 11.500 / tỉnh), sau 63 tỉnh 1.200; `MAX_CARRY` 1.200 giữ tiến độ khi chờ tàu / sang tỉnh mới;
+  - ĐẾM PHÍM: main.js đếm lúc NHẢ phím; mỗi keyup ghép với mốc keydown CŨ NHẤT chưa ghép (gõ chồng phím đủ), cặp < 8 ms
+    thì bỏ (Unikey / EVKey bơm Backspace + ký tự giả nhấn→nhả ≈ 0 ms; giữ phím lặp chỉ 1). Thời gian lấy `e.time` của sự
+    kiện (lúc phím xảy ra), KHÔNG lấy lúc JS xử lý (main bận lưu file thì sự kiện dồn, sẽ mất phím). Vì thế số đếm ít hơn keydown ~30 % với người gõ tiếng Việt → `cost` =
+    230 + 20n (≈ 11.500 / tỉnh; tỉnh ĐẦU 120 + 9n ≈ 5.700 cho người gõ ít), sau 63 tỉnh 1.200; `MAX_CARRY` 1.200 giữ tiến độ khi chờ tàu / sang tỉnh mới;
     `KEY_MILE` 8.000; `ORDER_NEED` [600, 1200, 2000, 3200]. Hook gắn lại ở `powerMonitor` resume / unlock-screen.
   - SAVE: ghi tạm + fsync, giữ `.bak.json`; file hỏng → đổi tên `.hong-<ts>.json` rồi đọc `.bak`; `load-state` trả
     `{state, note}` (note: null | 'bak' | 'corrupt' | 'missing'); save JSON hợp lệ nhưng sai kiểu → renderer gọi
@@ -267,7 +268,7 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 - SỰ KIỆN BẤT NGỜ (người dùng 18/11/2026: cần khoảnh khắc đáng quay / chụp): khối `EV` trong game.js, CHỈ runtime,
   hẹn giờ bằng performance.now(). MƯA 25-60 phút một trận, kéo 1,5-3 phút (hạt `rain`), tạnh lúc 6-18 giờ thì có CẦU
   VỒNG 75 giây vẽ sau hàng nhà (`drawRainbow`) + toast gợi ý chụp hộ chiếu. PHÁO HOA mừng: `celebrate(n)` khi xong tỉnh
-  (8 quả) và mỗi `KEY_MILE` = 10.000 phím (4 quả), dùng chung `firework()` với mùa lễ. KHÁCH PHƯƠNG XA 15-40 phút một
+  (8 quả) và mỗi `KEY_MILE` = 8.000 phím (4 quả), dùng chung `firework()` với mùa lễ. KHÁCH PHƯƠNG XA 15-40 phút một
   người: NPC biết đi của tỉnh KHÁC (`ART.npcList`) đi ngang làng trái → phải, có dấu "!" vàng; bấm lần đầu tặng rương
   (`spawnChest(true)`), bấm tiếp thì nói câu của NPC đó; hitTest trả về như NPC (`n.guest`). Không chạy khi thu nhỏ;
   trên tàu thì tạm dừng. Thử: `__langgo.event('rain' | 'rainbow' | 'guest' | 'fw')`.
