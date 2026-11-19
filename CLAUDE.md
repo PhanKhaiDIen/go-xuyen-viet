@@ -49,9 +49,11 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   `keyIn(n)` kẹp n ≤ 60 mỗi lô (một lô 50 ms của main không thể có hơn 60 phím người thật) — thử với số lớn thì gọi nhiều lần.
 - TRƯỚC KHI PHÁT HÀNH (19/11/2026, hai đợt thử 600 người chơi giả + bot, báo cáo `docs/thu-nghiem-11-2026.md`, nhánh
   `fix/truoc-khi-phat-hanh`):
-  - ĐẾM PHÍM: main.js đếm lúc NHẢ phím; mỗi keyup ghép với mốc keydown CŨ NHẤT chưa ghép (gõ chồng phím đủ), cặp < 8 ms
-    thì bỏ (Unikey / EVKey bơm Backspace + ký tự giả nhấn→nhả ≈ 0 ms; giữ phím lặp chỉ 1). Thời gian lấy `e.time` của sự
-    kiện (lúc phím xảy ra), KHÔNG lấy lúc JS xử lý (main bận lưu file thì sự kiện dồn, sẽ mất phím). Vì thế số đếm ít hơn keydown ~30 % với người gõ tiếng Việt → `cost` =
+  - ĐẾM PHÍM: main.js đếm lúc NHẢ phím (giữ phím lặp chỉ 1). Phím bơm của Unikey / EVKey (Backspace + ký tự giả, lồng
+    trong lúc phím thật đang giữ) = cặp nhấn→nhả MỚI NHẤT cùng / kề bước `e.time` (đồng hồ sự kiện nhảy ~15,6 ms) VÀ tới JS
+    sát nhau < 2 ms (`performance.now` lúc nhận) → bỏ; còn lại ghép với lần nhấn CŨ NHẤT (gõ chồng phím đủ). Mô phỏng
+    `node docs/sim-dem-phim.js`. Ghi save bất đồng bộ (`fs.promises`, nối tiếp) để main không bận làm dồn sự kiện phím.
+    Phím do phần mềm gửi (SendKeys, AutoHotkey) cũng bị coi là phím bơm, không tính. Vì thế số đếm ít hơn keydown ~30 % với người gõ tiếng Việt → `cost` =
     230 + 20n (≈ 11.500 / tỉnh; tỉnh ĐẦU 120 + 9n ≈ 5.700 cho người gõ ít), sau 63 tỉnh 1.200; `MAX_CARRY` 1.200 giữ tiến độ khi chờ tàu / sang tỉnh mới;
     `KEY_MILE` 8.000; `ORDER_NEED` [600, 1200, 2000, 3200]. Hook gắn lại ở `powerMonitor` resume / unlock-screen.
   - SAVE: ghi tạm + fsync, giữ `.bak.json`; file hỏng → đổi tên `.hong-<ts>.json` rồi đọc `.bak`; `load-state` trả
