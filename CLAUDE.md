@@ -238,6 +238,16 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   người: NPC biết đi của tỉnh KHÁC (`ART.npcList`) đi ngang làng trái → phải, có dấu "!" vàng; bấm lần đầu tặng rương
   (`spawnChest(true)`), bấm tiếp thì nói câu của NPC đó; hitTest trả về như NPC (`n.guest`). Không chạy khi thu nhỏ;
   trên tàu thì tạm dừng. Thử: `__langgo.event('rain' | 'rainbow' | 'guest' | 'fw')`.
+- CHỢ PHIÊN + ĐOÀN LÂN (người dùng 19/11/2026 chọn trong danh sách gameplay): khối "CHỢ PHIÊN" trong game.js.
+  Chợ họp 5 ngày một lần (`isMarketDay`: số ngày kể từ 1/1/2026 chia hết cho 5), cả ngày, chỉ ở tỉnh đang xây (không khi
+  ghé thăm / xem thử / trên tàu). 3 gian vẽ bằng code ở độ phân giải 2x (`px()` = 1 điểm ảnh thật) ở MÉP ĐƯỜNG, vẽ SAU cư
+  dân / rương (gần mắt nhất); `moveChests` / `spawnChest` tránh chỗ đặt gian. Bấm gian → `openMarket` (thẻ kiểu vé, lớp
+  `.market`): ĐỔI ĐỒ CŨ 3 món trùng → 1 rương quý (3 lượt / phiên), ÔNG ĐỒ CHO CHỮ (`CHU`, +100 tiến độ, 1 lần / phiên),
+  ĐẶC SẢN = đặt một kỷ vật chưa có (tỉnh này → cùng vùng → bất kỳ, CHỈ tới bậc Huyền thoại), gõ `ORDER_NEED[bậc]` phím
+  là hàng về (`S.order`, giữ qua ngày). Save: `S.market {day, trades, ordered, chu, lion, offer}`, `S.order`.
+  ĐOÀN LÂN (sprite thú `lan`): mỗi phiên một lượt 3-15 phút sau khi mở chợ, mùa Tết thêm 20-40 phút một lượt; đi ngang,
+  dừng múa, trống `SFX.play('drum')`; bấm lần đầu được rương quý (lì xì). Thử: `__langgo.event('market' | 'lion')`,
+  `openMarket()`, `__langgo.ev`, `__langgo.render()`.
 - KỶ VẬT + 6 BẬC HIẾM (người dùng 18/11/2026: "thêm tầm 100 bộ sưu tập, càng hiếm hiệu ứng càng đẹp" → chọn đặc sản /
   kỷ vật vẽ bằng Codex, 6 bậc, chỉ hiện trong bảng Bộ sưu tập): `art-src/kyvat.py` = 112 món (id, tên, tỉnh, bậc, mô
   tả), mỗi tỉnh ít nhất một món; THỨ TỰ danh sách = thứ tự ô trên tấm, chỉ thêm vào CUỐI. `make_kyvat.py` → 7 prompt
