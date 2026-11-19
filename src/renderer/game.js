@@ -27,6 +27,7 @@
   const CHEST_CHANCE = 0.3;  // 30% ra rương
   const DAILY_GOAL = 200;    // gõ đủ 200 phím/ngày để giữ chuỗi
   const DUPE_BONUS = 60;
+  const MAX_CARRY = 1500;     // tiến độ tối đa mang sang tỉnh mới / giữ khi chờ tàu
 
   const RARITY = [
     { name: 'Thường', color: '#b8c4b0' },
@@ -80,14 +81,14 @@
   const api = window.langgo || {
     onKeys(cb) { window.addEventListener('keydown', () => cb(1)); },
     onOpenCollection() {}, onResetRequest() {}, onOpenPreview() {},
-    loadState: async () => null, saveState: async () => true,
+    loadState: async () => ({ state: null, note: 'missing' }), saveState: async () => true,
     hookStatus: async () => true, setMouse() {}, dragBy() {},
     // bản thử trên trình duyệt: không đổi cỡ cửa sổ được, chỉ đổi giao diện sang nút ngôi nhà
     onMini(cb) { this.miniCb = cb; },
     hideWindow() { this.miniCb && this.miniCb(true); },
     showWindow() { this.miniCb && this.miniCb(false); },
-    openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); },
-    searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); },
+    async openWiki(title) { window.open('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')), '_blank', 'noopener'); return true; },
+    async searchImages(q) { window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank', 'noopener'); return true; },
     // bản thử trên trình duyệt: lưu = tải file xuống, chép = clipboard của trình duyệt
     async savePassport(url, kind) {
       const el = document.createElement('a');
@@ -269,8 +270,8 @@
     const cx = site.slot != null ? slotX(site.slot) : W / 2;
     burst(cx, GY - 18, 26, ['#ffd84a', '#ff6fa8', '#4aa3ff', '#7ee081', '#ffffff'], 'confetti');
     if (site.slot != null && site.type && !viewing()) buildPoof(site.type, site.lvl, site.slot);
-    spawnChest(true);
-    toast({ title: msg, sub: 'Một chiếc rương vừa rơi xuống làng', color: '#ffd57a', icon: (c) => iconBuilding(c, site.type || 'nhatranh', site.ref ? site.ref.lvl : 1) });
+    const dropped = spawnChest(true);
+    toast({ title: msg, sub: dropped ? 'Một chiếc rương vừa rơi xuống làng' : 'Làng đầy rương rồi, mở bớt để nhận thêm', color: '#ffd57a', icon: (c) => iconBuilding(c, site.type || 'nhatranh', site.ref ? site.ref.lvl : 1) });
     checkVillagers();
     flashHud();
     if (site.kind === 'new' && S.buildings.length >= SLOTS && !S.journey.done) finishProvince();
@@ -282,6 +283,7 @@
 
   function finishProvince() {
     const J = S.journey;
+    if (!J.cur || J.stamps[J.cur]) return;
     J.stamps[J.cur] = { day: today(), keys: J.keysHere };
     bumpDay('p');
     celebrate(8);
@@ -336,7 +338,7 @@
     ART.provAtlas(toId); // nạp sẵn ảnh tỉnh tới trong lúc tàu chạy, tới nơi là có hình ngay
     const sub = mode === 'visit' ? `${fmt(km)} km · ghé thăm làng cũ, phím gõ vẫn xây ${provName(J.cur)}`
       : mode === 'return' ? `${fmt(km)} km · về lại công trường` : `${fmt(km)} km · cả làng cùng lên tàu`;
-    toast({ title: `Tàu Thống Nhất: ${provName(from)} → ${provName(toId)}`, sub, color: '#4aa3ff', icon: iconTrain });
+    toast({ title: `Tàu xuyên Việt: ${provName(from)} đi ${provName(toId)}`, sub, color: '#4aa3ff', icon: iconTrain });
     rt.bubbles.forEach((b) => b.el.remove());
     rt.bubbles = [];
     $('tooltip').hidden = true;
@@ -374,7 +376,7 @@
     J.keysHere = 0;
     J.pending = false;
     S.buildings = [];
-    S.progress = Math.min(S.progress, cost() - 1);
+    S.progress = Math.min(S.progress, MAX_CARRY); // giữ phím gõ trong lúc chờ tàu
     for (const v of rt.vill) { v.x = v.target = rand(30, W - 30); v.state = 'idle'; }
     for (const p of rt.pets) p.x = p.target = rand(20, W - 20);
     dirty = true;
@@ -465,7 +467,7 @@
 
   // ---------------- RƯƠNG & VẬT PHẨM ----------------
   function spawnChest(guaranteed, rare) {
-    if (S.chests.length >= (guaranteed ? 6 : 4)) return;
+    if (S.chests.length >= (guaranteed ? 6 : 4)) return false;
     let x = 0;
     for (let tries = 0; tries < 20; tries++) {
       x = Math.round(rand(14, W - 14));
@@ -473,6 +475,7 @@
     }
     S.chests.push({ x, rare: !!rare || Math.random() < 0.15 });
     dirty = true;
+    return true;
   }
 
   function rollItem(rare) {
@@ -512,8 +515,8 @@
     chestFx(c.x, item.r, col);
     SFX.play('chest', item.r);
     toast({ title: item.name, rarity: item.r, sub, color: col, icon: (cv) => iconItem(cv, item, false) });
-    while (canBuild() && S.progress >= cost()) completeBuild();
-    if (!canBuild()) S.progress = Math.min(S.progress, cost());
+    for (let g = 0; canBuild() && S.progress >= cost() && g < 5; g++) completeBuild();
+    if (!canBuild()) S.progress = Math.min(S.progress, MAX_CARRY);
     dirty = true;
     updateHud();
   }
@@ -625,13 +628,19 @@
     S.weekSeen = mon; dirty = true;
     const last = weekStats(addDays(mon, -7));
     if (had && last.k > 0)
-      { SFX.play('chime'); toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · mở Hành trình → Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame }); }
+      { SFX.play('chime'); toast({ title: 'Tổng kết tuần trước đã có!', sub: `${fmt(last.k)} phím · ${last.b} công trình · mở Hành trình, bấm Tổng kết tuần`, color: '#6fc3ff', icon: iconFlame }); }
   }
   const streakNow = () => (S.lastGoalDay === S.day || S.lastGoalDay === yesterdayOf(S.day) ? S.streak : 0);
 
   function keyIn(n) {
+    if (!Number.isFinite(n) || n <= 0) return;
+    n = Math.min(n, 60); // một lô 50 ms không thể có hơn 60 phím người thật
     rollDay();
     const now = performance.now();
+    if (!S.journey.cur) { // chưa chọn quê: chỉ đếm, chưa xây (nếu không sẽ đóng dấu tỉnh "null")
+      S.totalKeys += n; S.keysToday += n; bumpDay('k', n); rt.lastKey = now; dirty = true; updateHud();
+      return;
+    }
     if (Math.floor((S.totalKeys + n) / KEY_MILE) > Math.floor(S.totalKeys / KEY_MILE) && S.journey.cur) {
       celebrate(4);
       toast({ title: `Mốc ${fmt(Math.floor((S.totalKeys + n) / KEY_MILE) * KEY_MILE)} phím!`, sub: 'Cả làng bắn pháo hoa mừng bạn', color: '#ffd57a' });
@@ -658,13 +667,13 @@
       for (let i = 0; i < Math.min(n, 3); i++)
         rt.particles.push({ x: cx + rand(-10, 10), y: GY - rand(2, 14), vx: rand(-20, 20), vy: rand(-35, -10), life: 0.5, max: 0.5, c: pick(['#ffd84a', '#fff3b0', '#d9a066']), type: 'spark' });
     }
-    while (S.chestMeter >= CHEST_EVERY) {
+    for (let g = 0; S.chestMeter >= CHEST_EVERY && g < 10; g++) {
       S.chestMeter -= CHEST_EVERY;
       if (Math.random() < CHEST_CHANCE) spawnChest(false);
     }
     let guard = 0;
     while (canBuild() && S.progress >= cost() && guard++ < 5) completeBuild();
-    if (!canBuild()) S.progress = Math.min(S.progress, cost());
+    if (!canBuild()) S.progress = Math.min(S.progress, MAX_CARRY);
     dirty = true;
     updateHud();
   }
@@ -741,8 +750,15 @@
   }
 
   const toastQueue = [];
-  let toastBusy = false;
-  function toast(t) { toastQueue.push(t); if (!toastBusy) nextToast(); }
+  let toastBusy = false, toastTimer = 0;
+  // bấm vào thông báo → sang cái kế (không phải chờ)
+  $('toast').addEventListener('click', () => { clearTimeout(toastTimer); nextToast(); });
+  function toast(t) {
+    if (toastQueue.some((q) => q.title === t.title && q.sub === t.sub)) return; // đang chờ cái y hệt
+    if (toastQueue.length >= 8) toastQueue.shift();
+    toastQueue.push(t);
+    if (!toastBusy) nextToast();
+  }
   function nextToast() {
     const t = toastQueue.shift();
     const el = $('toast');
@@ -764,7 +780,8 @@
     el.appendChild(box);
     el.hidden = false;
     el.style.animation = 'none'; void el.offsetWidth; el.style.animation = '';
-    setTimeout(nextToast, t.rarity >= 3 ? 3200 + (t.rarity - 2) * 900 : 3200);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(nextToast, t.rarity >= 3 ? 3200 + (t.rarity - 2) * 900 : 3200);
   }
 
   function flashHud() {
@@ -890,6 +907,7 @@
   }
 
   function openCollection() {
+    if ($('travelClose').hidden === false) $('travel').hidden = true; // bảng đóng được thì nhường chỗ (bảng chọn quê thì giữ)
     const grid = $('grid');
     grid.innerHTML = '';
     const owned = ITEMS.filter((i) => S.inventory[i.id]).length;
@@ -1025,7 +1043,8 @@
     // bong bóng lời thoại
     for (const b of rt.bubbles) {
       if (now > b.until) { b.el.remove(); b.dead = true; continue; }
-      b.el.style.left = b.v.x * 2 + 'px';
+      const bw = b.el.offsetWidth / 2 + 4;
+      b.el.style.left = Math.max(bw, Math.min(W * 2 - bw, b.v.x * 2)) + 'px';
       b.el.style.top = (GY - (b.v.state === 'sleep' ? 13 : 18)) * 2 + 'px';
     }
     rt.bubbles = rt.bubbles.filter((b) => !b.dead);
@@ -1044,7 +1063,11 @@
   }
 
   // nhắc nghỉ tay: gõ đều 45 phút liên tục
+  let lastTick = performance.now();
   setInterval(() => {
+    const nowT = performance.now();
+    if (nowT - lastTick > 180000) rt.activeMin = 0; // máy ngủ / khoá quá 3 phút = đã nghỉ
+    lastTick = nowT;
     if (rt.minuteKeys >= 40) { rt.activeMin++; rt.idleMin = 0; }
     else if (rt.minuteKeys < 5) { rt.idleMin++; if (rt.idleMin >= 3) rt.activeMin = 0; }
     rt.minuteKeys = 0;
@@ -1251,7 +1274,7 @@
   // App không tính lịch âm → tra bảng ngày DƯƠNG của mùng 1 Tết và rằm tháng 8 (giờ Việt Nam). Hết bảng thì thêm năm.
   const TET_DAY = { 2026: '02-17', 2027: '02-06', 2028: '01-26', 2029: '02-13', 2030: '02-02', 2031: '01-23', 2032: '02-11', 2033: '01-31', 2034: '02-19', 2035: '02-08' };
   const RAM_T8 = { 2026: '09-25', 2027: '09-15', 2028: '10-03', 2029: '09-22', 2030: '09-12', 2031: '10-01', 2032: '09-19', 2033: '09-08', 2034: '09-27', 2035: '09-16' };
-  const NORTH = new Set(['db', 'tb', 'dbsh', 'btb']); // miền chơi đào; còn lại chơi mai
+  const NORTH = new Set(['db', 'tb', 'dbsh']); // miền chơi đào (từ Thanh Hoá trở ra); còn lại chơi mai
   const SEASON_NAME = { tet: 'Tết Nguyên đán', trungthu: 'Tết Trung thu', le: 'Ngày lễ' };
   function seasonOf(d) {
     const y = d.getFullYear(), md = (d.getMonth() + 1) * 100 + d.getDate();
@@ -1501,8 +1524,11 @@
   function checkMarket() {
     if (!marketOpen()) return;
     if (S.market.day === S.day) { if (!rt.chestsMoved) { rt.chestsMoved = true; moveChests(); } return; } // mở lại app giữa phiên
+    const dn = dayNum(S.day);
+    if (Number.isFinite(S.market.maxDay) && dn <= S.market.maxDay && !rt.marketTest) return; // đổi giờ máy lùi: không họp lại phiên cũ
     const offer = pickOrder();
-    S.market = { day: S.day, trades: 0, ordered: false, chu: null, lion: false, offer: offer ? offer.id : null };
+    S.market = { day: S.day, maxDay: dn, trades: 0, ordered: false, chu: null, lion: false, offer: offer ? offer.id : null };
+    EV.nextLion = 0;
     moveChests();
     dirty = true;
     SFX.play('chime');
@@ -1534,8 +1560,8 @@
     const [w, mean] = pick(CHU);
     M.chu = w;
     S.progress += CHU_BONUS;
-    while (canBuild() && S.progress >= cost()) completeBuild();
-    if (!canBuild()) S.progress = Math.min(S.progress, cost());
+    for (let g = 0; canBuild() && S.progress >= cost() && g < 5; g++) completeBuild();
+    if (!canBuild()) S.progress = Math.min(S.progress, MAX_CARRY);
     SFX.play('chime');
     burst(STALLS[1].x, GY - 8, 14, ['#d63031', '#ffd84a', '#ffffff'], 'confetti');
     toast({ title: `Ông đồ cho chữ "${w}"`, sub: `${mean} · +${CHU_BONUS} tiến độ xây`, color: '#d63031' });
@@ -1693,8 +1719,8 @@
     const L = EV.lion;
     L.stopUntil = performance.now() + 3000; // dừng lại múa
     if (!L.gift) return;
+    if (!spawnChest(true, true)) { say(L, 'Làng đầy rương rồi, mở bớt rồi mình lì xì!', 3500); return; }
     L.gift = false;
-    spawnChest(true, true);
     burst(L.x, GY - 10, 22, ['#e74c3c', '#ffd84a', '#ffffff'], 'confetti');
     toast({ title: 'Lì xì từ đoàn lân', sub: 'Một rương quý vừa rơi xuống làng · chúc làng phát tài!', color: '#e74c3c' });
     dirty = true;
@@ -1710,7 +1736,7 @@
       if (now > EV.nextTetLion) { EV.nextTetLion = 0; startLion(); }
     }
     const L = EV.lion;
-    if (!L || rt.train) return;
+    if (!L || rt.train || viewing()) return;
     const dancing = now < L.stopUntil;
     if (!dancing) {
       L.x += 9 * dt;
@@ -1722,7 +1748,7 @@
   }
   function drawLion(t) {
     const L = EV.lion;
-    if (!L || rt.train) return;
+    if (!L || rt.train || viewing()) return;
     const dancing = performance.now() < L.stopUntil;
     const hop = dancing ? (Math.floor(t * 8) % 2) * 2 : Math.floor(t * 6) % 2;
     PETS.lan(ctx, Math.round(L.x), GY - hop, L.dir, t);
@@ -1805,13 +1831,28 @@
 
   let last = performance.now();
   let acc = 0;
+  let frameErrAt = 0;
   function frame(now) {
-    const dt = Math.min(0.1, (now - last) / 1000);
+    const gap = now - last;
+    if (gap > 30000) afterSleep(gap); // máy vừa ngủ / khoá: không dồn mưa + khách + lân vào một lúc
+    const dt = Math.min(0.1, gap / 1000);
     last = now;
-    update(dt, now);
-    acc += dt;
-    if (acc >= 1 / 30) { acc = 0; if (!rt.mini) render(now); }
+    try {
+      update(dt, now);
+      acc += dt;
+      if (acc >= 1 / 30) { acc = 0; if (!rt.mini) render(now); }
+    } catch (err) {
+      if (now - frameErrAt > 5000) { frameErrAt = now; console.error('Lỗi khung hình:', err); }
+    }
     requestAnimationFrame(frame);
+  }
+  function afterSleep(gap) {
+    for (const k of ['nextRain', 'nextGuest', 'nextLion', 'nextTetLion']) if (EV[k]) EV[k] += gap;
+    if (EV.rainUntil) EV.rainUntil = 0;
+    if (EV.rainbowUntil) EV.rainbowUntil = 0;
+    if (rt.nextChat) rt.nextChat += gap;
+    if (rt.train) rt.train.t0 += gap;
+    rt.activeMin = 0;
   }
 
   // ---------------- CHUỘT ----------------
@@ -1906,8 +1947,9 @@
     if (hit.type === 'stall') { openMarket(); $('tooltip').hidden = true; }
     if (hit.type === 'lion') { clickLion(); $('tooltip').hidden = true; }
     // có bài Wikipedia thì mở Wikipedia, chưa có thì tìm ảnh Google ("Wiki, không có thì Google")
-    if (hit.type === 'building' && wikiOf(hit.b)) { api.openWiki(wikiOf(hit.b)); $('tooltip').hidden = true; }
-    else if (searchQuery(hit)) { api.searchImages(searchQuery(hit)); $('tooltip').hidden = true; }
+    const openOk = (p) => Promise.resolve(p).then((ok) => { if (ok === false) toast({ title: 'Không mở được trình duyệt', sub: 'Máy này chặn mở trang web từ ứng dụng khác', color: '#b8c4b0' }); });
+    if (hit.type === 'building' && wikiOf(hit.b)) { openOk(api.openWiki(wikiOf(hit.b))); $('tooltip').hidden = true; }
+    else if (searchQuery(hit)) { openOk(api.searchImages(searchQuery(hit))); $('tooltip').hidden = true; }
     if (hit.type === 'npc' || hit.type === 'villager') SFX.play('talk');
     if (hit.type === 'npc') {
       const n = hit.n;
@@ -1950,13 +1992,15 @@
     b.innerHTML = pxIcon(['mute', 'sound1', 'sound2'][S.sound]);
     b.classList.toggle('off', !S.sound);
   }
-  $('btnSound').addEventListener('click', () => {
-    S.sound = (S.sound + 1) % 3;
-    SFX.setLevel(S.sound);
-    SFX.play('chime');
-    updateSoundBtn();
+  function setSound(lv) { S.sound = lv; if (lv) S.soundLv = lv; SFX.setLevel(lv); updateSoundBtn(); dirty = true; }
+  $('btnSound').addEventListener('click', () => { setSound(S.sound ? 0 : S.soundLv || 1); if (S.sound) SFX.play('chime'); });
+  $('btnSound').addEventListener('contextmenu', (e) => { e.preventDefault(); setSound(S.sound === 2 ? 1 : 2); SFX.play('chime'); });
+  // khay / phím nhanh: tắt hết tiếng một lần, bấm lại là trả về như cũ
+  function toggleMute() {
+    if (S.sound || (S.music && !MUSIC.info().paused)) { S.muteWas = [S.sound, S.music]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bấm lại trong khay để bật', color: '#b8c4b0' }); }
+    else { const [a, b] = S.muteWas || [1, 0]; setSound(a); setMusic(b); }
     dirty = true;
-  });
+  }
   // nhạc nền: 10 bài chạy luân phiên. Nút nốt nhạc mở / đóng máy hát (#radio); đang tắt thì bấm là bật luôn (Nhỏ).
   // Máy hát: bài trước · tạm dừng / phát · bỏ qua · Nhỏ / Vừa · Tắt. Tạm dừng chỉ trong lúc chạy, Tắt thì lưu.
   let radioHide = 0;
@@ -1974,17 +2018,24 @@
     $('radioVol').textContent = m.level === 2 ? 'Vừa' : 'Nhỏ';
     $('radioOff').hidden = !m.level;
     if (S.musicSong !== m.song) { S.musicSong = m.song; dirty = true; }
+    if (!!S.musicPaused !== !!m.paused && m.level) { S.musicPaused = !!m.paused; dirty = true; } // nhớ tạm dừng qua lần mở sau
   }
   MUSIC.onChange(updateMusicBtn);
-  function setMusic(lv) { S.music = lv; MUSIC.setLevel(lv); dirty = true; }
+  function setMusic(lv) { S.music = lv; if (lv) S.musicLv = lv; MUSIC.setLevel(lv); dirty = true; }
   // máy hát tự cất sau 5 giây không rê chuột (đỡ che nóc nhà)
   function radioIdle() { clearTimeout(radioHide); radioHide = setTimeout(() => { $('radio').hidden = true; }, 5000); }
   $('radio').addEventListener('mouseenter', () => clearTimeout(radioHide));
   $('radio').addEventListener('mouseleave', radioIdle);
+  // bấm nốt nhạc = bật / tạm dừng ngay (một click là im); chuột phải = mở máy hát
   $('btnMusic').addEventListener('click', () => {
+    if (!S.music) setMusic(S.musicLv || 1);
+    else MUSIC.toggle();
+    $('radio').hidden = true;
+  });
+  $('btnMusic').addEventListener('contextmenu', (e) => {
+    e.preventDefault();
     const r = $('radio');
-    if (!S.music) { setMusic(1); r.hidden = false; }
-    else r.hidden = !r.hidden;
+    r.hidden = !r.hidden;
     if (!r.hidden) radioIdle();
   });
   $('radioPlay').addEventListener('click', () => { if (!S.music) setMusic(1); else MUSIC.toggle(); });
@@ -1998,11 +2049,13 @@
   // tiếng "tách" khi bấm nút giao diện (trừ nút âm thanh, đã có tiếng riêng)
   document.addEventListener('click', (e) => {
     const b = e.target.closest('button');
-    if (b && b.id !== 'btnSound') SFX.play('click');
+    if (b && b.id !== 'btnSound' && !b.closest('#panel, #travel, #radio')) SFX.play('click'); // chỉ nút trên HUD
   }, true);
   // Thu nhỏ: main co cửa sổ còn 48×48 ở góc phải dưới và báo 'mini'; bấm nút ngôi nhà để mở lại.
   function setMini(on) {
     rt.mini = on;
+    MUSIC.setLevel(on ? 0 : S.music); // thu nhỏ = im lặng tạm, mở lại là phát tiếp
+    SFX.setLevel(on ? 0 : S.sound);
     document.body.classList.toggle('mini', on);
     $('tooltip').hidden = true;
     rt.interactive = null; // main vừa cho chuột đi xuyên → đồng bộ lại ở lần rê chuột tới
@@ -2016,6 +2069,10 @@
   );
   $('btnReset').addEventListener('click', () => {
     S = freshState();
+    rt.visit = null; rt.train = null; rt.preview = null; rt.marketTest = false;
+    EV.lion = null; EV.guest = null; EV.fwLeft = 0; EV.rainUntil = 0; EV.rainbowUntil = 0;
+    rt.bubbles.forEach((b) => b.el.remove()); rt.bubbles = [];
+    SFX.setLevel(0); MUSIC.setLevel(0); updateSoundBtn(); updateMusicBtn();
     buildRuntime();
     dirty = true;
     save();
@@ -2032,6 +2089,7 @@
     $('travelClose').hidden = !closable;
     const body = $('travelBody');
     body.innerHTML = '';
+    $('panel').hidden = true;
     $('travel').hidden = false;
     setInteractive(true);
     return body;
@@ -2039,7 +2097,7 @@
   function closeTravel() { $('travel').hidden = true; }
 
   function openHomePick() {
-    const body = travelPanel('Quê bạn ở đâu?', 'Làng đầu tiên sẽ dựng ở quê, rồi lên tàu Thống Nhất đi khắp 63 tỉnh', false);
+    const body = travelPanel('Quê bạn ở đâu?', 'Làng đầu tiên sẽ dựng ở quê, rồi lên tàu đi khắp 63 tỉnh thành', false);
     body.className = 'homePick';
     for (const [rid, rname] of Object.entries(PV.REGIONS)) {
       const head = document.createElement('div');
@@ -2183,7 +2241,7 @@
     const view = viewProv();
     text('HỘ CHIẾU LÀNG GÕ', 57, 52, 48, col('ink'));
     text(`${done}/${PV.LIST.length}`, PW - 57, 52, 48, col('stamp'), 'right');
-    text(`Quê ${provName(J.home || J.cur)} · ${fmt(S.totalKeys)} phím · kỷ lục ngày ${fmt(S.bestDay)} · chuỗi ${S.streak} ngày`,
+    text(`Quê ${provName(J.home || J.cur)} · ${fmt(S.totalKeys)} phím · kỷ lục ngày ${fmt(S.bestDay)}` + (streakNow() ? ` · chuỗi ${streakNow()} ngày` : ''),
       57, 114, 24, col('ink-mid'), 'left', PW - 114);
 
     // làng đang hiện trên màn hình
@@ -2218,7 +2276,7 @@
   }
   // ---------------- THẺ TỔNG KẾT TUẦN (ảnh 1080×1080 để khoe; số liệu từ S.days) ----------------
   const THU = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
-  const THU_DAI = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
+  const THU_DAI = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ Nhật'];
   const dm = (day) => day.slice(8) + '/' + day.slice(5, 7);
   async function drawWeekly(mon) {
     const J = S.journey;
@@ -2233,7 +2291,7 @@
     // 4 ô số lớn
     const pct = prev.k > 0 ? Math.round((w.k - prev.k) / prev.k * 100) : null;
     const cards = [
-      ['Phím đã gõ', fmt(w.k), pct == null ? 'tuần đầu tiên' : (pct >= 0 ? '▲ ' : '▼ ') + Math.abs(pct) + '% so với tuần trước', pct == null || pct >= 0 ? col('leaf') : col('stamp')],
+      ['Phím đã gõ', fmt(w.k), pct == null ? 'tuần đầu tiên' : (pct >= 0 ? 'tăng ' : 'giảm ') + Math.abs(pct) + '% so với tuần trước', pct == null || pct >= 0 ? col('leaf') : col('stamp')],
       ['Công trình', fmt(w.b), 'xây xong trong tuần', col('ink-mid')],
       ['Tỉnh đóng dấu', fmt(w.p), `tổng ${Object.keys(J.stamps).length}/${PV.LIST.length} tỉnh`, col('ink-mid')],
       ['Rương mở', fmt(w.c), w.n ? `${w.n} kỷ vật / vật phẩm mới` : 'chưa có món mới', col('ink-mid')],
@@ -2272,7 +2330,7 @@
     const pages = Math.round(w.k / 3000);
     const lines = [
       best.k ? `Ngày chăm nhất: ${THU_DAI[w.days.indexOf(best)]} ${dm(best.day)} · ${fmt(best.k)} phím` : 'Tuần này chưa gõ phím nào',
-      `≈ ${fmt(pages)} trang giấy A4 chữ (3.000 ký tự / trang) · chuỗi hiện tại ${streakNow()} ngày`,
+      `Khoảng ${fmt(pages)} trang giấy A4 chữ (3.000 ký tự / trang)` + (streakNow() ? ` · chuỗi hiện tại ${streakNow()} ngày` : ''),
     ];
     lines.forEach((l, i) => text(l, 57, fy + i * 34, 24, col('ink'), 'left', PW - 114));
 
@@ -2303,6 +2361,7 @@
     row.className = 'ppRow';
     row.appendChild(mk('key gold', 'book', 'Lưu ảnh', async (url) => {
       const where = await api.savePassport(url, kind);
+      if (where && typeof where === 'object') return where.error || 'Không lưu được ảnh.';
       return where ? `Đã lưu vào ${where}` : 'Chưa lưu (bạn đã huỷ).';
     }));
     row.appendChild(mk('key', 'check', 'Chép ảnh', async (url) =>
@@ -2417,24 +2476,86 @@
   window.addEventListener('beforeunload', save);
 
   // ---------------- KHỞI ĐỘNG ----------------
-  async function init() {
-    const loaded = await api.loadState();
-    if (loaded && loaded.v >= 1 && loaded.v <= 3) {
-      S = Object.assign(freshState(), loaded);
-      S.journey = Object.assign(freshJourney(), loaded.journey || {});
-      if (loaded.v < 3) migrateRows();
-      trimVillagers();
-      S.v = 3;
-    }
-    S.days = S.days || {};
-    S.market = S.market || { day: null };
+  // Dọn save trước khi dùng: file hợp lệ nhưng sai kiểu / số lạ / id không còn trong game không được làm app chết
+  // hay treo. Mọi trường về đúng kiểu, số kẹp trong khoảng hợp lý, id lạ bị bỏ.
+  function sanitize(S) {
+    const num = (v, lo, hi, d = 0) => { if (typeof v === 'string' && v.trim()) v = Number(v); return Number.isFinite(v) ? Math.max(lo, Math.min(hi, v)) : d; };
+    const arr = (v) => (Array.isArray(v) ? v : []);
+    const obj = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+    const str = (v) => (typeof v === 'string' ? v : null);
+    const BIG = 1e9;
+    S.totalKeys = num(S.totalKeys, 0, BIG); S.keysToday = num(S.keysToday, 0, BIG); S.bestDay = num(S.bestDay, 0, BIG);
+    S.completed = num(S.completed, 0, BIG); S.progress = num(S.progress, 0, 1e6); S.chestMeter = num(S.chestMeter, 0, CHEST_EVERY);
+    S.streak = num(S.streak, 0, 1e5);
+    S.day = /^\d{4}-\d{2}-\d{2}$/.test(str(S.day) || '') ? S.day : today();
+    S.lastGoalDay = /^\d{4}-\d{2}-\d{2}$/.test(str(S.lastGoalDay) || '') ? S.lastGoalDay : null;
+    S.nextBlueprint = ITEMS.some((i) => i.kind === 'blueprint' && i.building === S.nextBlueprint) ? S.nextBlueprint : null;
+    // công trình: đúng ô, đúng loại, không trùng ô
+    const seen = new Set();
+    S.buildings = arr(S.buildings).filter((b) => b && Number.isInteger(b.slot) && b.slot >= 0 && b.slot < SLOTS && BUILDINGS[b.type] && !seen.has(b.slot) && seen.add(b.slot))
+      .map((b) => ({ slot: b.slot, type: b.type, lvl: num(b.lvl, 1, MAX_LVL, 1) }));
+    S.villagers = arr(S.villagers).filter((v) => v && typeof v === 'object' && typeof v.name === 'string')
+      .map((v) => ({ ...v, hat: v.hat && ITEM[v.hat] && ITEM[v.hat].kind === 'hat' ? v.hat : null }));
+    const inv = {};
+    for (const [id, n] of Object.entries(obj(S.inventory))) if (ITEM[id] && Number.isFinite(n) && n >= 1) inv[id] = Math.min(1e6, Math.floor(n));
+    S.inventory = inv;
+    S.decor = arr(S.decor).filter((d) => d && DECOR[d.id] && Number.isFinite(d.x)).slice(0, 60);
+    S.pets = arr(S.pets).filter((id) => PETS[id]).slice(0, 12);
+    S.chests = arr(S.chests).filter((c) => c && Number.isFinite(c.x)).slice(0, 6).map((c) => ({ x: num(c.x, 14, W - 14), rare: !!c.rare }));
+    const J = (S.journey = Object.assign(freshJourney(), obj(S.journey)));
+    const pv = (id) => (typeof id === 'string' && PV.BY_ID[id] ? id : null);
+    J.home = pv(J.home); J.cur = pv(J.cur);
+    J.visited = [...new Set(arr(J.visited).map(pv).filter(Boolean))];
+    if (J.cur && !J.visited.includes(J.cur)) J.visited.push(J.cur);
+    const st = {};
+    for (const [id, v] of Object.entries(obj(J.stamps))) if (pv(id) && v && typeof v === 'object') st[id] = { day: str(v.day) || today(), keys: num(v.keys, 0, BIG) };
+    J.stamps = st; // dấu "null" (gõ trước khi chọn quê ở bản cũ) bị bỏ
+    J.keysHere = num(J.keysHere, 0, BIG); J.pending = !!J.pending && !!J.cur; J.done = Object.keys(st).length >= PV.LIST.length;
+    S.days = obj(S.days);
+    for (const [d, v] of Object.entries(S.days)) if (!/^\d{4}-\d{2}-\d{2}$/.test(d) || !v || typeof v !== 'object') delete S.days[d];
+    S.weekSeen = str(S.weekSeen);
+    S.market = obj(S.market); S.market.day = str(S.market.day);
+    S.order = S.order && ITEM[S.order.id] && !S.inventory[S.order.id] ? { id: S.order.id, need: num(S.order.need, 1, 1e6, 1000), got: num(S.order.got, 0, 1e6) } : null;
     S.sound = [0, 1, 2].includes(S.sound) ? S.sound : 0;
-    SFX.setLevel(S.sound);
-    updateSoundBtn();
     S.music = [0, 1, 2].includes(S.music) ? S.music : 0;
     S.musicSong = Number.isInteger(S.musicSong) ? S.musicSong : 0;
+    return S;
+  }
+
+  async function init() {
+    // Đăng ký nút "Xây lại" và bộ đếm TRƯỚC khi đụng tới save: save lỗi thì người dùng vẫn reset được
+    api.onResetRequest(() => { $('confirm').hidden = false; setInteractive(true); });
+    api.onKeys((n) => keyIn(n));
+    api.onOpenCollection(() => openCollection());
+    if (api.onOpenPreview) api.onOpenPreview(() => openPreviewList());
+    if (api.onToggleMute) api.onToggleMute(() => toggleMute());
+    if (api.onFlush) api.onFlush(() => { dirty = true; save(); });
+    if (api.onHook) api.onHook((ok) => { $('hookWarn').hidden = !!ok; });
+
+    let loaded = null, note = null;
+    try {
+      const r = await api.loadState();
+      if (r && typeof r === 'object' && 'state' in r) { loaded = r.state; note = r.note; } else loaded = r;
+    } catch (err) { console.error(err); note = 'corrupt'; }
+    try {
+      if (loaded && typeof loaded === 'object' && Number.isFinite(loaded.v) && loaded.v >= 1) {
+        S = Object.assign(freshState(), loaded);
+        S.journey = Object.assign(freshJourney(), loaded.journey || {});
+        if (loaded.v < 3) migrateRows();
+        sanitize(S);
+        trimVillagers();
+        S.v = Math.max(3, loaded.v); // save của bản mới hơn: giữ số phiên bản, không hạ cấp
+      } else if (loaded) note = note || 'corrupt';
+    } catch (err) {
+      console.error('Save không đọc được, bắt đầu làng mới:', err);
+      S = freshState();
+      note = 'corrupt';
+    }
+    SFX.setLevel(S.sound);
+    updateSoundBtn();
     MUSIC.setSong(S.musicSong); // bật app thì phát tiếp bài đang nghe dở
     MUSIC.setLevel(S.music);
+    if (S.musicPaused) MUSIC.pause();
     updateMusicBtn();
     rollDay();
     pruneDays();
@@ -2443,17 +2564,11 @@
     buildRuntime();
     checkVillagers();
     updateHud();
-
-    api.onKeys(keyIn);
-    api.onOpenCollection(openCollection);
-    if (api.onOpenPreview) api.onOpenPreview(openPreviewList);
-    api.onResetRequest(() => { $('confirm').hidden = false; setInteractive(true); });
+    if (note === 'bak') toast({ title: 'Đã khôi phục từ bản sao lưu', sub: 'File lưu bị hỏng, làng dùng bản lưu trước đó', color: '#ffd57a' });
+    else if (note === 'corrupt') toast({ title: 'File lưu bị hỏng, bắt đầu làng mới', sub: 'Bản cũ được giữ trong thư mục lưu với đuôi .hong', color: '#ff9f43' });
 
     const hookOk = await api.hookStatus();
-    if (!hookOk && !isMock) {
-      $('hookWarn').hidden = false;
-      window.addEventListener('keydown', () => keyIn(1));
-    }
+    if (!hookOk && !isMock) $('hookWarn').hidden = false;
 
     const params = new URLSearchParams(location.search);
     if (params.has('xem') && S.journey.cur) openPreviewList();
@@ -2466,7 +2581,7 @@
     requestAnimationFrame(frame);
 
     // dùng cho kiểm thử
-    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, sfx: SFX, music: MUSIC, openMarket, isMarketDay, render, ev: EV, openPreviewList, startPreview, shiftPreview, stopPreview };
+    window.__langgo = { keyIn, openChest, openCollection, get state() { return S; }, rt, spawnChest, startJourney, openStations, boardTrain, chestFx, toast, setSeason, season, seasonOf, event: testEvent, openHomePick, openJourney, openPassport, drawPassport, openWeekly, drawWeekly, weekStats, sfx: SFX, music: MUSIC, sanitize, toggleMute, openMarket, isMarketDay, render, ev: EV, openPreviewList, startPreview, shiftPreview, stopPreview };
   }
   init();
 })();
