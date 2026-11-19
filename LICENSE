@@ -1,0 +1,31 @@
+Làng Gõ
+Copyright (c) 2026 PhanKhaiDIen. Bảo lưu mọi quyền. / All rights reserved.
+
+Phần mềm Làng Gõ, gồm mã nguồn, hình ảnh, âm thanh, nội dung và tên gọi, là tài sản
+của tác giả PhanKhaiDIen.
+
+Bạn được tải về và sử dụng miễn phí bản phát hành chính thức cho mục đích cá nhân.
+Bạn KHÔNG được sao chép, sửa đổi, dịch ngược, phát hành lại, bán, cho thuê hay đưa
+phần mềm (toàn bộ hoặc một phần) lên nơi khác khi chưa có sự đồng ý bằng văn bản
+của tác giả.
+
+Phần mềm được cung cấp "nguyên trạng", không kèm bất kỳ bảo đảm nào. Tác giả không
+chịu trách nhiệm cho thiệt hại phát sinh từ việc sử dụng phần mềm.
+
+Thành phần của bên thứ ba giữ giấy phép riêng:
+- Phông chữ Tiny5: SIL Open Font License 1.1 (src/renderer/fonts/).
+- Electron, uiohook-napi và các thư viện khác: giấy phép của từng thư viện.
+
+---
+
+The Làng Gõ software, including its source code, artwork, audio, content and name,
+is the property of its author, PhanKhaiDIen.
+
+You may download and use official releases free of charge for personal use. You may
+NOT copy, modify, reverse engineer, redistribute, sell, rent or republish the
+software, in whole or in part, without the author's prior written permission.
+
+The software is provided "as is", without warranty of any kind. The author is not
+liable for any damages arising from its use.
+
+Third-party components remain under their own licenses (see above).

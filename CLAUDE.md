@@ -258,6 +258,10 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
   ĐOÀN LÂN (sprite thú `lan`): mỗi phiên một lượt 3-15 phút sau khi mở chợ, mùa Tết thêm 20-40 phút một lượt; đi ngang,
   dừng múa, trống `SFX.play('drum')`; bấm lần đầu được rương quý (lì xì). Thử: `__langgo.event('market' | 'lion')`,
   `openMarket()`, `__langgo.ev`, `__langgo.render()`.
+  HÌNH GIAN CHỢ do Codex vẽ (người dùng 19/11/2026): `art-src/cho/c1.txt` (2×2: đổi đồ, ông đồ, đặc sản, hàng hoa;
+  style gen-buildings) → `python -I -X utf8 art-src/build_cho.py` → `src/renderer/cho.png` + `cho.js` (`CHO_ART`, sprite
+  21×17 logic). `stallSprite()` vẽ sprite nếu có, thiếu ảnh thì lùi về hình vẽ bằng code; gian `hoa` (`deco`) chỉ trang
+  trí, không bấm được, chỉ hiện khi có hình.
 - KỶ VẬT + 6 BẬC HIẾM (người dùng 18/11/2026: "thêm tầm 100 bộ sưu tập, càng hiếm hiệu ứng càng đẹp" → chọn đặc sản /
   kỷ vật vẽ bằng Codex, 6 bậc, chỉ hiện trong bảng Bộ sưu tập): `art-src/kyvat.py` = 112 món (id, tên, tỉnh, bậc, mô
   tả), mỗi tỉnh ít nhất một món; THỨ TỰ danh sách = thứ tự ô trên tấm, chỉ thêm vào CUỐI. `make_kyvat.py` → 7 prompt
