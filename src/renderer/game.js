@@ -208,7 +208,9 @@
 
   // ---------------- CÔNG TRÌNH ----------------
   // keyup + lọc phím giả (11/2026) đếm ít hơn keydown ~30 % với người gõ tiếng Việt → hạ giá tương ứng (≈ 11.500 / tỉnh)
-  const cost = () => (S.buildings.length < SLOTS ? 230 + 20 * S.buildings.length : 1200);
+  // tỉnh ĐẦU rẻ hơn một nửa (≈ 5.500 phím) để người gõ ít có chuyến tàu đầu tiên trong tuần đầu
+  const cost = () => (S.buildings.length >= SLOTS ? 1200
+    : Object.keys(S.journey.stamps).length ? 230 + 20 * S.buildings.length : 120 + 9 * S.buildings.length);
 
   function provincePlan(id) {
     const A = ART.provinceArt(id);
@@ -1276,7 +1278,8 @@
   // App không tính lịch âm → tra bảng ngày DƯƠNG của mùng 1 Tết và rằm tháng 8 (giờ Việt Nam). Hết bảng thì thêm năm.
   const TET_DAY = { 2026: '02-17', 2027: '02-06', 2028: '01-26', 2029: '02-13', 2030: '02-02', 2031: '01-23', 2032: '02-11', 2033: '01-31', 2034: '02-19', 2035: '02-08' };
   const RAM_T8 = { 2026: '09-25', 2027: '09-15', 2028: '10-03', 2029: '09-22', 2030: '09-12', 2031: '10-01', 2032: '09-19', 2033: '09-08', 2034: '09-27', 2035: '09-16' };
-  const NORTH = new Set(['db', 'tb', 'dbsh']); // miền chơi đào (từ Thanh Hoá trở ra); còn lại chơi mai
+  const NORTH = new Set(['db', 'tb', 'dbsh']); // miền chơi đào; Bắc Trung Bộ: Thanh Hoá, Nghệ An, Hà Tĩnh chơi đào, Quảng Bình trở vào chơi mai
+  const NORTH_BTB = new Set(['thanh-hoa', 'nghe-an', 'ha-tinh']);
   const SEASON_NAME = { tet: 'Tết Nguyên đán', trungthu: 'Tết Trung thu', le: 'Ngày lễ' };
   function seasonOf(d) {
     const y = d.getFullYear(), md = (d.getMonth() + 1) * 100 + d.getDate();
@@ -1302,7 +1305,7 @@
     rt.seasonForce = id === undefined ? undefined : SEASON_NAME[id] ? { id, what: '2/9', fw: id !== 'trungthu', test: true } : null;
     rt.particles = rt.particles.filter((q) => q.type !== 'petal' && q.type !== 'fw');
   }
-  const isNorth = () => { const pv = PV.BY_ID[viewProv() || S.journey.cur]; return !!pv && NORTH.has(pv.region); };
+  const isNorth = () => { const pv = PV.BY_ID[viewProv() || S.journey.cur]; return !!pv && (NORTH.has(pv.region) || NORTH_BTB.has(pv.id)); };
   function seasonLines(sn) {
     if (sn.id === 'tet') return ['Chúc mừng năm mới!', 'Năm mới gõ phím ra tiền nha!', isNorth() ? 'Nhà mình gói bánh chưng chưa?' : 'Nhà mình gói bánh tét chưa?', isNorth() ? 'Đào năm nay nở đẹp ghê!' : 'Mai năm nay nở đúng mùng Một!', 'Lì xì đâu, lì xì đâu?'];
     if (sn.id === 'trungthu') return ['Rước đèn ông sao thôi!', 'Bánh trung thu nhân gì ngon nhất?', 'Trăng rằm tháng Tám sáng quá!', 'Tối nay phá cỗ nha!'];
@@ -1897,7 +1900,7 @@
   function showTooltip(text, x, y) {
     const tt = $('tooltip');
     tt.textContent = text;
-    tt.style.left = Math.max(60, Math.min(620, x * 2)) + 'px';
+    tt.style.left = Math.max(60, Math.min(W * 2 - 60, x * 2)) + 'px';
     tt.style.top = Math.max(16, y * 2 - 4) + 'px';
     tt.hidden = false;
   }
@@ -1912,6 +1915,9 @@
     const nowH = performance.now();
     if (slow) { if (!rt.hoverSince) rt.hoverSince = nowH; } else rt.hoverSince = 0;
     const grab = !slow || nowH - rt.hoverSince >= 200;
+    clearTimeout(rt.hoverT);
+    // đứng yên trên công trình / NPC: không có mousemove mới nên tự bắt chuột khi đủ 200 ms
+    if (slow && !grab) rt.hoverT = setTimeout(() => { if (rt.hoverSince && !rt.mini) setInteractive(true); }, 200 - (nowH - rt.hoverSince));
     setInteractive(panelOpen || overUi || (!!hit && grab));
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'stall' || hit.type === 'lion' || hit.type === 'villager' || hit.type === 'npc' || searchQuery(hit)) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
@@ -1934,6 +1940,7 @@
     } else $('tooltip').hidden = true;
   });
   document.addEventListener('mouseleave', () => {
+    rt.hoverSince = 0; clearTimeout(rt.hoverT);
     if (!rt.dragging && $('panel').hidden && $('confirm').hidden && $('travel').hidden) setInteractive(false);
     $('tooltip').hidden = true;
   });
@@ -2004,7 +2011,7 @@
   $('btnSound').addEventListener('contextmenu', (e) => { e.preventDefault(); setSound(S.sound === 2 ? 1 : 2); SFX.play('chime'); });
   // khay / phím nhanh: tắt hết tiếng một lần, bấm lại là trả về như cũ
   function toggleMute() {
-    if (S.sound || (S.music && !MUSIC.info().paused)) { S.muteWas = [S.sound, S.music]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bấm lại biểu tượng ngôi nhà cạnh đồng hồ để bật', color: '#b8c4b0' }); }
+    if (S.sound || (S.music && !MUSIC.info().paused)) { S.muteWas = [S.sound, S.music]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bật lại: chuột phải biểu tượng ngôi nhà cạnh đồng hồ, chọn Tắt / bật tiếng', color: '#b8c4b0' }); }
     else if (Array.isArray(S.muteWas)) { const [a, b] = S.muteWas; S.muteWas = null; setSound([1, 2].includes(a) ? a : 0); setMusic([1, 2].includes(b) ? b : 0); toast({ title: 'Đã bật lại tiếng', color: '#b8c4b0' }); }
     else toast({ title: 'Làng đang im lặng sẵn', sub: 'Bật tiếng bằng nút loa / nốt nhạc trên làng', color: '#b8c4b0' });
     dirty = true;
@@ -2339,7 +2346,7 @@
     const pages = Math.round(w.k / 3000);
     const lines = [
       best.k ? `Ngày chăm nhất: ${THU_DAI[w.days.indexOf(best)]} ${dm(best.day)} · ${fmt(best.k)} phím` : 'Tuần này chưa gõ phím nào',
-      `Khoảng ${fmt(pages)} trang giấy A4 chữ (3.000 ký tự / trang)` + (streakNow() ? ` · chuỗi hiện tại ${streakNow()} ngày` : ''),
+      (pages ? `Khoảng ${fmt(pages)} trang giấy A4 chữ (3.000 ký tự / trang)` : 'Chưa tới một trang giấy A4') + (streakNow() ? ` · chuỗi hiện tại ${streakNow()} ngày` : ''),
     ];
     lines.forEach((l, i) => text(l, 57, fy + i * 34, 24, col('ink'), 'left', PW - 114));
 
@@ -2560,7 +2567,7 @@
         sanitize(S);
         trimVillagers();
         S.v = Math.max(3, loaded.v); // save của bản mới hơn: giữ số phiên bản, không hạ cấp
-      } else if (loaded) note = note || 'corrupt';
+      } else if (loaded) note = 'corrupt'; // kể cả khi đọc từ .bak: dữ liệu không dùng được
     } catch (err) {
       console.error('Save không đọc được, bắt đầu làng mới:', err);
       S = freshState();
