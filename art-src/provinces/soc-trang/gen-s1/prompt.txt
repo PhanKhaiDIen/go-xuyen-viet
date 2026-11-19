@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of SOC TRANG province (Khmer pagodas with flaming golden roofs: the Bat pagoda full of fruit bats, the porcelain-studded Chen Kieu pagoda, the Clay pagoda with giant candles and the huge reclining Buddha of Som Rong; Ok Om Bok moon festival and ngo long-boat races, Vung Thom pia cakes and Chinese sausage, Vinh Chau purple shallots, ST25 rice, shrimp ponds at the Hau river mouth), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Single-storey museum hall with mustard-yellow plastered walls, three tall dark red shuttered windows with pointed pink frames and a central dark doorway up white steps; above it a steep stacked Khmer roof of orange-red tiles in three tiers with white serpent-finial eaves, a carved white pediment and one slim grey multi-tiered spire on top (no text). (about as tall as wide).
+2. The landmark in attached image 3: Wide memorial hall of the revolutionary base: cream-yellow walls behind a front gallery of slim dark brown columns, a broad two-tier orange-red tiled roof with gently upturned corners and a small gabled porch roof at the center, white balustrade along the base and low grey steps in front, seen as a flat side-view elevation (no text). (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Long low century-old five-bay Chinese-Vietnamese wooden house: one wide sloping roof of mossy dark brown yin-yang clay tiles, a shaded front veranda on thick round white columns, dark wooden doors and red lanterns inside, and a low white pierced balustrade wall along a reddish brick yard (no text). (about as tall as wide).
+4. The landmark in attached image 5: City lake park: calm dark green water edged by a low white-and-yellow stone embankment with light-blue railings, a light-blue steel arched footbridge crossing the water, two small red multi-tiered Khmer-style pavilion shelters on the lawn and big leafy shade trees around. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sea horizon, no mountains behind, no sky inside the shape. (about as tall as wide).

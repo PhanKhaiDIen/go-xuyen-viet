@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go soc-trang s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "b1e7ccf1cdc26844824d4f30ecc5c6fba1121cc9568d01682a848d18dafd0f06",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "e5d6f7c11057f07d8ad55766764e95993ec66a10bd3c2fec111c8ce53033337c",
+      "bytes": 122423
+    },
+    {
+      "sha256": "24a33a21426cc4c995bf4f398701a4f5fab4f867929b5c5184b8e61fc3371164",
+      "bytes": 102857
+    },
+    {
+      "sha256": "e6b248b4cfa80b29abb2f4d1aacabf2c2bde8df30e6b67c232b5f471b76ce9d9",
+      "bytes": 179065
+    },
+    {
+      "sha256": "20505f04edcae619eb7fc14e4916e7dd13774f2b69bc9039778985f61c919095",
+      "bytes": 185423
+    }
+  ],
+  "startedAt": "2026-11-19T03:46:46.424695+00:00",
+  "wallMs": 68652,
+  "threadId": "01a1f1ea-00a8-7a11-86fd-400d964e27c7",
+  "source": "CODEX_HOME/generated_images/01a1f1ea-00a8-7a11-86fd-400d964e27c7/exec-d6614eb3-2064-4968-9cfa-88ae801c977f.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "feaed60bc75ab23986a6777c09993937f2fd42609e051499b3fd609d713bddad",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

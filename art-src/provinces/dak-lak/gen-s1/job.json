@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go dak-lak s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "43e22ca276b771aced7e073fa8f436a432ceca1ff4d27a73684063821eb3a2dc",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "90b1bf67d11fa2957732532ce0ca48ed2d8d61a99dd131299e4b6a180826a3c1",
+      "bytes": 169304
+    },
+    {
+      "sha256": "fa12301c44f7d1030c41226c506de9c8177723d7d484ff45a8ebdbc819222a14",
+      "bytes": 247523
+    },
+    {
+      "sha256": "b1f4fe47f15a0355b0bef51639eb183e292b332d56d6a186cff37f2a590dbbb9",
+      "bytes": 260130
+    },
+    {
+      "sha256": "6111f7daf9d2e00396d725b1ad78a16ed9584e078b6b538df9852794bac8bacf",
+      "bytes": 173560
+    }
+  ],
+  "startedAt": "2026-11-19T03:45:26.707206+00:00",
+  "wallMs": 81809,
+  "threadId": "01a1f1e8-c828-7ac2-8537-eec52023ae41",
+  "source": "CODEX_HOME/generated_images/01a1f1e8-c828-7ac2-8537-eec52023ae41/exec-df4ec8fe-6cf8-4bf4-90aa-0e2d12e746af.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "1b9d1b0ec1442d0f51dd4cc11b455e4643756298288416f781c7bc0c5ed37586",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

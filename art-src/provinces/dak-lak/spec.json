@@ -28,6 +28,14 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -57,7 +65,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 0,
    "h": 8,
    "w": 26
   },
@@ -92,24 +100,24 @@
    "w": 24
   },
   {
-   "id": "ghe-quan-ca-phe",
-   "name": "Ghế đẩu cà phê",
-   "sheet": "c",
+   "id": "biet-dien-bao-dai",
+   "name": "Biệt điện Bảo Đại",
+   "sheet": "s2",
    "cell": 2,
    "row": "front",
    "pos": 7,
-   "h": 10,
-   "w": 18
+   "h": 22,
+   "w": 30
   },
   {
-   "id": "quan-ca-phe",
-   "name": "Quán cà phê vườn",
-   "sheet": "a",
-   "cell": 8,
+   "id": "nha-tho-bmt",
+   "name": "Nhà thờ Chính tòa Buôn Ma Thuột",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 8,
-   "h": 24,
-   "w": 30
+   "h": 44,
+   "w": 26
   },
   {
    "id": "bao-ca-phe",
@@ -122,24 +130,24 @@
    "w": 20
   },
   {
-   "id": "vuon-bo",
-   "name": "Vườn bơ",
-   "sheet": "a",
-   "cell": 3,
+   "id": "thap-yang-prong",
+   "name": "Tháp Chăm Yang Prong",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 3,
-   "h": 32,
-   "w": 26
+   "h": 34,
+   "w": 22
   },
   {
-   "id": "vong",
-   "name": "Võng",
-   "sheet": "c",
-   "cell": 3,
+   "id": "cau-treo-buon-don",
+   "name": "Cầu treo Buôn Đôn",
+   "sheet": "s2",
+   "cell": 1,
    "row": "front",
    "pos": 8,
-   "h": 12,
-   "w": 22
+   "h": 18,
+   "w": 30
   },
   {
    "id": "ben-ho-lak",
@@ -182,24 +190,24 @@
    "w": 18
   },
   {
-   "id": "nha-may-che-bien",
-   "name": "Nhà máy cà phê",
-   "sheet": "b",
-   "cell": 1,
+   "id": "bao-tang-dak-lak",
+   "name": "Bảo tàng Đắk Lắk",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 10,
-   "h": 32,
-   "w": 28
+   "h": 30,
+   "w": 30
   },
   {
-   "id": "ca-cao",
-   "name": "Quả ca cao",
-   "sheet": "b",
-   "cell": 5,
+   "id": "mo-vua-voi",
+   "name": "Mộ Vua voi Bản Đôn",
+   "sheet": "s2",
+   "cell": 3,
    "row": "front",
    "pos": 1,
-   "h": 12,
-   "w": 16
+   "h": 26,
+   "w": 22
   },
   {
    "id": "san-phoi",
@@ -217,7 +225,7 @@
    "sheet": "c",
    "cell": 5,
    "row": "front",
-   "pos": 10,
+   "pos": 11,
    "h": 10,
    "w": 18
   },
@@ -237,14 +245,14 @@
    "sheet": "b",
    "cell": 4,
    "row": "front",
-   "pos": 0,
+   "pos": 6,
    "h": 12,
    "w": 14
   },
   {
-   "id": "xuong-rang",
-   "name": "Xưởng rang cà phê",
-   "sheet": "a",
+   "id": "bao-tang-ca-phe",
+   "name": "Bảo tàng Thế giới Cà phê",
+   "sheet": "s1",
    "cell": 0,
    "row": "back",
    "pos": 0,
@@ -257,19 +265,19 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 10,
    "h": 16,
    "w": 14
   },
   {
-   "id": "quay-ruou-can",
-   "name": "Quầy rượu cần",
-   "sheet": "b",
-   "cell": 3,
+   "id": "thac-dray-nur",
+   "name": "Thác Dray Nur",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 12,
-   "h": 22,
-   "w": 28
+   "h": 30,
+   "w": 30
   },
   {
    "id": "nha-dai-ede",
