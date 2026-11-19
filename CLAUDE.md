@@ -321,5 +321,14 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 
 ## Soát giao diện
 
+- ĐÓNG GÓI (`npm run dist:win`, ~10 phút vì nén tối đa): ra `dist/Lang-Go-<ver>-cai-dat.exe` (NSIS oneClick, cài theo
+  tài khoản, không cần quản trị, lối tắt Start menu + màn hình nền, giữ save khi gỡ) và `dist/Lang-Go-<ver>-win.zip`.
+  `electronLanguages` chỉ vi + en-US (bớt ~47 MB), loại prebuild uiohook của macOS / Linux. Phần lớn dung lượng là
+  Electron (exe 239 MB); bản thân game ~9 MB. Trang itch + ảnh: `docs/itch/`.
+- ICON / LOGO (người dùng 19/11/2026 chọn kiểu logo game Việt: chữ "LÀNG GÕ" vàng nổi khối + lũy tre + nón lá, không theo
+  Tết): Codex vẽ ở `art-src/icon/i4.txt` → `gen-i4` (ô 1 = logo đủ chữ, ô 4 = nón lá "GÕ"; i1-i3 là các phương án bỏ).
+  `assets/icon.ico` 7 cỡ: 16/24/32 dùng bản cắt bớt tre cho to chữ + làm nét, 48-256 bản đầy đủ; `assets/icon.png` 256,
+  `icon-512.png`, `tray.png` 32 (khay). Logo đủ chữ: `docs/itch/logo.png`, ảnh bìa `docs/itch/cover.png`. Soát dấu À / Õ
+  mỗi lần Codex vẽ lại chữ.
 - `.claude/launch.json` cấu hình "renderer" (python http.server cổng 8765, thư mục src/renderer) → mở
   `http://localhost:8765/index.html` trong trình duyệt của app; chạy thật: `npm start`.
