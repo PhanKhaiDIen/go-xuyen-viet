@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of BINH THUAN province (Mui Ne red and white sand dunes, Ke Ga lighthouse, Po Sah Inu Cham towers, Phan Thiet water tower, dragon fruit farms, Phan Thiet fish sauce, kitesurfing), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Old single-storey schoolhouse of dark brown wooden walls under a wide low hipped roof of weathered red-brown clay tiles with white-plastered ridges, behind a low dark wooden plank fence; at the right a small roofed wooden gate with two dark plank doors and its own tiny tiled hip roof, green clipped hedges along the fence (no text). (low: wider than tall).
+2. The landmark in attached image 3: Big modern market hall seen from the front: a pale grey and white concrete block with louvered vents, a central coral-red facade panel with a round white clock, under a shallow arched steel truss canopy on top; a row of blue awning stalls along the ground floor in front (no text). (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Whale-worship temple gate: a white-pillared fence with ornate white lattice panels and a red iron gate, behind it a two-tier gatehouse with orange glazed tile roofs, dragon figures on the ridge, a red signboard and red column couplets, and a taller red-walled hall with an orange tiled roof behind (no text). (about as tall as wide).
+4. The landmark in attached image 5: Ruined square tower of a French villa: a tall weathered beige-grey stone and brick shaft with crumbling uneven top edge sprouting small green weeds, rows of small dark square holes, one dark doorway at the base, standing on a small dry grassy hilltop with a few bare shrubs. (tall: clearly taller than wide).

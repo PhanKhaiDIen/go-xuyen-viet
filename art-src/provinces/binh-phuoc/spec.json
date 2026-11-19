@@ -28,6 +28,14 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -42,14 +50,14 @@
    "w": 22
   },
   {
-   "id": "vuon-dieu",
-   "name": "Vườn điều",
-   "sheet": "p1",
-   "cell": 1,
+   "id": "trang-co-bu-lach-that",
+   "name": "Trảng cỏ Bù Lạch",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
-   "pos": 5,
-   "h": 30,
-   "w": 28
+   "pos": 0,
+   "h": 22,
+   "w": 30
   },
   {
    "id": "canh-thut",
@@ -102,14 +110,14 @@
    "w": 18
   },
   {
-   "id": "rung-cao-su",
-   "name": "Rừng cao su",
-   "sheet": "p1",
-   "cell": 5,
+   "id": "phat-quoc-van-thanh",
+   "name": "Chùa Phật Quốc Vạn Thành",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 8,
-   "h": 34,
-   "w": 26
+   "h": 40,
+   "w": 30
   },
   {
    "id": "phoi-hat-dieu",
@@ -157,7 +165,7 @@
    "sheet": "p1",
    "cell": 10,
    "row": "front",
-   "pos": 2,
+   "pos": 0,
    "h": 10,
    "w": 16
   },
@@ -172,14 +180,14 @@
    "w": 22
   },
   {
-   "id": "ga-rung",
-   "name": "Gà rừng",
-   "sheet": "p1",
-   "cell": 11,
+   "id": "can-cu-ta-thiet",
+   "name": "Căn cứ Bộ Chỉ huy Miền Tà Thiết",
+   "sheet": "s1",
+   "cell": 1,
    "row": "front",
    "pos": 9,
-   "h": 12,
-   "w": 14
+   "h": 18,
+   "w": 30
   },
   {
    "id": "tram-thu-mu",
@@ -222,24 +230,24 @@
    "w": 20
   },
   {
-   "id": "kho-lua",
-   "name": "Kho lúa S'tiêng",
-   "sheet": "p1",
-   "cell": 15,
+   "id": "tuong-dai-tau-o",
+   "name": "Di tích chốt chặn Tàu Ô",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 11,
-   "h": 22,
-   "w": 18
+   "h": 42,
+   "w": 20
   },
   {
-   "id": "chay-gao-bom-bo",
-   "name": "Chày giã gạo Bom Bo",
-   "sheet": "p2",
+   "id": "cong-soc-bom-bo",
+   "name": "Cổng Sóc Bom Bo",
+   "sheet": "s1",
    "cell": 0,
    "row": "front",
-   "pos": 0,
-   "h": 16,
-   "w": 20
+   "pos": 2,
+   "h": 24,
+   "w": 28
   },
   {
    "id": "nha-may-dieu",
@@ -247,7 +255,7 @@
    "sheet": "p2",
    "cell": 1,
    "row": "back",
-   "pos": 0,
+   "pos": 5,
    "h": 26,
    "w": 32
   },
@@ -262,14 +270,14 @@
    "w": 24
   },
   {
-   "id": "rung-lo-o",
-   "name": "Rừng lồ ô Bù Gia Mập",
-   "sheet": "p2",
-   "cell": 3,
+   "id": "thuy-dien-thac-mo",
+   "name": "Hồ thủy điện Thác Mơ",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 12,
-   "h": 36,
-   "w": 24
+   "h": 26,
+   "w": 30
   },
   {
    "id": "duc-me-thac-mo",

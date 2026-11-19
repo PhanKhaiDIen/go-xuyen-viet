@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go da-nang s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "91dbb9a3eb3a24b14987a621648be78fd7f0bfb6c4ceeac0acd4dd6296b959f3",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "68fd9e199017281146a7aa8c99d5006d6c709856bd0d8d2764929937e0123aa5",
+      "bytes": 286342
+    },
+    {
+      "sha256": "6ada9f97f660617bce24580072808dd5653b89ca5edb086c9466d3cb39cfe290",
+      "bytes": 70063
+    },
+    {
+      "sha256": "0cca4c1fcdc553a7a9d393a986244009317b6a8946214b17b5dce0c23a16e5fd",
+      "bytes": 64969
+    },
+    {
+      "sha256": "04f863a2a012c1abd6feccd28e36983844c0d264d6e684c2005e9b08be7c3edd",
+      "bytes": 207129
+    }
+  ],
+  "startedAt": "2026-11-19T04:00:05.651741+00:00",
+  "wallMs": 169516,
+  "threadId": "01a1f1f6-332b-73b3-87bf-116767778c08",
+  "source": "CODEX_HOME/generated_images/01a1f1f6-332b-73b3-87bf-116767778c08/exec-3166b9d8-44a7-4198-84cd-0c3afe4bd37e.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "dbeac86af1f1a0a88379dc408987838c2684bbac2d31e24dd2f905c5af4b2775",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

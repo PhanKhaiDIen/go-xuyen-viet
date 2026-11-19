@@ -13,68 +13,62 @@
    80,
    60
   ],
-  "binh-phuoc/rung-lo-o": [
+  "binh-phuoc/tuong-dai-tau-o": [
    140,
    0,
-   60,
-   58
+   50,
+   54
+  ],
+  "binh-phuoc/phat-quoc-van-thanh": [
+   192,
+   0,
+   76,
+   52
   ],
   "binh-phuoc/duc-me-thac-mo": [
-   202,
+   270,
    0,
    76,
    52
   ],
   "binh-phuoc/bg-nui-ba-ra": [
-   280,
+   348,
    0,
    116,
    52
   ],
   "binh-phuoc/cap-treo-ba-ra": [
-   398,
    0,
+   74,
    56,
    50
   ],
   "binh-phuoc/nha-dai-stieng": [
-   0,
+   58,
    74,
    80,
    50
   ],
-  "binh-phuoc/vuon-dieu": [
-   82,
+  "binh-phuoc/cong-soc-bom-bo": [
+   140,
    74,
    70,
-   48
-  ],
-  "binh-phuoc/rung-cao-su": [
-   154,
-   74,
-   66,
-   48
+   46
   ],
   "binh-phuoc/cong-ba-ra": [
-   222,
+   212,
    74,
    80,
    44
   ],
   "binh-phuoc/tram-thu-mu": [
-   304,
+   294,
    74,
    70,
    44
   ],
-  "binh-phuoc/kho-lua": [
-   376,
-   74,
-   46,
-   44
-  ],
   "binh-phuoc/nha-may-mu": [
-   424,
+   366,
    74,
    76,
    42
@@ -91,116 +85,122 @@
    90,
    40
   ],
-  "binh-phuoc/bg-doi-cao-su-xa": [
+  "binh-phuoc/can-cu-ta-thiet": [
    210,
    126,
    76,
    36
   ],
-  "binh-phuoc/bg-thac-dung": [
+  "binh-phuoc/bg-doi-cao-su-xa": [
    288,
+   126,
+   76,
+   36
+  ],
+  "binh-phuoc/bg-thac-dung": [
+   366,
    126,
    74,
    36
   ],
+  "binh-phuoc/trang-co-bu-lach-that": [
+   0,
+   168,
+   76,
+   32
+  ],
   "binh-phuoc/benh-vien-loc-ninh": [
-   364,
-   126,
+   78,
+   168,
    80,
    32
   ],
-  "binh-phuoc/chay-gao-bom-bo": [
-   446,
-   126,
-   36,
+  "binh-phuoc/thuy-dien-thac-mo": [
+   160,
+   168,
+   76,
    32
   ],
   "binh-phuoc/bg-vuon-dieu-xa": [
-   0,
+   238,
    168,
    72,
    32
   ],
   "binh-phuoc/xe-cho-mu": [
-   74,
+   312,
    168,
    48,
    28
   ],
   "binh-phuoc/to-mu": [
-   124,
+   362,
    168,
    52,
    28
   ],
   "binh-phuoc/bao-dieu": [
-   178,
+   416,
    168,
    44,
    28
   ],
   "binh-phuoc/bg-ho-thac-mo": [
-   224,
-   168,
+   0,
+   202,
    78,
    28
   ],
   "binh-phuoc/canh-thut": [
-   304,
-   168,
+   80,
+   202,
    24,
    24
   ],
   "binh-phuoc/mat-ong-rung": [
-   330,
-   168,
+   106,
+   202,
    40,
    24
   ],
-  "binh-phuoc/ga-rung": [
-   372,
-   168,
-   28,
-   24
-  ],
   "binh-phuoc/bg-trang-co-bu-lach": [
-   402,
-   168,
+   148,
+   202,
    60,
    24
   ],
   "binh-phuoc/bg-may-bp": [
-   0,
+   210,
    202,
    70,
    24
   ],
   "binh-phuoc/tho-cam-stieng": [
-   72,
+   282,
    202,
    36,
    20
   ],
   "binh-phuoc/phoi-hat-dieu": [
-   110,
+   320,
    202,
    34,
    20
   ],
   "binh-phuoc/trai-dieu": [
-   146,
+   356,
    202,
    30,
    20
   ],
   "binh-phuoc/dieu-rang-muoi": [
-   178,
+   388,
    202,
    34,
    20
   ],
   "binh-phuoc/thuyen-thac-mo": [
-   214,
+   424,
    202,
    44,
    20
@@ -214,10 +214,10 @@
    "pos": 5
   },
   {
-   "key": "binh-phuoc/vuon-dieu",
-   "name": "Vườn điều",
+   "key": "binh-phuoc/trang-co-bu-lach-that",
+   "name": "Trảng cỏ Bù Lạch",
    "row": "back",
-   "pos": 5
+   "pos": 0
   },
   {
    "key": "binh-phuoc/canh-thut",
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "binh-phuoc/rung-cao-su",
-   "name": "Rừng cao su",
+   "key": "binh-phuoc/phat-quoc-van-thanh",
+   "name": "Chùa Phật Quốc Vạn Thành",
    "row": "back",
    "pos": 8
   },
@@ -283,7 +283,7 @@
    "key": "binh-phuoc/trai-dieu",
    "name": "Trái điều",
    "row": "front",
-   "pos": 2
+   "pos": 0
   },
   {
    "key": "binh-phuoc/tuong-dai-bu-dop",
@@ -292,8 +292,8 @@
    "pos": 2
   },
   {
-   "key": "binh-phuoc/ga-rung",
-   "name": "Gà rừng",
+   "key": "binh-phuoc/can-cu-ta-thiet",
+   "name": "Căn cứ Bộ Chỉ huy Miền Tà Thiết",
    "row": "front",
    "pos": 9
   },
@@ -322,22 +322,22 @@
    "pos": 10
   },
   {
-   "key": "binh-phuoc/kho-lua",
-   "name": "Kho lúa S'tiêng",
+   "key": "binh-phuoc/tuong-dai-tau-o",
+   "name": "Di tích chốt chặn Tàu Ô",
    "row": "back",
    "pos": 11
   },
   {
-   "key": "binh-phuoc/chay-gao-bom-bo",
-   "name": "Chày giã gạo Bom Bo",
+   "key": "binh-phuoc/cong-soc-bom-bo",
+   "name": "Cổng Sóc Bom Bo",
    "row": "front",
-   "pos": 0
+   "pos": 2
   },
   {
    "key": "binh-phuoc/nha-may-dieu",
    "name": "Nhà máy chế biến điều",
    "row": "back",
-   "pos": 0
+   "pos": 5
   },
   {
    "key": "binh-phuoc/thuyen-thac-mo",
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "binh-phuoc/rung-lo-o",
-   "name": "Rừng lồ ô Bù Gia Mập",
+   "key": "binh-phuoc/thuy-dien-thac-mo",
+   "name": "Hồ thủy điện Thác Mơ",
    "row": "back",
    "pos": 12
   },

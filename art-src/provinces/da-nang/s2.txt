@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of DA NANG city (Dragon Bridge over the Han river, Golden Bridge held by giant stone hands at Ba Na Hills, Lady Buddha of Son Tra, Marble Mountains, My Khe beach), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Da Nang Administrative Center, a slender 34-storey glass skyscraper shaped like a corn cob: an elongated tapered oval tower clad in blue-grey glass with fine vertical silver mullions, a few spiral seam lines wrapping around it, the top narrowing into a pointed crown, standing on a wide low pale-grey podium with a curved glass roof and green lawns (no text). (tall: clearly taller than wide).
+2. The landmark in attached image 3: Tran Thi Ly bridge as a flat side-view elevation: a long flat grey concrete deck on slim piers over the river, one single tall white pylon leaning backwards like a sail mast at one end, a fan of many thin straight cables in rainbow colors (red, orange, yellow, blue) fanning down from the mast top to the deck, light street lamps along the white railings (no text). Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sea horizon, no mountains behind, no sky inside the shape. (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Sun Wheel giant ferris wheel of Asia Park: a huge white steel lattice ring with thin white spokes around a small hub, many round red gondola cabins hanging all around the rim, held by two white A-frame legs; at its foot a small Asian-style gate pavilion with stacked dark red curved roofs and a white clock tower in front (no text). (tall: clearly taller than wide).
+4. The landmark in attached image 5: French village on top of Ba Na Hills: a cluster of cream stone castle buildings, round towers with tall pointed dark slate cone roofs, a central four-storey grey-roofed manor with dormer windows and walls covered in green ivy, a pale stone rampart with arched windows and a small arched gate at the front, green trees at both sides (no text). (about as tall as wide).

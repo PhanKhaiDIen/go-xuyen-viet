@@ -13,195 +13,195 @@
    60,
    88
   ],
-  "da-nang/vong-quay": [
+  "da-nang/sun-wheel": [
    106,
    0,
    76,
-   84
-  ],
-  "da-nang/thap-kinh": [
-   184,
-   0,
-   46,
-   66
+   72
   ],
   "da-nang/ngu-hanh-son": [
-   232,
+   184,
    0,
    76,
    50
   ],
   "da-nang/cap-treo-ba-na": [
-   310,
+   262,
    0,
    56,
    48
   ],
-  "da-nang/ba-na": [
-   368,
+  "da-nang/cho-han": [
+   320,
    0,
-   66,
+   68,
    48
   ],
   "da-nang/bg-nui-ba-na": [
+   390,
    0,
-   94,
    116,
    48
   ],
   "da-nang/da-non-nuoc": [
-   118,
+   0,
    94,
    76,
    46
   ],
   "da-nang/bg-skyline-dn": [
-   196,
+   78,
    94,
    116,
    46
   ],
   "da-nang/ca-chep-hoa-rong": [
-   314,
+   196,
    94,
    34,
    44
   ],
-  "da-nang/cau-day-vang": [
-   350,
+  "da-nang/cau-tran-thi-ly": [
+   232,
    94,
-   80,
+   76,
    44
   ],
   "da-nang/bg-deo-hai-van": [
-   0,
-   144,
+   310,
+   94,
    126,
    44
   ],
+  "da-nang/trung-tam-hanh-chinh": [
+   438,
+   94,
+   46,
+   42
+  ],
   "da-nang/cang-tau-khach": [
-   128,
-   144,
+   0,
+   142,
    80,
    40
   ],
+  "da-nang/lang-phap-ba-na": [
+   82,
+   142,
+   76,
+   40
+  ],
+  "da-nang/bao-tang-cham": [
+   160,
+   142,
+   76,
+   38
+  ],
   "da-nang/bg-son-tra": [
-   210,
-   144,
+   238,
+   142,
    116,
    38
   ],
   "da-nang/gian-phao-hoa": [
-   328,
-   144,
+   356,
+   142,
    40,
    36
   ],
   "da-nang/van-luot-song": [
-   370,
-   144,
+   398,
+   142,
    30,
    32
   ],
+  "da-nang/thanh-dien-hai": [
+   430,
+   142,
+   66,
+   32
+  ],
   "da-nang/cau-vang": [
-   402,
-   144,
+   0,
+   184,
    80,
    32
   ],
   "da-nang/nuoc-mia": [
-   0,
-   190,
+   82,
+   184,
    38,
    32
   ],
   "da-nang/xe-buyt-2-tang": [
-   40,
-   190,
+   122,
+   184,
    66,
    30
   ],
   "da-nang/bg-ngu-hanh-son-xa": [
-   108,
    190,
+   184,
    100,
    30
   ],
   "da-nang/bai-tam-my-khe": [
-   210,
-   190,
+   292,
+   184,
    76,
    28
   ],
-  "da-nang/bun-cha-ca": [
-   288,
-   190,
-   40,
-   28
-  ],
   "da-nang/tau-hoa": [
-   330,
-   190,
+   370,
+   184,
    66,
    28
   ],
-  "da-nang/che-xoa-xoa": [
-   398,
-   190,
-   14,
-   24
-  ],
   "da-nang/su-tu-da": [
-   414,
-   190,
+   438,
+   184,
    20,
    24
   ],
   "da-nang/muc-mot-nang": [
-   436,
-   190,
+   460,
+   184,
    44,
    24
   ],
   "da-nang/phao-cuu-sinh": [
-   482,
-   190,
+   0,
+   218,
    18,
    24
   ],
-  "da-nang/banh-trang-cuon": [
-   0,
-   224,
-   34,
-   24
-  ],
   "da-nang/bg-song-han": [
-   36,
-   224,
+   20,
+   218,
    90,
    24
   ],
   "da-nang/bg-may-dn": [
-   128,
-   224,
+   112,
+   218,
    110,
    24
   ],
   "da-nang/bg-dao-xa-dn": [
-   240,
    224,
+   218,
    100,
    24
   ],
   "da-nang/bg-bien-my-khe": [
-   342,
-   224,
+   326,
+   218,
    126,
    16
   ],
   "da-nang/cau-rong": [
    0,
-   250,
+   244,
    80,
    14
   ]
@@ -214,8 +214,8 @@
    "pos": 5
   },
   {
-   "key": "da-nang/vong-quay",
-   "name": "Vòng quay mặt trời",
+   "key": "da-nang/sun-wheel",
+   "name": "Vòng quay Sun Wheel",
    "row": "back",
    "pos": 5
   },
@@ -223,7 +223,7 @@
    "key": "da-nang/xe-buyt-2-tang",
    "name": "Xe buýt hai tầng",
    "row": "front",
-   "pos": 6
+   "pos": 2
   },
   {
    "key": "da-nang/cau-rong",
@@ -235,11 +235,11 @@
    "key": "da-nang/gian-phao-hoa",
    "name": "Giàn pháo hoa",
    "row": "front",
-   "pos": 4
+   "pos": 7
   },
   {
-   "key": "da-nang/cau-day-vang",
-   "name": "Cầu dây văng",
+   "key": "da-nang/cau-tran-thi-ly",
+   "name": "Cầu Trần Thị Lý",
    "row": "back",
    "pos": 4
   },
@@ -247,7 +247,7 @@
    "key": "da-nang/van-luot-song",
    "name": "Ván lướt sóng",
    "row": "front",
-   "pos": 7
+   "pos": 4
   },
   {
    "key": "da-nang/cap-treo-ba-na",
@@ -256,16 +256,16 @@
    "pos": 8
   },
   {
-   "key": "da-nang/che-xoa-xoa",
-   "name": "Chè xoa xoa",
+   "key": "da-nang/thanh-dien-hai",
+   "name": "Thành Điện Hải",
    "row": "front",
    "pos": 3
   },
   {
-   "key": "da-nang/thap-kinh",
-   "name": "Tòa tháp kính",
+   "key": "da-nang/trung-tam-hanh-chinh",
+   "name": "Trung tâm Hành chính Đà Nẵng",
    "row": "back",
-   "pos": 3
+   "pos": 11
   },
   {
    "key": "da-nang/su-tu-da",
@@ -280,10 +280,10 @@
    "pos": 7
   },
   {
-   "key": "da-nang/bun-cha-ca",
-   "name": "Bún chả cá",
+   "key": "da-nang/bao-tang-cham",
+   "name": "Bảo tàng Điêu khắc Chăm",
    "row": "front",
-   "pos": 2
+   "pos": 6
   },
   {
    "key": "da-nang/cau-vang",
@@ -325,16 +325,16 @@
    "key": "da-nang/cang-tau-khach",
    "name": "Cảng tàu khách",
    "row": "back",
+   "pos": 3
+  },
+  {
+   "key": "da-nang/cho-han",
+   "name": "Chợ Hàn",
+   "row": "front",
    "pos": 11
   },
   {
-   "key": "da-nang/banh-trang-cuon",
-   "name": "Bánh tráng cuốn thịt heo",
-   "row": "front",
-   "pos": 0
-  },
-  {
-   "key": "da-nang/ba-na",
+   "key": "da-nang/lang-phap-ba-na",
    "name": "Làng Pháp Bà Nà",
    "row": "back",
    "pos": 2
@@ -343,7 +343,7 @@
    "key": "da-nang/tau-hoa",
    "name": "Tàu qua đèo",
    "row": "front",
-   "pos": 11
+   "pos": 0
   },
   {
    "key": "da-nang/nha-tho-con-ga",

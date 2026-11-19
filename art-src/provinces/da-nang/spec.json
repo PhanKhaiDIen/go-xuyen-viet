@@ -35,6 +35,14 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -49,10 +57,10 @@
    "w": 16
   },
   {
-   "id": "vong-quay",
-   "name": "Vòng quay mặt trời",
-   "sheet": "a",
-   "cell": 5,
+   "id": "sun-wheel",
+   "name": "Vòng quay Sun Wheel",
+   "sheet": "s2",
+   "cell": 2,
    "row": "back",
    "pos": 5,
    "h": 44,
@@ -64,7 +72,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 2,
    "h": 18,
    "w": 26
   },
@@ -84,19 +92,19 @@
    "sheet": "b",
    "cell": 8,
    "row": "front",
-   "pos": 4,
+   "pos": 7,
    "h": 20,
    "w": 16
   },
   {
-   "id": "cau-day-vang",
-   "name": "Cầu dây văng",
-   "sheet": "a",
-   "cell": 4,
+   "id": "cau-tran-thi-ly",
+   "name": "Cầu Trần Thị Lý",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 4,
-   "h": 22,
-   "w": 32
+   "h": 30,
+   "w": 30
   },
   {
    "id": "van-luot-song",
@@ -104,7 +112,7 @@
    "sheet": "c",
    "cell": 2,
    "row": "front",
-   "pos": 7,
+   "pos": 4,
    "h": 16,
    "w": 12
   },
@@ -119,22 +127,22 @@
    "w": 22
   },
   {
-   "id": "che-xoa-xoa",
-   "name": "Chè xoa xoa",
-   "sheet": "b",
-   "cell": 7,
+   "id": "thanh-dien-hai",
+   "name": "Thành Điện Hải",
+   "sheet": "s3",
+   "cell": 1,
    "row": "front",
    "pos": 3,
-   "h": 12,
-   "w": 16
+   "h": 20,
+   "w": 26
   },
   {
-   "id": "thap-kinh",
-   "name": "Tòa tháp kính",
-   "sheet": "a",
-   "cell": 3,
+   "id": "trung-tam-hanh-chinh",
+   "name": "Trung tâm Hành chính Đà Nẵng",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
-   "pos": 3,
+   "pos": 11,
    "h": 46,
    "w": 18
   },
@@ -159,14 +167,14 @@
    "w": 30
   },
   {
-   "id": "bun-cha-ca",
-   "name": "Bún chả cá",
-   "sheet": "b",
-   "cell": 6,
+   "id": "bao-tang-cham",
+   "name": "Bảo tàng Điêu khắc Chăm",
+   "sheet": "s3",
+   "cell": 0,
    "row": "front",
-   "pos": 2,
-   "h": 14,
-   "w": 20
+   "pos": 6,
+   "h": 22,
+   "w": 30
   },
   {
    "id": "cau-vang",
@@ -234,29 +242,29 @@
    "sheet": "b",
    "cell": 2,
    "row": "back",
-   "pos": 11,
+   "pos": 3,
    "h": 26,
    "w": 32
   },
   {
-   "id": "banh-trang-cuon",
-   "name": "Bánh tráng cuốn thịt heo",
-   "sheet": "b",
-   "cell": 4,
+   "id": "cho-han",
+   "name": "Chợ Hàn",
+   "sheet": "s3",
+   "cell": 2,
    "row": "front",
-   "pos": 0,
-   "h": 12,
-   "w": 20
+   "pos": 11,
+   "h": 24,
+   "w": 28
   },
   {
-   "id": "ba-na",
+   "id": "lang-phap-ba-na",
    "name": "Làng Pháp Bà Nà",
-   "sheet": "a",
-   "cell": 0,
+   "sheet": "s2",
+   "cell": 3,
    "row": "back",
    "pos": 2,
    "h": 32,
-   "w": 26
+   "w": 30
   },
   {
    "id": "tau-hoa",
@@ -264,7 +272,7 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 0,
    "h": 16,
    "w": 26
   },
