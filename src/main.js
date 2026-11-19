@@ -29,10 +29,13 @@ if (!app.requestSingleInstanceLock()) {
   app.quit();
 }
 // Hồ sơ chuyển vùng (roaming): cache của Chromium không nên đi theo %APPDATA% giữa các máy
-app.setPath('sessionData', path.join(app.getPath('localAppData') || app.getPath('temp'), 'Lang Go'));
+try {
+  const local = process.env.LOCALAPPDATA || app.getPath('temp');
+  app.setPath('sessionData', path.join(local, 'Lang Go'));
+} catch (err) { console.error(err); }
 
 // ---- cài đặt nhỏ của main (vị trí làng, chống lộ khi chia sẻ màn hình) ----
-let settings = { pos: null, protect: true, mute: false };
+let settings = { pos: null, protect: false };
 try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile(), 'utf8')) }; } catch {}
 let settingsTimer = null;
 function saveSettings() {
@@ -56,7 +59,7 @@ function clampBounds(b) {
 function placeWindow(corner) {
   const { width, height } = winSize();
   fullPos = null;
-  if (!corner && settings.pos) {
+  if (!corner && settings.pos && Number.isFinite(settings.pos.x) && Number.isFinite(settings.pos.y)) {
     win.setBounds(clampBounds({ ...settings.pos, width, height }));
     return;
   }
@@ -118,7 +121,7 @@ function createWindow() {
   win.setAlwaysOnTop(true, 'screen-saver');
   win.setVisibleOnAllWorkspaces(true);
   // Không lộ làng khi chia sẻ màn hình / ghi hình (tắt được ở menu khay cho người muốn quay clip)
-  win.setContentProtection(settings.protect !== false);
+  win.setContentProtection(settings.protect === true);
   // Vùng trong suốt cho chuột đi xuyên qua; renderer bật lại khi rê vào làng
   win.setIgnoreMouseEvents(true, { forward: true });
   // Kéo thả file vào làng / link lạ không được đổi trang hay mở cửa sổ mới
@@ -130,17 +133,17 @@ function createWindow() {
 
 // ---- bộ đếm phím ----
 // Đếm lúc NHẢ phím (keyup): giữ phím không bị lặp tự động; vẫn không đọc mã phím.
-// Bộ gõ tiếng Việt (Unikey / EVKey) bỏ dấu bằng cách gửi thêm Backspace + ký tự giả trong vài mili giây:
-// các lần nhả cách nhau < 8 ms coi là cùng một phím người thật gõ (không ai gõ quá 120 phím / giây).
-const MIN_GAP_MS = 8;
-let lastUp = 0;
+// Bộ gõ tiếng Việt (Unikey / EVKey) bỏ dấu bằng cách bơm thêm Backspace + ký tự giả: phím bơm có nhấn → nhả gần như
+// 0 ms, phím người thật ≥ 30 ms. Nhả cách lần nhấn gần nhất < 8 ms thì không tính.
+const MIN_HOLD_MS = 8;
+const { performance } = require('perf_hooks');
+let lastDown = -1e9;
 function startKeyHook() {
   try {
     uIOhook = require('uiohook-napi').uIOhook;
+    uIOhook.on('keydown', () => { lastDown = performance.now(); });
     uIOhook.on('keyup', () => {
-      const t = Date.now();
-      if (t - lastUp < MIN_GAP_MS) return;
-      lastUp = t;
+      if (performance.now() - lastDown < MIN_HOLD_MS) return;
       pendingKeys++;
     });
     uIOhook.start();
@@ -173,7 +176,7 @@ function makeTrayIcon() {
 
 // Giới thiệu: phiên bản, tác giả, bản quyền, cam kết riêng tư
 function showAbout() {
-  dialog.showMessageBox({
+  dialog.showMessageBox(win, {
     type: 'info',
     title: 'Giới thiệu Làng Gõ',
     message: `Làng Gõ ${app.getVersion()}`,
@@ -200,7 +203,7 @@ function createTray() {
   tray.setContextMenu(
     Menu.buildFromTemplate([
       { label: 'Hiện / Thu nhỏ làng', click: toggleVillage },
-      { label: 'Ẩn hẳn (bấm biểu tượng này để hiện lại)', click: () => win.hide() },
+      { label: 'Ẩn hẳn (bấm biểu tượng này để hiện lại)', click: () => { setMini(true); win.hide(); } },
       { label: 'Tắt / bật tiếng', click: send('toggle-mute') },
       { label: 'Bộ sưu tập', click: () => { setMini(false); send('open-collection')(); } },
       { label: 'Xem thử các tỉnh', click: () => { setMini(false); send('open-preview')(); } },
@@ -213,9 +216,9 @@ function createTray() {
         click: (item) => app.setLoginItemSettings({ openAtLogin: item.checked }),
       },
       {
-        label: 'Ẩn làng khi chia sẻ màn hình',
+        label: 'Ẩn làng khi chia sẻ / chụp màn hình',
         type: 'checkbox',
-        checked: settings.protect !== false,
+        checked: settings.protect === true,
         click: (item) => { settings.protect = item.checked; saveSettings(); if (win) win.setContentProtection(item.checked); },
       },
       { label: 'Xây lại làng từ đầu', click: () => { setMini(false); send('reset-request')(); } },
@@ -231,7 +234,9 @@ function createTray() {
 // Đọc save: file hỏng thì đổi tên giữ lại rồi thử bản sao lưu; trả về {state, note} để renderer báo cho người dùng
 ipcMain.handle('load-state', () => {
   const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-  if (!fs.existsSync(saveFile())) return { state: null, note: 'missing' };
+  if (!fs.existsSync(saveFile())) { // file chính mất (OneDrive / diệt virus) mà còn .bak thì dùng .bak
+    try { return { state: read(bakFile()), note: 'bak' }; } catch { return { state: null, note: 'missing' }; }
+  }
   try {
     return { state: read(saveFile()), note: null };
   } catch (err) {
@@ -267,6 +272,11 @@ ipcMain.handle('save-state', (_e, state) => {
 });
 
 ipcMain.handle('hook-status', () => hookOk);
+
+// Save đọc được JSON nhưng nội dung không dùng được: đổi tên giữ lại trước khi renderer lưu làng mới đè lên
+ipcMain.handle('quarantine-save', () => {
+  try { if (fs.existsSync(saveFile())) fs.renameSync(saveFile(), saveFile().replace(/\.json$/, `.hong-${Date.now()}.json`)); return true; } catch (err) { console.error(err); return false; }
+});
 
 ipcMain.on('set-mouse', (_e, interactive) => {
   if (!win) return;
@@ -312,7 +322,7 @@ ipcMain.handle('save-passport', async (_e, dataUrl, kind) => {
   try { dir = app.getPath('pictures'); } catch { dir = app.getPath('home'); }
   let r;
   try {
-    r = await dialog.showSaveDialog({
+    r = await dialog.showSaveDialog(win, {
       title: kind === 'week' ? 'Lưu ảnh tổng kết tuần Làng Gõ' : 'Lưu ảnh hộ chiếu Làng Gõ',
       defaultPath: path.join(dir, `${kind === 'week' ? 'tong-ket-tuan' : 'ho-chieu'}-lang-go-${ymd}.png`),
       filters: [{ name: 'Ảnh PNG', extensions: ['png'] }],
