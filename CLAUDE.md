@@ -321,5 +321,9 @@ art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và bu
 
 ## Soát giao diện
 
+- ĐÓNG GÓI (`npm run dist:win`, ~10 phút vì nén tối đa): ra `dist/Lang-Go-<ver>-cai-dat.exe` (NSIS oneClick, cài theo
+  tài khoản, không cần quản trị, lối tắt Start menu + màn hình nền, giữ save khi gỡ) và `dist/Lang-Go-<ver>-win.zip`.
+  `electronLanguages` chỉ vi + en-US (bớt ~47 MB), loại prebuild uiohook của macOS / Linux. Phần lớn dung lượng là
+  Electron (exe 239 MB); bản thân game ~9 MB. Trang itch + ảnh: `docs/itch/`.
 - `.claude/launch.json` cấu hình "renderer" (python http.server cổng 8765, thư mục src/renderer) → mở
   `http://localhost:8765/index.html` trong trình duyệt của app; chạy thật: `npm start`.

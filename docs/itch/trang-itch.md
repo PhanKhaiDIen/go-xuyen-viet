@@ -12,7 +12,9 @@ Dán từng phần vào ô tương ứng khi tạo trang (Dashboard → Create n
 - **Kind of project:** Downloadable
 - **Release status:** In development
 - **Pricing:** No payments (hoặc "Donate" nếu muốn nhận ủng hộ)
-- **Uploads:** `Lang Go-0.2.0-win.zip`, đánh dấu **Windows**
+- **Uploads:** hai file, cùng đánh dấu **Windows**:
+  - `Lang-Go-0.2.0-cai-dat.exe` (121 MB) — đặt tên hiển thị "Bộ cài (khuyên dùng)"
+  - `Lang-Go-0.2.0-win.zip` (150 MB) — đặt tên hiển thị "Bản nén, không cần cài"
 - **Genre:** Simulation
 - **Tags:** idle, pixel-art, cozy, desktop, vietnam, typing, village, relaxing, collection
 - **App store links / Custom noun:** để trống
@@ -56,11 +58,12 @@ nên gõ tiếng Việt hay tiếng Anh đều công bằng.
 
 **Cài đặt**
 
-1. Tải file zip, giải nén vào một thư mục cố định (ví dụ `Tài liệu\Lang Go`). Đừng chạy thẳng trong file zip.
-2. Chạy `Lang Go.exe`.
-3. Windows có thể hiện cảnh báo SmartScreen vì ứng dụng chưa được ký số (bản demo cá nhân): bấm **Thông tin thêm →
+1. Tải **Bộ cài**, chạy file: làng tự cài cho tài khoản của bạn (không cần quyền Quản trị), có lối tắt Start menu và
+   màn hình nền, gỡ được trong Cài đặt → Ứng dụng. (Hoặc tải bản nén, giải nén vào một thư mục cố định rồi chạy
+   `Lang Go.exe`.)
+2. Windows có thể hiện cảnh báo SmartScreen vì ứng dụng chưa được ký số (bản demo cá nhân): bấm **Thông tin thêm →
    Vẫn chạy** (bản tiếng Anh: **More info → Run anyway**).
-4. Chọn quê của bạn và bắt đầu gõ. Lần đầu chạy, làng tự bật "Khởi động cùng Windows"; muốn tắt thì chuột phải biểu
+3. Chọn quê của bạn và bắt đầu gõ. Lần đầu chạy, làng tự bật "Khởi động cùng Windows"; muốn tắt thì chuột phải biểu
    tượng ngôi nhà cạnh đồng hồ (hoặc trong mũi tên ^) và bỏ chọn.
 
 Mẹo: trước khi trình chiếu hoặc chơi game toàn màn hình, bấm nút thu nhỏ trên thanh gỗ. Windows không cho đếm phím gõ
@@ -75,7 +78,7 @@ bình luận bên dưới:
 - Số phím làng đếm có khớp cảm giác không, nhất là khi gõ tiếng Việt.
 - Chỗ nào khó hiểu, chỗ nào bạn thích nhất.
 
-Đã biết, đang làm: bộ cài đặt có lối tắt Start menu, chế độ tiết kiệm pin, ô tìm tỉnh khi chọn quê.
+Đã biết, đang làm: chế độ tiết kiệm pin, ô tìm tỉnh khi chọn quê, chữ to hơn cho màn hình phóng to.
 
 ---
 
@@ -107,12 +110,13 @@ full release.
 ## Trước khi bấm Publish
 
 - [ ] Thử bản zip trên một máy khác (xem mục "Thử trên máy khác" bên dưới)
-- [ ] Quét zip trên virustotal.com, dán link kết quả vào cuối mô tả: "Kết quả quét virus: <link>"
+- [ ] Quét cả bộ cài và zip trên virustotal.com, dán link kết quả vào cuối mô tả: "Kết quả quét virus: <link>"
 - [ ] Xem trước trang (Preview), kiểm ảnh và chữ
 
 ## Thử trên máy khác (khoảng 1 giờ)
 
-1. Giải nén, chạy, chọn quê; xem cảnh báo SmartScreen / diệt virus có gì.
+1. Chạy bộ cài (và thử cả bản zip), chọn quê; xem cảnh báo SmartScreen / diệt virus có gì; kiểm lối tắt Start menu,
+   màn hình nền, và gỡ cài đặt trong Cài đặt → Ứng dụng.
 2. Gõ tiếng Việt bằng Unikey khoảng 5 phút (Telex, có dấu nhiều). Ghi số "phím hôm nay" trên làng trước và sau, so với
    số ký tự đã gõ (Word: Review → Word Count → Characters). Hai số nên gần nhau (lệch dưới 20 %).
 3. Bấm biển tên tỉnh → Hộ chiếu → Lưu ảnh; chuột phải ngôi nhà cạnh đồng hồ → Giới thiệu. Hộp thoại phải hiện lên trước.

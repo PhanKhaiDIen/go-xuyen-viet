@@ -11,15 +11,19 @@ dân làng lại gõ búa xây nhà. Xây xong một tỉnh thì cả làng lên
 
 ## Cài và chạy
 
-1. Giải nén file zip vào một thư mục cố định (ví dụ `Tài liệu\Lang Go`). Đừng chạy thẳng bên trong file zip, và đừng
-   để trong thư mục được OneDrive đồng bộ.
-2. Mở thư mục vừa giải nén, chạy `Lang Go.exe`.
-3. Windows SmartScreen có thể cảnh báo vì ứng dụng chưa được ký số: bấm **Thông tin thêm → Vẫn chạy**
+Có hai bản, chọn một:
+
+- **Bộ cài** `Lang-Go-<phiên bản>-cai-dat.exe` (khuyên dùng): chạy file, làng tự cài cho riêng tài khoản của bạn (không
+  cần quyền Quản trị), có lối tắt Start menu và màn hình nền, gỡ được trong Cài đặt → Ứng dụng.
+- **Bản nén** `Lang-Go-<phiên bản>-win.zip`: giải nén vào một thư mục cố định (ví dụ `Tài liệu\Lang Go`), đừng chạy thẳng
+  bên trong file zip và đừng để trong thư mục được OneDrive đồng bộ, rồi chạy `Lang Go.exe`.
+
+1. Windows SmartScreen có thể cảnh báo vì ứng dụng chưa được ký số: bấm **Thông tin thêm → Vẫn chạy**
    (bản tiếng Anh: **More info → Run anyway**).
-4. Chọn quê của bạn. Làng hiện ở góc phải dưới màn hình, ngay trên taskbar.
-5. Lần đầu chạy, làng tự bật **Khởi động cùng Windows** để tắt máy rồi mở lại vẫn còn. Không muốn thì chuột phải biểu
+2. Chọn quê của bạn. Làng hiện ở góc phải dưới màn hình, ngay trên taskbar.
+3. Lần đầu chạy, làng tự bật **Khởi động cùng Windows** để tắt máy rồi mở lại vẫn còn. Không muốn thì chuột phải biểu
    tượng ngôi nhà cạnh đồng hồ và bỏ chọn. Không thấy biểu tượng ngôi nhà: bấm mũi tên **^** cạnh đồng hồ.
-6. Muốn có lối tắt ngoài màn hình nền: chuột phải `Lang Go.exe` → **Gửi tới → Màn hình nền (tạo lối tắt)**.
+4. Dùng bản nén mà muốn có lối tắt ngoài màn hình nền: chuột phải `Lang Go.exe` → **Gửi tới → Màn hình nền (tạo lối tắt)**.
 
 ## Cách chơi
 
@@ -70,7 +74,7 @@ mạng. Tiến độ lưu trong máy, tại `%APPDATA%\Lang Go\lang-go-save.json
 ```bash
 npm install
 npm start           # chạy thử
-npm run dist:win    # đóng gói bản Windows (zip)
+npm run dist:win    # đóng gói bản Windows: bộ cài NSIS + zip (nén tối đa, mất ~10 phút)
 ```
 
 - `src/main.js`: cửa sổ trong suốt luôn nằm trên cùng, bộ đếm phím toàn hệ thống (`uiohook-napi`), khay hệ thống, lưu dữ liệu.
