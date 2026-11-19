@@ -2,7 +2,7 @@
 // Quyền riêng tư: ứng dụng CHỈ ĐẾM số lần nhấn phím. Không đọc mã phím,
 // không ghi lại nội dung bạn gõ, không gửi dữ liệu đi đâu cả.
 
-const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell, dialog, clipboard, ClipboardItem } = require('electron');
+const { app, BrowserWindow, Tray, Menu, ipcMain, screen, nativeImage, shell, dialog, clipboard, ClipboardItem, powerMonitor } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
@@ -18,24 +18,60 @@ let win = null;
 let tray = null;
 let pendingKeys = 0;
 let hookOk = false;
+let uIOhook = null;
 
 const saveFile = () => path.join(app.getPath('userData'), 'lang-go-save.json');
+const bakFile = () => saveFile().replace(/\.json$/, '.bak.json');
+const settingsFile = () => path.join(app.getPath('userData'), 'settings.json');
 
 // Chỉ cho chạy một bản duy nhất
 if (!app.requestSingleInstanceLock()) {
   app.quit();
 }
+// Hồ sơ chuyển vùng (roaming): cache của Chromium không nên đi theo %APPDATA% giữa các máy
+app.setPath('sessionData', path.join(app.getPath('localAppData') || app.getPath('temp'), 'Lang Go'));
+
+// ---- cài đặt nhỏ của main (vị trí làng, chống lộ khi chia sẻ màn hình) ----
+let settings = { pos: null, protect: true, mute: false };
+try { settings = { ...settings, ...JSON.parse(fs.readFileSync(settingsFile(), 'utf8')) }; } catch {}
+let settingsTimer = null;
+function saveSettings() {
+  clearTimeout(settingsTimer);
+  settingsTimer = setTimeout(() => {
+    try { fs.writeFileSync(settingsFile(), JSON.stringify(settings)); } catch {}
+  }, 500);
+}
 
 const winSize = () => (mini ? { width: MINI, height: MINI } : { width: WIN_W, height: WIN_H });
 
-function placeWindow() {
-  const { workArea } = screen.getPrimaryDisplay();
+// Kẹp khung cửa sổ vào vùng làm việc của màn hình gần nhất (không để làng rơi ra ngoài màn / màn đã rút)
+function clampBounds(b) {
+  const d = screen.getDisplayMatching(b) || screen.getPrimaryDisplay();
+  const wa = d.workArea;
+  const x = Math.min(Math.max(b.x, wa.x), wa.x + wa.width - b.width);
+  const y = Math.min(Math.max(b.y, wa.y), wa.y + wa.height - b.height);
+  return { x, y, width: b.width, height: b.height };
+}
+
+function placeWindow(corner) {
   const { width, height } = winSize();
   fullPos = null;
-  // Góc phải dưới, nằm ngay trên thanh taskbar
+  if (!corner && settings.pos) {
+    win.setBounds(clampBounds({ ...settings.pos, width, height }));
+    return;
+  }
+  // Góc phải dưới, nằm ngay trên thanh taskbar của màn hình chính
+  const { workArea } = screen.getPrimaryDisplay();
   const x = workArea.x + workArea.width - width - 12;
   const y = workArea.y + workArea.height - height;
   win.setBounds({ x, y, width, height });
+  settings.pos = { x, y };
+  saveSettings();
+}
+// Màn hình đổi (rút / cắm, đổi DPI): giữ chỗ cũ nếu còn nhìn thấy, chỉ kẹp vào màn gần nhất
+function onDisplayChanged() {
+  if (!win || win.isDestroyed()) return;
+  win.setBounds(clampBounds(win.getBounds()));
 }
 
 // Đổi giữa làng đầy đủ và nút thu nhỏ, giữ nguyên góc phải dưới (chỗ người dùng đã kéo làng tới).
@@ -50,7 +86,7 @@ function setMini(on) {
     const { width, height } = winSize();
     const pos = !on && fullPos ? fullPos : { x: right - width, y: bottom - height };
     fullPos = on ? fullPos : null;
-    win.setBounds({ ...pos, width, height });
+    win.setBounds(clampBounds({ ...pos, width, height }));
     win.setIgnoreMouseEvents(true, { forward: true }); // renderer bật lại khi rê chuột vào nút / làng
   }
   win.show();
@@ -66,7 +102,8 @@ function createWindow() {
     resizable: false,
     skipTaskbar: true,
     hasShadow: false,
-    focusable: true,
+    // KHÔNG nhận focus: bấm vào làng thì chữ gõ tiếp vẫn vào Word / Outlook đang mở
+    focusable: false,
     alwaysOnTop: true,
     backgroundColor: '#00000000',
     webPreferences: {
@@ -75,21 +112,35 @@ function createWindow() {
       nodeIntegration: false,
       sandbox: true,
       backgroundThrottling: false,
+      spellcheck: false, // không tải từ điển từ mạng
     },
   });
   win.setAlwaysOnTop(true, 'screen-saver');
   win.setVisibleOnAllWorkspaces(true);
+  // Không lộ làng khi chia sẻ màn hình / ghi hình (tắt được ở menu khay cho người muốn quay clip)
+  win.setContentProtection(settings.protect !== false);
   // Vùng trong suốt cho chuột đi xuyên qua; renderer bật lại khi rê vào làng
   win.setIgnoreMouseEvents(true, { forward: true });
+  // Kéo thả file vào làng / link lạ không được đổi trang hay mở cửa sổ mới
+  win.webContents.on('will-navigate', (e) => e.preventDefault());
+  win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   placeWindow();
   win.loadFile(path.join(__dirname, 'renderer', 'index.html'));
 }
 
+// ---- bộ đếm phím ----
+// Đếm lúc NHẢ phím (keyup): giữ phím không bị lặp tự động; vẫn không đọc mã phím.
+// Bộ gõ tiếng Việt (Unikey / EVKey) bỏ dấu bằng cách gửi thêm Backspace + ký tự giả trong vài mili giây:
+// các lần nhả cách nhau < 8 ms coi là cùng một phím người thật gõ (không ai gõ quá 120 phím / giây).
+const MIN_GAP_MS = 8;
+let lastUp = 0;
 function startKeyHook() {
   try {
-    const { uIOhook } = require('uiohook-napi');
-    uIOhook.on('keydown', () => {
-      // Cố ý không đọc e.keycode: chỉ đếm số lần nhấn
+    uIOhook = require('uiohook-napi').uIOhook;
+    uIOhook.on('keyup', () => {
+      const t = Date.now();
+      if (t - lastUp < MIN_GAP_MS) return;
+      lastUp = t;
       pendingKeys++;
     });
     uIOhook.start();
@@ -105,6 +156,13 @@ function startKeyHook() {
       pendingKeys = 0;
     }
   }, 50);
+}
+// Windows có thể gỡ hook bàn phím sau khi máy ngủ / mở khoá → gắn lại
+function restartKeyHook() {
+  if (!uIOhook) return;
+  try { uIOhook.stop(); } catch {}
+  try { uIOhook.start(); hookOk = true; } catch (err) { console.error(err); hookOk = false; }
+  if (win && !win.isDestroyed()) win.webContents.send('hook', hookOk);
 }
 
 function makeTrayIcon() {
@@ -127,6 +185,7 @@ function showAbout() {
       'Được tải và dùng miễn phí cho mục đích cá nhân. Không được sao chép, sửa đổi hay phát hành lại khi chưa có sự đồng ý của tác giả.',
       '',
       'Quyền riêng tư: Làng Gõ chỉ ĐẾM số lần nhấn phím, không đọc phím nào được bấm, không lưu nội dung bạn gõ và không gửi dữ liệu đi đâu. Tiến độ lưu trong máy bạn.',
+      'Lưu ý: Windows không cho đếm phím gõ vào cửa sổ đang chạy quyền Quản trị (Run as administrator).',
       '',
       'Phông chữ Tiny5 (SIL Open Font License).',
     ].join('\n'),
@@ -142,9 +201,10 @@ function createTray() {
     Menu.buildFromTemplate([
       { label: 'Hiện / Thu nhỏ làng', click: toggleVillage },
       { label: 'Ẩn hẳn (bấm biểu tượng này để hiện lại)', click: () => win.hide() },
+      { label: 'Tắt / bật tiếng', click: send('toggle-mute') },
       { label: 'Bộ sưu tập', click: () => { setMini(false); send('open-collection')(); } },
       { label: 'Xem thử các tỉnh', click: () => { setMini(false); send('open-preview')(); } },
-      { label: 'Đưa làng về góc phải', click: placeWindow },
+      { label: 'Đưa làng về góc phải', click: () => placeWindow(true) },
       { type: 'separator' },
       {
         label: 'Khởi động cùng Windows',
@@ -152,7 +212,13 @@ function createTray() {
         checked: app.getLoginItemSettings().openAtLogin,
         click: (item) => app.setLoginItemSettings({ openAtLogin: item.checked }),
       },
-      { label: 'Xây lại làng từ đầu', click: send('reset-request') },
+      {
+        label: 'Ẩn làng khi chia sẻ màn hình',
+        type: 'checkbox',
+        checked: settings.protect !== false,
+        click: (item) => { settings.protect = item.checked; saveSettings(); if (win) win.setContentProtection(item.checked); },
+      },
+      { label: 'Xây lại làng từ đầu', click: () => { setMini(false); send('reset-request')(); } },
       { type: 'separator' },
       { label: 'Giới thiệu Làng Gõ', click: showAbout },
       { label: 'Thoát', click: () => app.quit() },
@@ -162,19 +228,37 @@ function createTray() {
 }
 
 // ---- IPC ----
+// Đọc save: file hỏng thì đổi tên giữ lại rồi thử bản sao lưu; trả về {state, note} để renderer báo cho người dùng
 ipcMain.handle('load-state', () => {
+  const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+  if (!fs.existsSync(saveFile())) return { state: null, note: 'missing' };
   try {
-    return JSON.parse(fs.readFileSync(saveFile(), 'utf8'));
-  } catch {
-    return null;
+    return { state: read(saveFile()), note: null };
+  } catch (err) {
+    console.error('Save hỏng:', err);
+    try { fs.renameSync(saveFile(), saveFile().replace(/\.json$/, `.hong-${Date.now()}.json`)); } catch {}
+    try {
+      return { state: read(bakFile()), note: 'bak' };
+    } catch {
+      return { state: null, note: 'corrupt' };
+    }
   }
 });
 
+// Ghi save: ghi file tạm + fsync, giữ bản cũ làm .bak rồi mới đổi tên (mất điện giữa chừng vẫn còn một bản lành)
 ipcMain.handle('save-state', (_e, state) => {
   try {
     const tmp = saveFile() + '.tmp';
-    fs.writeFileSync(tmp, JSON.stringify(state));
+    const fd = fs.openSync(tmp, 'w');
+    try {
+      fs.writeSync(fd, JSON.stringify(state));
+      fs.fsyncSync(fd);
+    } finally {
+      fs.closeSync(fd);
+    }
+    if (fs.existsSync(saveFile())) fs.copyFileSync(saveFile(), bakFile());
     fs.renameSync(tmp, saveFile());
+    if (flushResolve) flushResolve();
     return true;
   } catch (err) {
     console.error(err);
@@ -196,18 +280,19 @@ ipcMain.on('show-window', () => setMini(false));
 
 // Bấm công trình / món ăn → mở bài Wikipedia tiếng Việt trong trình duyệt mặc định.
 // Chỉ nhận TÊN BÀI rồi tự dựng URL vi.wikipedia.org, không mở link tuỳ ý từ renderer.
-ipcMain.on('open-wiki', (_e, title) => {
-  if (typeof title !== 'string' || !title || title.length > 200) return;
-  shell.openExternal('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_')));
+// Trả về false khi trình duyệt bị chặn (policy công ty) để renderer báo.
+ipcMain.handle('open-wiki', async (_e, title) => {
+  if (typeof title !== 'string' || !title || title.length > 200) return false;
+  try { await shell.openExternal('https://vi.wikipedia.org/wiki/' + encodeURIComponent(title.replace(/ /g, '_'))); return true; } catch (err) { console.error(err); return false; }
 });
 
 // Bấm công trình đã xây → mở trình duyệt mặc định ở tab Hình ảnh của Google.
 // Chỉ nhận chuỗi tên (không nhận URL) để renderer không mở được địa chỉ tuỳ ý.
-ipcMain.on('search-images', (_e, query) => {
-  if (typeof query !== 'string') return;
+ipcMain.handle('search-images', async (_e, query) => {
+  if (typeof query !== 'string') return false;
   const q = query.replace(/\s+/g, ' ').trim().slice(0, 120);
-  if (!q) return;
-  shell.openExternal('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q));
+  if (!q) return false;
+  try { await shell.openExternal('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q)); return true; } catch (err) { console.error(err); return false; }
 });
 
 // Hộ chiếu: renderer vẽ ảnh PNG rồi gửi sang để LƯU ra file người dùng chọn hoặc CHÉP vào clipboard.
@@ -217,16 +302,25 @@ const pngOf = (dataUrl) => {
   const img = nativeImage.createFromDataURL(dataUrl);
   return img.isEmpty() ? null : img;
 };
+// Trả về: đường dẫn (đã lưu) · null (người dùng huỷ) · {error} (không ghi được: ổ đầy, thư mục bị chặn)
 ipcMain.handle('save-passport', async (_e, dataUrl, kind) => {
   const img = pngOf(dataUrl);
-  if (!img || !win) return null;
+  if (!img || !win) return { error: 'Ảnh không hợp lệ' };
   const d = new Date();
   const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
-  const r = await dialog.showSaveDialog(win, {
-    title: kind === 'week' ? 'Lưu ảnh tổng kết tuần Làng Gõ' : 'Lưu ảnh hộ chiếu Làng Gõ',
-    defaultPath: path.join(app.getPath('pictures'), `${kind === 'week' ? 'tong-ket-tuan' : 'ho-chieu'}-lang-go-${ymd}.png`),
-    filters: [{ name: 'Ảnh PNG', extensions: ['png'] }],
-  });
+  let dir;
+  try { dir = app.getPath('pictures'); } catch { dir = app.getPath('home'); }
+  let r;
+  try {
+    r = await dialog.showSaveDialog({
+      title: kind === 'week' ? 'Lưu ảnh tổng kết tuần Làng Gõ' : 'Lưu ảnh hộ chiếu Làng Gõ',
+      defaultPath: path.join(dir, `${kind === 'week' ? 'tong-ket-tuan' : 'ho-chieu'}-lang-go-${ymd}.png`),
+      filters: [{ name: 'Ảnh PNG', extensions: ['png'] }],
+    });
+  } catch (err) {
+    console.error(err);
+    return { error: 'Không mở được hộp thoại lưu' };
+  }
   if (r.canceled || !r.filePath) return null;
   try {
     fs.writeFileSync(r.filePath, img.toPNG());
@@ -234,7 +328,7 @@ ipcMain.handle('save-passport', async (_e, dataUrl, kind) => {
     return r.filePath;
   } catch (err) {
     console.error(err);
-    return null;
+    return { error: 'Không ghi được vào thư mục này (bị chặn hoặc ổ đĩa đầy), thử chọn thư mục khác' };
   }
 });
 ipcMain.handle('copy-passport', async (_e, dataUrl) => {
@@ -251,11 +345,13 @@ ipcMain.handle('copy-passport', async (_e, dataUrl) => {
   }
 });
 
-// Kéo làng sang trái/phải bằng tay cầm
+// Kéo làng bằng tay cầm; chỉ nhận số hợp lệ, kẹp trong màn hình, nhớ chỗ mới
 ipcMain.on('drag-by', (_e, dx, dy) => {
-  if (!win) return;
+  if (!win || !Number.isFinite(dx) || !Number.isFinite(dy)) return;
   const b = win.getBounds();
-  win.setBounds({ x: Math.round(b.x + dx), y: Math.round(b.y + dy), ...winSize() });
+  const nb = clampBounds({ x: Math.round(b.x + Math.max(-300, Math.min(300, dx))), y: Math.round(b.y + Math.max(-300, Math.min(300, dy))), ...winSize() });
+  win.setBounds(nb);
+  if (!mini) { settings.pos = { x: nb.x, y: nb.y }; saveSettings(); }
 });
 
 app.whenReady().then(() => {
@@ -263,16 +359,30 @@ app.whenReady().then(() => {
   createWindow();
   createTray();
   startKeyHook();
-  screen.on('display-metrics-changed', placeWindow);
+  screen.on('display-metrics-changed', onDisplayChanged);
+  screen.on('display-removed', onDisplayChanged);
+  screen.on('display-added', onDisplayChanged);
+  powerMonitor.on('resume', restartKeyHook);
+  powerMonitor.on('unlock-screen', restartKeyHook);
 });
 
 // Mở lại Làng Gõ từ Start menu / shortcut khi đang chạy → hiện làng đầy đủ
 app.on('second-instance', () => setMini(false));
 
-app.on('before-quit', () => {
-  try {
-    require('uiohook-napi').uIOhook.stop();
-  } catch {}
+// Thoát: bảo renderer lưu lần cuối (tối đa 800 ms) rồi mới đóng, để không mất 10 giây phím cuối
+let flushed = false;
+let flushResolve = null;
+app.on('before-quit', (e) => {
+  if (flushed || !win || win.isDestroyed()) return;
+  e.preventDefault();
+  flushed = true;
+  const done = new Promise((res) => { flushResolve = res; setTimeout(res, 800); });
+  try { win.webContents.send('flush'); } catch {}
+  done.then(() => {
+    flushResolve = null;
+    try { uIOhook && uIOhook.stop(); } catch {}
+    app.quit();
+  });
 });
 
 app.on('window-all-closed', () => app.quit());
