@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go tuyen-quang s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "885d3c4488711d425aa8a9599fa70c13eb9556d70d6fea646bbfa3dd25f6bdf0",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "e8ac11b0b96e02d1f916aee2a1243b173b16834431e5793018b2b942ceae7976",
+      "bytes": 288252
+    },
+    {
+      "sha256": "46d38c42bf0a67110931ae9966b0eabb2d7ecb2a98acaf5219583819427ade3a",
+      "bytes": 71743
+    },
+    {
+      "sha256": "77735e048e272e13ea014e57971060bc8d1ccbd613496859ac5aaa4d98d1d62c",
+      "bytes": 211935
+    },
+    {
+      "sha256": "c951eb85c2452a6000665d6f1f17cc150ace0f9296a2e5adcfa517730e2d9958",
+      "bytes": 287332
+    }
+  ],
+  "startedAt": "2026-11-18T14:46:32.861664+00:00",
+  "wallMs": 75140,
+  "threadId": "01a1ef1f-ad85-74a2-a9dc-f237b8b3f0fa",
+  "source": "CODEX_HOME/generated_images/01a1ef1f-ad85-74a2-a9dc-f237b8b3f0fa/exec-a31b0ebe-ec10-4417-b521-8eb6434b1bb1.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "3e5134bf73fec051eae7ef456670088b7f4b0be360a3c994e3ca01a7baf28e67",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

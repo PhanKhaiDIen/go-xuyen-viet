@@ -24,6 +24,14 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -108,23 +116,23 @@
    "w": 22
   },
   {
-   "id": "xe-cho-gach",
-   "name": "Xe chở gạch",
-   "sheet": "p1",
-   "cell": 6,
+   "id": "cua-huu-thanh-long-ho",
+   "name": "Cửa Hữu thành Long Hồ",
+   "sheet": "s2",
+   "cell": 1,
    "row": "front",
    "pos": 3,
-   "h": 14,
-   "w": 24
+   "h": 24,
+   "w": 22
   },
   {
-   "id": "vuon-buoi",
-   "name": "Vườn bưởi Năm Roi",
-   "sheet": "p1",
-   "cell": 7,
+   "id": "that-phu-mieu",
+   "name": "Thất Phủ Miếu (chùa Ông)",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
-   "pos": 3,
-   "h": 22,
+   "pos": 0,
+   "h": 26,
    "w": 30
   },
   {
@@ -138,14 +146,14 @@
    "w": 16
   },
   {
-   "id": "ruong-khoai-lang",
-   "name": "Ruộng khoai lang Bình Tân",
-   "sheet": "p1",
-   "cell": 9,
+   "id": "tuong-dai-mau-than",
+   "name": "Tượng đài Chiến thắng Mậu Thân",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 2,
-   "h": 18,
-   "w": 30
+   "h": 46,
+   "w": 24
   },
   {
    "id": "chau-kieng-gom",
@@ -218,14 +226,14 @@
    "w": 20
   },
   {
-   "id": "vuon-chom-chom",
-   "name": "Vườn chôm chôm",
-   "sheet": "p1",
-   "cell": 14,
+   "id": "cu-lao-an-binh",
+   "name": "Cù lao An Bình",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 11,
    "h": 24,
-   "w": 26
+   "w": 30
   },
   {
    "id": "gach-phoi",
@@ -243,7 +251,7 @@
    "sheet": "p2",
    "cell": 0,
    "row": "back",
-   "pos": 0,
+   "pos": 3,
    "h": 20,
    "w": 28
   },
@@ -258,24 +266,24 @@
    "w": 16
   },
   {
-   "id": "ghe-cho-gom",
-   "name": "Ghe chở gốm",
-   "sheet": "p2",
-   "cell": 2,
+   "id": "cau-my-thuan-vl",
+   "name": "Cầu Mỹ Thuận",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 12,
-   "h": 14,
+   "h": 30,
    "w": 30
   },
   {
-   "id": "lo-gach-mang-thit",
+   "id": "lo-gom-mang-thit",
    "name": "Lò gạch gốm Mang Thít",
-   "sheet": "p2",
-   "cell": 3,
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 6,
    "h": 30,
-   "w": 32
+   "w": 30
   }
  ],
  "backdrop": [

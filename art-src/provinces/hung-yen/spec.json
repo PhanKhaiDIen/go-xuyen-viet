@@ -32,18 +32,26 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
-   "id": "chum-tuong",
-   "name": "Chum tương Bần",
-   "sheet": "c",
+   "id": "cong-lang-nom",
+   "name": "Cổng làng Nôm",
+   "sheet": "s3",
    "cell": 0,
    "row": "front",
    "pos": 5,
-   "h": 13,
-   "w": 22
+   "h": 24,
+   "w": 18
   },
   {
    "id": "den-da-hoa",
@@ -106,13 +114,13 @@
    "w": 26
   },
   {
-   "id": "cho-pho-hien",
-   "name": "Chợ Phố Hiến xưa",
-   "sheet": "a",
-   "cell": 8,
+   "id": "cho-nom",
+   "name": "Chợ Nôm",
+   "sheet": "s2",
+   "cell": 3,
    "row": "back",
    "pos": 8,
-   "h": 24,
+   "h": 22,
    "w": 30
   },
   {
@@ -131,7 +139,7 @@
    "sheet": "s1",
    "cell": 1,
    "row": "back",
-   "pos": 3,
+   "pos": 0,
    "h": 28,
    "w": 28
   },
@@ -166,14 +174,14 @@
    "w": 26
   },
   {
-   "id": "thuong-diem",
-   "name": "Thương điếm Hà Lan Phố Hiến",
-   "sheet": "a",
-   "cell": 2,
+   "id": "den-mau",
+   "name": "Đền Mẫu Hưng Yên",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 2,
    "h": 30,
-   "w": 26
+   "w": 30
   },
   {
    "id": "quat-van-giang",
@@ -246,14 +254,14 @@
    "w": 26
   },
   {
-   "id": "ecopark",
-   "name": "Tòa nhà Ecopark",
-   "sheet": "a",
+   "id": "sol-forest",
+   "name": "Tháp xanh Sol Forest Ecopark",
+   "sheet": "s2",
    "cell": 0,
    "row": "back",
-   "pos": 0,
-   "h": 40,
-   "w": 24
+   "pos": 3,
+   "h": 46,
+   "w": 26
   },
   {
    "id": "thuyen-nhan",
@@ -266,14 +274,14 @@
    "w": 26
   },
   {
-   "id": "nha-co-nom",
-   "name": "Nhà cổ làng Nôm",
-   "sheet": "b",
-   "cell": 3,
+   "id": "cau-da-nom",
+   "name": "Cầu đá làng Nôm",
+   "sheet": "s2",
+   "cell": 2,
    "row": "back",
    "pos": 5,
-   "h": 26,
-   "w": 26
+   "h": 18,
+   "w": 30
   },
   {
    "id": "chua-chuong",

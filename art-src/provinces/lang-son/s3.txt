@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of LANG SON province (border trade city, Mau Son mountain, Ky Cung river, star anise, roast pork), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Dong Dang international railway station: a long cream-yellow French-colonial station building with a taller arched centre block, green-shuttered windows and a red flag on the roof (about as tall as wide).
+2. The landmark in attached image 3: Chi Lang pass: a narrow green valley with rice fields and a small village squeezed between steep dark jagged karst mountains rising on both sides (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the To Thi rock of Lang Son: a natural grey limestone pillar on a hilltop shaped like a standing woman holding a child, looking out over distant green fields, small bushes at its foot (about as tall as wide).
+4. The landmark in attached image 5: the Nhi Thanh grotto temple: a small ochre temple with red tiled roofs and colourful flags built against the dark mouth of a cave in a leafy limestone hill (about as tall as wide).

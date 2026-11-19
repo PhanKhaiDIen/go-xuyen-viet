@@ -31,86 +31,86 @@
    70,
    58
   ],
-  "hai-phong/phao-dai": [
+  "hai-phong/bao-tang-hai-phong": [
    354,
    0,
    76,
    54
   ],
-  "hai-phong/bao-dai": [
+  "hai-phong/phao-dai": [
    432,
    0,
+   76,
+   54
+  ],
+  "hai-phong/bao-dai": [
+   0,
+   92,
    76,
    52
   ],
   "hai-phong/cau-binh": [
-   0,
+   78,
    92,
    76,
    52
   ],
-  "hai-phong/xi-mang": [
-   78,
-   92,
-   66,
-   52
-  ],
   "hai-phong/bg-lan-ha": [
-   146,
+   156,
    92,
    126,
    52
   ],
   "hai-phong/nha-hat": [
-   274,
+   284,
    92,
    80,
    50
   ],
   "hai-phong/pho-phap": [
-   356,
+   366,
    92,
    40,
    48
   ],
-  "hai-phong/tau-container": [
-   398,
-   92,
-   80,
-   46
-  ],
   "hai-phong/nha-tho": [
-   0,
-   146,
+   408,
+   92,
    60,
    46
   ],
   "hai-phong/phuong": [
-   62,
+   0,
    146,
    70,
    46
   ],
   "hai-phong/choi-cuu-ho": [
-   134,
+   72,
    146,
    30,
    44
   ],
+  "hai-phong/hai-dang-long-chau": [
+   104,
+   146,
+   56,
+   44
+  ],
   "hai-phong/bg-doi-do-son": [
-   166,
+   162,
    146,
    110,
    42
   ],
   "hai-phong/bg-can-cau-xa": [
-   278,
+   274,
    146,
    100,
    40
   ],
   "hai-phong/bg-hang-phuong": [
-   380,
+   376,
    146,
    104,
    40
@@ -157,51 +157,51 @@
    90,
    32
   ],
-  "hai-phong/quan-oc": [
-   92,
-   234,
-   52,
-   30
-  ],
   "hai-phong/ben-tau": [
-   146,
+   92,
    234,
    80,
    30
   ],
   "hai-phong/banh-mi-que": [
-   228,
+   174,
    234,
    42,
    30
   ],
   "hai-phong/hai-san-kho": [
-   272,
+   218,
    234,
    42,
    30
   ],
   "hai-phong/xich-lo": [
-   316,
+   262,
    234,
    42,
    28
   ],
+  "hai-phong/dinh-hang-kenh": [
+   306,
+   234,
+   76,
+   28
+  ],
   "hai-phong/long-be": [
-   360,
+   384,
    234,
    46,
    24
   ],
   "hai-phong/thuyen-thung": [
-   408,
+   432,
    234,
    38,
    20
   ],
   "hai-phong/bg-bien": [
-   448,
-   234,
+   0,
+   268,
    60,
    20
   ]
@@ -223,11 +223,11 @@
    "key": "hai-phong/thuyen-thung",
    "name": "Thuyền thúng",
    "row": "front",
-   "pos": 6
+   "pos": 10
   },
   {
-   "key": "hai-phong/tau-container",
-   "name": "Tàu container",
+   "key": "hai-phong/bao-tang-hai-phong",
+   "name": "Bảo tàng Hải Phòng",
    "row": "back",
    "pos": 7
   },
@@ -256,8 +256,8 @@
    "pos": 8
   },
   {
-   "key": "hai-phong/quan-oc",
-   "name": "Quán ốc",
+   "key": "hai-phong/dinh-hang-kenh",
+   "name": "Đình Hàng Kênh",
    "row": "front",
    "pos": 3
   },
@@ -271,7 +271,7 @@
    "key": "hai-phong/choi-cuu-ho",
    "name": "Chòi cứu hộ",
    "row": "front",
-   "pos": 10
+   "pos": 1
   },
   {
    "key": "hai-phong/ben-tau",
@@ -307,7 +307,7 @@
    "key": "hai-phong/banh-mi-que",
    "name": "Xe bánh mì que",
    "row": "front",
-   "pos": 1
+   "pos": 6
   },
   {
    "key": "hai-phong/ga",
@@ -322,8 +322,8 @@
    "pos": 8
   },
   {
-   "key": "hai-phong/xi-mang",
-   "name": "Nhà máy xi măng cũ",
+   "key": "hai-phong/hai-dang-long-chau",
+   "name": "Hải đăng Long Châu",
    "row": "back",
    "pos": 11
   },

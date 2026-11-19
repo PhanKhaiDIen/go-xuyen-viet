@@ -7,13 +7,13 @@
    80,
    66
   ],
-  "cao-bang/lang-huong": [
+  "cao-bang/nguom-ngao": [
    82,
    0,
    76,
-   52
+   50
   ],
-  "cao-bang/lo-vit-quay": [
+  "cao-bang/khau-coc-cha": [
    160,
    0,
    70,
@@ -43,181 +43,181 @@
    126,
    48
   ],
-  "cao-bang/cay-gao": [
-   128,
-   68,
-   66,
-   46
-  ],
   "cao-bang/chua-truc-lam-ban-gioc": [
-   196,
+   128,
    68,
    80,
    44
   ],
+  "cao-bang/thang-hen": [
+   210,
+   68,
+   76,
+   44
+  ],
+  "cao-bang/pac-bo": [
+   288,
+   68,
+   76,
+   44
+  ],
   "cao-bang/nha-dat-nung": [
-   278,
+   366,
    68,
    76,
    44
   ],
   "cao-bang/nha-xay-lua": [
-   356,
+   444,
    68,
    66,
    42
   ],
   "cao-bang/dan-truc": [
-   424,
-   68,
+   0,
+   118,
    76,
    40
   ],
-  "cao-bang/cho-phien-cb": [
-   0,
+  "cao-bang/kim-dong": [
+   78,
    118,
-   80,
+   68,
    40
   ],
+  "cao-bang/khuoi-ky": [
+   148,
+   118,
+   76,
+   40
+  ],
+  "cao-bang/quay-son": [
+   226,
+   118,
+   74,
+   36
+  ],
+  "cao-bang/vinh-quy": [
+   302,
+   118,
+   76,
+   34
+  ],
   "cao-bang/dan-tinh": [
-   82,
+   380,
    118,
    16,
    32
   ],
   "cao-bang/cau-da": [
-   100,
+   398,
    118,
    80,
    32
   ],
   "cao-bang/bg-thac-xa": [
-   182,
-   118,
+   0,
+   160,
    100,
    30
   ],
-  "cao-bang/ap-chao": [
-   284,
-   118,
-   34,
-   28
-  ],
-  "cao-bang/banh-cuon-trung": [
-   320,
-   118,
-   42,
-   28
-  ],
   "cao-bang/gui-hat-de": [
-   364,
-   118,
+   102,
+   160,
    32,
    28
   ],
-  "cao-bang/vit-quay": [
-   398,
-   118,
-   24,
-   28
-  ],
   "cao-bang/hat-de": [
-   424,
-   118,
+   136,
+   160,
    42,
    28
   ],
   "cao-bang/bg-thung-lung": [
-   0,
+   180,
    160,
    90,
    28
   ],
   "cao-bang/bg-may-cb": [
-   92,
+   272,
    160,
    78,
    28
   ],
   "cao-bang/bg-bien-gioi": [
-   172,
+   352,
    160,
    110,
    28
   ],
   "cao-bang/cuoc-xeng": [
-   284,
+   464,
    160,
    46,
    26
   ],
   "cao-bang/bg-rung-truc-xa": [
-   332,
-   160,
+   0,
+   192,
    90,
    26
   ],
   "cao-bang/bg-ban-tay": [
-   0,
-   190,
+   92,
+   192,
    90,
    26
   ],
   "cao-bang/rao-truc": [
-   92,
-   190,
+   184,
+   192,
    56,
    24
   ],
-  "cao-bang/be-tre": [
-   150,
-   190,
-   60,
-   24
-  ],
   "cao-bang/bep-cui": [
-   212,
-   190,
+   242,
+   192,
    30,
    24
   ],
   "cao-bang/bg-song-quay-son": [
-   244,
-   190,
+   274,
+   192,
    88,
    24
   ],
   "cao-bang/bg-canh-dong": [
-   334,
-   190,
+   364,
+   192,
    92,
    24
   ],
   "cao-bang/cot-moc-da": [
-   428,
-   190,
+   458,
+   192,
    38,
    20
   ],
   "cao-bang/long-ga": [
-   468,
-   190,
+   0,
+   220,
    26,
    20
   ]
  },
  "buildings": [
   {
-   "key": "cao-bang/ap-chao",
-   "name": "Bánh áp chao",
-   "row": "front",
-   "pos": 5
+   "key": "cao-bang/vinh-quy",
+   "name": "Đồi cỏ Vinh Quý",
+   "row": "back",
+   "pos": 11
   },
   {
    "key": "cao-bang/dan-truc",
    "name": "Xưởng đan trúc",
-   "row": "back",
-   "pos": 5
+   "row": "front",
+   "pos": 3
   },
   {
    "key": "cao-bang/rao-truc",
@@ -240,14 +240,14 @@
   {
    "key": "cao-bang/cau-da",
    "name": "Cầu đá suối",
-   "row": "back",
-   "pos": 4
+   "row": "front",
+   "pos": 9
   },
   {
    "key": "cao-bang/cot-moc-da",
    "name": "Đá hộc ven suối",
    "row": "front",
-   "pos": 7
+   "pos": 10
   },
   {
    "key": "cao-bang/chua-truc-lam-ban-gioc",
@@ -256,38 +256,38 @@
    "pos": 8
   },
   {
-   "key": "cao-bang/banh-cuon-trung",
-   "name": "Bánh cuốn trứng",
-   "row": "front",
-   "pos": 3
+   "key": "cao-bang/thang-hen",
+   "name": "Hồ Thang Hen",
+   "row": "back",
+   "pos": 1
   },
   {
-   "key": "cao-bang/cho-phien-cb",
-   "name": "Chợ phiên",
+   "key": "cao-bang/nguom-ngao",
+   "name": "Động Ngườm Ngao",
    "row": "back",
-   "pos": 3
+   "pos": 9
   },
   {
    "key": "cao-bang/gui-hat-de",
    "name": "Gùi hạt dẻ",
    "row": "front",
-   "pos": 4
+   "pos": 2
   },
   {
    "key": "cao-bang/rung-truc",
    "name": "Rừng trúc",
    "row": "back",
-   "pos": 9
+   "pos": 3
   },
   {
-   "key": "cao-bang/vit-quay",
-   "name": "Vịt quay",
+   "key": "cao-bang/kim-dong",
+   "name": "Khu di tích Kim Đồng",
    "row": "front",
-   "pos": 2
+   "pos": 4
   },
   {
-   "key": "cao-bang/lang-huong",
-   "name": "Làng hương",
+   "key": "cao-bang/pac-bo",
+   "name": "Suối Lê-nin — Pác Bó",
    "row": "back",
    "pos": 2
   },
@@ -295,11 +295,11 @@
    "key": "cao-bang/long-ga",
    "name": "Lồng gà tre",
    "row": "front",
-   "pos": 9
+   "pos": 0
   },
   {
-   "key": "cao-bang/lo-vit-quay",
-   "name": "Lò vịt quay",
+   "key": "cao-bang/khau-coc-cha",
+   "name": "Đèo Khau Cốc Chà",
    "row": "back",
    "pos": 10
   },
@@ -313,31 +313,31 @@
    "key": "cao-bang/lo-ren",
    "name": "Lò rèn Phúc Sen",
    "row": "back",
-   "pos": 1
+   "pos": 5
   },
   {
    "key": "cao-bang/cuoc-xeng",
    "name": "Nông cụ rèn",
    "row": "front",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "cao-bang/nha-xay-lua",
    "name": "Nhà xay lúa",
-   "row": "back",
-   "pos": 11
+   "row": "front",
+   "pos": 5
   },
   {
-   "key": "cao-bang/be-tre",
-   "name": "Bè tre",
-   "row": "front",
+   "key": "cao-bang/quay-son",
+   "name": "Sông Quây Sơn",
+   "row": "back",
    "pos": 0
   },
   {
    "key": "cao-bang/nha-dat-nung",
    "name": "Nhà đất người Nùng",
    "row": "back",
-   "pos": 0
+   "pos": 4
   },
   {
    "key": "cao-bang/bep-cui",
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "cao-bang/cay-gao",
-   "name": "Cây gạo",
+   "key": "cao-bang/khuoi-ky",
+   "name": "Làng đá Khuổi Ky",
    "row": "back",
    "pos": 12
   },

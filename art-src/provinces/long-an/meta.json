@@ -13,189 +13,189 @@
    60,
    86
   ],
-  "long-an/cang-long-an": [
-   98,
-   0,
-   76,
-   74
-  ],
   "long-an/tram-bien-phong": [
-   176,
+   98,
    0,
    56,
    54
   ],
   "long-an/cong-giac-nguyen": [
-   234,
+   156,
    0,
    76,
    52
   ],
   "long-an/bg-cot-dien-xa": [
-   312,
+   234,
    0,
    100,
    52
   ],
   "long-an/chua-ton-thanh": [
-   414,
+   336,
    0,
    80,
    48
   ],
-  "long-an/cong-thuy-loi": [
+  "long-an/cot-co-cang-long-an": [
+   418,
    0,
-   94,
-   76,
+   56,
    48
   ],
-  "long-an/kho-lua": [
-   78,
-   94,
-   66,
-   46
-  ],
   "long-an/khu-cong-nghiep": [
-   146,
+   0,
    94,
    80,
    46
   ],
   "long-an/nha-may-xay-lua": [
-   228,
+   82,
    94,
    70,
    46
   ],
-  "long-an/nha-cot-go": [
-   300,
-   94,
-   80,
-   44
-  ],
   "long-an/bg-cang-xa": [
-   382,
+   154,
    94,
    90,
    44
   ],
   "long-an/bg-nha-may-xa": [
-   0,
-   144,
+   246,
+   94,
    48,
    44
   ],
+  "long-an/lang-sen": [
+   296,
+   94,
+   76,
+   38
+  ],
+  "long-an/nha-co-thanh-phu-long": [
+   374,
+   94,
+   76,
+   36
+  ],
   "long-an/lap-xuong": [
-   50,
-   144,
+   452,
+   94,
    48,
    36
   ],
   "long-an/bg-cau-xa": [
-   100,
-   144,
+   0,
+   142,
    92,
    36
   ],
-  "long-an/trai-vit": [
-   194,
-   144,
-   60,
+  "long-an/cho-can-duoc": [
+   94,
+   142,
+   76,
    34
   ],
   "long-an/dai-hoc-tan-tao": [
-   256,
-   144,
+   172,
+   142,
    80,
    32
   ],
-  "long-an/xe-tai-lua": [
-   338,
-   144,
-   66,
+  "long-an/cau-vam-co-tay": [
+   254,
+   142,
+   76,
    32
   ],
   "long-an/cot-moc": [
-   406,
-   144,
+   332,
+   142,
    28,
    32
   ],
   "long-an/bg-hang-cay-xa": [
-   436,
-   144,
+   362,
+   142,
    64,
    32
   ],
-  "long-an/bg-dong-ngap-xa": [
+  "long-an/nha-tram-cot": [
+   428,
+   142,
+   76,
+   30
+  ],
+  "long-an/phao-dai-rach-cat": [
    0,
-   190,
+   180,
+   70,
+   30
+  ],
+  "long-an/bg-dong-ngap-xa": [
+   72,
+   180,
    70,
    28
   ],
   "long-an/ruou-go-den": [
-   72,
-   190,
+   144,
+   180,
    48,
    24
   ],
-  "long-an/may-cay-tay": [
-   122,
-   190,
-   56,
-   24
-  ],
   "long-an/khom-ben-luc": [
+   194,
    180,
-   190,
    40,
    24
   ],
   "long-an/nam-rom": [
-   222,
-   190,
+   236,
+   180,
    56,
    24
   ],
   "long-an/gao-nang-thom": [
-   280,
-   190,
+   294,
+   180,
    46,
    24
   ],
   "long-an/bg-song-vam-co": [
-   328,
-   190,
+   342,
+   180,
    64,
    24
   ],
   "long-an/bg-may-dong-bang": [
-   394,
-   190,
+   408,
+   180,
    50,
    24
   ],
   "long-an/bong-sung": [
-   446,
-   190,
+   460,
+   180,
    46,
    20
   ],
   "long-an/san-phoi-lua": [
    0,
-   220,
+   212,
    50,
    20
   ],
   "long-an/dau-phong-phoi": [
    52,
-   220,
+   212,
    42,
    20
   ],
   "long-an/dua-hau": [
    96,
-   220,
+   212,
    36,
    20
   ]
@@ -205,7 +205,7 @@
    "key": "long-an/bong-sung",
    "name": "Bông súng",
    "row": "front",
-   "pos": 5
+   "pos": 8
   },
   {
    "key": "long-an/cong-giac-nguyen",
@@ -217,7 +217,7 @@
    "key": "long-an/san-phoi-lua",
    "name": "Sân phơi lúa",
    "row": "front",
-   "pos": 6
+   "pos": 10
   },
   {
    "key": "long-an/tuong-dai-vam-nhut-tao",
@@ -229,11 +229,11 @@
    "key": "long-an/dau-phong-phoi",
    "name": "Đậu phộng phơi",
    "row": "front",
-   "pos": 4
+   "pos": 9
   },
   {
-   "key": "long-an/nha-cot-go",
-   "name": "Nhà cổ cột gỗ",
+   "key": "long-an/nha-tram-cot",
+   "name": "Nhà trăm cột Cần Đước",
    "row": "back",
    "pos": 4
   },
@@ -244,8 +244,8 @@
    "pos": 7
   },
   {
-   "key": "long-an/kho-lua",
-   "name": "Kho lúa",
+   "key": "long-an/nha-co-thanh-phu-long",
+   "name": "Nhà cổ Thạnh Phú Long",
    "row": "back",
    "pos": 8
   },
@@ -262,14 +262,14 @@
    "pos": 3
   },
   {
-   "key": "long-an/may-cay-tay",
-   "name": "Máy cày tay",
+   "key": "long-an/phao-dai-rach-cat",
+   "name": "Pháo đài Rạch Cát",
    "row": "front",
-   "pos": 8
+   "pos": 5
   },
   {
-   "key": "long-an/trai-vit",
-   "name": "Trại vịt chạy đồng",
+   "key": "long-an/lang-sen",
+   "name": "Khu bảo tồn Láng Sen",
    "row": "back",
    "pos": 9
   },
@@ -289,13 +289,13 @@
    "key": "long-an/nam-rom",
    "name": "Trại nấm rơm",
    "row": "front",
-   "pos": 9
+   "pos": 4
   },
   {
    "key": "long-an/khu-cong-nghiep",
    "name": "Khu công nghiệp",
    "row": "back",
-   "pos": 10
+   "pos": 0
   },
   {
    "key": "long-an/gao-nang-thom",
@@ -310,14 +310,14 @@
    "pos": 1
   },
   {
-   "key": "long-an/xe-tai-lua",
-   "name": "Xe tải chở lúa",
+   "key": "long-an/cho-can-duoc",
+   "name": "Chợ Cần Đước",
    "row": "front",
-   "pos": 10
+   "pos": 6
   },
   {
-   "key": "long-an/cong-thuy-loi",
-   "name": "Cống thủy lợi",
+   "key": "long-an/cau-vam-co-tay",
+   "name": "Cầu dây văng Vàm Cỏ Tây",
    "row": "back",
    "pos": 11
   },
@@ -328,10 +328,10 @@
    "pos": 0
   },
   {
-   "key": "long-an/cang-long-an",
-   "name": "Cảng Long An",
+   "key": "long-an/cot-co-cang-long-an",
+   "name": "Cột cờ Cảng quốc tế Long An",
    "row": "back",
-   "pos": 0
+   "pos": 10
   },
   {
    "key": "long-an/cot-moc",

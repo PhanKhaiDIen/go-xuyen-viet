@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go an-giang s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "d4ca85d84c2ddfbc2d644636d642fe1f89d8a74d47316dab675031fad016a0c3",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "97bb33cc1ef1416d63df746b6abb54738046cbb8ae203d0aaea87967c8747136",
+      "bytes": 231558
+    },
+    {
+      "sha256": "c5306d367a8be33d4e6144120343d65cd4e26824292c8528833c0c415b424627",
+      "bytes": 144045
+    },
+    {
+      "sha256": "56889247a5225a2f734e147da9faef43c75363998c3edbc2e7245eb173585bae",
+      "bytes": 125209
+    },
+    {
+      "sha256": "f5556a4b1bca3f22d6838d4b2414654d4a344cbb757b0e7ce91fd24df32e8856",
+      "bytes": 116493
+    }
+  ],
+  "startedAt": "2026-11-19T04:38:04.722368+00:00",
+  "wallMs": 87586,
+  "threadId": "01a1f218-f832-7150-a47d-3e98efe3fbac",
+  "source": "CODEX_HOME/generated_images/01a1f218-f832-7150-a47d-3e98efe3fbac/exec-3633715a-7102-477e-b424-00013926c440.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "2931875ce704557557febfdaebc248cbb7c62dd2d196fe8228800f2ee5f3ffdf",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

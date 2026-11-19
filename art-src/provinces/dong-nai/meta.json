@@ -31,177 +31,177 @@
    114,
    48
   ],
-  "dong-nai/vuon-buoi": [
+  "dong-nai/lo-gom-bien-hoa": [
    380,
    0,
    76,
    46
   ],
-  "dong-nai/lo-gom-bien-hoa": [
-   0,
-   74,
-   76,
-   46
-  ],
   "dong-nai/da-buu-long": [
-   78,
+   0,
    74,
    66,
    44
   ],
-  "dong-nai/lang-da": [
-   146,
-   74,
-   76,
-   42
-  ],
   "dong-nai/dai-thanh-dien": [
-   224,
+   68,
    74,
    80,
    40
   ],
   "dong-nai/dinh-tan-lan": [
-   306,
+   150,
    74,
    80,
    38
   ],
   "dong-nai/bg-nui-chua-chan": [
-   388,
+   232,
    74,
    116,
    38
   ],
+  "dong-nai/thanh-bien-hoa": [
+   350,
+   74,
+   76,
+   36
+  ],
   "dong-nai/bo-tot": [
-   0,
-   122,
+   428,
+   74,
    56,
    36
   ],
   "dong-nai/thuy-dien-tri-an": [
-   58,
-   122,
+   0,
+   120,
    70,
    34
   ],
   "dong-nai/bg-bien-hoa-xa": [
-   130,
-   122,
+   72,
+   120,
    110,
    34
   ],
   "dong-nai/nai": [
-   242,
-   122,
+   184,
+   120,
    44,
    32
   ],
-  "dong-nai/nha-ga-san-bay": [
-   288,
-   122,
-   80,
-   30
-  ],
   "dong-nai/kho-ca": [
-   370,
-   122,
+   230,
+   120,
    60,
    28
   ],
   "dong-nai/vooc": [
-   432,
-   122,
+   292,
+   120,
    40,
    28
   ],
   "dong-nai/gom-xanh-dong": [
-   474,
-   122,
+   334,
+   120,
    34,
    28
   ],
   "dong-nai/bg-cu-lao-pho": [
-   0,
-   160,
+   370,
+   120,
    100,
    28
   ],
   "dong-nai/may-bay": [
-   102,
-   160,
+   0,
+   156,
    80,
    26
   ],
   "dong-nai/trai-heo": [
-   184,
-   160,
+   82,
+   156,
    56,
    26
   ],
   "dong-nai/long-be": [
-   242,
-   160,
+   140,
+   156,
    52,
    24
   ],
   "dong-nai/thac-giang-dien": [
-   296,
-   160,
+   194,
+   156,
    80,
    24
   ],
   "dong-nai/ghe-cat": [
-   378,
-   160,
+   276,
+   156,
    70,
    24
   ],
+  "dong-nai/cau-ghenh-vom": [
+   348,
+   156,
+   76,
+   24
+  ],
   "dong-nai/buoi": [
-   450,
-   160,
+   426,
+   156,
    32,
    24
   ],
   "dong-nai/bg-ho-tri-an": [
    0,
-   190,
+   184,
    102,
    24
   ],
   "dong-nai/bg-song-dong-nai": [
    104,
-   190,
+   184,
    94,
    24
   ],
   "dong-nai/bg-dong-co-cat-tien": [
    200,
-   190,
+   184,
    50,
    24
   ],
   "dong-nai/bg-may-dn": [
    252,
-   190,
+   184,
    58,
    24
   ],
-  "dong-nai/bg-cau-ghenh": [
+  "dong-nai/san-bay-long-thanh": [
    312,
-   190,
+   184,
+   76,
+   22
+  ],
+  "dong-nai/bg-cau-ghenh": [
+   390,
+   184,
    116,
    22
   ],
   "dong-nai/chom-chom": [
-   430,
-   190,
+   0,
+   210,
    30,
    20
   ],
   "dong-nai/ca-sau": [
-   0,
-   216,
+   32,
+   210,
    60,
    16
   ]
@@ -211,13 +211,13 @@
    "key": "dong-nai/chom-chom",
    "name": "Chôm chôm Long Khánh",
    "row": "front",
-   "pos": 5
+   "pos": 10
   },
   {
    "key": "dong-nai/dai-thanh-dien",
    "name": "Văn miếu Trấn Biên",
    "row": "back",
-   "pos": 5
+   "pos": 0
   },
   {
    "key": "dong-nai/kho-ca",
@@ -274,8 +274,8 @@
    "pos": 8
   },
   {
-   "key": "dong-nai/nha-ga-san-bay",
-   "name": "Nhà ga sân bay mới",
+   "key": "dong-nai/san-bay-long-thanh",
+   "name": "Nhà ga sân bay Long Thành",
    "row": "back",
    "pos": 9
   },
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "dong-nai/lang-da",
-   "name": "Làng đá Bửu Long",
+   "key": "dong-nai/thanh-bien-hoa",
+   "name": "Thành Biên Hòa (Thành Kèn)",
    "row": "back",
    "pos": 10
   },
@@ -307,7 +307,7 @@
    "key": "dong-nai/bo-tot",
    "name": "Bò tót Cát Tiên",
    "row": "front",
-   "pos": 10
+   "pos": 5
   },
   {
    "key": "dong-nai/thuy-dien-tri-an",
@@ -322,8 +322,8 @@
    "pos": 4
   },
   {
-   "key": "dong-nai/vuon-buoi",
-   "name": "Vườn bưởi Tân Triều",
+   "key": "dong-nai/cau-ghenh-vom",
+   "name": "Cầu Ghềnh",
    "row": "back",
    "pos": 11
   },
@@ -337,7 +337,7 @@
    "key": "dong-nai/lo-gom-bien-hoa",
    "name": "Lò gốm Biên Hòa",
    "row": "back",
-   "pos": 0
+   "pos": 5
   },
   {
    "key": "dong-nai/nai",

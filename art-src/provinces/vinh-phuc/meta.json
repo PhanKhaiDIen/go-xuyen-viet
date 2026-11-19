@@ -7,80 +7,74 @@
    58,
    86
   ],
-  "vinh-phuc/vong-canh": [
-   60,
-   0,
-   44,
-   86
-  ],
   "vinh-phuc/binh-son": [
-   106,
+   60,
    0,
    46,
    84
   ],
   "vinh-phuc/thac-bac": [
-   154,
+   108,
    0,
    66,
    82
   ],
   "vinh-phuc/thap-chuong-tay-thien": [
-   222,
+   176,
    0,
    60,
    70
   ],
   "vinh-phuc/tay-thien": [
-   284,
+   238,
    0,
    80,
    60
   ],
   "vinh-phuc/lo-gom": [
-   366,
+   320,
    0,
    76,
    56
   ],
   "vinh-phuc/thong": [
-   444,
+   398,
    0,
    50,
    54
   ],
-  "vinh-phuc/den-mau": [
+  "vinh-phuc/lau-dai-tam-dao": [
    0,
    88,
-   70,
+   66,
    54
   ],
   "vinh-phuc/biet-thu": [
-   72,
+   68,
    88,
    76,
    54
   ],
+  "vinh-phuc/thap-truyen-hinh": [
+   146,
+   88,
+   40,
+   54
+  ],
   "vinh-phuc/nha-nghi": [
-   150,
+   188,
    88,
    36,
    48
   ],
-  "vinh-phuc/kiem-lam": [
-   188,
-   88,
-   70,
-   48
-  ],
   "vinh-phuc/bg-nui-tam-dao": [
-   260,
+   226,
    88,
    126,
    48
   ],
   "vinh-phuc/bg-duong-xi": [
-   388,
+   354,
    88,
    86,
    44
@@ -91,32 +85,32 @@
    88,
    44
   ],
-  "vinh-phuc/chua-thuong": [
+  "vinh-phuc/forest-in-the-sky": [
    90,
+   144,
+   76,
+   42
+  ],
+  "vinh-phuc/chua-thuong": [
+   168,
    144,
    80,
    42
   ],
   "vinh-phuc/bg-rung-thong": [
-   172,
+   250,
    144,
    80,
    40
   ],
-  "vinh-phuc/nha-may-oto": [
-   254,
-   144,
-   80,
-   38
-  ],
   "vinh-phuc/ca-phe-may": [
-   336,
+   332,
    144,
    60,
    36
   ],
   "vinh-phuc/bg-biet-thu-xa": [
-   398,
+   394,
    144,
    76,
    36
@@ -127,50 +121,50 @@
    68,
    36
   ],
-  "vinh-phuc/ben-dai-lai": [
+  "vinh-phuc/ho-dai-lai": [
    70,
    190,
-   80,
+   76,
    34
   ],
   "vinh-phuc/nha-san-diu": [
-   152,
+   148,
    190,
    60,
    32
   ],
   "vinh-phuc/ong-nhom": [
-   214,
+   210,
    190,
    20,
    32
   ],
   "vinh-phuc/bg-cot-ang-ten": [
-   236,
+   232,
    190,
    50,
    32
   ],
   "vinh-phuc/com-lam": [
-   288,
+   284,
    190,
    42,
    30
   ],
   "vinh-phuc/nuong-dem": [
-   332,
+   328,
    190,
    60,
    30
   ],
   "vinh-phuc/xe-su-su": [
-   394,
+   390,
    190,
    44,
    28
   ],
   "vinh-phuc/cam-tu-cau": [
-   440,
+   436,
    190,
    62,
    28
@@ -204,6 +198,12 @@
    228,
    48,
    26
+  ],
+  "vinh-phuc/cau-vinh-thinh": [
+   338,
+   228,
+   76,
+   20
   ]
  },
  "buildings": [
@@ -214,16 +214,16 @@
    "pos": 0
   },
   {
-   "key": "vinh-phuc/ben-dai-lai",
-   "name": "Bến du thuyền Đại Lải",
+   "key": "vinh-phuc/ho-dai-lai",
+   "name": "Hồ Đại Lải",
    "row": "back",
-   "pos": 5
+   "pos": 1
   },
   {
    "key": "vinh-phuc/xe-su-su",
    "name": "Xe máy chở su su",
    "row": "front",
-   "pos": 6
+   "pos": 10
   },
   {
    "key": "vinh-phuc/tay-thien",
@@ -250,8 +250,8 @@
    "pos": 5
   },
   {
-   "key": "vinh-phuc/den-mau",
-   "name": "Đền Mẫu Tây Thiên",
+   "key": "vinh-phuc/lau-dai-tam-dao",
+   "name": "Lâu đài Tam Đảo",
    "row": "back",
    "pos": 8
   },
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "vinh-phuc/nha-may-oto",
-   "name": "Nhà máy ô tô",
+   "key": "vinh-phuc/cau-vinh-thinh",
+   "name": "Cầu Vĩnh Thịnh",
    "row": "back",
    "pos": 10
   },
@@ -313,17 +313,17 @@
    "key": "vinh-phuc/biet-thu",
    "name": "Biệt thự Pháp Tam Đảo",
    "row": "back",
-   "pos": 1
+   "pos": 5
   },
   {
    "key": "vinh-phuc/ong-nhom",
    "name": "Ống nhòm ngắm cảnh",
    "row": "front",
-   "pos": 10
+   "pos": 6
   },
   {
-   "key": "vinh-phuc/kiem-lam",
-   "name": "Trạm kiểm lâm Tam Đảo",
+   "key": "vinh-phuc/forest-in-the-sky",
+   "name": "Forest in the Sky (Flamingo Đại Lải)",
    "row": "back",
    "pos": 11
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "vinh-phuc/vong-canh",
-   "name": "Đài ngắm cảnh gỗ",
+   "key": "vinh-phuc/thap-truyen-hinh",
+   "name": "Tháp truyền hình Tam Đảo",
    "row": "back",
    "pos": 12
   },

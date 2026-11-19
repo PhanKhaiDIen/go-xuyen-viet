@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of DAK LAK province (Buon Ma Thuot coffee capital, Ede longhouses, Buon Don elephants, Lak lake, Serepok river, avocado, rice wine jars), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Dray Nur waterfall as a flat side-view elevation: a long curved cliff of dark brown-grey basalt rock columns with two or three white curtains of water falling into a deep emerald-green pool, green bushes and trees on the rocky top and banks. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sea horizon, no mountains behind, no sky inside the shape. (about as tall as wide).
+2. The landmark in attached image 3: Buon Don wooden suspension footbridge: a long narrow walkway of brown wooden planks with railings of thin wooden poles, held up by X-braced wooden stilt legs standing in a shallow clear green stream with white rapids over rocks, leafy green trees and banks at both ends. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sea horizon, no mountains behind, no sky inside the shape. (low: wider than tall).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Bao Dai's palace in Buon Ma Thuot as a flat side-view elevation: a long single-storey French colonial villa with pale ochre-yellow walls, steep dark brown tiled roofs, a tall central triangular gable with dark timber trim and small windows, a low stone-faced terrace wall and clipped bonsai shrubs in big pots in front, big shade trees around (no text). (about as tall as wide).
+4. The landmark in attached image 5: Tomb of the Elephant King at Ban Don: a tall slender Lao-style stupa of weathered grey-beige plaster with a stepped square base, a small dark doorway and a needle-like pointed spire, beside a low old square tomb house with mossy walls, low grey stone fences, green grass and trees (no text). (about as tall as wide).

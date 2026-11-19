@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of DAK LAK province (Buon Ma Thuot coffee capital, Ede longhouses, Buon Don elephants, Lak lake, Serepok river, avocado, rice wine jars), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: World Coffee Museum of Buon Ma Thuot as a flat side-view elevation: a cluster of five tall sharply pointed A-frame roofs that curve down to the ground like stylized Ede longhouse roofs, clad in rough beige-grey stone tiles, with dark arched glass openings at their bases, standing on a green lawn with small trees (no text). (about as tall as wide).
+2. The landmark in attached image 3: Yang Prong Cham tower: a single square orange-red brick tower with a bulging beehive-shaped upper body made of many stacked horizontal brick tiers, a small dark doorway with a pointed brick frame on a projecting porch, weathered brick base, framed by tall forest trees (no text). (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Sacred Heart Cathedral of Buon Ma Thuot: a pale blue-grey church facade with one tall slim square bell tower, an arched open belfry near the top under a small pointed cap and a white cross, steep gabled nave with red-tiled side roofs, and in front a white statue of Jesus with open arms on a red brick flower bed with green shrubs (no text). (tall: clearly taller than wide).
+4. The landmark in attached image 5: Dak Lak Museum: a modern building whose huge steep A-shaped roof sweeps down like an Ede longhouse roof, the roof made of vertical cream-beige concrete fins, a dark glass front under the peak, long low wings with the same vertical fins, wide grey stone steps in front and trees beside (no text). (about as tall as wide).

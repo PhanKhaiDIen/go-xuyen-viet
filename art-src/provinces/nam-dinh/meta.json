@@ -43,46 +43,46 @@
    70,
    66
   ],
-  "nam-dinh/thap-chim": [
+  "nam-dinh/bao-tang-det": [
    388,
    0,
+   76,
+   54
+  ],
+  "nam-dinh/thap-chim": [
+   0,
+   94,
    56,
    48
   ],
   "nam-dinh/den-tran": [
-   0,
+   58,
    94,
    76,
    48
   ],
-  "nam-dinh/ga": [
-   78,
-   94,
-   80,
-   44
-  ],
-  "nam-dinh/nha-may-det": [
-   160,
+  "nam-dinh/ga-nam-dinh": [
+   136,
    94,
    76,
-   44
+   46
   ],
   "nam-dinh/bg-nha-may-xa": [
-   238,
+   214,
    94,
    100,
    44
   ],
   "nam-dinh/kho-muoi": [
-   340,
+   316,
    94,
    76,
    42
   ],
-  "nam-dinh/cang-hai-thinh": [
-   418,
+  "nam-dinh/cau-ngoi-hai-anh": [
+   394,
    94,
-   80,
+   76,
    40
   ],
   "nam-dinh/bg-thap-chuong": [
@@ -109,26 +109,26 @@
    62,
    36
   ],
-  "nam-dinh/may-det": [
-   242,
-   144,
-   54,
-   36
-  ],
   "nam-dinh/pho-bo": [
-   298,
+   242,
    144,
    56,
    36
   ],
   "nam-dinh/sap-vai": [
-   356,
+   300,
    144,
    56,
    32
   ],
+  "nam-dinh/cau-thien-truong": [
+   358,
+   144,
+   76,
+   32
+  ],
   "nam-dinh/xe-pho": [
-   414,
+   436,
    144,
    54,
    32
@@ -292,8 +292,8 @@
    "pos": 2
   },
   {
-   "key": "nam-dinh/may-det",
-   "name": "Máy dệt cổ",
+   "key": "nam-dinh/cau-ngoi-hai-anh",
+   "name": "Cầu Ngói chợ Lương",
    "row": "front",
    "pos": 9
   },
@@ -310,7 +310,7 @@
    "pos": 1
   },
   {
-   "key": "nam-dinh/ga",
+   "key": "nam-dinh/ga-nam-dinh",
    "name": "Ga Nam Định",
    "row": "back",
    "pos": 1
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "nam-dinh/cang-hai-thinh",
-   "name": "Cảng cá Hải Thịnh",
+   "key": "nam-dinh/cau-thien-truong",
+   "name": "Cầu Thiên Trường",
    "row": "back",
    "pos": 11
   },
@@ -334,8 +334,8 @@
    "pos": 0
   },
   {
-   "key": "nam-dinh/nha-may-det",
-   "name": "Nhà máy dệt Nam Định",
+   "key": "nam-dinh/bao-tang-det",
+   "name": "Bảo tàng Dệt may Nam Định",
    "row": "back",
    "pos": 0
   },

@@ -1,0 +1,37 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go dong-nai s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "911a38a71521b7a1d4d362ac4c0ea3b60b20518972b50642f68527cae0c3fa20",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "1811dc6fffdbbebfea8b7477018b9229b3028d7cb6b1b058f07bfe8de99c2330",
+      "bytes": 257596
+    },
+    {
+      "sha256": "c21b0c6dcc05660c6fe0927cfa82bc8a31bae8f7575205b7b9cf66850e571908",
+      "bytes": 126703
+    },
+    {
+      "sha256": "fc62e33abe24f5e47d175d34bb93bca781d3717f4e11141d1a455d6c3661e866",
+      "bytes": 57628
+    }
+  ],
+  "startedAt": "2026-11-19T04:33:43.992678+00:00",
+  "wallMs": 94200,
+  "threadId": "01a1f214-fdca-7901-a41e-7b14b6538e5f",
+  "source": "CODEX_HOME/generated_images/01a1f214-fdca-7901-a41e-7b14b6538e5f/exec-af7d643f-2612-4194-bc58-236bc18be640.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "e096d76888d4b2396dd155b0b0c027dead90c7c4c01cf97fe3a1832b066b99c7",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

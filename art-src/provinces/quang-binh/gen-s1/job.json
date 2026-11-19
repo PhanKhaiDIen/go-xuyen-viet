@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go quang-binh s1 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "28e694da0bb426b82b011fb8591caf459c5e5a5edea10aeda27e97d0777a4b27",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "a8e8b3303e62fb3a279a3c22a911e025cd2476303fc756517e27a2a29c348d63",
+      "bytes": 38538
+    },
+    {
+      "sha256": "f2c6aaac01d0cf9567ffdb6af1985de05f74c4cce1c48f4502ede4e9c73242f1",
+      "bytes": 44031
+    },
+    {
+      "sha256": "b4dc2a866c5f77c73a570c11059ac6c7de6be9ec537bde357fdef35d3f630ad3",
+      "bytes": 38733
+    },
+    {
+      "sha256": "de49530087358d179e70b62c76c0139003f0c32fa00a0e2d4dd429c37d49e42b",
+      "bytes": 44153
+    }
+  ],
+  "startedAt": "2026-11-18T15:44:42.482919+00:00",
+  "wallMs": 81805,
+  "threadId": "01a1ef54-ecda-7211-acb6-6842c7f16748",
+  "source": "CODEX_HOME/generated_images/01a1ef54-ecda-7211-acb6-6842c7f16748/exec-0465018d-a591-460e-bf00-1ab68a08b609.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "99f93661c526e6eb1d92bb31e088873266c27ded53e0bc0b376f4e6cfe38082b",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of LANG SON province (border trade city, Mau Son mountain, Ky Cung river, star anise, roast pork), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Dong Kinh market of Lang Son: a big boxy three-storey pale blue-green market hall with a wide arched entrance, rows of small windows and a short tower sign block on the roof (blank, no text) (about as tall as wide).
+2. The landmark in attached image 3: Tam Thanh pagoda of Lang Son: an ochre-yellow three-arched gate with two tiers of red tiled roofs with upturned corners, built right at the foot of a towering grey-green karst cliff that rises behind it (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the Mac dynasty citadel ruins of Lang Son: a weathered dark stone rampart with an arched gateway on a green hill, a long stone staircase climbing up to it between rocky karst outcrops (about as tall as wide).
+4. The landmark in attached image 5: Ky Cung temple: an ornate ochre-yellow temple gate with three doorways, red-and-gold trim, small curved green-tiled roofs with dragon finials, and two white stone lions in front (about as tall as wide).

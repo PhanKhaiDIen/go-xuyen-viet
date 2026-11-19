@@ -7,201 +7,201 @@
    66,
    68
   ],
-  "thai-binh/nha-may-dien": [
-   68,
-   0,
-   66,
-   58
-  ],
   "thai-binh/lo-gach": [
-   136,
+   68,
    0,
    66,
    54
   ],
+  "thai-binh/cho-bo": [
+   136,
+   0,
+   76,
+   54
+  ],
   "thai-binh/bao-tang": [
-   204,
+   214,
    0,
    80,
    52
   ],
   "thai-binh/nha-van-hoa": [
-   286,
+   296,
    0,
    80,
    52
   ],
   "thai-binh/loa-lang": [
-   368,
+   378,
    0,
    30,
    50
   ],
-  "thai-binh/chua-keo": [
-   400,
+  "thai-binh/cong-bach-thuan": [
+   410,
    0,
+   70,
+   50
+  ],
+  "thai-binh/nhiet-dien-tb": [
+   0,
+   70,
+   66,
+   48
+  ],
+  "thai-binh/den-tran": [
+   68,
+   70,
+   76,
+   48
+  ],
+  "thai-binh/choi-dong-chau": [
+   146,
+   70,
+   76,
+   46
+  ],
+  "thai-binh/chua-keo": [
+   224,
+   70,
    80,
    46
   ],
-  "thai-binh/tram-bom": [
-   0,
+  "thai-binh/tuong-dai-bac-ho": [
+   306,
    70,
-   70,
+   76,
    44
   ],
   "thai-binh/bg-phi-lao": [
-   72,
+   384,
    70,
    98,
    44
   ],
-  "thai-binh/truong-lang": [
-   172,
-   70,
-   80,
-   42
-  ],
   "thai-binh/bu-nhin": [
-   254,
-   70,
+   0,
+   120,
    34,
    40
   ],
-  "thai-binh/lau-bach-thuan": [
-   290,
-   70,
-   70,
-   40
-  ],
   "thai-binh/den-mau": [
-   362,
-   70,
+   36,
+   120,
    76,
    38
   ],
   "thai-binh/bg-dien-cao-the": [
-   0,
-   116,
+   114,
+   120,
    76,
    38
   ],
   "thai-binh/choi-vit": [
-   78,
-   116,
+   192,
+   120,
    44,
    36
   ],
   "thai-binh/dong-rom": [
-   124,
-   116,
+   238,
+   120,
    46,
    36
   ],
-  "thai-binh/cho-que": [
-   172,
-   116,
-   80,
-   36
-  ],
   "thai-binh/may-gat": [
-   254,
-   116,
+   286,
+   120,
    70,
    36
   ],
-  "thai-binh/kho-thoc": [
-   326,
-   116,
-   80,
-   32
-  ],
   "thai-binh/canh-ca": [
-   408,
-   116,
+   358,
+   120,
    44,
    32
   ],
   "thai-binh/det-chieu": [
-   0,
-   156,
+   404,
+   120,
    66,
    32
   ],
   "thai-binh/bg-canh-co": [
-   68,
-   156,
+   0,
+   162,
    70,
    32
   ],
   "thai-binh/xe-lua": [
-   140,
-   156,
+   72,
+   162,
    50,
    30
   ],
   "thai-binh/cang-ca": [
-   192,
-   156,
+   124,
+   162,
    80,
    30
   ],
   "thai-binh/may-cay": [
-   274,
-   156,
+   206,
+   162,
    56,
    28
   ],
   "thai-binh/banh-cay": [
-   332,
-   156,
+   264,
+   162,
    50,
    28
   ],
   "thai-binh/bg-dong-rom-xa": [
-   384,
-   156,
+   316,
+   162,
    82,
    28
   ],
   "thai-binh/bg-lua-chin": [
-   0,
-   190,
+   400,
+   162,
    70,
    24
   ],
   "thai-binh/bg-de": [
-   72,
-   190,
+   0,
+   196,
    62,
    24
   ],
   "thai-binh/trau": [
-   136,
-   190,
+   64,
+   196,
    56,
    22
   ],
   "thai-binh/phoi-thoc": [
-   194,
-   190,
+   122,
+   196,
    42,
    20
   ],
   "thai-binh/bg-kenh": [
-   238,
-   190,
+   166,
+   196,
    68,
    20
   ],
   "thai-binh/bg-lua-xanh": [
-   308,
-   190,
+   236,
+   196,
    68,
    20
   ],
   "thai-binh/bg-bien-dong-chau": [
-   378,
-   190,
+   306,
+   196,
    64,
    20
   ]
@@ -211,11 +211,11 @@
    "key": "thai-binh/xe-lua",
    "name": "Xe đạp chở lúa",
    "row": "front",
-   "pos": 5
+   "pos": 0
   },
   {
-   "key": "thai-binh/kho-thoc",
-   "name": "Kho thóc hợp tác xã",
+   "key": "thai-binh/choi-dong-chau",
+   "name": "Chòi canh ngao biển Đồng Châu",
    "row": "back",
    "pos": 5
   },
@@ -223,7 +223,7 @@
    "key": "thai-binh/bu-nhin",
    "name": "Bù nhìn rơm",
    "row": "front",
-   "pos": 0
+   "pos": 2
   },
   {
    "key": "thai-binh/den-mau",
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "thai-binh/tram-bom",
-   "name": "Trạm bơm thủy lợi",
+   "key": "thai-binh/tuong-dai-bac-ho",
+   "name": "Tượng đài Bác Hồ với nông dân Việt Nam",
    "row": "back",
    "pos": 8
   },
@@ -259,7 +259,7 @@
    "key": "thai-binh/may-cay",
    "name": "Máy cày",
    "row": "front",
-   "pos": 3
+   "pos": 5
   },
   {
    "key": "thai-binh/cang-ca",
@@ -277,13 +277,13 @@
    "key": "thai-binh/lo-gach",
    "name": "Lò gạch thủ công",
    "row": "back",
-   "pos": 9
+   "pos": 11
   },
   {
    "key": "thai-binh/dong-rom",
    "name": "Đống rơm",
    "row": "front",
-   "pos": 2
+   "pos": 3
   },
   {
    "key": "thai-binh/nha-tho",
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "thai-binh/cho-que",
-   "name": "Chợ quê",
+   "key": "thai-binh/cho-bo",
+   "name": "Chợ Bo",
    "row": "back",
    "pos": 7
   },
@@ -322,10 +322,10 @@
    "pos": 10
   },
   {
-   "key": "thai-binh/lau-bach-thuan",
-   "name": "Làng vườn Bách Thuận",
+   "key": "thai-binh/cong-bach-thuan",
+   "name": "Cổng làng vườn Bách Thuận",
    "row": "back",
-   "pos": 11
+   "pos": 9
   },
   {
    "key": "thai-binh/banh-cay",
@@ -334,8 +334,8 @@
    "pos": 6
   },
   {
-   "key": "thai-binh/nha-may-dien",
-   "name": "Nhà máy điện Thái Bình",
+   "key": "thai-binh/nhiet-dien-tb",
+   "name": "Nhà máy Nhiệt điện Thái Bình",
    "row": "back",
    "pos": 0
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "thai-binh/truong-lang",
-   "name": "Trường làng xưa",
+   "key": "thai-binh/den-tran",
+   "name": "Đền Trần Thái Bình",
    "row": "back",
    "pos": 12
   },

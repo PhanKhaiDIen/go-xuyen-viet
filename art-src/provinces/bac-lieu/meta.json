@@ -13,195 +13,195 @@
    38,
    92
   ],
-  "bac-lieu/nha-yen": [
-   78,
-   0,
-   50,
-   86
-  ],
   "bac-lieu/dien-gio": [
-   130,
+   78,
    0,
    76,
    74
   ],
+  "bac-lieu/bieu-tuong-don-kim": [
+   156,
+   0,
+   66,
+   74
+  ],
   "bac-lieu/nha-tho-tac-say": [
-   208,
+   224,
    0,
    76,
    66
   ],
   "bac-lieu/bg-dien-gio-xa": [
-   286,
+   302,
    0,
    100,
    60
   ],
-  "bac-lieu/quan-hai-san": [
-   388,
-   0,
-   78,
-   56
-  ],
   "bac-lieu/lo-say-nhan": [
+   404,
    0,
-   94,
    70,
    54
   ],
+  "bac-lieu/khu-luu-niem-cao-van-lau": [
+   0,
+   94,
+   76,
+   48
+  ],
+  "bac-lieu/chua-xiem-can": [
+   78,
+   94,
+   76,
+   48
+  ],
   "bac-lieu/nha-may-tom": [
-   72,
+   156,
    94,
    80,
    46
   ],
   "bac-lieu/nha-cong-tu": [
-   154,
+   238,
    94,
    80,
    46
   ],
   "bac-lieu/nha-hat-cao-van-lau": [
-   236,
+   320,
    94,
    80,
    44
   ],
   "bac-lieu/bg-pho-bac-lieu": [
-   318,
+   402,
    94,
    102,
    44
   ],
-  "bac-lieu/kho-muoi": [
-   422,
-   94,
-   76,
-   42
-  ],
   "bac-lieu/chim-vuon": [
    0,
-   150,
+   144,
    76,
    40
   ],
-  "bac-lieu/dan-kim": [
-   78,
-   150,
-   16,
-   36
-  ],
   "bac-lieu/bg-rung-phong-ho": [
-   96,
-   150,
+   78,
+   144,
    98,
    36
   ],
   "bac-lieu/bg-vuon-nhan": [
-   196,
-   150,
+   178,
+   144,
    84,
    36
   ],
   "bac-lieu/ganh-muoi": [
-   282,
-   150,
+   264,
+   144,
    38,
    32
   ],
   "bac-lieu/thap-vinh-hung": [
-   322,
-   150,
+   304,
+   144,
    46,
    32
   ],
   "bac-lieu/bg-dan-co-bay": [
-   370,
-   150,
+   352,
+   144,
    62,
    32
   ],
   "bac-lieu/xe-hoi-co": [
-   434,
-   150,
+   416,
+   144,
    58,
    28
   ],
   "bac-lieu/don-ca-tai-tu": [
    0,
-   192,
+   186,
    66,
    28
   ],
   "bac-lieu/kho-ca-khoai": [
    68,
-   192,
+   186,
    48,
    28
   ],
-  "bac-lieu/bun-bo-cay": [
+  "bac-lieu/tuong-dong-noc-nang": [
    118,
-   192,
+   186,
+   76,
+   26
+  ],
+  "bac-lieu/bun-bo-cay": [
+   196,
+   186,
    42,
    24
   ],
   "bac-lieu/canh-dong-muoi": [
-   162,
-   192,
+   240,
+   186,
    44,
    24
   ],
   "bac-lieu/ghe-cao": [
-   208,
-   192,
+   286,
+   186,
    48,
    24
   ],
   "bac-lieu/bg-song-bac-lieu": [
-   258,
-   192,
+   336,
+   186,
    62,
    24
   ],
   "bac-lieu/nhan-bac-lieu": [
-   322,
-   192,
+   400,
+   186,
    30,
    20
   ],
   "bac-lieu/banh-tam-bi": [
-   354,
-   192,
+   432,
+   186,
    34,
    20
   ],
   "bac-lieu/so-huyet": [
-   390,
-   192,
+   468,
+   186,
    30,
    20
   ],
   "bac-lieu/ruong-lua-tom": [
-   422,
-   192,
+   0,
+   216,
    42,
    20
   ],
   "bac-lieu/bg-bai-bun": [
-   0,
-   222,
+   44,
+   216,
    82,
    20
   ],
   "bac-lieu/bg-ruong-tom": [
-   84,
-   222,
+   128,
+   216,
    60,
    20
   ],
   "bac-lieu/bg-dong-muoi-xa": [
-   146,
-   222,
+   190,
+   216,
    62,
    16
   ]
@@ -256,14 +256,14 @@
    "pos": 8
   },
   {
-   "key": "bac-lieu/dan-kim",
-   "name": "Cây đàn kìm",
+   "key": "bac-lieu/tuong-dong-noc-nang",
+   "name": "Cụm tượng Đồng Nọc Nạng",
    "row": "front",
    "pos": 3
   },
   {
-   "key": "bac-lieu/kho-muoi",
-   "name": "Kho muối",
+   "key": "bac-lieu/khu-luu-niem-cao-van-lau",
+   "name": "Khu lưu niệm nhạc sĩ Cao Văn Lầu",
    "row": "back",
    "pos": 3
   },
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "bac-lieu/nha-yen",
-   "name": "Nhà nuôi yến",
+   "key": "bac-lieu/bieu-tuong-don-kim",
+   "name": "Biểu tượng cây đờn kìm",
    "row": "back",
    "pos": 1
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "bac-lieu/quan-hai-san",
-   "name": "Quán hải sản trên sàn",
+   "key": "bac-lieu/chua-xiem-can",
+   "name": "Chùa Xiêm Cán",
    "row": "back",
    "pos": 11
   },

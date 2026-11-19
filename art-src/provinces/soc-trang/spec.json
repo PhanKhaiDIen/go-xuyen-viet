@@ -24,18 +24,26 @@
   "r1": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
-   "id": "den-nuoc",
-   "name": "Thả đèn nước",
-   "sheet": "p1",
+   "id": "cho-noi-nga-nam",
+   "name": "Chợ nổi Ngã Năm",
+   "sheet": "s2",
    "cell": 0,
    "row": "front",
    "pos": 5,
-   "h": 12,
-   "w": 24
+   "h": 18,
+   "w": 30
   },
   {
    "id": "chua-chen-kieu",
@@ -53,7 +61,7 @@
    "sheet": "p1",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 10,
    "h": 12,
    "w": 22
   },
@@ -73,7 +81,7 @@
    "sheet": "p1",
    "cell": 2,
    "row": "front",
-   "pos": 4,
+   "pos": 11,
    "h": 14,
    "w": 18
   },
@@ -118,14 +126,14 @@
    "w": 18
   },
   {
-   "id": "nha-khmer",
-   "name": "Nhà người Khmer",
-   "sheet": "a",
-   "cell": 3,
+   "id": "bao-tang-khmer",
+   "name": "Bảo tàng Văn hóa Khmer Sóc Trăng",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 3,
-   "h": 26,
-   "w": 28
+   "h": 34,
+   "w": 30
   },
   {
    "id": "banh-ong-la-dua",
@@ -178,14 +186,14 @@
    "w": 18
   },
   {
-   "id": "nha-pho-hoa",
-   "name": "Nhà phố người Hoa",
-   "sheet": "p1",
-   "cell": 9,
+   "id": "nha-co-ho-lai",
+   "name": "Nhà cổ trăm tuổi họ Lai (Vĩnh Châu)",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 10,
-   "h": 32,
-   "w": 22
+   "h": 22,
+   "w": 30
   },
   {
    "id": "banh-pia",
@@ -213,7 +221,7 @@
    "sheet": "p1",
    "cell": 11,
    "row": "front",
-   "pos": 10,
+   "pos": 6,
    "h": 22,
    "w": 24
   },
@@ -238,34 +246,34 @@
    "w": 32
   },
   {
-   "id": "cong-phum-soc",
-   "name": "Cổng phum sóc Khmer",
-   "sheet": "a",
-   "cell": 0,
+   "id": "can-cu-tinh-uy",
+   "name": "Khu căn cứ Tỉnh ủy Sóc Trăng",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 0,
-   "h": 30,
+   "h": 26,
    "w": 30
   },
   {
-   "id": "bao-gao-st25",
-   "name": "Gạo ST25",
-   "sheet": "p1",
-   "cell": 14,
+   "id": "bao-tang-tinh",
+   "name": "Bảo tàng tỉnh Sóc Trăng",
+   "sheet": "s2",
+   "cell": 1,
    "row": "front",
-   "pos": 11,
-   "h": 14,
-   "w": 22
+   "pos": 4,
+   "h": 24,
+   "w": 30
   },
   {
-   "id": "cang-ca",
-   "name": "Cảng cá cửa biển",
-   "sheet": "p1",
-   "cell": 15,
+   "id": "ho-nuoc-ngot",
+   "name": "Hồ Nước Ngọt",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 12,
    "h": 24,
-   "w": 32
+   "w": 30
   },
   {
    "id": "chua-doi",

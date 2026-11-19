@@ -1,0 +1,37 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go quang-nam s3 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "fd42dcdd25c49ce5845b3c47c25b5b2df39f9644d2eb3ff375f3d865f074f96f",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "1a456afd56562bd65150abcbd6e9a3b8d8855d8849273f0050782ee2c9688512",
+      "bytes": 57349
+    },
+    {
+      "sha256": "ccad0c05b55b2e20022671c5fd582e56f8014cd7d919dbf29e03d01f5ad04976",
+      "bytes": 172150
+    },
+    {
+      "sha256": "432ced144823dd1f39990c27a88f7ae0d5cefbd9d932d9e82edeb1b50ec4ab9d",
+      "bytes": 183699
+    }
+  ],
+  "startedAt": "2026-11-19T03:30:32.068334+00:00",
+  "wallMs": 58204,
+  "threadId": "01a1f1db-20ee-7933-8eab-95382b959675",
+  "source": "CODEX_HOME/generated_images/01a1f1db-20ee-7933-8eab-95382b959675/exec-e950c51a-2f07-4ee5-a511-35fbd7c0667a.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "8ac957b9afb91ba8de47d9e2da904a7fce2165a0240fe5965251700f506eebb0",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

@@ -7,223 +7,223 @@
    46,
    74
   ],
-  "ha-tinh/nga-ba-dong-loc": [
+  "ha-tinh/tuong-dai-xo-viet": [
    48,
+   0,
+   70,
+   64
+  ],
+  "ha-tinh/nga-ba-dong-loc": [
+   120,
    0,
    80,
    52
   ],
+  "ha-tinh/chua-huong-tich": [
+   202,
+   0,
+   76,
+   50
+  ],
+  "ha-tinh/den-ba-hai": [
+   280,
+   0,
+   66,
+   48
+  ],
   "ha-tinh/lo-thep": [
-   130,
+   348,
    0,
    66,
    48
   ],
   "ha-tinh/cang-vung-ang": [
-   198,
+   416,
    0,
    80,
    46
   ],
   "ha-tinh/vuon-buoi-phuc-trach": [
-   280,
    0,
+   76,
    76,
    44
   ],
-  "ha-tinh/lo-cu-do": [
-   358,
-   0,
-   70,
+  "ha-tinh/hoanh-son-quan": [
+   78,
+   76,
+   66,
    40
   ],
-  "ha-tinh/nha-ruong-ht": [
-   430,
-   0,
+  "ha-tinh/van-mieu-ha-tinh": [
+   146,
    76,
-   38
+   76,
+   40
   ],
-  "ha-tinh/trai-huou": [
-   0,
+  "ha-tinh/nguyen-du": [
+   224,
    76,
    76,
    38
   ],
   "ha-tinh/bg-cang-xa": [
-   78,
+   302,
    76,
    110,
    36
   ],
   "ha-tinh/xe-tai": [
-   190,
+   414,
    76,
    60,
    32
   ],
-  "ha-tinh/cho-que": [
-   252,
-   76,
-   76,
-   32
-  ],
-  "ha-tinh/doi-sim": [
-   330,
-   76,
+  "ha-tinh/ho-ke-go": [
+   0,
+   122,
    76,
    30
   ],
   "ha-tinh/bg-nui-hong-linh": [
-   0,
-   116,
+   78,
+   122,
    126,
    30
   ],
-  "ha-tinh/cot-moc-km": [
-   128,
-   116,
-   24,
+  "ha-tinh/bien-xuan-thanh": [
+   206,
+   122,
+   70,
+   28
+  ],
+  "ha-tinh/cap-treo-huong-tich": [
+   278,
+   122,
+   36,
    28
   ],
   "ha-tinh/ram-vuong": [
-   154,
-   116,
+   316,
+   122,
    50,
    28
   ],
   "ha-tinh/buoi": [
-   206,
-   116,
+   368,
+   122,
    48,
    28
   ],
   "ha-tinh/thien-cam": [
-   256,
-   116,
+   418,
+   122,
    80,
    26
   ],
-  "ha-tinh/lang-chai": [
-   338,
-   116,
-   76,
-   24
-  ],
   "ha-tinh/nhung-huou": [
-   416,
-   116,
+   0,
+   154,
    24,
    24
   ],
   "ha-tinh/sim": [
-   442,
-   116,
+   26,
+   154,
    44,
    24
   ],
   "ha-tinh/ruou-ke-go": [
-   0,
-   148,
+   72,
+   154,
    40,
    24
   ],
   "ha-tinh/bg-ho-ke-go": [
-   42,
-   148,
+   114,
+   154,
    110,
    24
   ],
   "ha-tinh/bg-may-ht": [
+   226,
    154,
-   148,
    98,
    24
   ],
   "ha-tinh/muoi": [
-   254,
-   148,
+   326,
+   154,
    46,
    22
   ],
   "ha-tinh/keo-cu-do": [
-   302,
-   148,
+   374,
+   154,
    50,
    22
   ],
   "ha-tinh/bg-ruong-ht": [
-   354,
-   148,
+   0,
+   180,
    116,
    22
   ],
   "ha-tinh/bg-doi-cat": [
-   0,
-   174,
+   118,
+   180,
    110,
    22
   ],
-  "ha-tinh/thuyen-thien-cam": [
-   112,
-   174,
-   36,
-   20
-  ],
   "ha-tinh/ruong-muoi": [
-   150,
-   174,
+   230,
+   180,
    80,
    20
   ],
   "ha-tinh/ca-kho": [
-   232,
-   174,
+   312,
+   180,
    32,
    20
   ],
   "ha-tinh/bg-song-la": [
-   266,
-   174,
+   346,
+   180,
    116,
    20
   ],
-  "ha-tinh/ghe-nhua": [
-   384,
-   174,
-   50,
-   18
-  ],
   "ha-tinh/bg-lang-xa-ht": [
    0,
-   198,
+   204,
    90,
    16
   ],
   "ha-tinh/bg-bien-ht": [
    92,
-   198,
+   204,
    126,
    12
   ]
  },
  "buildings": [
   {
-   "key": "ha-tinh/thuyen-thien-cam",
-   "name": "Thuyền câu",
-   "row": "front",
-   "pos": 5
+   "key": "ha-tinh/ho-ke-go",
+   "name": "Hồ Kẻ Gỗ",
+   "row": "back",
+   "pos": 9
   },
   {
    "key": "ha-tinh/vuon-buoi-phuc-trach",
    "name": "Vườn bưởi Phúc Trạch",
-   "row": "back",
-   "pos": 5
+   "row": "front",
+   "pos": 0
   },
   {
-   "key": "ha-tinh/ghe-nhua",
-   "name": "Ghế nhựa quán cóc",
-   "row": "front",
-   "pos": 6
+   "key": "ha-tinh/bien-xuan-thanh",
+   "name": "Biển Xuân Thành",
+   "row": "back",
+   "pos": 2
   },
   {
    "key": "ha-tinh/cot-dien-gio",
@@ -238,20 +238,20 @@
    "pos": 4
   },
   {
-   "key": "ha-tinh/nha-ruong-ht",
-   "name": "Nhà rường gỗ",
+   "key": "ha-tinh/nguyen-du",
+   "name": "Khu lưu niệm Nguyễn Du",
    "row": "back",
    "pos": 4
   },
   {
-   "key": "ha-tinh/cot-moc-km",
-   "name": "Cột mốc cây số",
+   "key": "ha-tinh/cap-treo-huong-tich",
+   "name": "Cáp treo Hương Tích",
    "row": "front",
-   "pos": 7
+   "pos": 9
   },
   {
-   "key": "ha-tinh/lang-chai",
-   "name": "Làng chài",
+   "key": "ha-tinh/den-ba-hai",
+   "name": "Đền bà Nguyễn Thị Bích Châu",
    "row": "back",
    "pos": 8
   },
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "ha-tinh/trai-huou",
-   "name": "Trại nuôi hươu",
+   "key": "ha-tinh/tuong-dai-xo-viet",
+   "name": "Tượng đài Xô viết Nghệ Tĩnh",
    "row": "back",
    "pos": 3
   },
@@ -271,13 +271,13 @@
    "key": "ha-tinh/sim",
    "name": "Bụi sim",
    "row": "front",
-   "pos": 8
+   "pos": 6
   },
   {
    "key": "ha-tinh/ruong-muoi",
    "name": "Ruộng muối",
-   "row": "back",
-   "pos": 9
+   "row": "front",
+   "pos": 8
   },
   {
    "key": "ha-tinh/ram-vuong",
@@ -286,16 +286,16 @@
    "pos": 2
   },
   {
-   "key": "ha-tinh/lo-cu-do",
-   "name": "Lò kẹo cu đơ",
+   "key": "ha-tinh/hoanh-son-quan",
+   "name": "Hoành Sơn Quan",
    "row": "back",
-   "pos": 2
+   "pos": 5
   },
   {
    "key": "ha-tinh/ca-kho",
    "name": "Niêu cá kho",
    "row": "front",
-   "pos": 9
+   "pos": 11
   },
   {
    "key": "ha-tinh/nga-ba-dong-loc",
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "ha-tinh/doi-sim",
-   "name": "Đồi sim",
+   "key": "ha-tinh/chua-huong-tich",
+   "name": "Chùa Hương Tích",
    "row": "back",
    "pos": 11
   },
@@ -331,7 +331,7 @@
    "key": "ha-tinh/keo-cu-do",
    "name": "Kẹo cu đơ",
    "row": "front",
-   "pos": 0
+   "pos": 5
   },
   {
    "key": "ha-tinh/cang-vung-ang",
@@ -343,11 +343,11 @@
    "key": "ha-tinh/xe-tai",
    "name": "Xe tải container",
    "row": "front",
-   "pos": 11
+   "pos": 7
   },
   {
-   "key": "ha-tinh/cho-que",
-   "name": "Chợ quê",
+   "key": "ha-tinh/van-mieu-ha-tinh",
+   "name": "Văn Miếu Hà Tĩnh",
    "row": "back",
    "pos": 12
   },

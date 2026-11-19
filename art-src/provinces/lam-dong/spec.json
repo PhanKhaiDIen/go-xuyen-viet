@@ -35,6 +35,10 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -99,14 +103,14 @@
    "w": 32
   },
   {
-   "id": "ca-tam",
-   "name": "Cá tầm",
-   "sheet": "c",
-   "cell": 2,
+   "id": "atiso-lam-vien",
+   "name": "Nụ Atiso kính quảng trường Lâm Viên",
+   "sheet": "s1",
+   "cell": 3,
    "row": "front",
-   "pos": 9,
-   "h": 10,
-   "w": 22
+   "pos": 4,
+   "h": 24,
+   "w": 24
   },
   {
    "id": "linh-phuoc",
@@ -144,7 +148,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 8,
+   "pos": 11,
    "h": 10,
    "w": 18
   },
@@ -164,7 +168,7 @@
    "sheet": "b",
    "cell": 6,
    "row": "front",
-   "pos": 4,
+   "pos": 1,
    "h": 18,
    "w": 26
   },
@@ -189,14 +193,14 @@
    "w": 22
   },
   {
-   "id": "biet-thu-phap",
-   "name": "Biệt thự Pháp",
-   "sheet": "b",
-   "cell": 1,
+   "id": "dinh-toan-quyen",
+   "name": "Dinh Toàn quyền (Dinh II)",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 10,
    "h": 30,
-   "w": 28
+   "w": 30
   },
   {
    "id": "atiso",
@@ -204,7 +208,7 @@
    "sheet": "b",
    "cell": 5,
    "row": "front",
-   "pos": 1,
+   "pos": 9,
    "h": 14,
    "w": 14
   },
@@ -249,14 +253,14 @@
    "w": 22
   },
   {
-   "id": "doi-che-bao-loc",
-   "name": "Đồi chè Bảo Lộc",
-   "sheet": "a",
-   "cell": 0,
+   "id": "doi-che-cau-dat",
+   "name": "Đồi chè Cầu Đất",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 0,
-   "h": 18,
-   "w": 32
+   "h": 20,
+   "w": 30
   },
   {
    "id": "xe-jeep",
@@ -264,19 +268,19 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 8,
    "h": 14,
    "w": 24
   },
   {
-   "id": "hang-thong",
-   "name": "Đồi thông",
-   "sheet": "b",
-   "cell": 3,
+   "id": "cho-da-lat",
+   "name": "Chợ Đà Lạt",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 12,
-   "h": 38,
-   "w": 24
+   "h": 26,
+   "w": 30
   },
   {
    "id": "ga-da-lat",

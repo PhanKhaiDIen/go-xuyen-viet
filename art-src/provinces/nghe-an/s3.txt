@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of NGHE AN province (Kim Lien hometown of Ho Chi Minh, Vinh city, vi giam folk songs, Thanh Chuong tea, Pu Mat forest, eel porridge), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Ong Hoang Muoi temple in Hung Nguyen: four tall weathered white-grey masonry pillars with square lantern tops framing a carved screen wall with a yellow tiger relief, low dark-red timber temple halls with grey tiled roofs behind, old trees over the brick yard (no text) (about as tall as wide).
+2. The landmark in attached image 3: the ancient gate of Cuong temple on Mo Da mountain: a mossy grey stone three-door gate, the middle bay rising as a two-storey tower with a small curved roof, flanked by two square pillars, a wide fan of worn stone steps climbing up to it under big old trees (no text) (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Vinh railway station: a boxy two-storey station building with grey marble cladding, a round clock over the entrance, a long red banner band on the flat roof topped by a red flag, yellow side wings with lattice screens, potted plants by the doors (no text) (about as tall as wide).
+4. The landmark in attached image 5: Ben Thuy bridge over the Lam river: a long low pale-grey steel truss bridge on concrete piers crossing wide silty brown water, small cars on its deck, green wooded hills and the edge of Vinh city on the far bank (low: wider than tall).

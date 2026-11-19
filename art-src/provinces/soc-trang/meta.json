@@ -7,209 +7,209 @@
    76,
    68
   ],
-  "soc-trang/chua-doi": [
+  "soc-trang/bao-tang-khmer": [
    78,
+   0,
+   76,
+   62
+  ],
+  "soc-trang/chua-doi": [
+   156,
    0,
    80,
    60
   ],
-  "soc-trang/cong-phum-soc": [
-   160,
-   0,
-   76,
-   58
-  ],
-  "soc-trang/nha-pho-hoa": [
-   238,
-   0,
-   56,
-   56
-  ],
   "soc-trang/san-khau-du-ke": [
-   296,
+   238,
    0,
    76,
    54
   ],
   "soc-trang/bg-mai-chua-khmer": [
-   374,
+   316,
    0,
    108,
    52
   ],
   "soc-trang/lo-banh-pia": [
+   426,
    0,
-   70,
    66,
    50
   ],
   "soc-trang/rung-ban": [
-   68,
+   0,
    70,
    70,
-   48
-  ],
-  "soc-trang/cang-ca": [
-   140,
-   70,
-   80,
    48
   ],
   "soc-trang/bg-rung-cay-sao": [
-   222,
+   72,
    70,
    100,
    48
   ],
   "soc-trang/kho-hanh-tim": [
-   324,
+   174,
    70,
    76,
    46
   ],
-  "soc-trang/nha-khmer": [
-   402,
+  "soc-trang/ho-nuoc-ngot": [
+   252,
    70,
-   70,
+   76,
    46
   ],
   "soc-trang/trai-tom": [
-   0,
-   122,
+   330,
+   70,
    80,
    44
   ],
   "soc-trang/phat-nam-som-rong": [
-   82,
-   122,
+   412,
+   70,
    80,
    40
   ],
   "soc-trang/chua-dat-set": [
-   164,
-   122,
+   0,
+   120,
    76,
    40
   ],
+  "soc-trang/can-cu-tinh-uy": [
+   78,
+   120,
+   76,
+   40
+  ],
+  "soc-trang/bao-tang-tinh": [
+   156,
+   120,
+   76,
+   40
+  ],
+  "soc-trang/cho-noi-nga-nam": [
+   234,
+   120,
+   68,
+   36
+  ],
   "soc-trang/dan-doi": [
-   242,
-   122,
+   304,
+   120,
    60,
    36
   ],
   "soc-trang/bg-vuon-cay-trai": [
-   304,
-   122,
+   366,
+   120,
    78,
    36
   ],
   "soc-trang/mat-na-ro-bam": [
-   384,
-   122,
+   446,
+   120,
    44,
    32
   ],
   "soc-trang/gia-com-dep": [
-   430,
-   122,
+   0,
+   162,
    46,
+   32
+  ],
+  "soc-trang/nha-co-ho-lai": [
+   48,
+   162,
+   76,
    32
   ],
   "soc-trang/bg-cu-lao-dung": [
-   0,
-   168,
+   126,
+   162,
    90,
    32
   ],
-  "soc-trang/bao-gao-st25": [
-   92,
-   168,
-   46,
-   28
-  ],
   "soc-trang/cung-trang": [
-   140,
-   168,
+   218,
+   162,
    46,
    26
   ],
-  "soc-trang/den-nuoc": [
-   188,
-   168,
-   44,
-   24
-  ],
   "soc-trang/dan-ngu-am": [
-   234,
-   168,
+   266,
+   162,
    46,
    24
   ],
   "soc-trang/banh-ong-la-dua": [
-   282,
-   168,
+   314,
+   162,
    32,
    24
   ],
   "soc-trang/bun-goi-da": [
-   316,
-   168,
+   348,
+   162,
    38,
    24
   ],
   "soc-trang/bg-song-hau": [
-   356,
-   168,
+   388,
+   162,
    56,
    24
   ],
   "soc-trang/bg-bien-tran-de": [
-   414,
-   168,
+   0,
+   196,
    76,
    24
   ],
   "soc-trang/hanh-tim": [
-   0,
-   202,
+   78,
+   196,
    32,
    20
   ],
   "soc-trang/banh-pia": [
-   34,
-   202,
+   112,
+   196,
    36,
    20
   ],
   "soc-trang/ghe-ngo": [
-   72,
-   202,
+   150,
+   196,
    56,
    20
   ],
   "soc-trang/bg-ruong-lua": [
-   130,
-   202,
+   208,
+   196,
    44,
    20
   ],
   "soc-trang/bg-dong-hanh": [
-   176,
-   202,
+   254,
+   196,
    62,
    20
   ],
   "soc-trang/bg-ao-tom": [
-   240,
-   202,
+   318,
+   196,
    72,
    20
   ]
  },
  "buildings": [
   {
-   "key": "soc-trang/den-nuoc",
-   "name": "Thả đèn nước",
+   "key": "soc-trang/cho-noi-nga-nam",
+   "name": "Chợ nổi Ngã Năm",
    "row": "front",
    "pos": 5
   },
@@ -223,7 +223,7 @@
    "key": "soc-trang/dan-ngu-am",
    "name": "Dàn nhạc ngũ âm",
    "row": "front",
-   "pos": 6
+   "pos": 10
   },
   {
    "key": "soc-trang/phat-nam-som-rong",
@@ -235,7 +235,7 @@
    "key": "soc-trang/cung-trang",
    "name": "Mâm cúng trăng",
    "row": "front",
-   "pos": 4
+   "pos": 11
   },
   {
    "key": "soc-trang/san-khau-du-ke",
@@ -262,8 +262,8 @@
    "pos": 3
   },
   {
-   "key": "soc-trang/nha-khmer",
-   "name": "Nhà người Khmer",
+   "key": "soc-trang/bao-tang-khmer",
+   "name": "Bảo tàng Văn hóa Khmer Sóc Trăng",
    "row": "back",
    "pos": 3
   },
@@ -298,8 +298,8 @@
    "pos": 9
   },
   {
-   "key": "soc-trang/nha-pho-hoa",
-   "name": "Nhà phố người Hoa",
+   "key": "soc-trang/nha-co-ho-lai",
+   "name": "Nhà cổ trăm tuổi họ Lai (Vĩnh Châu)",
    "row": "back",
    "pos": 10
   },
@@ -319,7 +319,7 @@
    "key": "soc-trang/dan-doi",
    "name": "Đàn dơi quạ",
    "row": "front",
-   "pos": 10
+   "pos": 6
   },
   {
    "key": "soc-trang/trai-tom",
@@ -334,20 +334,20 @@
    "pos": 0
   },
   {
-   "key": "soc-trang/cong-phum-soc",
-   "name": "Cổng phum sóc Khmer",
+   "key": "soc-trang/can-cu-tinh-uy",
+   "name": "Khu căn cứ Tỉnh ủy Sóc Trăng",
    "row": "back",
    "pos": 0
   },
   {
-   "key": "soc-trang/bao-gao-st25",
-   "name": "Gạo ST25",
+   "key": "soc-trang/bao-tang-tinh",
+   "name": "Bảo tàng tỉnh Sóc Trăng",
    "row": "front",
-   "pos": 11
+   "pos": 4
   },
   {
-   "key": "soc-trang/cang-ca",
-   "name": "Cảng cá cửa biển",
+   "key": "soc-trang/ho-nuoc-ngot",
+   "name": "Hồ Nước Ngọt",
    "row": "back",
    "pos": 12
   },

@@ -19,189 +19,189 @@
    80,
    60
   ],
-  "yen-bai/nha-van-hoa-thai": [
-   194,
-   0,
-   76,
-   56
-  ],
-  "yen-bai/nha-san-thai": [
-   272,
-   0,
-   80,
-   54
-  ],
   "yen-bai/thac-pu-nhu": [
-   354,
+   194,
    0,
    56,
    52
   ],
   "yen-bai/den-dong-cuong": [
-   412,
+   252,
    0,
    76,
    52
   ],
   "yen-bai/deo-khau-pha": [
+   330,
    0,
-   94,
    80,
    52
   ],
+  "yen-bai/nha-san-thai": [
+   412,
+   0,
+   78,
+   52
+  ],
   "yen-bai/che-co-thu-suoi-giang": [
-   82,
+   0,
    94,
    70,
    50
   ],
   "yen-bai/du-luon": [
-   154,
+   72,
+   94,
+   66,
+   48
+  ],
+  "yen-bai/nha-van-hoa-thai": [
+   140,
    94,
    66,
    48
   ],
   "yen-bai/tuong-dai-nguyen-thai-hoc": [
-   222,
+   208,
    94,
    30,
    48
   ],
+  "yen-bai/suoi-khoang-tram-tau": [
+   240,
+   94,
+   70,
+   40
+  ],
   "yen-bai/bg-deo-xa-yb": [
-   254,
+   312,
    94,
    110,
    40
   ],
   "yen-bai/ho-thac-ba": [
-   366,
+   424,
    94,
    76,
    38
   ],
   "yen-bai/doi-mam-xoi": [
    0,
-   148,
+   146,
    76,
    36
   ],
   "yen-bai/thuy-dien-thac-ba": [
    78,
-   148,
+   146,
    76,
    36
   ],
   "yen-bai/bg-ruong-xa": [
    156,
-   148,
+   146,
    126,
    36
   ],
   "yen-bai/bg-nui-yb": [
    284,
-   148,
+   146,
    126,
    36
   ],
   "yen-bai/bg-doi-que-xa": [
    412,
-   148,
+   146,
    100,
    36
   ],
   "yen-bai/doi-mong-ngua": [
    0,
-   186,
+   184,
    70,
    34
   ],
-  "yen-bai/suoi-khoang-tram-tau": [
-   72,
-   186,
-   56,
-   32
-  ],
   "yen-bai/rung-truc-pung-luong": [
-   130,
-   186,
+   72,
+   184,
    46,
    32
   ],
   "yen-bai/bg-du-xa": [
-   178,
-   186,
+   120,
+   184,
    76,
    32
   ],
   "yen-bai/bg-ban-thai": [
-   256,
-   186,
+   198,
+   184,
    90,
    30
   ],
   "yen-bai/tao-meo": [
-   348,
-   186,
+   290,
+   184,
    52,
    28
   ],
   "yen-bai/gui-lua": [
-   402,
-   186,
+   344,
+   184,
    30,
    28
   ],
   "yen-bai/trau-dam": [
-   434,
-   186,
+   376,
+   184,
    58,
    28
   ],
   "yen-bai/bg-ho-thac-ba": [
    0,
-   222,
+   220,
    102,
    28
   ],
   "yen-bai/bg-may-yb": [
    104,
-   222,
+   220,
    92,
    28
   ],
   "yen-bai/mat-ong": [
    198,
-   222,
+   220,
    44,
    24
   ],
   "yen-bai/bo-que": [
    244,
-   222,
+   220,
    54,
    24
   ],
   "yen-bai/com-tu-le": [
    300,
-   222,
+   220,
    26,
    24
   ],
   "yen-bai/bg-muong-lo": [
    328,
-   222,
+   220,
    84,
    24
   ],
   "yen-bai/ruong-ma": [
    414,
-   222,
+   220,
    50,
    20
   ],
   "yen-bai/lua-phoi": [
    0,
-   252,
+   250,
    58,
    20
   ]
@@ -223,13 +223,13 @@
    "key": "yen-bai/tao-meo",
    "name": "Sạp táo mèo",
    "row": "front",
-   "pos": 6
+   "pos": 5
   },
   {
    "key": "yen-bai/du-luon",
    "name": "Điểm bay dù lượn",
    "row": "back",
-   "pos": 7
+   "pos": 10
   },
   {
    "key": "yen-bai/gui-lua",
@@ -252,14 +252,14 @@
   {
    "key": "yen-bai/nha-van-hoa-thai",
    "name": "Sân xòe",
-   "row": "back",
-   "pos": 3
+   "row": "front",
+   "pos": 10
   },
   {
    "key": "yen-bai/trau-dam",
    "name": "Trâu đầm",
    "row": "front",
-   "pos": 3
+   "pos": 9
   },
   {
    "key": "yen-bai/ho-thac-ba",
@@ -294,20 +294,20 @@
   {
    "key": "yen-bai/doi-mong-ngua",
    "name": "Đồi Móng Ngựa",
-   "row": "front",
-   "pos": 9
+   "row": "back",
+   "pos": 5
   },
   {
    "key": "yen-bai/den-dong-cuong",
    "name": "Đền Đông Cuông",
    "row": "back",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "yen-bai/bo-que",
    "name": "Bó quế",
    "row": "front",
-   "pos": 1
+   "pos": 3
   },
   {
    "key": "yen-bai/chua-ngoc-am",
@@ -318,8 +318,8 @@
   {
    "key": "yen-bai/suoi-khoang-tram-tau",
    "name": "Suối khoáng Trạm Tấu",
-   "row": "front",
-   "pos": 10
+   "row": "back",
+   "pos": 3
   },
   {
    "key": "yen-bai/deo-khau-pha",
@@ -336,14 +336,14 @@
   {
    "key": "yen-bai/nha-san-thai",
    "name": "Nhà sàn Thái",
-   "row": "back",
-   "pos": 5
+   "row": "front",
+   "pos": 1
   },
   {
    "key": "yen-bai/rung-truc-pung-luong",
    "name": "Rừng trúc Púng Luông",
    "row": "front",
-   "pos": 5
+   "pos": 6
   },
   {
    "key": "yen-bai/thuy-dien-thac-ba",

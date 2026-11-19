@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 4 are real PHOTOGRAPHS of landmarks of DONG NAI province (Bien Hoa on the Dong Nai river, Tran Bien Temple of Literature, Tan Lan communal house with ceramic roof figures, Buu Long rock lake, the balanced Ba Chong rocks of Dinh Quan, Xuan Loc cathedral, Nam Cat Tien rainforest with gaur and crocodiles, Tri An lake, Tan Trieu pomelo, Bien Hoa ceramics, Long Thanh airport), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Long Thanh airport lotus terminal, as a flat side-view elevation: a long low glass-walled terminal with two straight concourse wings, and in the centre a big swelling roof of five overlapping pearl-white curved metal petals like a blooming lotus, with a long pointed teardrop skylight of pale blue glass running along the middle petal; light grey roof edges, rows of blue-tinted glass panels below, a strip of pale concrete apron and a little green grass at the base. (about as tall as wide).
+2. The landmark in attached image 3: Old French colonial barracks of the Bien Hoa citadel: a long two-storey building with ochre-yellow plastered walls, a row of tall round-arched windows with brown wooden louvred shutters on each floor, a slightly taller square end pavilion with a stepped parapet, a steep hipped roof of faded red-brown clay tiles with four small square chimneys, white cornice lines, a low green lawn and one small palm shrub at the base. (about as tall as wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Ghenh railway bridge over the brown Dong Nai river, as a flat side-view elevation: three equal long silver-grey steel bowstring truss arches in a row, each arch a curved top chord with dense diagonal lattice bracing down to a straight deck, standing on squat pale concrete piers in the muddy brown water, low green tree-lined banks at both ends. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sea horizon, no mountains behind, no sky inside the shape. (about as tall as wide).
+4. Leave this cell completely empty magenta.

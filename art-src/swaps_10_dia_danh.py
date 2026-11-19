@@ -213,4 +213,124 @@ SWAP = {
          "Dak Mil prison historic site: a long low dark wooden plank house on short stilts with a brown tiled roof,"
          " and in front of it a tall rough natural standing stone on a round grey pedestal (no text)"),
     ],
+    "lang-son": [
+        ("cho-trung-tam", "cho-dong-kinh", "Chợ Đông Kinh", 26, 30,
+         "https://timtaxi.vn/cho-dong-kinh-lang-son-co-gi/",
+         "Dong Kinh market of Lang Son: a big boxy three-storey pale blue-green market hall with a wide arched"
+         " entrance, rows of small windows and a short tower sign block on the roof (blank, no text)"),
+        ("khach-san-bien-gioi", "chua-tam-thanh", "Chùa Tam Thanh", 36, 28,
+         "https://buulong.com.vn/chua-tam-thanh-o-lang-son.html",
+         "Tam Thanh pagoda of Lang Son: an ochre-yellow three-arched gate with two tiers of red tiled roofs with"
+         " upturned corners, built right at the foot of a towering grey-green karst cliff that rises behind it"),
+        ("nha-pho", "thanh-nha-mac", "Thành nhà Mạc", 30, 28, "https://antamtour.vn/thanh-nha-mac",
+         "the Mac dynasty citadel ruins of Lang Son: a weathered dark stone rampart with an arched gateway on a green"
+         " hill, a long stone staircase climbing up to it between rocky karst outcrops"),
+        ("ben-xe", "den-ky-cung", "Đền Kỳ Cùng", 26, 28, "https://diadiemvietnam.vn/den-ky-cung/",
+         "Ky Cung temple: an ornate ochre-yellow temple gate with three doorways, red-and-gold trim, small curved"
+         " green-tiled roofs with dragon finials, and two white stone lions in front"),
+        ("cho-dem", "ga-dong-dang", "Ga Đồng Đăng", 24, 30,
+         "https://blog.vexere.com/ga-dong-dang/",
+         "Dong Dang international railway station: a long cream-yellow French-colonial station building with a taller"
+         " arched centre block, green-shuttered windows and a red flag on the roof"),
+        ("kho-hang", "ai-chi-lang", "Ải Chi Lăng", 30, 30, "https://vinpearl.com/vi/kham-pha-lich-su-va-ve-dep-cua-ai-chi-lang-lang-son",
+         "Chi Lang pass: a narrow green valley with rice fields and a small village squeezed between steep dark"
+         " jagged karst mountains rising on both sides"),
+        ("thung-hang", "nang-to-thi", "Nàng Tô Thị", 24, 20, "https://www.tichxua.com/hon-vong-phu-truyen-thuyet-nang-to-thi/",
+         "the To Thi rock of Lang Son: a natural grey limestone pillar on a hilltop shaped like a standing woman"
+         " holding a child, looking out over distant green fields, small bushes at its foot"),
+        ("xe-ba-gac", "dong-nhi-thanh", "Động Nhị Thanh", 24, 26,
+         "https://vietnamnet.vn/nhi-thanh-hang-dong-ky-vi-giua-pho-thi-lang-son-653187.html",
+         "the Nhi Thanh grotto temple: a small ochre temple with red tiled roofs and colourful flags built against"
+         " the dark mouth of a cave in a leafy limestone hill"),
+    ],
+    "tuyen-quang": [
+        ("lan-tre", "lan-na-nua", "Lán Nà Nưa", 22, 26, "https://vinpearl.com/vi/cay-da-tan-trao-tuyen-quang",
+         "Na Nua hut of Tan Trao: a small bamboo stilt hut with woven bamboo walls and a shaggy grey palm-leaf roof,"
+         " standing among tall bamboo, a low red rope fence on short posts in front"),
+        ("kho-quan-luong", "thanh-co-tq", "Thành cổ Tuyên Quang", 26, 28,
+         "https://vov.vn/xa-hoi/thanh-pho-tuyen-quang-tro-lai-phong-quang-sach-dep-chi-sau-1-ngay-nuoc-rut-post1121112.vov",
+         "the ancient citadel gate of Tuyen Quang: a squat weathered brick-and-stone gate with one tall arched"
+         " passage, mottled dark grey and brown, bushes growing on its flat top, standing on a city roundabout lawn"),
+        ("truong-lang", "quang-truong-ntt", "Quảng trường Nguyễn Tất Thành", 26, 30,
+         "https://ecotour.com.vn/dia-diem-du-lich-tuyen-quang",
+         "Nguyen Tat Thanh square of Tuyen Quang: a grey stone statue group of a standing leader with raised hand"
+         " among workers, backed by a wide jagged mountain-shaped stone relief wall, a tall flagpole beside it"),
+        ("suoi-khoang", "den-ha-tq", "Đền Hạ", 26, 28, "https://mia.vn/cam-nang-du-lich/di-tich-den-ha-tuyen-quang-19369",
+         "Ha temple of Tuyen Quang: an old temple with layered dark red tiled roofs with gently curved ridges and"
+         " dragon ornaments, cream walls and red columns, shaded by old trees with bonsai pots in the yard"),
+        ("cho-cam", "den-thuong-tq", "Đền Thượng", 24, 28, "https://vtv.vn/xa-hoi/tuyen-quang-nhieu-hoat-dong-van-hoa-dac-sac-tai-le-hoi-den-ha-den-thuong-den-y-la-20250219105415506.htm",
+         "Thuong temple of Tuyen Quang: a small temple with stacked red tiled roofs and red flags, perched on a green"
+         " tree-covered bank high above a wide calm river"),
+        ("rung-lim", "nui-pac-ta", "Núi Pác Tạ", 38, 28, "https://vtv.vn/doi-song/ngan-ngo-ngam-ve-dep-mong-mo-cua-nui-pac-ta-20240102094250454.htm",
+         "Pac Ta mountain of Na Hang: one steep dark green cone-shaped mountain with a bare rocky summit rising alone"
+         " above a calm blue-green reservoir, lower forested hills at its base, reflected in the water"),
+        ("cau-tre-suoi", "cau-tinh-huc", "Cầu Tình Húc", 20, 30,
+         "https://laodong.vn/xa-hoi/lang-banh-ben-song-lo-nghi-ngut-khoi-toa-nhung-ngay-cuoi-nam-1301185.ldo",
+         "Tinh Huc bridge over the Lo river: a modern cable-stayed bridge with a single white Y-shaped pylon leaning"
+         " slightly, golden-yellow stay cables fanning down to a long pale deck on round piers over a wide river"),
+        ("bep-hoang-cam", "thac-ban-ba", "Thác Bản Ba", 30, 26,
+         "https://phuongnam.vanhoavaphattrien.vn/chiem-hoa-tuyen-quang-phat-trien-khu-du-lich-thac-ban-ba-theo-huong-ben-vung-khai-thac-hieu-qua-tiem-nang-ve-du-lich-a28576.html",
+         "Ban Ba waterfall: a wide waterfall sliding down several mossy rock steps in many white strands into a"
+         " round turquoise pool, dense green forest around"),
+    ],
+    "phu-tho": [
+        ("hoa-chat", "den-mau-au-co", "Đền Mẫu Âu Cơ", 28, 28, "https://vanhoatamlinh.com/den-quoc-mau-au-co-o-ha-hoa-phu-tho/",
+         "Au Co Mother temple gate: a weathered white-grey stone three-door gate with layered square pillars, a small"
+         " two-tier curved roof over the tall middle door and carved panels, old trees behind (no text)"),
+        ("nha-may-giay", "quang-truong-hv", "Quảng trường Hùng Vương", 24, 30,
+         "https://laodong.vn/du-lich/kham-pha/choi-dau-khi-ghe-tham-viet-tri-dip-nghi-le-1185762.html",
+         "Hung Vuong square of Viet Tri: a very wide flat paved plaza with a round lawn circle and rows of flagpoles,"
+         " a long low white government building with a dark flat roof across the far side"),
+        ("tram-bom", "bao-tang-hung-vuong", "Bảo tàng Hùng Vương", 26, 30,
+         "https://aseantraveller.net/tin-tuc/867_bao-tang-hung-vuong-tai-khu-di-tich-den-hung.html",
+         "Hung Vuong museum at Den Hung: a white two-storey building in the shape of a traditional communal house on"
+         " short stilts, a wide dark red-brown hipped roof, a round bronze-drum emblem on the upper facade, small red flags"),
+        ("cho-muong", "cau-di-bo-van-lang", "Cầu đi bộ Văn Lang", 24, 30,
+         "https://www.traveloka.com/vi-vn/explore/destination/cong-vien-van-lang-viet-tri/311379",
+         "the Van Lang park footbridge of Viet Tri: a gently arched white pedestrian bridge over a lake, carrying at"
+         " its middle a slender golden tower of stacked flaring tiers like a stylised lotus"),
+        ("cay-thi", "doi-che-long-coc", "Đồi chè Long Cốc", 26, 30, "https://xevietnam.com/doi-che-long-coc-oc-dao-xanh-voi-ve-dep-me-hoac-o-phu-tho",
+         "the Long Coc tea hills: several small round mounds completely covered in neat concentric rings of bright"
+         " green clipped tea bushes, thin white mist lying between the mounds"),
+        ("mieu-hat-xoan", "den-lac-long-quan", "Đền Lạc Long Quân", 26, 28,
+         "https://phuthotoplist.com/quan-the-di-tich-den-hung-phu-tho-net-dep-lich-su-viet-nam/",
+         "Lac Long Quan temple at Den Hung: a temple gate with three dark-red curved tiled roofs with swooping ridge"
+         " ends, cream walls and red doors, on a stepped stone terrace on a green hill with a red flag on top"),
+        ("lo-banh-chung", "dam-ao-chau", "Đầm Ao Châu", 20, 30, "https://doanhungtour.vn/vi/p58-dam-ao-chau-gan-doan-hung",
+         "Ao Chau lagoon: calm blue-green water dotted with many small rounded islands covered in dark green trees,"
+         " low wooded hills on the horizon"),
+        ("trau-cau", "thac-xuan-son", "Thác Xuân Sơn", 24, 20,
+         "https://mytour.vn/vi/blog/bai-viet/kham-pha-vuon-quoc-gia-xuan-son-voi-he-sinh-thai-da-dang-va-phong-phu.html",
+         "a jungle waterfall in Xuan Son national park: a thin white cascade sliding down mossy dark rock steps into a"
+         " small clear pool, hemmed in by dense ferns and hanging vines"),
+    ],
+    "bac-giang": [
+        ("nha-may-dam", "tay-yen-tu", "Tây Yên Tử", 36, 28,
+         "https://thuonghieucongluan.com.vn/chiem-nguong-ve-dep-cua-khu-du-lich-tam-linh-sinh-thai-tay-yen-tu-a188523.html",
+         "the Tay Yen Tu upper temple: brown-red timber temple halls with layered dark tiled roofs standing on a"
+         " mountain ridge, reached by a curved stone walkway on arches, forested slopes falling away below"),
+        ("kho-lanh", "chua-bo-da", "Vườn tháp chùa Bổ Đà", 26, 30,
+         "https://vov.vn/multimedia/anh/can-canh-vuon-thap-co-chua-bo-da-o-bac-giang-dep-nhu-bong-lai-tien-canh-post967985.vov",
+         "the stupa garden of Bo Da pagoda: a dense cluster of old brick stupas of different heights, each a stack of"
+         " mottled grey-brown brick tiers with a small rounded top, green trees between them"),
+        ("cho-vai", "dinh-tho-ha", "Đình Thổ Hà", 26, 30, "http://www.covatvietnam.info/dinh-chua-co/dinh-tho-ha-bac-giang/",
+         "Tho Ha communal house: a long low dinh with a huge curved dark-tiled roof whose ridge ends sweep up like"
+         " boat prows, rows of dark wooden columns under the deep eaves, a slim flagpole in the brick yard"),
+        ("ben-do-song-cau", "ho-cam-son", "Hồ Cấm Sơn", 20, 30,
+         "https://vov.vn/multimedia/anh/bac-giang-danh-thuc-tiem-nang-du-lich-ho-cam-son-post950973.vov",
+         "Cam Son lake: a wide calm lake with scattered low green islands, bamboo and banana groves along the near"
+         " shore, layered blue hills on the horizon"),
+        ("cay-vai-co", "cay-da-huong", "Cây dã hương nghìn tuổi", 32, 30,
+         "https://afamily.vn/can-canh-cay-da-huong-nghin-nam-tuoi-hut-khach-du-lich-o-bac-giang-20221216150234508.chn",
+         "the thousand-year camphor tree of Tien Luc: one colossal tree with a thick gnarled grey trunk and a vast"
+         " spreading crown of small dark leaves, ringed by a low red wooden fence with a small stone stele (no text)"),
+        ("lo-say-vai", "dong-cao", "Thảo nguyên Đồng Cao", 24, 30,
+         "https://muongthanh.com/blog-du-lich/kham-pha-nhung-diem-du-lich-it-nguoi-biet-tai-thanh-pho-bac-giang-n472.html",
+         "Dong Cao grassland: smooth rolling hills of short green grass with a few scattered grey boulders, two tiny"
+         " camping tents on a crest, hazy mountain ridges behind"),
+        ("cau-song-thuong", "lang-dinh-huong", "Lăng Dinh Hương", 20, 28,
+         "http://vietlandmarks.com/module/groups/action/view/id/191",
+         "Dinh Huong stone tomb: a raised laterite terrace bearing a carved grey stone altar block, flanked by two"
+         " weathered stone statues of horses with grooms, worn stone steps in front, bushes around"),
+    ],
 }

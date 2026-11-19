@@ -40,6 +40,10 @@
   "s2": [
    2,
    2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -109,7 +113,7 @@
    "sheet": "c",
    "cell": 2,
    "row": "front",
-   "pos": 7,
+   "pos": 0,
    "h": 14,
    "w": 28
   },
@@ -149,7 +153,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 11,
+   "pos": 10,
    "h": 10,
    "w": 26
   },
@@ -184,14 +188,14 @@
    "w": 30
   },
   {
-   "id": "may-det",
-   "name": "Máy dệt cổ",
-   "sheet": "c",
-   "cell": 4,
+   "id": "cau-ngoi-hai-anh",
+   "name": "Cầu Ngói chợ Lương",
+   "sheet": "s3",
+   "cell": 2,
    "row": "front",
    "pos": 9,
-   "h": 18,
-   "w": 24
+   "h": 20,
+   "w": 30
   },
   {
    "id": "kho-muoi",
@@ -214,14 +218,14 @@
    "w": 22
   },
   {
-   "id": "ga",
+   "id": "ga-nam-dinh",
    "name": "Ga Nam Định",
-   "sheet": "a",
+   "sheet": "s3",
    "cell": 1,
    "row": "back",
    "pos": 1,
    "h": 26,
-   "w": 32
+   "w": 30
   },
   {
    "id": "sap-vai",
@@ -229,19 +233,19 @@
    "sheet": "c",
    "cell": 5,
    "row": "front",
-   "pos": 10,
+   "pos": 11,
    "h": 16,
    "w": 24
   },
   {
-   "id": "cang-hai-thinh",
-   "name": "Cảng cá Hải Thịnh",
-   "sheet": "b",
-   "cell": 2,
+   "id": "cau-thien-truong",
+   "name": "Cầu Thiên Trường",
+   "sheet": "s3",
+   "cell": 3,
    "row": "back",
    "pos": 11,
-   "h": 22,
-   "w": 32
+   "h": 30,
+   "w": 30
   },
   {
    "id": "pho-bo",
@@ -249,18 +253,18 @@
    "sheet": "b",
    "cell": 4,
    "row": "front",
-   "pos": 0,
+   "pos": 7,
    "h": 18,
    "w": 24
   },
   {
-   "id": "nha-may-det",
-   "name": "Nhà máy dệt Nam Định",
-   "sheet": "a",
+   "id": "bao-tang-det",
+   "name": "Bảo tàng Dệt may Nam Định",
+   "sheet": "s3",
    "cell": 0,
    "row": "back",
    "pos": 0,
-   "h": 34,
+   "h": 30,
    "w": 30
   },
   {

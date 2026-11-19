@@ -1,215 +1,215 @@
 {
  "img": "art/hung-yen.png",
  "frames": {
-  "hung-yen/ecopark": [
-   0,
-   0,
-   46,
-   92
-  ],
-  "hung-yen/thuong-diem": [
-   48,
-   0,
-   66,
-   74
-  ],
   "hung-yen/van-mieu": [
-   116,
+   0,
    0,
    80,
    64
   ],
   "hung-yen/chua-chuong": [
-   198,
+   82,
    0,
    80,
    62
   ],
   "hung-yen/thuyen-buon": [
-   280,
+   164,
    0,
    76,
    56
   ],
   "hung-yen/lau-bat-giac": [
-   358,
+   242,
    0,
    66,
    54
   ],
-  "hung-yen/nha-co-nom": [
-   426,
-   0,
-   66,
-   52
-  ],
   "hung-yen/cay-nhan": [
+   310,
    0,
-   94,
    66,
    50
   ],
+  "hung-yen/den-mau": [
+   378,
+   0,
+   76,
+   48
+  ],
+  "hung-yen/sol-forest": [
+   0,
+   66,
+   66,
+   48
+  ],
   "hung-yen/dao-van-giang": [
    68,
-   94,
+   66,
    54,
    44
   ],
   "hung-yen/choi-vuon-nhan": [
    124,
-   94,
+   66,
    70,
    42
   ],
   "hung-yen/xuong-tuong": [
    196,
-   94,
+   66,
    80,
    42
   ],
   "hung-yen/den-da-hoa": [
    278,
-   94,
+   66,
    80,
    40
   ],
   "hung-yen/bg-ecopark-xa": [
    360,
-   94,
+   66,
    100,
    40
   ],
-  "hung-yen/cho-pho-hien": [
+  "hung-yen/cau-da-nom": [
    0,
-   146,
+   116,
    76,
    38
   ],
   "hung-yen/ba-gac": [
    78,
-   146,
+   116,
    56,
    36
   ],
   "hung-yen/kieu-ruoc": [
    136,
-   146,
+   116,
    48,
    36
   ],
   "hung-yen/quat-van-giang": [
    186,
-   146,
+   116,
    40,
    36
   ],
   "hung-yen/nha-kinh-van-giang": [
    228,
-   146,
+   116,
    80,
    34
   ],
   "hung-yen/bg-vuon-nhan": [
    310,
-   146,
+   116,
    110,
    34
   ],
-  "hung-yen/huong-tram": [
+  "hung-yen/cong-lang-nom": [
    422,
-   146,
+   116,
+   46,
+   32
+  ],
+  "hung-yen/huong-tram": [
+   0,
+   156,
    66,
    32
   ],
   "hung-yen/che-sen": [
-   0,
-   186,
+   68,
+   156,
    46,
    32
   ],
   "hung-yen/bg-bai-chuoi": [
-   48,
-   186,
+   116,
+   156,
    100,
    32
   ],
   "hung-yen/bg-mai-pho-hien": [
-   150,
-   186,
+   218,
+   156,
    108,
    32
   ],
   "hung-yen/ga-dong-tao": [
-   260,
-   186,
+   328,
+   156,
    28,
    28
   ],
   "hung-yen/sap-nhan": [
-   290,
-   186,
+   358,
+   156,
    52,
    28
   ],
   "hung-yen/bg-de-song-hong": [
-   344,
-   186,
+   412,
+   156,
    86,
    28
   ],
   "hung-yen/bg-cau-xa": [
    0,
-   220,
+   190,
    120,
    28
   ],
   "hung-yen/bg-lang-hoa": [
    122,
-   220,
+   190,
    84,
    28
   ],
-  "hung-yen/chum-tuong": [
+  "hung-yen/cho-nom": [
    208,
-   220,
-   48,
+   190,
+   76,
    26
   ],
   "hung-yen/cau-yen-lenh": [
-   258,
-   220,
+   286,
+   190,
    80,
    24
   ],
   "hung-yen/bg-ho-ban-nguyet": [
-   340,
-   220,
+   368,
+   190,
    66,
    24
   ],
   "hung-yen/bg-song-luoc": [
-   408,
+   0,
    220,
    88,
    24
   ],
   "hung-yen/long-nhan": [
-   0,
-   250,
+   90,
+   220,
    40,
    20
   ],
   "hung-yen/thuyen-nhan": [
-   42,
-   250,
+   132,
+   220,
    50,
    20
   ]
  },
  "buildings": [
   {
-   "key": "hung-yen/chum-tuong",
-   "name": "Chum tương Bần",
+   "key": "hung-yen/cong-lang-nom",
+   "name": "Cổng làng Nôm",
    "row": "front",
    "pos": 5
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "hung-yen/cho-pho-hien",
-   "name": "Chợ Phố Hiến xưa",
+   "key": "hung-yen/cho-nom",
+   "name": "Chợ Nôm",
    "row": "back",
    "pos": 8
   },
@@ -265,7 +265,7 @@
    "key": "hung-yen/choi-vuon-nhan",
    "name": "Vườn nhãn có chòi canh",
    "row": "back",
-   "pos": 3
+   "pos": 0
   },
   {
    "key": "hung-yen/kieu-ruoc",
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "hung-yen/thuong-diem",
-   "name": "Thương điếm Hà Lan Phố Hiến",
+   "key": "hung-yen/den-mau",
+   "name": "Đền Mẫu Hưng Yên",
    "row": "back",
    "pos": 2
   },
@@ -334,10 +334,10 @@
    "pos": 0
   },
   {
-   "key": "hung-yen/ecopark",
-   "name": "Tòa nhà Ecopark",
+   "key": "hung-yen/sol-forest",
+   "name": "Tháp xanh Sol Forest Ecopark",
    "row": "back",
-   "pos": 0
+   "pos": 3
   },
   {
    "key": "hung-yen/thuyen-nhan",
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "hung-yen/nha-co-nom",
-   "name": "Nhà cổ làng Nôm",
+   "key": "hung-yen/cau-da-nom",
+   "name": "Cầu đá làng Nôm",
    "row": "back",
    "pos": 5
   },

@@ -36,6 +36,14 @@
   "r3": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -120,23 +128,23 @@
    "w": 32
   },
   {
-   "id": "dan-kim",
-   "name": "Cây đàn kìm",
-   "sheet": "p1",
-   "cell": 6,
+   "id": "tuong-dong-noc-nang",
+   "name": "Cụm tượng Đồng Nọc Nạng",
+   "sheet": "s2",
+   "cell": 0,
    "row": "front",
    "pos": 3,
-   "h": 18,
-   "w": 12
+   "h": 16,
+   "w": 30
   },
   {
-   "id": "kho-muoi",
-   "name": "Kho muối",
-   "sheet": "p1",
-   "cell": 7,
+   "id": "khu-luu-niem-cao-van-lau",
+   "name": "Khu lưu niệm nhạc sĩ Cao Văn Lầu",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 3,
-   "h": 20,
+   "h": 36,
    "w": 30
   },
   {
@@ -210,14 +218,14 @@
    "w": 18
   },
   {
-   "id": "nha-yen",
-   "name": "Nhà nuôi yến",
-   "sheet": "p1",
-   "cell": 12,
+   "id": "bieu-tuong-don-kim",
+   "name": "Biểu tượng cây đờn kìm",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 1,
-   "h": 34,
-   "w": 22
+   "h": 44,
+   "w": 26
   },
   {
    "id": "ruong-lua-tom",
@@ -230,14 +238,14 @@
    "w": 32
   },
   {
-   "id": "quan-hai-san",
-   "name": "Quán hải sản trên sàn",
-   "sheet": "p1",
-   "cell": 14,
+   "id": "chua-xiem-can",
+   "name": "Chùa Xiêm Cán",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 22,
-   "w": 32
+   "h": 34,
+   "w": 30
   },
   {
    "id": "canh-dong-muoi",

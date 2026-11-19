@@ -1,17 +1,17 @@
 {
  "img": "art/kien-giang.png",
  "frames": {
-  "kien-giang/thach-dong": [
+  "kien-giang/huyen-thoai-tre": [
    0,
    0,
    76,
    56
   ],
-  "kien-giang/bungalow": [
+  "kien-giang/thach-dong": [
    78,
    0,
    76,
-   50
+   56
   ],
   "kien-giang/lang-mac-cuu": [
    156,
@@ -19,197 +19,197 @@
    76,
    50
   ],
-  "kien-giang/nha-thung-nuoc-mam": [
+  "kien-giang/chua-ho-quoc": [
    234,
+   0,
+   76,
+   50
+  ],
+  "kien-giang/nha-thung-nuoc-mam": [
+   312,
    0,
    80,
    48
   ],
   "kien-giang/cang-rach-gia": [
-   316,
-   0,
-   76,
-   46
-  ],
-  "kien-giang/dinh-cau": [
    394,
    0,
    76,
    46
   ],
-  "kien-giang/cho-dem": [
+  "kien-giang/dinh-cau": [
    0,
    58,
    76,
-   44
+   46
   ],
-  "kien-giang/vuon-tieu": [
+  "kien-giang/dinh-nguyen-trung-truc": [
    78,
    58,
    70,
    44
   ],
-  "kien-giang/rang-dua-bien": [
+  "kien-giang/cho-dem": [
    150,
    58,
-   56,
-   42
+   76,
+   44
   ],
-  "kien-giang/trai-ngoc-trai": [
-   208,
+  "kien-giang/cong-tam-quan-rach-gia": [
+   228,
+   58,
+   66,
+   44
+  ],
+  "kien-giang/kenh-venice-grand-world": [
+   296,
    58,
    76,
+   42
+  ],
+  "kien-giang/thap-dong-ho-sunset": [
+   374,
+   58,
+   40,
    40
   ],
   "kien-giang/hai-dang-ganh-dau": [
-   286,
+   416,
    58,
    46,
    40
   ],
   "kien-giang/bg-cap-treo-xa": [
-   334,
-   58,
+   0,
+   106,
    116,
    40
   ],
   "kien-giang/bg-nui-to-chau": [
-   0,
-   104,
+   118,
+   106,
    98,
    40
   ],
   "kien-giang/ga-cap-treo-hon-thom": [
-   100,
-   104,
+   218,
+   106,
    76,
    36
   ],
   "kien-giang/bg-nui-ham-ninh": [
-   178,
-   104,
+   296,
+   106,
    110,
    36
   ],
+  "kien-giang/trai-giam-phu-quoc": [
+   408,
+   106,
+   56,
+   34
+  ],
   "kien-giang/bg-hon-phu-tu": [
-   290,
-   104,
+   0,
+   148,
    76,
    34
   ],
   "kien-giang/lang-chai-ham-ninh": [
-   368,
-   104,
+   78,
+   148,
    76,
    32
   ],
   "kien-giang/bg-dao-hon-thom": [
-   0,
-   146,
+   156,
+   148,
    116,
    30
   ],
   "kien-giang/bg-nam-du": [
-   118,
-   146,
+   274,
+   148,
    116,
    28
   ],
   "kien-giang/bg-pho-rach-gia": [
-   236,
-   146,
+   392,
+   148,
    100,
    26
   ],
-  "kien-giang/cho-phu-quoc": [
-   338,
-   146,
-   34,
-   24
-  ],
   "kien-giang/ghe-cau-muc": [
-   374,
-   146,
+   0,
+   184,
    46,
    24
   ],
   "kien-giang/ruou-sim": [
-   422,
-   146,
+   48,
+   184,
    24,
    24
   ],
-  "kien-giang/ghe-nam-bai-bien": [
-   448,
-   146,
-   30,
-   24
-  ],
   "kien-giang/nuoc-mam": [
-   0,
-   178,
+   74,
+   184,
    34,
    24
   ],
   "kien-giang/sim-rung": [
-   36,
-   178,
+   110,
+   184,
    38,
    24
   ],
   "kien-giang/bg-may-kg": [
-   76,
-   178,
+   150,
+   184,
    58,
    24
   ],
-  "kien-giang/goi-ca-trich": [
-   136,
-   178,
-   34,
-   20
-  ],
   "kien-giang/nhum-nuong": [
-   172,
-   178,
+   210,
+   184,
    32,
    20
   ],
   "kien-giang/thung-chai": [
-   206,
-   178,
+   244,
+   184,
    32,
    20
   ],
   "kien-giang/tieu": [
-   240,
-   178,
+   278,
+   184,
    30,
    20
   ],
   "kien-giang/bg-bien-pq": [
-   272,
-   178,
+   310,
+   184,
    112,
    20
   ],
   "kien-giang/ngoc-trai": [
-   386,
-   178,
+   424,
+   184,
    40,
    18
   ],
   "kien-giang/sao-bien": [
-   428,
-   178,
+   466,
+   184,
    28,
    16
   ]
  },
  "buildings": [
   {
-   "key": "kien-giang/goi-ca-trich",
-   "name": "Gỏi cá trích",
+   "key": "kien-giang/dinh-nguyen-trung-truc",
+   "name": "Đình Nguyễn Trung Trực (Rạch Giá)",
    "row": "front",
    "pos": 5
   },
@@ -223,7 +223,7 @@
    "key": "kien-giang/nhum-nuong",
    "name": "Nhum nướng",
    "row": "front",
-   "pos": 6
+   "pos": 10
   },
   {
    "key": "kien-giang/cho-dem",
@@ -232,8 +232,8 @@
    "pos": 7
   },
   {
-   "key": "kien-giang/cho-phu-quoc",
-   "name": "Chó Phú Quốc",
+   "key": "kien-giang/trai-giam-phu-quoc",
+   "name": "Nhà tù Phú Quốc (trại Cây Dừa)",
    "row": "front",
    "pos": 4
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "kien-giang/bungalow",
-   "name": "Khu nghỉ ven biển",
+   "key": "kien-giang/kenh-venice-grand-world",
+   "name": "Kênh Venice Grand World",
    "row": "back",
    "pos": 8
   },
@@ -274,8 +274,8 @@
    "pos": 8
   },
   {
-   "key": "kien-giang/trai-ngoc-trai",
-   "name": "Trại ngọc trai",
+   "key": "kien-giang/huyen-thoai-tre",
+   "name": "Huyền thoại Tre (Grand World)",
    "row": "back",
    "pos": 4
   },
@@ -310,20 +310,20 @@
    "pos": 1
   },
   {
-   "key": "kien-giang/vuon-tieu",
-   "name": "Vườn tiêu Phú Quốc",
+   "key": "kien-giang/chua-ho-quoc",
+   "name": "Chùa Hộ Quốc (Phú Quốc)",
    "row": "back",
    "pos": 1
   },
   {
-   "key": "kien-giang/ghe-nam-bai-bien",
-   "name": "Ghế bãi biển",
+   "key": "kien-giang/cong-tam-quan-rach-gia",
+   "name": "Cổng Tam Quan Rạch Giá",
    "row": "front",
-   "pos": 10
+   "pos": 6
   },
   {
-   "key": "kien-giang/rang-dua-bien",
-   "name": "Rặng dừa ven biển",
+   "key": "kien-giang/thap-dong-ho-sunset",
+   "name": "Tháp đồng hồ Sunset Town",
    "row": "back",
    "pos": 11
   },

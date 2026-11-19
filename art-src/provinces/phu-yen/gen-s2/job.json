@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go phu-yen s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "f8e39143419a27cfc9a34abe613115534e1387b6d269b3138057ed595b707d80",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "de469f74a9955e8519897588b2e4eda5955ea862efb530ea43e5a86b64774101",
+      "bytes": 252805
+    },
+    {
+      "sha256": "a49ea5e2def90715bc022b61416b1bd84f3bb3803a681fb24fda91b66b268375",
+      "bytes": 83101
+    },
+    {
+      "sha256": "780b33b1b63221753a2c62f3127fa57751653b20a220332dd5ab655ad355560f",
+      "bytes": 125134
+    },
+    {
+      "sha256": "6e7031c8cdd0989da0d04d085eced239c429d074ba1aa14dd31db7e4a82f5792",
+      "bytes": 169643
+    }
+  ],
+  "startedAt": "2026-11-19T03:28:42.583501+00:00",
+  "wallMs": 78070,
+  "threadId": "01a1f1d9-754d-7621-a44b-90d2d552af77",
+  "source": "CODEX_HOME/generated_images/01a1f1d9-754d-7621-a44b-90d2d552af77/exec-4679c084-dcba-4b59-8d14-f4fe23efb75b.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "47a3464befc0342ea08c54b58f73bc8d812c48f2495e25c9604c473b241d6c51",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

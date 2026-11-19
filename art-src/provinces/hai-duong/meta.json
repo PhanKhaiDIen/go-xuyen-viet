@@ -1,207 +1,207 @@
 {
  "img": "art/hai-duong.png",
  "frames": {
-  "hai-duong/thap-nuoc": [
+  "hai-duong/nha-tho-dai-lo": [
    0,
-   0,
-   42,
-   86
-  ],
-  "hai-duong/xuong-banh": [
-   44,
    0,
    76,
-   58
+   60
+  ],
+  "hai-duong/tuong-dai-tieng-sam": [
+   78,
+   0,
+   70,
+   56
   ],
   "hai-duong/rung-thong": [
-   122,
+   150,
    0,
    70,
    54
   ],
   "hai-duong/con-son": [
-   194,
+   222,
    0,
    80,
    52
   ],
   "hai-duong/pha-lai": [
-   276,
+   304,
    0,
    76,
    52
   ],
-  "hai-duong/dao-co": [
-   354,
+  "hai-duong/nha-thuan-an": [
+   382,
    0,
-   76,
+   50,
    50
   ],
   "hai-duong/gom-chu-dau": [
-   432,
+   434,
    0,
    76,
    48
   ],
   "hai-duong/kiep-bac": [
    0,
-   88,
+   62,
    80,
    48
   ],
   "hai-duong/cay-vai": [
    82,
-   88,
+   62,
    66,
    44
   ],
   "hai-duong/bg-nui-con-son": [
    150,
-   88,
+   62,
    126,
    44
   ],
   "hai-duong/cong-mo-trach": [
    278,
-   88,
+   62,
    66,
    42
   ],
-  "hai-duong/banh-dau-xanh": [
-   346,
-   88,
-   60,
-   40
-  ],
   "hai-duong/bg-doi-an-phu": [
-   408,
-   88,
+   346,
+   62,
    96,
    40
   ],
-  "hai-duong/ben-kinh-thay": [
+  "hai-duong/dao-co-an-duong": [
    0,
-   138,
+   112,
+   76,
+   38
+  ],
+  "hai-duong/ben-kinh-thay": [
+   78,
+   112,
    80,
    38
   ],
   "hai-duong/ga": [
-   82,
-   138,
+   160,
+   112,
    80,
    38
   ],
   "hai-duong/bg-pha-lai-xa": [
-   164,
-   138,
+   242,
+   112,
    76,
    38
   ],
   "hai-duong/tuong-go": [
-   242,
-   138,
+   320,
+   112,
    56,
    36
   ],
   "hai-duong/banh-da-ke-sat": [
-   300,
-   138,
+   378,
+   112,
    50,
    36
   ],
   "hai-duong/bg-vuon-vai": [
-   352,
-   138,
+   0,
+   152,
    98,
    36
   ],
   "hai-duong/bg-dao-co-xa": [
-   0,
-   178,
+   100,
+   152,
    100,
    34
   ],
   "hai-duong/van-mieu-mao-dien": [
-   102,
-   178,
+   202,
+   152,
    80,
    32
   ],
   "hai-duong/can-vai": [
-   184,
-   178,
+   284,
+   152,
    44,
    32
   ],
   "hai-duong/gom-lam": [
-   230,
-   178,
+   330,
+   152,
    48,
    28
   ],
   "hai-duong/sap-vai": [
-   280,
-   178,
+   380,
+   152,
    52,
    28
   ],
   "hai-duong/cha-ruoi": [
-   334,
-   178,
+   434,
+   152,
    50,
    28
   ],
   "hai-duong/bg-cau-xa": [
-   386,
-   178,
+   0,
+   190,
    108,
    28
   ],
   "hai-duong/bg-bai-ngo": [
-   0,
-   214,
+   110,
+   190,
    88,
    28
   ],
   "hai-duong/bg-choi-vai": [
-   90,
-   214,
+   200,
+   190,
    76,
    28
   ],
   "hai-duong/gieng": [
-   168,
-   214,
+   278,
+   190,
    26,
    26
   ],
   "hai-duong/banh-gai": [
-   196,
-   214,
+   306,
+   190,
    46,
    26
   ],
   "hai-duong/ruou-phu-loc": [
-   244,
-   214,
+   354,
+   190,
    48,
    26
   ],
   "hai-duong/ban-co-tien": [
-   294,
-   214,
+   404,
+   190,
    54,
    24
   ],
   "hai-duong/bg-song-thai-binh": [
-   350,
-   214,
+   0,
+   220,
    88,
    24
   ],
   "hai-duong/cau-phu-luong": [
-   0,
-   244,
+   90,
+   220,
    80,
    10
   ]
@@ -211,7 +211,7 @@
    "key": "hai-duong/tuong-go",
    "name": "Tượng gỗ Đông Giao",
    "row": "front",
-   "pos": 8
+   "pos": 10
   },
   {
    "key": "hai-duong/con-son",
@@ -298,7 +298,7 @@
    "pos": 9
   },
   {
-   "key": "hai-duong/dao-co",
+   "key": "hai-duong/dao-co-an-duong",
    "name": "Đảo cò Chi Lăng Nam",
    "row": "back",
    "pos": 10
@@ -310,8 +310,8 @@
    "pos": 1
   },
   {
-   "key": "hai-duong/thap-nuoc",
-   "name": "Tháp nước Hải Dương",
+   "key": "hai-duong/nha-tho-dai-lo",
+   "name": "Nhà thờ Đại Lộ (tháp chuông nghiêng)",
    "row": "back",
    "pos": 1
   },
@@ -328,10 +328,10 @@
    "pos": 11
   },
   {
-   "key": "hai-duong/banh-dau-xanh",
-   "name": "Tiệm bánh đậu xanh",
+   "key": "hai-duong/nha-thuan-an",
+   "name": "Nhà Pháp cổ 85 Phạm Hồng Thái",
    "row": "front",
-   "pos": 10
+   "pos": 8
   },
   {
    "key": "hai-duong/ga",
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "hai-duong/xuong-banh",
-   "name": "Xưởng bánh đậu xanh",
+   "key": "hai-duong/tuong-dai-tieng-sam",
+   "name": "Tượng đài Tiếng sấm đường 5",
    "row": "back",
    "pos": 12
   },

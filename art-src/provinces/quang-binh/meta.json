@@ -31,17 +31,17 @@
    76,
    56
   ],
-  "quang-binh/homestay-phong-nha": [
-   330,
-   0,
-   66,
-   56
-  ],
   "quang-binh/vuon-tieu": [
-   398,
+   330,
    0,
    60,
    52
+  ],
+  "quang-binh/ga-dong-hoi": [
+   392,
+   0,
+   76,
+   48
   ],
   "quang-binh/bg-nui-ke-bang": [
    0,
@@ -49,167 +49,167 @@
    126,
    48
   ],
-  "quang-binh/che-bien-ca": [
+  "quang-binh/cau-nhat-le-2": [
    128,
    94,
-   70,
+   76,
    46
   ],
-  "quang-binh/bg-rung-qb": [
-   200,
+  "quang-binh/che-bien-ca": [
+   206,
    94,
+   68,
+   44
+  ],
+  "quang-binh/homestay-phong-nha": [
+   276,
+   94,
+   54,
+   44
+  ],
+  "quang-binh/me-suot": [
+   332,
+   94,
+   28,
+   40
+  ],
+  "quang-binh/ben-song-son": [
+   362,
+   94,
+   76,
+   40
+  ],
+  "quang-binh/suoi-mooc": [
+   440,
+   94,
+   64,
+   40
+  ],
+  "quang-binh/bg-rung-qb": [
+   0,
+   144,
    110,
    38
   ],
   "quang-binh/bg-hang-xa": [
-   312,
-   94,
+   112,
+   144,
    90,
    34
   ],
-  "quang-binh/nha-ga-dong-hoi": [
-   404,
-   94,
-   80,
+  "quang-binh/vung-chua": [
+   204,
+   144,
+   76,
+   32
+  ],
+  "quang-binh/bien-nhat-le": [
+   282,
+   144,
+   68,
    30
   ],
   "quang-binh/lan-tham-hiem": [
-   0,
+   352,
+   144,
+   76,
+   28
+  ],
+  "quang-binh/doi-cat-quang-phu": [
+   430,
    144,
    76,
    28
   ],
   "quang-binh/bo-tot": [
-   78,
-   144,
+   0,
+   184,
    46,
    28
   ],
   "quang-binh/vooc": [
-   126,
-   144,
+   48,
+   184,
    34,
    28
   ],
   "quang-binh/banh-xeo": [
-   162,
-   144,
+   84,
+   184,
    48,
    28
   ],
-  "quang-binh/ben-thuyen-phong-nha": [
-   212,
-   144,
-   80,
-   28
-  ],
-  "quang-binh/cau-nhat-le": [
-   294,
-   144,
-   80,
-   26
-  ],
-  "quang-binh/ruou-ngu-vi": [
-   376,
-   144,
-   36,
-   24
-  ],
   "quang-binh/chao-canh": [
-   414,
-   144,
+   134,
+   184,
    50,
    24
   ],
   "quang-binh/nuoc-mam": [
-   466,
-   144,
+   186,
+   184,
    26,
    24
   ],
   "quang-binh/khoai-deo": [
-   0,
-   174,
+   214,
+   184,
    44,
    24
   ],
   "quang-binh/bg-song-son": [
-   46,
-   174,
+   260,
+   184,
    78,
    24
   ],
   "quang-binh/bg-doi-cat-xa": [
-   126,
-   174,
+   340,
+   184,
    116,
    24
   ],
   "quang-binh/bg-may-qb": [
-   244,
-   174,
+   0,
+   214,
    90,
    24
   ],
   "quang-binh/bg-ruong-qb": [
-   336,
-   174,
+   92,
+   214,
    100,
    24
   ],
   "quang-binh/ghe-nan": [
-   438,
-   174,
+   194,
+   214,
    60,
    20
   ],
-  "quang-binh/mu-bao-ho": [
-   0,
-   200,
-   34,
-   20
-  ],
   "quang-binh/tieu": [
-   36,
-   200,
+   256,
+   214,
    56,
    20
   ],
-  "quang-binh/doi-cat": [
-   94,
-   200,
-   80,
-   20
-  ],
-  "quang-binh/quat-giay": [
-   176,
-   200,
-   24,
-   20
-  ],
   "quang-binh/bg-bien-nhat-le": [
-   202,
-   200,
+   314,
+   214,
    98,
    20
   ],
   "quang-binh/bg-thanh-pho-dh": [
-   302,
-   200,
+   0,
+   240,
    100,
    20
-  ],
-  "quang-binh/kayak-hang": [
-   404,
-   200,
-   62,
-   16
   ]
  },
  "buildings": [
   {
-   "key": "quang-binh/ruou-ngu-vi",
-   "name": "Rượu ngũ vị",
+   "key": "quang-binh/me-suot",
+   "name": "Tượng đài Mẹ Suốt",
    "row": "front",
    "pos": 5
   },
@@ -223,7 +223,7 @@
    "key": "quang-binh/ghe-nan",
    "name": "Ghe nan",
    "row": "front",
-   "pos": 6
+   "pos": 0
   },
   {
    "key": "quang-binh/rung-ke-bang",
@@ -235,11 +235,11 @@
    "key": "quang-binh/chao-canh",
    "name": "Cháo canh",
    "row": "front",
-   "pos": 4
+   "pos": 2
   },
   {
-   "key": "quang-binh/nha-ga-dong-hoi",
-   "name": "Nhà ga ven biển",
+   "key": "quang-binh/ga-dong-hoi",
+   "name": "Ga Đồng Hới",
    "row": "back",
    "pos": 4
   },
@@ -247,31 +247,31 @@
    "key": "quang-binh/nuoc-mam",
    "name": "Thùng nước mắm",
    "row": "front",
-   "pos": 7
+   "pos": 9
   },
   {
-   "key": "quang-binh/cau-nhat-le",
-   "name": "Cầu sông",
+   "key": "quang-binh/cau-nhat-le-2",
+   "name": "Cầu Nhật Lệ 2",
    "row": "back",
    "pos": 8
   },
   {
-   "key": "quang-binh/mu-bao-ho",
-   "name": "Mũ đèn thám hiểm",
-   "row": "front",
-   "pos": 3
+   "key": "quang-binh/vung-chua",
+   "name": "Vũng Chùa - Đảo Yến",
+   "row": "back",
+   "pos": 12
   },
   {
    "key": "quang-binh/lan-tham-hiem",
    "name": "Trại thám hiểm hang",
-   "row": "back",
-   "pos": 3
+   "row": "front",
+   "pos": 4
   },
   {
    "key": "quang-binh/tieu",
    "name": "Hạt tiêu phơi",
    "row": "front",
-   "pos": 8
+   "pos": 11
   },
   {
    "key": "quang-binh/khach-san-dong-hoi",
@@ -280,13 +280,13 @@
    "pos": 9
   },
   {
-   "key": "quang-binh/kayak-hang",
-   "name": "Thuyền kayak",
-   "row": "front",
-   "pos": 2
+   "key": "quang-binh/bien-nhat-le",
+   "name": "Biển Nhật Lệ",
+   "row": "back",
+   "pos": 3
   },
   {
-   "key": "quang-binh/doi-cat",
+   "key": "quang-binh/doi-cat-quang-phu",
    "name": "Đồi cát Quang Phú",
    "row": "back",
    "pos": 2
@@ -295,13 +295,13 @@
    "key": "quang-binh/bo-tot",
    "name": "Bò tót",
    "row": "front",
-   "pos": 9
+   "pos": 7
   },
   {
    "key": "quang-binh/che-bien-ca",
    "name": "Xưởng nước mắm",
-   "row": "back",
-   "pos": 10
+   "row": "front",
+   "pos": 6
   },
   {
    "key": "quang-binh/khoai-deo",
@@ -319,7 +319,7 @@
    "key": "quang-binh/vooc",
    "name": "Voọc chà vá",
    "row": "front",
-   "pos": 10
+   "pos": 3
   },
   {
    "key": "quang-binh/vuon-tieu",
@@ -331,25 +331,25 @@
    "key": "quang-binh/banh-xeo",
    "name": "Bánh xèo",
    "row": "front",
-   "pos": 0
+   "pos": 8
   },
   {
-   "key": "quang-binh/ben-thuyen-phong-nha",
+   "key": "quang-binh/ben-song-son",
    "name": "Bến thuyền sông Son",
    "row": "back",
    "pos": 0
   },
   {
-   "key": "quang-binh/quat-giay",
-   "name": "Đèn pin và bản đồ",
-   "row": "front",
-   "pos": 11
+   "key": "quang-binh/suoi-mooc",
+   "name": "Suối nước Moọc",
+   "row": "back",
+   "pos": 10
   },
   {
    "key": "quang-binh/homestay-phong-nha",
    "name": "Nhà nghỉ bên sông",
-   "row": "back",
-   "pos": 12
+   "row": "front",
+   "pos": 10
   },
   {
    "key": "quang-binh/tam-toa",

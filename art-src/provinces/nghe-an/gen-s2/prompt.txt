@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of NGHE AN province (Kim Lien hometown of Ho Chi Minh, Vinh city, vi giam folk songs, Thanh Chuong tea, Pu Mat forest, eel porridge), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Khe Kem waterfall in Pu Mat national park: a tall narrow white waterfall sliding down a dark rocky cliff into a small turquoise pool, dense green jungle pressing in on both sides. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sky inside the shape. (tall: clearly taller than wide).
+2. The landmark in attached image 3: Dai Tue pagoda complex on a green conical mountain top: a slim nine-tier red-brown tower standing high on the bare peak, below it a terraced courtyard of red-tiled halls with curved upturned roofs and gate pavilions descending the slope on a pale stone axis (no text) (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: the tea islands of Thanh Chuong seen from above: round green islets covered in concentric combed rows of tea bushes rising from calm dark-green water, a few small wooden tour boats with blue and green roofs between them. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sky inside the shape. (about as tall as wide).
+4. The landmark in attached image 5: Lan Chau island at Cua Lo: a low rocky islet with green shrubs and a few small buildings, joined to the shore by a pale sandy causeway with a paved walkway, deep blue sea around it and round coracle fishing boats near the beach. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sky inside the shape. (about as tall as wide).

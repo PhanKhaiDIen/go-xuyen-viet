@@ -35,6 +35,14 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -49,33 +57,33 @@
    "w": 22
   },
   {
-   "id": "tiem-may",
-   "name": "Tiệm may đo",
-   "sheet": "a",
-   "cell": 5,
+   "id": "thap-bang-an",
+   "name": "Tháp Chăm Bằng An",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 5,
-   "h": 24,
-   "w": 26
-  },
-  {
-   "id": "xe-banh-mi",
-   "name": "Xe bánh mì",
-   "sheet": "c",
-   "cell": 1,
-   "row": "front",
-   "pos": 6,
-   "h": 16,
+   "h": 34,
    "w": 22
   },
   {
-   "id": "quan-tre-bien",
-   "name": "Quán tre ven biển",
-   "sheet": "a",
-   "cell": 7,
+   "id": "cong-vien-dat-nung",
+   "name": "Công viên đất nung Thanh Hà",
+   "sheet": "s3",
+   "cell": 1,
+   "row": "front",
+   "pos": 9,
+   "h": 22,
+   "w": 26
+  },
+  {
+   "id": "tuong-dai-me-thu",
+   "name": "Tượng đài Mẹ Việt Nam Anh hùng",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 7,
-   "h": 20,
+   "h": 30,
    "w": 30
   },
   {
@@ -89,14 +97,14 @@
    "w": 14
   },
   {
-   "id": "tiem-den-long",
-   "name": "Tiệm đèn lồng",
-   "sheet": "a",
-   "cell": 4,
+   "id": "cho-hoi-an",
+   "name": "Chợ Hội An",
+   "sheet": "s2",
+   "cell": 3,
    "row": "back",
    "pos": 4,
    "h": 24,
-   "w": 28
+   "w": 30
   },
   {
    "id": "nuoc-mot",
@@ -104,19 +112,19 @@
    "sheet": "c",
    "cell": 2,
    "row": "front",
-   "pos": 7,
+   "pos": 10,
    "h": 14,
    "w": 14
   },
   {
-   "id": "lang-rau-tra-que",
-   "name": "Làng rau Trà Quế",
-   "sheet": "a",
-   "cell": 8,
+   "id": "cau-cua-dai",
+   "name": "Cầu Cửa Đại",
+   "sheet": "s3",
+   "cell": 0,
    "row": "back",
-   "pos": 8,
+   "pos": 0,
    "h": 16,
-   "w": 32
+   "w": 30
   },
   {
    "id": "den-long-lua",
@@ -139,14 +147,14 @@
    "w": 30
   },
   {
-   "id": "ghe-may",
-   "name": "Ghế mây quán cà phê",
-   "sheet": "c",
-   "cell": 3,
+   "id": "bich-hoa-tam-thanh",
+   "name": "Làng bích họa Tam Thanh",
+   "sheet": "s3",
+   "cell": 2,
    "row": "front",
    "pos": 8,
-   "h": 12,
-   "w": 20
+   "h": 24,
+   "w": 26
   },
   {
    "id": "xuong-moc-kim-bong",
@@ -184,7 +192,7 @@
    "sheet": "c",
    "cell": 4,
    "row": "front",
-   "pos": 9,
+   "pos": 6,
    "h": 10,
    "w": 16
   },
@@ -209,14 +217,14 @@
    "w": 20
   },
   {
-   "id": "rung-dua-bay-mau",
+   "id": "rung-dua-bay-mau-that",
    "name": "Rừng dừa Bảy Mẫu",
-   "sheet": "a",
-   "cell": 1,
+   "sheet": "s2",
+   "cell": 2,
    "row": "back",
    "pos": 1,
-   "h": 30,
-   "w": 28
+   "h": 24,
+   "w": 30
   },
   {
    "id": "banh-dap",
@@ -224,7 +232,7 @@
    "sheet": "c",
    "cell": 5,
    "row": "front",
-   "pos": 10,
+   "pos": 7,
    "h": 10,
    "w": 20
   },
@@ -254,7 +262,7 @@
    "sheet": "a",
    "cell": 0,
    "row": "back",
-   "pos": 0,
+   "pos": 8,
    "h": 16,
    "w": 32
   },

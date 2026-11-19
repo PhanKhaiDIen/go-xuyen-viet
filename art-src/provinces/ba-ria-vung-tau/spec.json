@@ -30,6 +30,10 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -39,7 +43,7 @@
    "sheet": "p1",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 11,
    "h": 14,
    "w": 24
   },
@@ -159,7 +163,7 @@
    "sheet": "p1",
    "cell": 7,
    "row": "front",
-   "pos": 2,
+   "pos": 10,
    "h": 12,
    "w": 18
   },
@@ -174,14 +178,14 @@
    "w": 32
   },
   {
-   "id": "xe-dap-doi",
-   "name": "Xe đạp đôi",
-   "sheet": "p1",
-   "cell": 8,
+   "id": "tran-dia-phao-nui-lon",
+   "name": "Trận địa pháo Núi Lớn",
+   "sheet": "s1",
+   "cell": 3,
    "row": "front",
    "pos": 9,
    "h": 14,
-   "w": 24
+   "w": 28
   },
   {
    "id": "cap-treo",
@@ -194,14 +198,14 @@
    "w": 24
   },
   {
-   "id": "lau-ca-duoi",
-   "name": "Lẩu cá đuối",
-   "sheet": "p1",
-   "cell": 10,
+   "id": "cau-tau-914",
+   "name": "Cầu tàu 914 Côn Đảo",
+   "sheet": "s1",
+   "cell": 2,
    "row": "front",
    "pos": 1,
-   "h": 12,
-   "w": 20
+   "h": 18,
+   "w": 30
   },
   {
    "id": "hai-dang-vung-tau",
@@ -219,19 +223,19 @@
    "sheet": "p1",
    "cell": 11,
    "row": "front",
-   "pos": 10,
+   "pos": 2,
    "h": 22,
    "w": 22
   },
   {
-   "id": "nha-lang-chai",
-   "name": "Nhà làng chài",
-   "sheet": "p1",
-   "cell": 12,
+   "id": "dinh-chua-dao",
+   "name": "Dinh Chúa Đảo Côn Đảo",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 11,
    "h": 24,
-   "w": 28
+   "w": 30
   },
   {
    "id": "banh-khot",
@@ -259,19 +263,19 @@
    "sheet": "p1",
    "cell": 14,
    "row": "front",
-   "pos": 11,
+   "pos": 5,
    "h": 16,
    "w": 30
   },
   {
-   "id": "choi-cuu-ho",
-   "name": "Chòi cứu hộ",
-   "sheet": "p1",
-   "cell": 15,
+   "id": "bao-tang-vu-khi-co",
+   "name": "Bảo tàng Vũ khí cổ Robert Taylor",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 12,
-   "h": 30,
-   "w": 18
+   "h": 32,
+   "w": 26
   },
   {
    "id": "tuong-chua-kito",

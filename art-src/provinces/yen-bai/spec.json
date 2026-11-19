@@ -66,7 +66,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 5,
    "h": 14,
    "w": 22
   },
@@ -76,7 +76,7 @@
    "sheet": "a",
    "cell": 7,
    "row": "back",
-   "pos": 7,
+   "pos": 10,
    "h": 30,
    "w": 26
   },
@@ -115,8 +115,8 @@
    "name": "Sân xòe",
    "sheet": "a",
    "cell": 8,
-   "row": "back",
-   "pos": 3,
+   "row": "front",
+   "pos": 10,
    "h": 24,
    "w": 30
   },
@@ -126,7 +126,7 @@
    "sheet": "b",
    "cell": 7,
    "row": "front",
-   "pos": 3,
+   "pos": 9,
    "h": 14,
    "w": 24
   },
@@ -185,8 +185,8 @@
    "name": "Đồi Móng Ngựa",
    "sheet": "s4",
    "cell": 0,
-   "row": "front",
-   "pos": 9,
+   "row": "back",
+   "pos": 5,
    "h": 18,
    "w": 28
   },
@@ -196,7 +196,7 @@
    "sheet": "s3",
    "cell": 1,
    "row": "back",
-   "pos": 10,
+   "pos": 7,
    "h": 26,
    "w": 30
   },
@@ -206,7 +206,7 @@
    "sheet": "b",
    "cell": 5,
    "row": "front",
-   "pos": 1,
+   "pos": 3,
    "h": 12,
    "w": 22
   },
@@ -225,8 +225,8 @@
    "name": "Suối khoáng Trạm Tấu",
    "sheet": "s4",
    "cell": 1,
-   "row": "front",
-   "pos": 10,
+   "row": "back",
+   "pos": 3,
    "h": 16,
    "w": 28
   },
@@ -255,8 +255,8 @@
    "name": "Nhà sàn Thái",
    "sheet": "a",
    "cell": 0,
-   "row": "back",
-   "pos": 5,
+   "row": "front",
+   "pos": 1,
    "h": 26,
    "w": 32
   },
@@ -266,7 +266,7 @@
    "sheet": "s4",
    "cell": 2,
    "row": "front",
-   "pos": 5,
+   "pos": 6,
    "h": 24,
    "w": 18
   },

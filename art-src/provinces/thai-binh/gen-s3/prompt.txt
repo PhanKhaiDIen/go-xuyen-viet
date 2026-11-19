@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 3 are real PHOTOGRAPHS of landmarks of THAI BINH province (land of rice, Keo pagoda bell tower, sedge mats, Dong Chau sea), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Clam-farm watch hut of Dong Chau beach in daytime colours: a small hut with a dark grey rounded tarpaulin roof on a wide wooden platform raised high on thin crooked wooden stilts with a slanted ladder, standing in shallow grey-blue tidal water among rows of thin bamboo stakes and low nets, a smaller second hut further back. Draw it as a free-standing vignette with an IRREGULAR ORGANIC OUTLINE against the magenta: let rocks, banks, trees or grass form the silhouette and taper off at both sides — NO rectangular crop, no straight cut edges, no postcard frame, no sea horizon, no mountains behind, no sky inside the shape. (about as tall as wide).
+2. The landmark in attached image 3: Large monument carved in pale grey-green bluestone, shown in daylight: a wide high-relief stone wall with a taller stepped middle; in the centre a standing figure in a simple tunic with one hand raised, surrounded by carved farmers in conical hats carrying baskets and sheaves of rice, with rice fields, trees and village roofs in low relief behind, all on a long plain stone plinth (no text). (about as tall as wide).
+
+Row 2, left to right:
+3. Leave this cell completely empty magenta.
+4. Leave this cell completely empty magenta.

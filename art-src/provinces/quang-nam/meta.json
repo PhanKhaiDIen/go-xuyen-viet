@@ -7,99 +7,105 @@
    66,
    66
   ],
-  "quang-nam/xuong-moc-kim-bong": [
+  "quang-nam/thap-bang-an": [
    68,
+   0,
+   56,
+   54
+  ],
+  "quang-nam/xuong-moc-kim-bong": [
+   126,
    0,
    70,
    52
   ],
   "quang-nam/hoi-quan": [
-   140,
+   198,
    0,
    76,
    50
   ],
-  "quang-nam/tiem-den-long": [
-   218,
-   0,
-   70,
-   48
-  ],
   "quang-nam/chua-cau": [
-   290,
+   276,
    0,
    80,
    48
   ],
-  "quang-nam/tiem-may": [
-   372,
-   0,
-   66,
-   46
-  ],
   "quang-nam/nha-co-hoi-an": [
+   358,
    0,
-   68,
    76,
    46
   ],
   "quang-nam/lo-cao-lau": [
-   78,
-   68,
+   436,
+   0,
    66,
    46
   ],
-  "quang-nam/rung-dua-bay-mau": [
-   146,
-   68,
-   70,
-   44
-  ],
-  "quang-nam/gian-hoa-giay": [
-   218,
+  "quang-nam/cong-vien-dat-nung": [
+   0,
    68,
    66,
    44
   ],
-  "quang-nam/quan-tre-bien": [
-   286,
+  "quang-nam/gian-hoa-giay": [
+   68,
+   68,
+   66,
+   44
+  ],
+  "quang-nam/tuong-dai-me-thu": [
+   136,
    68,
    76,
-   42
-  ],
-  "quang-nam/lang-rau-tra-que": [
-   364,
-   68,
-   80,
    40
   ],
-  "quang-nam/cau-den-long": [
+  "quang-nam/cho-hoi-an": [
+   214,
+   68,
+   76,
+   40
+  ],
+  "quang-nam/bich-hoa-tam-thanh": [
+   292,
+   68,
+   66,
+   40
+  ],
+  "quang-nam/rung-dua-bay-mau-that": [
+   360,
+   68,
+   76,
+   38
+  ],
+  "quang-nam/cau-cua-dai": [
    0,
-   116,
+   114,
+   76,
+   36
+  ],
+  "quang-nam/cau-den-long": [
+   78,
+   114,
    80,
    34
   ],
-  "quang-nam/xe-banh-mi": [
-   82,
-   116,
-   38,
-   32
-  ],
   "quang-nam/bg-rung-dua-xa": [
-   122,
-   116,
+   160,
+   114,
    104,
    32
   ],
   "quang-nam/bg-lang-gach-xa": [
-   228,
-   116,
+   266,
+   114,
    80,
    32
   ],
   "quang-nam/bg-nui-my-son": [
-   310,
-   116,
+   348,
+   114,
    116,
    30
   ],
@@ -139,62 +145,56 @@
    36,
    24
   ],
-  "quang-nam/ghe-may": [
-   390,
-   152,
-   44,
-   24
-  ],
   "quang-nam/thung-chai": [
-   436,
+   390,
    152,
    40,
    24
   ],
   "quang-nam/com-ga": [
-   0,
-   184,
+   432,
+   152,
    40,
    24
   ],
   "quang-nam/mi-quang": [
-   42,
-   184,
+   474,
+   152,
    34,
    24
   ],
   "quang-nam/ghe-mat": [
-   78,
+   0,
    184,
    50,
    24
   ],
   "quang-nam/bg-song-thu-bon": [
-   130,
+   52,
    184,
    106,
    24
   ],
   "quang-nam/bg-ruong-hoi-an": [
-   238,
+   160,
    184,
    116,
    24
   ],
   "quang-nam/bg-may-qn": [
-   356,
+   278,
    184,
    84,
    24
   ],
   "quang-nam/trai-dua-nuoc": [
-   442,
+   364,
    184,
    30,
    20
   ],
   "quang-nam/banh-dap": [
-   474,
+   396,
    184,
    34,
    20
@@ -214,20 +214,20 @@
    "pos": 5
   },
   {
-   "key": "quang-nam/tiem-may",
-   "name": "Tiệm may đo",
+   "key": "quang-nam/thap-bang-an",
+   "name": "Tháp Chăm Bằng An",
    "row": "back",
    "pos": 5
   },
   {
-   "key": "quang-nam/xe-banh-mi",
-   "name": "Xe bánh mì",
+   "key": "quang-nam/cong-vien-dat-nung",
+   "name": "Công viên đất nung Thanh Hà",
    "row": "front",
-   "pos": 6
+   "pos": 9
   },
   {
-   "key": "quang-nam/quan-tre-bien",
-   "name": "Quán tre ven biển",
+   "key": "quang-nam/tuong-dai-me-thu",
+   "name": "Tượng đài Mẹ Việt Nam Anh hùng",
    "row": "back",
    "pos": 7
   },
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "quang-nam/tiem-den-long",
-   "name": "Tiệm đèn lồng",
+   "key": "quang-nam/cho-hoi-an",
+   "name": "Chợ Hội An",
    "row": "back",
    "pos": 4
   },
@@ -247,13 +247,13 @@
    "key": "quang-nam/nuoc-mot",
    "name": "Nước mót",
    "row": "front",
-   "pos": 7
+   "pos": 10
   },
   {
-   "key": "quang-nam/lang-rau-tra-que",
-   "name": "Làng rau Trà Quế",
+   "key": "quang-nam/cau-cua-dai",
+   "name": "Cầu Cửa Đại",
    "row": "back",
-   "pos": 8
+   "pos": 0
   },
   {
    "key": "quang-nam/den-long-lua",
@@ -268,8 +268,8 @@
    "pos": 3
   },
   {
-   "key": "quang-nam/ghe-may",
-   "name": "Ghế mây quán cà phê",
+   "key": "quang-nam/bich-hoa-tam-thanh",
+   "name": "Làng bích họa Tam Thanh",
    "row": "front",
    "pos": 8
   },
@@ -295,7 +295,7 @@
    "key": "quang-nam/trai-dua-nuoc",
    "name": "Trái dừa nước",
    "row": "front",
-   "pos": 9
+   "pos": 6
   },
   {
    "key": "quang-nam/lo-cao-lau",
@@ -310,7 +310,7 @@
    "pos": 1
   },
   {
-   "key": "quang-nam/rung-dua-bay-mau",
+   "key": "quang-nam/rung-dua-bay-mau-that",
    "name": "Rừng dừa Bảy Mẫu",
    "row": "back",
    "pos": 1
@@ -319,7 +319,7 @@
    "key": "quang-nam/banh-dap",
    "name": "Bánh đập",
    "row": "front",
-   "pos": 10
+   "pos": 7
   },
   {
    "key": "quang-nam/my-son",
@@ -337,7 +337,7 @@
    "key": "quang-nam/cau-den-long",
    "name": "Cầu đèn lồng",
    "row": "back",
-   "pos": 0
+   "pos": 8
   },
   {
    "key": "quang-nam/ghe-mat",

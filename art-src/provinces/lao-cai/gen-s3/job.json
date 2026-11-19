@@ -1,0 +1,37 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go lao-cai s3 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "dbab86f52b6f63273a5308a972f693274b14e6eb495ded6a316fce96f6ed04aa",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "6c5b1ccdff2de276f12bf440cfe2bccb5c091c7cfb7b9751ebdc781c08f77c8a",
+      "bytes": 393038
+    },
+    {
+      "sha256": "11fe59d791a7250113bb01cb366eda29b2a58cff5fabb1e7c8767bd018f5ca4f",
+      "bytes": 251000
+    },
+    {
+      "sha256": "a12daed4d5cc585de27ca9d3fe1d6fcb61a2175e7878780e20b7e0b8c7a134d7",
+      "bytes": 176072
+    }
+  ],
+  "startedAt": "2026-11-18T15:49:54.625580+00:00",
+  "wallMs": 96149,
+  "threadId": "01a1ef59-b02c-7bf2-9af1-f4eef3c284e5",
+  "source": "CODEX_HOME/generated_images/01a1ef59-b02c-7bf2-9af1-f4eef3c284e5/exec-f73203c6-b936-4895-9a28-d7035affed8d.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "ce34b8b8a4cf3e65fe91d15e7040a452fe90611ce15feefd66b317a28e17f0f9",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

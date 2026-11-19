@@ -24,6 +24,14 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -33,19 +41,19 @@
    "sheet": "p1",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 11,
    "h": 10,
    "w": 16
   },
   {
-   "id": "nha-van-hoa-phum",
-   "name": "Nhà văn hóa phum sóc",
-   "sheet": "p1",
-   "cell": 1,
+   "id": "nha-tho-mac-bac",
+   "name": "Nhà thờ Mặc Bắc",
+   "sheet": "s1",
+   "cell": 0,
    "row": "back",
    "pos": 5,
-   "h": 22,
-   "w": 30
+   "h": 40,
+   "w": 26
   },
   {
    "id": "chu-u-rang-me",
@@ -78,14 +86,14 @@
    "w": 16
   },
   {
-   "id": "vuon-dua-sap",
-   "name": "Vườn dừa sáp",
-   "sheet": "p1",
-   "cell": 4,
+   "id": "dien-gio-duyen-hai",
+   "name": "Điện gió Duyên Hải",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 4,
-   "h": 32,
-   "w": 24
+   "h": 42,
+   "w": 26
   },
   {
    "id": "tom-kho-tv",
@@ -178,13 +186,13 @@
    "w": 22
   },
   {
-   "id": "nha-may-dien-duyen-hai",
+   "id": "nhiet-dien-duyen-hai",
    "name": "Nhiệt điện Duyên Hải",
-   "sheet": "p1",
-   "cell": 12,
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 10,
-   "h": 32,
+   "h": 34,
    "w": 30
   },
   {
@@ -218,13 +226,13 @@
    "w": 16
   },
   {
-   "id": "dam-tom-tv",
-   "name": "Đầm tôm",
-   "sheet": "p1",
-   "cell": 15,
+   "id": "bien-ba-dong-ke",
+   "name": "Kè biển Ba Động",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 11,
-   "h": 14,
+   "h": 16,
    "w": 30
   },
   {
@@ -253,18 +261,18 @@
    "sheet": "p2",
    "cell": 2,
    "row": "front",
-   "pos": 11,
+   "pos": 5,
    "h": 14,
    "w": 18
   },
   {
-   "id": "cho-tra-vinh",
-   "name": "Chợ Trà Vinh",
-   "sheet": "p2",
-   "cell": 3,
+   "id": "dai-hoc-tra-vinh",
+   "name": "Đại học Trà Vinh",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 12,
-   "h": 22,
+   "h": 24,
    "w": 30
   },
   {
