@@ -19,203 +19,203 @@
    80,
    48
   ],
-  "phu-yen/nha-go-ven-bien": [
+  "phu-yen/chua-thanh-luong": [
    208,
+   0,
+   76,
+   46
+  ],
+  "phu-yen/den-tho-bac-ho": [
+   286,
+   0,
+   76,
+   44
+  ],
+  "phu-yen/nha-go-ven-bien": [
+   364,
    0,
    76,
    44
   ],
   "phu-yen/nui-da-bia-anh": [
-   286,
+   442,
    0,
    60,
    44
   ],
-  "phu-yen/tau-ca-ngu": [
-   348,
+  "phu-yen/thap-nghinh-phong": [
    0,
+   72,
+   60,
+   42
+  ],
+  "phu-yen/tau-ca-ngu": [
+   62,
+   72,
    80,
    42
   ],
+  "phu-yen/dap-dong-cam": [
+   144,
+   72,
+   64,
+   40
+  ],
   "phu-yen/cho-ca-ngu": [
-   430,
-   0,
+   210,
+   72,
    80,
    36
   ],
   "phu-yen/quan-la-ven-dam": [
-   0,
+   292,
    72,
    76,
    36
   ],
   "phu-yen/bg-nui-da-bia-xa": [
-   78,
+   370,
    72,
    100,
    36
   ],
-  "phu-yen/doi-hoa-vang": [
-   180,
-   72,
-   80,
+  "phu-yen/hai-dang-dai-lanh": [
+   0,
+   116,
+   46,
    34
   ],
-  "phu-yen/canh-dong-tuy-hoa": [
-   262,
-   72,
-   80,
-   30
-  ],
-  "phu-yen/be-ca-vinh": [
-   344,
-   72,
-   80,
-   28
+  "phu-yen/cau-da-rang-cu": [
+   48,
+   116,
+   76,
+   32
   ],
   "phu-yen/xe-may-cho-ca": [
-   426,
-   72,
+   126,
+   116,
    46,
    28
   ],
   "phu-yen/bg-doi-co-xanh": [
-   0,
-   110,
+   174,
+   116,
    116,
    28
   ],
   "phu-yen/bg-vinh-xuan-dai": [
-   118,
-   110,
+   292,
+   116,
    110,
    28
   ],
   "phu-yen/bg-ghenh-da-xa-py": [
-   230,
-   110,
+   404,
+   116,
    70,
    28
   ],
-  "phu-yen/choi-dam": [
-   302,
-   110,
-   56,
-   24
-  ],
   "phu-yen/chao-hau": [
-   360,
-   110,
+   0,
+   152,
    44,
    24
   ],
   "phu-yen/ca-ngu": [
-   406,
-   110,
+   46,
+   152,
    42,
    24
   ],
-  "phu-yen/cau-da-rang": [
-   0,
-   140,
-   80,
-   24
-  ],
   "phu-yen/banh-canh-he": [
-   82,
-   140,
+   90,
+   152,
    36,
    24
   ],
   "phu-yen/mat-ca-ngu": [
-   120,
-   140,
+   128,
+   152,
    38,
    24
   ],
   "phu-yen/bg-dam-o-loan": [
-   160,
-   140,
+   168,
+   152,
    90,
    24
   ],
   "phu-yen/bg-song-da-rang": [
-   252,
-   140,
+   260,
+   152,
    88,
    24
   ],
   "phu-yen/bg-may-py": [
-   342,
-   140,
+   350,
+   152,
    84,
    24
   ],
-  "phu-yen/da-luc-giac": [
-   428,
-   140,
-   40,
-   20
-  ],
   "phu-yen/thuyen-dam": [
-   470,
-   140,
+   436,
+   152,
    40,
    20
   ],
   "phu-yen/hoa-vang": [
    0,
-   166,
+   178,
    40,
    20
   ],
   "phu-yen/so-huyet": [
    42,
-   166,
+   178,
    36,
    20
   ],
   "phu-yen/dan-da": [
    80,
-   166,
+   178,
    48,
    20
   ],
   "phu-yen/bg-bien-py": [
    130,
-   166,
+   178,
    88,
    20
   ],
   "phu-yen/bg-thanh-pho-tuy-hoa": [
    220,
-   166,
+   178,
    100,
    20
   ],
   "phu-yen/vo-oc": [
    322,
-   166,
+   178,
    28,
    16
   ],
   "phu-yen/sao-bien": [
    352,
-   166,
+   178,
    28,
    16
   ]
  },
  "buildings": [
   {
-   "key": "phu-yen/da-luc-giac",
-   "name": "Cột đá lục giác",
+   "key": "phu-yen/dap-dong-cam",
+   "name": "Đập Đồng Cam",
    "row": "front",
-   "pos": 9
+   "pos": 1
   },
   {
-   "key": "phu-yen/doi-hoa-vang",
-   "name": "Đồi hoa vàng cỏ xanh",
+   "key": "phu-yen/thap-nghinh-phong",
+   "name": "Tháp Nghinh Phong",
    "row": "back",
    "pos": 5
   },
@@ -223,7 +223,7 @@
    "key": "phu-yen/thuyen-dam",
    "name": "Thuyền đầm",
    "row": "front",
-   "pos": 6
+   "pos": 5
   },
   {
    "key": "phu-yen/thap-nhan",
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "phu-yen/choi-dam",
-   "name": "Chòi canh đầm",
+   "key": "phu-yen/den-tho-bac-ho",
+   "name": "Đền thờ Bác Hồ (Sơn Hòa)",
    "row": "back",
    "pos": 4
   },
@@ -250,8 +250,8 @@
    "pos": 7
   },
   {
-   "key": "phu-yen/be-ca-vinh",
-   "name": "Bè nuôi cá",
+   "key": "phu-yen/chua-thanh-luong",
+   "name": "Chùa Thanh Lương (chùa san hô)",
    "row": "back",
    "pos": 8
   },
@@ -259,11 +259,11 @@
    "key": "phu-yen/ca-ngu",
    "name": "Cá ngừ đại dương",
    "row": "front",
-   "pos": 3
+   "pos": 10
   },
   {
-   "key": "phu-yen/cau-da-rang",
-   "name": "Cầu sông Đà Rằng",
+   "key": "phu-yen/cau-da-rang-cu",
+   "name": "Cầu Đà Rằng (cầu sắt cũ)",
    "row": "back",
    "pos": 3
   },
@@ -271,7 +271,7 @@
    "key": "phu-yen/vo-oc",
    "name": "Vỏ ốc",
    "row": "front",
-   "pos": 8
+   "pos": 2
   },
   {
    "key": "phu-yen/nha-go-ven-bien",
@@ -283,11 +283,11 @@
    "key": "phu-yen/banh-canh-he",
    "name": "Bánh canh hẹ",
    "row": "front",
-   "pos": 2
+   "pos": 8
   },
   {
-   "key": "phu-yen/canh-dong-tuy-hoa",
-   "name": "Cánh đồng Tuy Hòa",
+   "key": "phu-yen/hai-dang-dai-lanh",
+   "name": "Hải đăng Đại Lãnh (Mũi Điện)",
    "row": "back",
    "pos": 2
   },
@@ -295,7 +295,7 @@
    "key": "phu-yen/xe-may-cho-ca",
    "name": "Xe máy chở cá",
    "row": "front",
-   "pos": 5
+   "pos": 6
   },
   {
    "key": "phu-yen/nui-da-bia-anh",
@@ -307,7 +307,7 @@
    "key": "phu-yen/so-huyet",
    "name": "Sò huyết đầm Ô Loan",
    "row": "front",
-   "pos": 1
+   "pos": 9
   },
   {
    "key": "phu-yen/cho-ca-ngu",
@@ -319,7 +319,7 @@
    "key": "phu-yen/sao-bien",
    "name": "Sao biển",
    "row": "front",
-   "pos": 10
+   "pos": 3
   },
   {
    "key": "phu-yen/tau-ca-ngu",

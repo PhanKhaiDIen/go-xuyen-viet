@@ -1,0 +1,17 @@
+Create one image, 1536x1024 pixels, landscape.
+
+A sprite sheet laid out as an exact grid of 2 columns x 2 rows (each cell 768x512 px) on a perfectly flat, uniform pure magenta background (#FF00FF). No grid lines, no borders, no labels, no text, no letters, no numbers anywhere.
+
+Attached image 1 is the STYLE REFERENCE only: match its art style exactly (charming polished 2D game art, flat colors with one light side and one shade side, bold simple shapes, thin dark outline, light from the upper left). Do not copy its buildings.
+
+Attached images 2 to 5 are real PHOTOGRAPHS of landmarks of PHU YEN province (Ganh Da Dia hexagonal basalt column reef, Mang Lang gothic church, Nhan Cham tower, O Loan lagoon, ocean tuna, yellow flowers on green grass), Vietnam. Redraw each photographed landmark FAITHFULLY in the style of image 1, so people who know the real place recognize it instantly: keep its true silhouette, proportions, number of floors or tiers, roof shape, window pattern, materials and real colors exactly as in the photo. Draw ONLY the landmark itself and do not invent features that are not in the photo.
+
+Every cell: show the subject straight from the front as a flat side-view elevation for a 2D side-scrolling game, standing on the bottom edge of its cell, horizontally centered, with at least 24 px of magenta margin on the left, right and top. No people, no vehicles unless described, no ground strip, no sky, no lettering (turn signboards into blank colored panels).
+
+Row 1, left to right:
+1. The landmark in attached image 2: Dai Lanh lighthouse on Mui Dien cape: a slender round white masonry tower with a dark grey lantern room and railed gallery on top, standing on a green hilltop of rounded tan granite boulders, a white railed footpath climbing the slope and a small low white keeper's house beside the tower base. (tall: clearly taller than wide).
+2. The landmark in attached image 3: Nghinh Phong tower, Tuy Hoa: a very tall pale grey stone spire split down the middle by a narrow slit, built from many stacked rectangular columns that step down in height like a stone staircase on both sides, rising from a wide plaza of grey hexagonal basalt-like stepped blocks (no text). (tall: clearly taller than wide).
+
+Row 2, left to right:
+3. The landmark in attached image 4: Old Da Rang railway bridge from the French era: a long row of white-painted steel truss spans with diagonal X lattice, resting on heavy square grey concrete piers standing in a wide calm blue river, a low concrete road deck with railings running alongside (no text). (low: wider than tall).
+4. The landmark in attached image 5: Thanh Luong pagoda main hall: walls and columns encrusted with pale grey-white coral stone, a two-tier dark grey tiled roof with sharply upturned curling eaves, red lanterns and round gold dragon medallions on the facade, wide stone steps with yellow lion statues, a stone incense urn and lanterns in front (no text). (about as tall as wide).
