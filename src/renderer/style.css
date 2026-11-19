@@ -183,6 +183,7 @@ body.mini #mini {
 
 /* ---------- Bảng: khung gỗ, ruột giấy ---------- */
 #panel, #confirm, #travel {
+  z-index: 3; /* trên toast + máy hát */
   position: absolute; inset: 4px 8px 4px 8px; display: flex; flex-direction: column;
   background: var(--wood); box-shadow: var(--bevel-wood), var(--out);
 }
