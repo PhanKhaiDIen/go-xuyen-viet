@@ -1,0 +1,120 @@
+# Trang itch.io cho bản demo 0.2.0
+
+Dán từng phần vào ô tương ứng khi tạo trang (Dashboard → Create new project).
+
+## Thông tin cơ bản
+
+- **Title:** Làng Gõ (Demo)
+- **Project URL:** `lang-go` (đường dẫn sẽ là `<tên-tài-khoản>.itch.io/lang-go`)
+- **Short description or tagline:**
+  Ngôi làng pixel trên taskbar, lớn lên theo từng phím bạn gõ, đi khắp 63 tỉnh thành Việt Nam.
+- **Classification:** Games
+- **Kind of project:** Downloadable
+- **Release status:** In development
+- **Pricing:** No payments (hoặc "Donate" nếu muốn nhận ủng hộ)
+- **Uploads:** `Lang Go-0.2.0-win.zip`, đánh dấu **Windows**
+- **Genre:** Simulation
+- **Tags:** idle, pixel-art, cozy, desktop, vietnam, typing, village, relaxing, collection
+- **App store links / Custom noun:** để trống
+- **Community:** Comments (để người thử báo lỗi ngay dưới trang)
+- **Visibility:** Public
+
+## Description (dán vào ô mô tả)
+
+---
+
+**BẢN DEMO** · phiên bản 0.2.0 · chỉ Windows 10/11 64-bit
+
+Làng Gõ là một ngôi làng pixel nhỏ nằm ngay trên thanh taskbar của bạn. Bạn cứ làm việc như bình thường: gõ Word, Excel,
+Zalo, email, code... mỗi phím bạn gõ, dân làng lại gõ búa xây nhà.
+
+**Đi khắp Việt Nam bằng bàn phím**
+
+- Mỗi tỉnh có 25 công trình riêng, phần lớn là địa danh thật: Chùa Một Cột, Cầu Rồng, Nhà thờ Đức Bà, cột cờ Lũng Cú...
+  Bấm vào công trình đã xây để đọc bài Wikipedia về nó.
+- Xây xong một tỉnh thì được đóng dấu hộ chiếu, cả làng lên tàu sang tỉnh tiếp theo. 63 tỉnh thành đang chờ bạn.
+- Mỗi tỉnh có người dân bản địa mặc trang phục riêng, kể cho bạn nghe chuyện về quê họ.
+
+**Sưu tầm và khám phá**
+
+- Rương rơi xuống khi bạn gõ: hơn 100 kỷ vật đặc sản 63 tỉnh, 6 bậc hiếm, bậc càng cao hiệu ứng càng đẹp.
+- Chợ phiên họp 5 ngày một lần: đổi đồ trùng, xin chữ ông đồ, đặt mua đặc sản. Đoàn lân ghé làng tặng quà.
+- Trời mưa, cầu vồng, khách phương xa, Tết đào mai, Trung thu đèn ông sao, Quốc khánh cờ đỏ sao vàng theo đúng lịch thật.
+- Nhạc nền lo-fi tự sáng tác khi chạy, không bài nào lặp lại y hệt (mặc định tắt).
+
+**Khoe với bạn bè**
+
+- Hộ chiếu 63 ô dấu và thẻ Tổng kết tuần (số phím, công trình, biểu đồ 7 ngày) lưu được thành ảnh 1080×1080.
+
+**Quyền riêng tư**
+
+Làng Gõ chỉ **đếm số lần** bạn nhấn phím. Nó không đọc bạn bấm phím nào, không lưu nội dung bạn gõ, và **không kết nối
+mạng**: không gửi bất cứ thứ gì ra khỏi máy bạn. Tiến độ lưu ngay trong máy.
+
+Phím mà bộ gõ tiếng Việt (Unikey, EVKey) tự thêm vào khi bỏ dấu không được tính, giữ một phím cũng chỉ tính một lần,
+nên gõ tiếng Việt hay tiếng Anh đều công bằng.
+
+**Cài đặt**
+
+1. Tải file zip, giải nén vào một thư mục cố định (ví dụ `Tài liệu\Lang Go`). Đừng chạy thẳng trong file zip.
+2. Chạy `Lang Go.exe`.
+3. Windows có thể hiện cảnh báo SmartScreen vì ứng dụng chưa được ký số (bản demo cá nhân): bấm **Thông tin thêm →
+   Vẫn chạy** (bản tiếng Anh: **More info → Run anyway**).
+4. Chọn quê của bạn và bắt đầu gõ. Lần đầu chạy, làng tự bật "Khởi động cùng Windows"; muốn tắt thì chuột phải biểu
+   tượng ngôi nhà cạnh đồng hồ (hoặc trong mũi tên ^) và bỏ chọn.
+
+Mẹo: trước khi trình chiếu hoặc chơi game toàn màn hình, bấm nút thu nhỏ trên thanh gỗ. Windows không cho đếm phím gõ
+vào cửa sổ đang chạy quyền Quản trị.
+
+**Đây là bản demo**
+
+Game vẫn đang được hoàn thiện. Tiến độ của bạn ở bản demo sẽ được giữ nguyên khi lên bản chính thức. Rất mong bạn để lại
+bình luận bên dưới:
+
+- Lỗi gặp phải (máy gì, Windows mấy, đang làm gì thì bị).
+- Số phím làng đếm có khớp cảm giác không, nhất là khi gõ tiếng Việt.
+- Chỗ nào khó hiểu, chỗ nào bạn thích nhất.
+
+Đã biết, đang làm: bộ cài đặt có lối tắt Start menu, chế độ tiết kiệm pin, ô tìm tỉnh khi chọn quê.
+
+---
+
+*English summary:* A tiny pixel village that lives on your Windows taskbar and grows with every key you type. Travel
+through all 63 provinces of Vietnam, each with 25 real landmarks, collect 100+ regional treasures, visit the market
+day, and share your passport. It only **counts** keystrokes: it never reads which keys you press, never stores what you
+type, and never connects to the internet. Windows 10/11 64-bit only. This is a demo; your progress carries over to the
+full release.
+
+© 2026 PhanKhaiDIen. Miễn phí cho mục đích cá nhân. Phông chữ Tiny5 (SIL Open Font License).
+
+---
+
+## Ảnh cho trang (thư mục `docs/itch/`)
+
+- **Cover image** (630×500): `cover.png`
+- **Screenshots** (theo thứ tự):
+  1. `anh-1-ha-noi.png` — làng Hà Nội đủ 25 công trình
+  2. `anh-2-da-nang-dem.png` — Đà Nẵng ban đêm
+  3. `anh-3-cho-phien-hoi-an.png` — chợ phiên ở Quảng Nam
+  4. `anh-4-tet-ha-giang.png` — Tết ở Hà Giang
+  5. `anh-5-ruong-doc-nhat-tphcm.png` — mở rương bậc Độc nhất ở TP.HCM
+  6. `anh-6-ho-chieu.png` — thẻ hộ chiếu
+  7. `anh-7-tong-ket-tuan.png` — thẻ tổng kết tuần
+  (Ảnh 6–7 dùng số liệu giả lập để minh hoạ.)
+- Nên thêm một ảnh GIF / video ngắn quay màn hình thật (làng mọc lên khi gõ) — quay bằng Xbox Game Bar (Win + Alt + R)
+  hoặc ShareX. Nhớ TẮT tuỳ chọn "Ẩn làng khi chia sẻ / chụp màn hình" trước khi quay.
+
+## Trước khi bấm Publish
+
+- [ ] Thử bản zip trên một máy khác (xem mục "Thử trên máy khác" bên dưới)
+- [ ] Quét zip trên virustotal.com, dán link kết quả vào cuối mô tả: "Kết quả quét virus: <link>"
+- [ ] Xem trước trang (Preview), kiểm ảnh và chữ
+
+## Thử trên máy khác (khoảng 1 giờ)
+
+1. Giải nén, chạy, chọn quê; xem cảnh báo SmartScreen / diệt virus có gì.
+2. Gõ tiếng Việt bằng Unikey khoảng 5 phút (Telex, có dấu nhiều). Ghi số "phím hôm nay" trên làng trước và sau, so với
+   số ký tự đã gõ (Word: Review → Word Count → Characters). Hai số nên gần nhau (lệch dưới 20 %).
+3. Bấm biển tên tỉnh → Hộ chiếu → Lưu ảnh; chuột phải ngôi nhà cạnh đồng hồ → Giới thiệu. Hộp thoại phải hiện lên trước.
+4. Khoá máy (Win + L), mở lại, gõ tiếp: số phím vẫn tăng.
+5. Thoát bằng menu khay rồi mở lại: làng vẫn còn, đúng chỗ.
