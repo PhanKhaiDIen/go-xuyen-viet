@@ -66,6 +66,10 @@ Các công trình dưới đây được vẽ lại (pixel art) dựa trên ản
 - `quan-am-phat-dai`: [Tượng Quán Thế Âm ở Bạc Liêu.jpg](https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_Qu%C3%A1n_Th%E1%BA%BF_%C3%82m_%E1%BB%9F_B%E1%BA%A1c_Li%C3%AAu.jpg) — Bùi Thụy Đào Nguyên — CC BY-SA 3.0
 - `thap-vinh-hung`: [Vinh Hung tower, Vinh Loi, Bac Lieu.jpg](https://commons.wikimedia.org/wiki/File%3AVinh_Hung_tower%2C_Vinh_Loi%2C_Bac_Lieu.jpg) — Nguyễn Hoàng Nhật Thiên Nam — CC BY-SA 4.0
 - `tuong-dai-chien-thang`: [Tượng đài Chiến Thắng Bạc Liêu.jpg](https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Chi%E1%BA%BFn_Th%E1%BA%AFng_B%E1%BA%A1c_Li%C3%AAu.jpg) — HaThanhPhuoc — CC BY-SA 4.0
+- `bieu-tuong-don-kim`: [https://mia.vn/media/uploads/blog-du-lich/quang-truong-bac-lieu-5-1726579854.jpg](https://mia.vn/cam-nang-du-lich/ghe-tham-quang-truong-hung-vuong-bac-lieu-16753) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `chua-xiem-can`: [https://mia.vn/media/uploads/blog-du-lich/chua-xiem-can-7-1696553849.jpg](https://mia.vn/cam-nang-du-lich/chua-xiem-can-12883) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `tuong-dong-noc-nang`: [https://mia.vn/media/uploads/blog-du-lich/du-lich-bac-lieu-9-1691745370.jpg](https://mia.vn/cam-nang-du-lich/14-toa-do-du-lich-bac-lieu-12367) — mia.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
+- `khu-luu-niem-cao-van-lau`: [https://cdn.baovanhoa.vn/w900/uploaded/images/2026/10/17/01a1485c-a6a4-755c-95a5-985971291e5a.jpg](https://baovanhoa.vn/van-hoa/ve-mien-bien-man-say-dam-ban-tinh-ca-bat-hu-da-co-hoai-lang-83690.html) — baovanhoa.vn — không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành
 
 ## bac-ninh
 

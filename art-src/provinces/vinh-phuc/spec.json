@@ -32,6 +32,14 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -46,14 +54,14 @@
    "w": 22
   },
   {
-   "id": "ben-dai-lai",
-   "name": "Bến du thuyền Đại Lải",
-   "sheet": "a",
-   "cell": 5,
+   "id": "ho-dai-lai",
+   "name": "Hồ Đại Lải",
+   "sheet": "s2",
+   "cell": 3,
    "row": "back",
-   "pos": 5,
+   "pos": 1,
    "h": 22,
-   "w": 32
+   "w": 30
   },
   {
    "id": "xe-su-su",
@@ -61,7 +69,7 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 10,
    "h": 14,
    "w": 24
   },
@@ -106,14 +114,14 @@
    "w": 20
   },
   {
-   "id": "den-mau",
-   "name": "Đền Mẫu Tây Thiên",
-   "sheet": "a",
-   "cell": 8,
+   "id": "lau-dai-tam-dao",
+   "name": "Lâu đài Tam Đảo",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 8,
-   "h": 28,
-   "w": 28
+   "h": 40,
+   "w": 26
   },
   {
    "id": "ca-phe-may",
@@ -186,14 +194,14 @@
    "w": 22
   },
   {
-   "id": "nha-may-oto",
-   "name": "Nhà máy ô tô",
-   "sheet": "b",
-   "cell": 1,
+   "id": "cau-vinh-thinh",
+   "name": "Cầu Vĩnh Thịnh",
+   "sheet": "s3",
+   "cell": 0,
    "row": "back",
    "pos": 10,
-   "h": 26,
-   "w": 32
+   "h": 22,
+   "w": 30
   },
   {
    "id": "su-su",
@@ -211,7 +219,7 @@
    "sheet": "a",
    "cell": 1,
    "row": "back",
-   "pos": 1,
+   "pos": 5,
    "h": 28,
    "w": 30
   },
@@ -221,19 +229,19 @@
    "sheet": "c",
    "cell": 5,
    "row": "front",
-   "pos": 10,
+   "pos": 6,
    "h": 16,
    "w": 14
   },
   {
-   "id": "kiem-lam",
-   "name": "Trạm kiểm lâm Tam Đảo",
-   "sheet": "b",
+   "id": "forest-in-the-sky",
+   "name": "Forest in the Sky (Flamingo Đại Lải)",
+   "sheet": "s2",
    "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 24,
-   "w": 28
+   "h": 38,
+   "w": 30
   },
   {
    "id": "nuong-dem",
@@ -266,14 +274,14 @@
    "w": 22
   },
   {
-   "id": "vong-canh",
-   "name": "Đài ngắm cảnh gỗ",
-   "sheet": "b",
-   "cell": 3,
+   "id": "thap-truyen-hinh",
+   "name": "Tháp truyền hình Tam Đảo",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 12,
-   "h": 34,
-   "w": 22
+   "h": 46,
+   "w": 16
   },
   {
    "id": "binh-son",

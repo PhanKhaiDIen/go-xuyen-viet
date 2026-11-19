@@ -25,191 +25,191 @@
    76,
    60
   ],
-  "ninh-binh/hang-thuyen": [
-   282,
-   0,
-   80,
-   56
-  ],
   "ninh-binh/bg-karst-3": [
-   364,
+   282,
    0,
    110,
    54
   ],
   "ninh-binh/cay-gao": [
+   394,
    0,
-   94,
    60,
    52
   ],
   "ninh-binh/bg-karst-hang": [
-   62,
+   0,
    94,
    92,
    52
   ],
   "ninh-binh/lang-kong": [
-   156,
+   94,
    94,
    76,
    50
   ],
   "ninh-binh/bg-nui-ma-yen": [
-   234,
+   172,
    94,
    110,
    50
   ],
-  "ninh-binh/dong-thien-ha": [
-   346,
-   94,
-   76,
-   48
-  ],
   "ninh-binh/bg-karst-2": [
-   0,
-   148,
+   284,
+   94,
    108,
    48
   ],
+  "ninh-binh/trang-an": [
+   394,
+   94,
+   76,
+   46
+  ],
   "ninh-binh/bich-dong": [
-   110,
+   0,
    148,
    70,
    46
   ],
-  "ninh-binh/thung-nham": [
-   182,
+  "ninh-binh/pho-co-hoa-lu": [
+   72,
    148,
-   70,
+   76,
    46
   ],
   "ninh-binh/den-dinh": [
-   254,
+   150,
    148,
    80,
    44
   ],
   "ninh-binh/xi-mang": [
-   336,
+   232,
    148,
    66,
    44
   ],
+  "ninh-binh/ga-ninh-binh": [
+   300,
+   148,
+   76,
+   44
+  ],
   "ninh-binh/phat-diem": [
-   404,
+   378,
    148,
    80,
    42
   ],
-  "ninh-binh/nha-da": [
+  "ninh-binh/nha-da-ninh-van": [
    0,
-   198,
-   64,
+   196,
+   70,
    40
   ],
-  "ninh-binh/ga": [
-   66,
-   198,
-   80,
+  "ninh-binh/cho-rong": [
+   72,
+   196,
+   76,
    40
   ],
   "ninh-binh/de-tren-da": [
-   148,
-   198,
+   150,
+   196,
    48,
    36
   ],
   "ninh-binh/bg-tre": [
-   198,
-   198,
+   200,
+   196,
    54,
    36
   ],
   "ninh-binh/van-long": [
-   254,
-   198,
+   256,
+   196,
    80,
    34
   ],
   "ninh-binh/de-nui": [
-   336,
-   198,
+   338,
+   196,
    60,
    34
   ],
   "ninh-binh/da-ninh-van": [
-   398,
-   198,
+   400,
+   196,
    56,
    32
   ],
   "ninh-binh/xe-dien": [
    0,
-   240,
+   238,
    62,
    32
   ],
   "ninh-binh/non-la": [
    64,
-   240,
+   238,
    50,
    28
   ],
   "ninh-binh/ben-thuyen": [
    116,
-   240,
+   238,
    48,
    24
   ],
   "ninh-binh/sen": [
    166,
-   240,
+   238,
    60,
    22
   ],
   "ninh-binh/thuyen-tam-coc": [
    228,
-   240,
+   238,
    70,
    22
   ],
   "ninh-binh/com-chay": [
    300,
-   240,
+   238,
    54,
    20
   ],
   "ninh-binh/bg-song-sao-khe": [
    356,
-   240,
+   238,
    44,
    20
   ],
   "ninh-binh/bg-lua-tam-coc": [
    402,
-   240,
+   238,
    46,
    20
   ],
   "ninh-binh/bg-thuyen-xa": [
    450,
-   240,
+   238,
    44,
    20
   ],
   "ninh-binh/be-tre": [
    0,
-   274,
+   272,
    46,
    16
   ]
  },
  "buildings": [
   {
-   "key": "ninh-binh/nha-da",
-   "name": "Nhà đá cổ Kim Sơn",
+   "key": "ninh-binh/nha-da-ninh-van",
+   "name": "Nhà đá cổ Ninh Vân",
    "row": "front",
    "pos": 5
   },
@@ -238,8 +238,8 @@
    "pos": 4
   },
   {
-   "key": "ninh-binh/hang-thuyen",
-   "name": "Hang Tràng An",
+   "key": "ninh-binh/trang-an",
+   "name": "Danh thắng Tràng An",
    "row": "back",
    "pos": 4
   },
@@ -271,7 +271,7 @@
    "key": "ninh-binh/non-la",
    "name": "Sạp nón lá thêu",
    "row": "front",
-   "pos": 8
+   "pos": 11
   },
   {
    "key": "ninh-binh/van-long",
@@ -298,10 +298,10 @@
    "pos": 9
   },
   {
-   "key": "ninh-binh/thung-nham",
-   "name": "Vườn chim Thung Nham",
+   "key": "ninh-binh/cho-rong",
+   "name": "Chợ Rồng Ninh Bình",
    "row": "back",
-   "pos": 7
+   "pos": 11
   },
   {
    "key": "ninh-binh/ben-thuyen",
@@ -325,7 +325,7 @@
    "key": "ninh-binh/xi-mang",
    "name": "Nhà máy xi măng Tam Điệp",
    "row": "back",
-   "pos": 11
+   "pos": 7
   },
   {
    "key": "ninh-binh/thuyen-tam-coc",
@@ -334,7 +334,7 @@
    "pos": 2
   },
   {
-   "key": "ninh-binh/ga",
+   "key": "ninh-binh/ga-ninh-binh",
    "name": "Ga Ninh Bình",
    "row": "back",
    "pos": 0
@@ -343,11 +343,11 @@
    "key": "ninh-binh/de-tren-da",
    "name": "Dê núi trên mỏm đá",
    "row": "front",
-   "pos": 11
+   "pos": 8
   },
   {
-   "key": "ninh-binh/dong-thien-ha",
-   "name": "Cửa động Thiên Hà",
+   "key": "ninh-binh/pho-co-hoa-lu",
+   "name": "Phố cổ Hoa Lư",
    "row": "back",
    "pos": 12
   },

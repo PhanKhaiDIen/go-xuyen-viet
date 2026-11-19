@@ -19,141 +19,141 @@
    80,
    56
   ],
-  "ben-tre/nha-bia-truong-vinh-ky": [
+  "ben-tre/nha-truyen-thong-dong-khoi": [
    220,
+   0,
+   76,
+   54
+  ],
+  "ben-tre/nha-bia-truong-vinh-ky": [
+   298,
    0,
    66,
    54
   ],
   "ben-tre/cho-lach": [
-   288,
+   366,
    0,
    76,
    50
   ],
-  "ben-tre/vuon-cay-giong": [
-   366,
-   0,
-   80,
-   48
-  ],
-  "ben-tre/vuon-dua": [
+  "ben-tre/khu-luu-niem-nguyen-thi-dinh": [
    0,
    94,
-   70,
-   48
+   76,
+   50
   ],
   "ben-tre/nha-tho-cai-mon": [
-   72,
+   78,
    94,
    46,
    48
   ],
   "ben-tre/lo-keo-dua": [
-   120,
+   126,
    94,
    80,
    48
   ],
-  "ben-tre/xuong-thach-dua": [
-   202,
-   94,
-   70,
-   46
-  ],
   "ben-tre/bg-dua-cao-xa": [
-   274,
+   208,
    94,
    76,
    46
   ],
   "ben-tre/xuong-chi-xo-dua": [
-   352,
+   286,
+   94,
+   76,
+   44
+  ],
+  "ben-tre/lang-hoa-kieng-cai-mon": [
+   364,
    94,
    76,
    44
   ],
   "ben-tre/nha-la-dua": [
-   430,
+   442,
    94,
    70,
    42
   ],
   "ben-tre/bg-cau-rach-mieu": [
    0,
-   144,
+   146,
    116,
    42
   ],
-  "ben-tre/lo-banh-trang": [
+  "ben-tre/cau-rach-mieu-2": [
    118,
-   144,
-   80,
+   146,
+   76,
    40
   ],
   "ben-tre/bg-pho-ben-tre": [
-   200,
-   144,
+   196,
+   146,
    94,
    40
   ],
   "ben-tre/bg-rung-dua-xa": [
-   296,
-   144,
+   292,
+   146,
    96,
    36
   ],
-  "ben-tre/xe-loi": [
-   394,
-   144,
-   68,
-   32
-  ],
   "ben-tre/bg-vuon-buoi-xa": [
-   0,
-   188,
+   390,
+   146,
    66,
    32
   ],
+  "ben-tre/nha-co-huynh-phu": [
+   0,
+   190,
+   76,
+   30
+  ],
   "ben-tre/xe-cay-giong": [
-   68,
-   188,
+   78,
+   190,
    44,
    28
   ],
   "ben-tre/ghe-cho-dua": [
-   114,
-   188,
+   124,
+   190,
    66,
    28
   ],
   "ben-tre/bg-con-xa": [
-   182,
-   188,
+   192,
+   190,
    82,
    28
   ],
   "ben-tre/banh-phong-son-doc": [
-   266,
-   188,
+   276,
+   190,
    50,
    24
   ],
   "ben-tre/ruou-dua": [
-   318,
-   188,
+   328,
+   190,
    36,
    24
   ],
   "ben-tre/nao-dua": [
-   356,
-   188,
+   366,
+   190,
    38,
    24
   ],
   "ben-tre/bg-song-ham-luong": [
-   396,
-   188,
+   406,
+   190,
    68,
    24
   ],
@@ -250,20 +250,20 @@
    "pos": 7
   },
   {
-   "key": "ben-tre/vuon-cay-giong",
-   "name": "Vườn cây giống",
+   "key": "ben-tre/lang-hoa-kieng-cai-mon",
+   "name": "Làng hoa kiểng Cái Mơn",
    "row": "back",
    "pos": 8
   },
   {
-   "key": "ben-tre/xe-loi",
-   "name": "Xe lôi",
+   "key": "ben-tre/nha-co-huynh-phu",
+   "name": "Nhà cổ Huỳnh Phủ",
    "row": "front",
    "pos": 3
   },
   {
-   "key": "ben-tre/vuon-dua",
-   "name": "Vườn dừa",
+   "key": "ben-tre/nha-truyen-thong-dong-khoi",
+   "name": "Nhà truyền thống Đồng Khởi",
    "row": "back",
    "pos": 3
   },
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "ben-tre/lo-banh-trang",
-   "name": "Lò bánh tráng Mỹ Lồng",
+   "key": "ben-tre/cau-rach-mieu-2",
+   "name": "Cầu Rạch Miễu 2",
    "row": "back",
    "pos": 11
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "ben-tre/xuong-thach-dua",
-   "name": "Xưởng thạch dừa",
+   "key": "ben-tre/khu-luu-niem-nguyen-thi-dinh",
+   "name": "Khu lưu niệm Nữ tướng Nguyễn Thị Định",
    "row": "back",
    "pos": 12
   },

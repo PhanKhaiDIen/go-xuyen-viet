@@ -33,18 +33,26 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
+  ],
+  "s3": [
+   2,
+   2
   ]
  },
  "buildings": [
   {
-   "id": "nha-da",
-   "name": "Nhà đá cổ Kim Sơn",
-   "sheet": "c",
+   "id": "nha-da-ninh-van",
+   "name": "Nhà đá cổ Ninh Vân",
+   "sheet": "s3",
    "cell": 0,
    "row": "front",
    "pos": 5,
    "h": 20,
-   "w": 26
+   "w": 28
   },
   {
    "id": "bai-dinh-thap",
@@ -87,14 +95,14 @@
    "w": 26
   },
   {
-   "id": "hang-thuyen",
-   "name": "Hang Tràng An",
-   "sheet": "a",
-   "cell": 4,
+   "id": "trang-an",
+   "name": "Danh thắng Tràng An",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 4,
-   "h": 26,
-   "w": 32
+   "h": 30,
+   "w": 30
   },
   {
    "id": "cay-gao",
@@ -142,7 +150,7 @@
    "sheet": "c",
    "cell": 3,
    "row": "front",
-   "pos": 8,
+   "pos": 11,
    "h": 14,
    "w": 22
   },
@@ -187,14 +195,14 @@
    "w": 28
   },
   {
-   "id": "thung-nham",
-   "name": "Vườn chim Thung Nham",
-   "sheet": "b",
-   "cell": 1,
+   "id": "cho-rong",
+   "name": "Chợ Rồng Ninh Bình",
+   "sheet": "s2",
+   "cell": 2,
    "row": "back",
-   "pos": 7,
-   "h": 28,
-   "w": 28
+   "pos": 11,
+   "h": 24,
+   "w": 30
   },
   {
    "id": "ben-thuyen",
@@ -232,7 +240,7 @@
    "sheet": "b",
    "cell": 2,
    "row": "back",
-   "pos": 11,
+   "pos": 7,
    "h": 36,
    "w": 26
   },
@@ -247,14 +255,14 @@
    "w": 28
   },
   {
-   "id": "ga",
+   "id": "ga-ninh-binh",
    "name": "Ga Ninh Bình",
-   "sheet": "a",
-   "cell": 0,
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 0,
    "h": 24,
-   "w": 32
+   "w": 30
   },
   {
    "id": "de-tren-da",
@@ -262,18 +270,18 @@
    "sheet": "c",
    "cell": 6,
    "row": "front",
-   "pos": 11,
+   "pos": 8,
    "h": 18,
    "w": 20
   },
   {
-   "id": "dong-thien-ha",
-   "name": "Cửa động Thiên Hà",
-   "sheet": "b",
+   "id": "pho-co-hoa-lu",
+   "name": "Phố cổ Hoa Lư",
+   "sheet": "s2",
    "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 26,
+   "h": 24,
    "w": 30
   },
   {

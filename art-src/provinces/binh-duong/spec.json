@@ -28,6 +28,10 @@
   "r2": [
    2,
    2
+  ],
+  "s1": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -37,7 +41,7 @@
    "sheet": "p1",
    "cell": 0,
    "row": "front",
-   "pos": 5,
+   "pos": 4,
    "h": 10,
    "w": 16
   },
@@ -57,7 +61,7 @@
    "sheet": "p1",
    "cell": 1,
    "row": "front",
-   "pos": 4,
+   "pos": 5,
    "h": 12,
    "w": 18
   },
@@ -92,14 +96,14 @@
    "w": 32
   },
   {
-   "id": "goi-ga-mang-cut",
-   "name": "Gỏi gà măng cụt",
-   "sheet": "p1",
-   "cell": 3,
+   "id": "nha-co-tran-cong-vang",
+   "name": "Nhà cổ Trần Công Vàng",
+   "sheet": "s1",
+   "cell": 0,
    "row": "front",
-   "pos": 7,
-   "h": 10,
-   "w": 18
+   "pos": 9,
+   "h": 20,
+   "w": 28
   },
   {
    "id": "cho-thu-dau-mot",
@@ -117,7 +121,7 @@
    "sheet": "p1",
    "cell": 4,
    "row": "front",
-   "pos": 3,
+   "pos": 8,
    "h": 18,
    "w": 16
   },
@@ -137,7 +141,7 @@
    "sheet": "p1",
    "cell": 5,
    "row": "front",
-   "pos": 8,
+   "pos": 3,
    "h": 10,
    "w": 18
   },
@@ -162,14 +166,14 @@
    "w": 16
   },
   {
-   "id": "lo-gom",
-   "name": "Lò gốm Lái Thiêu",
-   "sheet": "p1",
-   "cell": 8,
+   "id": "lo-lu-dai-hung",
+   "name": "Lò lu Đại Hưng",
+   "sheet": "s1",
+   "cell": 1,
    "row": "back",
    "pos": 4,
-   "h": 22,
-   "w": 32
+   "h": 24,
+   "w": 30
   },
   {
    "id": "xe-container",
@@ -177,7 +181,7 @@
    "sheet": "p1",
    "cell": 9,
    "row": "front",
-   "pos": 9,
+   "pos": 7,
    "h": 16,
    "w": 32
   },
@@ -222,14 +226,14 @@
    "w": 20
   },
   {
-   "id": "day-tro",
-   "name": "Dãy trọ công nhân",
-   "sheet": "p1",
-   "cell": 13,
+   "id": "chua-ba-thien-hau",
+   "name": "Chùa Bà Thiên Hậu",
+   "sheet": "s1",
+   "cell": 2,
    "row": "back",
    "pos": 11,
-   "h": 20,
-   "w": 32
+   "h": 26,
+   "w": 30
   },
   {
    "id": "gom-lai-thieu",
@@ -262,14 +266,14 @@
    "w": 30
   },
   {
-   "id": "cong-kcn",
-   "name": "Cổng khu công nghiệp",
-   "sheet": "p2",
-   "cell": 1,
+   "id": "tuong-dai-bau-bang",
+   "name": "Tượng đài chiến thắng Bàu Bàng",
+   "sheet": "s1",
+   "cell": 3,
    "row": "back",
    "pos": 12,
-   "h": 22,
-   "w": 32
+   "h": 40,
+   "w": 22
   },
   {
    "id": "thap-doi",

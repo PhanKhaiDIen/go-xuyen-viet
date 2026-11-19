@@ -1,207 +1,207 @@
 {
  "img": "art/binh-duong.png",
  "frames": {
-  "binh-duong/nha-tho-phu-cuong": [
+  "binh-duong/tuong-dai-bau-bang": [
    0,
+   0,
+   56,
+   60
+  ],
+  "binh-duong/nha-tho-phu-cuong": [
+   58,
    0,
    70,
    56
   ],
   "binh-duong/cho-thu-dau-mot": [
-   72,
-   0,
-   80,
-   54
-  ],
-  "binh-duong/lo-gom": [
-   154,
+   130,
    0,
    80,
    54
   ],
   "binh-duong/bg-thanh-pho-moi-xa": [
-   236,
+   212,
    0,
    110,
    52
   ],
   "binh-duong/cong-dai-nam": [
-   348,
+   324,
    0,
    76,
    50
   ],
   "binh-duong/thap-doi": [
-   426,
+   402,
    0,
    76,
    50
   ],
   "binh-duong/xuong-son-mai": [
    0,
-   58,
+   62,
    76,
    48
   ],
   "binh-duong/vuon-mang-cut": [
    78,
-   58,
+   62,
    76,
    48
   ],
   "binh-duong/khu-cong-nghiep": [
    156,
-   58,
+   62,
    80,
    48
   ],
   "binh-duong/nha-tu-phu-loi": [
    238,
-   58,
+   62,
    80,
    46
   ],
-  "binh-duong/cong-kcn": [
+  "binh-duong/chua-ba-thien-hau": [
    320,
-   58,
-   80,
+   62,
+   76,
    46
-  ],
-  "binh-duong/day-tro": [
-   402,
-   58,
-   80,
-   44
   ],
   "binh-duong/dai-nam-van-hien": [
-   0,
-   108,
+   398,
+   62,
    80,
    42
   ],
+  "binh-duong/nha-co-tran-cong-vang": [
+   0,
+   112,
+   68,
+   40
+  ],
   "binh-duong/bg-cang-can": [
-   82,
-   108,
+   70,
+   112,
    92,
    40
   ],
   "binh-duong/bg-rung-chien-khu": [
-   176,
-   108,
+   164,
+   112,
    110,
    38
   ],
   "binh-duong/hoi-khanh": [
-   288,
-   108,
+   276,
+   112,
    80,
    36
   ],
   "binh-duong/tranh-son-mai": [
-   370,
-   108,
+   358,
+   112,
    40,
    36
   ],
   "binh-duong/bg-cau-xa": [
-   0,
-   152,
+   400,
+   112,
    110,
    36
   ],
   "binh-duong/bg-kcn-xa": [
-   112,
-   152,
+   0,
+   154,
    90,
    36
   ],
   "binh-duong/bg-vuon-cay-xa": [
-   204,
-   152,
+   92,
+   154,
    76,
    36
   ],
+  "binh-duong/lo-lu-dai-hung": [
+   170,
+   154,
+   76,
+   34
+  ],
   "binh-duong/xe-container": [
-   282,
-   152,
+   248,
+   154,
    78,
    32
   ],
   "binh-duong/tu-go-cham": [
-   362,
-   152,
+   328,
+   154,
    40,
    30
   ],
   "binh-duong/xe-buyt-xanh": [
-   404,
-   152,
+   370,
+   154,
    76,
    30
   ],
   "binh-duong/lu-rong": [
-   0,
-   190,
+   448,
+   154,
    50,
    28
   ],
   "binh-duong/xe-nang": [
-   52,
-   190,
+   0,
+   192,
    46,
    28
   ],
   "binh-duong/gom-lai-thieu": [
-   100,
-   190,
+   48,
+   192,
    42,
    28
   ],
   "binh-duong/ban-xoay-gom": [
-   144,
-   190,
+   92,
+   192,
    40,
    26
   ],
   "binh-duong/sau-rieng": [
-   186,
-   190,
+   134,
+   192,
    36,
    24
   ],
   "binh-duong/bg-song-sai-gon-xa": [
-   224,
-   190,
+   172,
+   192,
    80,
    24
   ],
   "binh-duong/bg-may-bd": [
-   306,
-   190,
+   254,
+   192,
    54,
    24
   ],
   "binh-duong/mang-cut": [
-   362,
-   190,
+   310,
+   192,
    34,
    20
   ],
-  "binh-duong/goi-ga-mang-cut": [
-   398,
-   190,
-   36,
-   20
-  ],
   "binh-duong/banh-beo-bi": [
-   436,
-   190,
+   346,
+   192,
    34,
    20
   ],
   "binh-duong/bg-duong-cao-toc": [
-   0,
-   220,
+   382,
+   192,
    68,
    20
   ]
@@ -211,7 +211,7 @@
    "key": "binh-duong/mang-cut",
    "name": "Măng cụt",
    "row": "front",
-   "pos": 5
+   "pos": 4
   },
   {
    "key": "binh-duong/dai-nam-van-hien",
@@ -223,7 +223,7 @@
    "key": "binh-duong/sau-rieng",
    "name": "Sầu riêng",
    "row": "front",
-   "pos": 4
+   "pos": 5
   },
   {
    "key": "binh-duong/cong-dai-nam",
@@ -244,10 +244,10 @@
    "pos": 2
   },
   {
-   "key": "binh-duong/goi-ga-mang-cut",
-   "name": "Gỏi gà măng cụt",
+   "key": "binh-duong/nha-co-tran-cong-vang",
+   "name": "Nhà cổ Trần Công Vàng",
    "row": "front",
-   "pos": 7
+   "pos": 9
   },
   {
    "key": "binh-duong/cho-thu-dau-mot",
@@ -259,7 +259,7 @@
    "key": "binh-duong/tranh-son-mai",
    "name": "Tranh sơn mài",
    "row": "front",
-   "pos": 3
+   "pos": 8
   },
   {
    "key": "binh-duong/nha-tho-phu-cuong",
@@ -271,7 +271,7 @@
    "key": "binh-duong/banh-beo-bi",
    "name": "Bánh bèo bì",
    "row": "front",
-   "pos": 8
+   "pos": 3
   },
   {
    "key": "binh-duong/xuong-son-mai",
@@ -286,8 +286,8 @@
    "pos": 2
   },
   {
-   "key": "binh-duong/lo-gom",
-   "name": "Lò gốm Lái Thiêu",
+   "key": "binh-duong/lo-lu-dai-hung",
+   "name": "Lò lu Đại Hưng",
    "row": "back",
    "pos": 4
   },
@@ -295,7 +295,7 @@
    "key": "binh-duong/xe-container",
    "name": "Xe container",
    "row": "front",
-   "pos": 9
+   "pos": 7
   },
   {
    "key": "binh-duong/vuon-mang-cut",
@@ -322,8 +322,8 @@
    "pos": 10
   },
   {
-   "key": "binh-duong/day-tro",
-   "name": "Dãy trọ công nhân",
+   "key": "binh-duong/chua-ba-thien-hau",
+   "name": "Chùa Bà Thiên Hậu",
    "row": "back",
    "pos": 11
   },
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "binh-duong/cong-kcn",
-   "name": "Cổng khu công nghiệp",
+   "key": "binh-duong/tuong-dai-bau-bang",
+   "name": "Tượng đài chiến thắng Bàu Bàng",
    "row": "back",
    "pos": 12
   },
