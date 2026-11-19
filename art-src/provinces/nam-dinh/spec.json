@@ -44,6 +44,10 @@
   "s3": [
    2,
    2
+  ],
+  "s4": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -93,19 +97,19 @@
    "sheet": "b",
    "cell": 8,
    "row": "front",
-   "pos": 4,
+   "pos": 2,
    "h": 18,
    "w": 26
   },
   {
-   "id": "phu-nhai",
-   "name": "Nhà thờ Phú Nhai",
-   "sheet": "r1",
-   "cell": 1,
+   "id": "cho-rong",
+   "name": "Chợ Rồng",
+   "sheet": "s4",
+   "cell": 0,
    "row": "back",
    "pos": 4,
-   "h": 42,
-   "w": 28
+   "h": 40,
+   "w": 30
   },
   {
    "id": "thuyen-ca",
@@ -173,7 +177,7 @@
    "sheet": "b",
    "cell": 6,
    "row": "front",
-   "pos": 2,
+   "pos": 4,
    "h": 14,
    "w": 22
   },

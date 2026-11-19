@@ -25,29 +25,29 @@
    52,
    80
   ],
-  "nam-dinh/phu-nhai": [
-   162,
-   0,
-   70,
-   76
-  ],
   "nam-dinh/bui-chu": [
-   234,
+   162,
    0,
    80,
    68
   ],
   "nam-dinh/rap-chieu-bong": [
-   316,
+   244,
    0,
    70,
    66
   ],
   "nam-dinh/bao-tang-det": [
-   388,
+   316,
    0,
    76,
    54
+  ],
+  "nam-dinh/cho-rong": [
+   394,
+   0,
+   76,
+   50
   ],
   "nam-dinh/thap-chim": [
    0,
@@ -235,11 +235,11 @@
    "key": "nam-dinh/cay-canh",
    "name": "Cây cảnh Vị Khê",
    "row": "front",
-   "pos": 4
+   "pos": 2
   },
   {
-   "key": "nam-dinh/phu-nhai",
-   "name": "Nhà thờ Phú Nhai",
+   "key": "nam-dinh/cho-rong",
+   "name": "Chợ Rồng",
    "row": "back",
    "pos": 4
   },
@@ -247,7 +247,7 @@
    "key": "nam-dinh/thuyen-ca",
    "name": "Thuyền đánh cá",
    "row": "front",
-   "pos": 7
+   "pos": 0
   },
   {
    "key": "nam-dinh/hai-ly",
@@ -271,7 +271,7 @@
    "key": "nam-dinh/ruong-muoi",
    "name": "Đồng muối Bạch Long",
    "row": "front",
-   "pos": 11
+   "pos": 10
   },
   {
    "key": "nam-dinh/thap-chim",
@@ -283,7 +283,7 @@
    "key": "nam-dinh/siu-chau",
    "name": "Kẹo sìu châu",
    "row": "front",
-   "pos": 2
+   "pos": 4
   },
   {
    "key": "nam-dinh/rap-chieu-bong",
@@ -319,7 +319,7 @@
    "key": "nam-dinh/sap-vai",
    "name": "Sạp vải chợ Rồng",
    "row": "front",
-   "pos": 10
+   "pos": 11
   },
   {
    "key": "nam-dinh/cau-thien-truong",
@@ -331,7 +331,7 @@
    "key": "nam-dinh/pho-bo",
    "name": "Quán phở bò Nam Định",
    "row": "front",
-   "pos": 0
+   "pos": 7
   },
   {
    "key": "nam-dinh/bao-tang-det",

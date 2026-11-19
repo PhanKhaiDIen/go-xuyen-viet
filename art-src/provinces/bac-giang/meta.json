@@ -61,14 +61,14 @@
    70,
    44
   ],
-  "bac-giang/lang-dinh-huong": [
+  "bac-giang/cong-xuong-giang": [
    306,
    68,
-   70,
-   44
+   76,
+   42
   ],
   "bac-giang/dong-cao": [
-   378,
+   384,
    68,
    76,
    34
@@ -346,8 +346,8 @@
    "pos": 11
   },
   {
-   "key": "bac-giang/lang-dinh-huong",
-   "name": "Lăng Dinh Hương",
+   "key": "bac-giang/cong-xuong-giang",
+   "name": "Cổng khu di tích Xương Giang",
    "row": "back",
    "pos": 12
   },

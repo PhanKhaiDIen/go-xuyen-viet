@@ -40,6 +40,10 @@
   "s3": [
    2,
    2
+  ],
+  "s4": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -69,19 +73,19 @@
    "sheet": "c",
    "cell": 1,
    "row": "front",
-   "pos": 6,
+   "pos": 4,
    "h": 16,
    "w": 26
   },
   {
-   "id": "nha-kinh-van-giang",
-   "name": "Nhà kính hoa cây cảnh Văn Giang",
-   "sheet": "s1",
-   "cell": 2,
+   "id": "cau-hoa-giay",
+   "name": "Cầu hoa giấy Ecopark",
+   "sheet": "s4",
+   "cell": 1,
    "row": "back",
-   "pos": 7,
+   "pos": 1,
    "h": 22,
-   "w": 32
+   "w": 30
   },
   {
    "id": "ga-dong-tao",
@@ -89,7 +93,7 @@
    "sheet": "b",
    "cell": 8,
    "row": "front",
-   "pos": 4,
+   "pos": 0,
    "h": 14,
    "w": 18
   },
@@ -134,10 +138,10 @@
    "w": 22
   },
   {
-   "id": "choi-vuon-nhan",
-   "name": "Vườn nhãn có chòi canh",
-   "sheet": "s1",
-   "cell": 1,
+   "id": "bien-tao-song",
+   "name": "Biển tạo sóng VinWonders Wave Park",
+   "sheet": "s4",
+   "cell": 0,
    "row": "back",
    "pos": 0,
    "h": 28,
@@ -169,7 +173,7 @@
    "sheet": "b",
    "cell": 6,
    "row": "front",
-   "pos": 2,
+   "pos": 1,
    "h": 10,
    "w": 26
   },
@@ -189,7 +193,7 @@
    "sheet": "c",
    "cell": 4,
    "row": "front",
-   "pos": 9,
+   "pos": 6,
    "h": 18,
    "w": 22
   },
@@ -209,7 +213,7 @@
    "sheet": "b",
    "cell": 5,
    "row": "front",
-   "pos": 1,
+   "pos": 2,
    "h": 14,
    "w": 24
   },
@@ -219,7 +223,7 @@
    "sheet": "a",
    "cell": 1,
    "row": "back",
-   "pos": 1,
+   "pos": 7,
    "h": 22,
    "w": 32
   },
@@ -249,7 +253,7 @@
    "sheet": "b",
    "cell": 4,
    "row": "front",
-   "pos": 0,
+   "pos": 9,
    "h": 28,
    "w": 26
   },

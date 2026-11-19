@@ -146,6 +146,7 @@ TITLE = {
     "tra-vinh/vuon-dua-sap": "Dừa sáp", "vinh-long/cam-sanh": "Cam sành",
     "vinh-long/homestay-cu-lao": "Cù lao An Bình", "vinh-long/khoai-lang": "Khoai lang",
     "vinh-long/nha-tho-vinh-long": "Nhà thờ chính tòa Vĩnh Long", "vinh-long/vuon-buoi": "Bưởi Năm Roi",
+    "bac-giang/cong-xuong-giang": "Thành Xương Giang",
     # Dot 4-5 (19/11/2026): dia danh that moi, agent soat cau mo dau bai; bai quan the khi khong co bai rieng
     "bac-giang/chua-bo-da": "Chùa Bổ Đà", "bac-giang/dam-ha-bac": "Nhà máy Phân đạm Hà Bắc",
     "bac-kan/dao-ba-goa": "Hồ Ba Bể", "bac-kan/deo-giang": "Đèo Giàng",

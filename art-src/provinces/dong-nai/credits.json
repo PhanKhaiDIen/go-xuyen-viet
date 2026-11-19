@@ -1,10 +1,4 @@
 {
- "da-ba-chong": {
-  "file": "https://mia.vn/media/uploads/blog-du-lich/da-ba-chong-01-1696261576.jpg",
-  "page": "https://mia.vn/cam-nang-du-lich/da-ba-chong-12854",
-  "author": "mia.vn",
-  "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
- },
  "thac-giang-dien": {
   "file": "https://mia.vn/media/uploads/blog-du-lich/thac-giang-dien-va-nhung-trai-nghiem-thu-vi-co-mot-khong-hai-01-1689266276.jpg",
   "page": "https://mia.vn/cam-nang-du-lich/thac-giang-dien-va-nhung-trai-nghiem-thu-vi-co-mot-khong-hai-12149",
@@ -63,6 +57,12 @@
   "file": "https://vnn-imgs-f.vgcloud.vn/2019/12/05/09/tham-thanh-ken-bien-hoa-nho-tieng-ken-nam-xua-2.jpg?width=0&s=nvlIAgZWhKV0yhEb0ArkGg",
   "page": "https://vietnamnet.vn/canh-kho-tin-ben-trong-di-tich-200-tuoi-o-dong-nai-595022.html",
   "author": "vietnamnet.vn",
+  "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
+ },
+ "nha-lau-ong-phu": {
+  "file": "https://image.sggp.org.vn/w1000/Uploaded/2026/rfnan/2024_09_27/6a-5378.jpg",
+  "page": "https://www.sggp.org.vn/cong-trinh-kien-truc-di-tich-van-hoa-lich-su-o-dong-nai-lam-gi-de-bao-ton-phat-huy-gia-tri-post760918.html",
+  "author": "sggp.org.vn",
   "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
  }
 }

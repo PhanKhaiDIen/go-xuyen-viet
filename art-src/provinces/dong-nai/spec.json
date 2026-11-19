@@ -35,6 +35,10 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -109,14 +113,14 @@
    "w": 28
   },
   {
-   "id": "da-ba-chong",
-   "name": "Đá Ba Chồng",
-   "sheet": "r1",
-   "cell": 3,
+   "id": "nha-lau-ong-phu",
+   "name": "Nhà lầu ông Phủ (biệt thự Võ Hà Thanh)",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 8,
-   "h": 34,
-   "w": 24
+   "h": 32,
+   "w": 30
   },
   {
    "id": "vooc",

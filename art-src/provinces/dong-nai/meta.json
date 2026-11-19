@@ -13,26 +13,26 @@
    66,
    60
   ],
-  "dong-nai/da-ba-chong": [
+  "dong-nai/nha-lau-ong-phu": [
    140,
    0,
-   60,
-   54
+   76,
+   56
   ],
   "dong-nai/nha-tho-xuan-loc": [
-   202,
+   218,
    0,
    60,
    52
   ],
   "dong-nai/bg-rung-cat-tien": [
-   264,
+   280,
    0,
    114,
    48
   ],
   "dong-nai/lo-gom-bien-hoa": [
-   380,
+   396,
    0,
    76,
    46
@@ -250,8 +250,8 @@
    "pos": 3
   },
   {
-   "key": "dong-nai/da-ba-chong",
-   "name": "Đá Ba Chồng",
+   "key": "dong-nai/nha-lau-ong-phu",
+   "name": "Nhà lầu ông Phủ (biệt thự Võ Hà Thanh)",
    "row": "back",
    "pos": 8
   },

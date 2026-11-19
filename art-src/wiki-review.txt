@@ -19,7 +19,7 @@
 ?  an-giang/ca-tra                    Thúng cá tra
 ?  an-giang/cap-treo-nui-cam          Cáp treo núi Cấm
 ?  an-giang/be-ca                     Nhà bè nuôi cá
-=  an-giang/nha-tho-long-xuyen        Nhà thờ chính tòa Long Xuyên  →  Nhà thờ chính tòa Long Xuyên
+?  an-giang/nha-trung-bay-oc-eo       Nhà trưng bày Văn hóa Óc Eo
 ?  an-giang/bao-tang-an-giang         Bảo tàng An Giang
 ?  an-giang/ho-da-ta-pa               Hồ đá Tà Pạ
 =  an-giang/ba-chua-xu                Miếu Bà Chúa Xứ Núi Sam  →  Miếu Bà Chúa Xứ Núi Sam
@@ -71,7 +71,7 @@ x  bac-giang/coi-xay-thoc             Cối xay thóc
 ?  bac-giang/sot-vai                  Sọt vải thiều
 =  bac-giang/tay-yen-tu               Tây Yên Tử  →  Tây Yên Tử
 ?  bac-giang/nong-vai-say             Nong vải sấy
-=  bac-giang/lang-dinh-huong          Lăng Dinh Hương  →  Lăng Dinh Hương
+=  bac-giang/cong-xuong-giang         Cổng khu di tích Xương Giang  →  Thành Xương Giang
 =  bac-giang/cong-tho-ha              Cổng làng Thổ Hà  →  Thổ Hà
 ?  bac-kan/atk-cho-don                Lán ATK Chợ Đồn
 ?  bac-kan/lo-say-hong                Lò sấy hồng
@@ -455,7 +455,7 @@ x  dien-bien/ga-den                   Gà đen
 ?  dong-nai/ca-sau                    Cá sấu Bàu Sấu
 =  dong-nai/dinh-tan-lan              Đình Tân Lân  →  Đình Tân Lân
 ?  dong-nai/long-be                   Lồng bè cá
-=  dong-nai/da-ba-chong               Đá Ba Chồng  →  Đá Ba Chồng
+?  dong-nai/nha-lau-ong-phu           Nhà lầu ông Phủ (biệt thự Võ Hà Thanh)
 ?  dong-nai/vooc                      Voọc chà vá chân đen
 =  dong-nai/thac-giang-dien           Thác Giang Điền  →  Thác Giang Điền
 ?  dong-nai/may-bay                   Máy bay cất cánh
@@ -751,13 +751,13 @@ x  hue/ca-tru                         Đàn tranh
 ?  hung-yen/cong-lang-nom             Cổng làng Nôm
 ?  hung-yen/den-da-hoa                Đền Đa Hòa
 ?  hung-yen/huong-tram                Làng hương
-?  hung-yen/nha-kinh-van-giang        Nhà kính hoa cây cảnh Văn Giang
+?  hung-yen/cau-hoa-giay              Cầu hoa giấy Ecopark
 =  hung-yen/ga-dong-tao               Gà Đông Tảo  →  Gà Đông Tảo
 =  hung-yen/van-mieu                  Văn miếu Xích Đằng  →  Văn miếu Xích Đằng
 ?  hung-yen/ba-gac                    Xe ba gác chở cây cảnh
 ?  hung-yen/cho-nom                   Chợ Nôm
 ?  hung-yen/che-sen                   Chè sen long nhãn
-?  hung-yen/choi-vuon-nhan            Vườn nhãn có chòi canh
+?  hung-yen/bien-tao-song             Biển tạo sóng VinWonders Wave Park
 ?  hung-yen/kieu-ruoc                 Kiệu rước hội Phố Hiến
 ?  hung-yen/thuyen-buon               Thuyền buồm buôn cổ
 ?  hung-yen/long-nhan                 Nong phơi long nhãn
@@ -978,7 +978,7 @@ x  long-an/bong-sung                  Bông súng
 ?  nam-dinh/choi-thinh-long           Chòi biển Thịnh Long
 ?  nam-dinh/tuong-thd                 Tượng đài Trần Hưng Đạo
 ?  nam-dinh/cay-canh                  Cây cảnh Vị Khê
-=  nam-dinh/phu-nhai                  Nhà thờ Phú Nhai  →  Vương cung thánh đường Phú Nhai
+?  nam-dinh/cho-rong                  Chợ Rồng
 x  nam-dinh/thuyen-ca                 Thuyền đánh cá
 ?  nam-dinh/hai-ly                    Nhà thờ đổ Hải Lý
 ?  nam-dinh/nem-nam                   Nem nắm Giao Thủy

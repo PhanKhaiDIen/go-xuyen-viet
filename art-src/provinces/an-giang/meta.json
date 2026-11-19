@@ -7,201 +7,201 @@
    36,
    88
   ],
-  "an-giang/nha-tho-long-xuyen": [
-   38,
-   0,
-   66,
-   62
-  ],
   "an-giang/thanh-duong-jamiul-azhar": [
-   106,
+   38,
    0,
    76,
    60
   ],
   "an-giang/ba-chua-xu": [
-   184,
+   116,
    0,
    80,
    60
   ],
   "an-giang/phat-di-lac-nui-cam": [
-   266,
+   198,
    0,
    80,
    58
   ],
   "an-giang/cay-thot-not": [
-   348,
+   280,
    0,
    60,
    54
   ],
   "an-giang/bg-nui-cam": [
+   342,
    0,
-   90,
    116,
    54
   ],
   "an-giang/rung-tram-tra-su": [
-   118,
+   0,
    90,
    76,
    52
   ],
   "an-giang/lang-thoai-ngoc-hau": [
-   196,
+   78,
    90,
    80,
    50
   ],
+  "an-giang/nha-trung-bay-oc-eo": [
+   160,
+   90,
+   76,
+   50
+  ],
   "an-giang/lo-duong-thot-not": [
-   278,
+   238,
    90,
    76,
    48
   ],
   "an-giang/bao-tang-an-giang": [
-   356,
+   316,
    90,
    70,
    48
   ],
   "an-giang/cap-treo-nui-cam": [
-   428,
+   388,
    90,
    70,
    46
   ],
   "an-giang/bg-nui-sam": [
    0,
-   146,
+   144,
    116,
    44
   ],
   "an-giang/bg-rung-tram-xa": [
    118,
-   146,
+   144,
    112,
    44
   ],
   "an-giang/bg-doi-da-tuc-dup": [
    232,
-   146,
+   144,
    100,
    44
   ],
   "an-giang/cho-long-xuyen": [
    334,
-   146,
+   144,
    80,
    42
   ],
   "an-giang/cho-tinh-bien": [
    416,
-   146,
+   144,
    76,
    40
   ],
   "an-giang/ho-da-ta-pa": [
    0,
-   192,
+   190,
    76,
    40
   ],
   "an-giang/lua-tan-chau": [
    78,
-   192,
+   190,
    60,
    36
   ],
   "an-giang/bo-dua": [
    140,
-   192,
+   190,
    66,
    36
   ],
   "an-giang/be-ca": [
    208,
-   192,
+   190,
    70,
    36
   ],
   "an-giang/bg-ho-ta-pa": [
    280,
-   192,
+   190,
    76,
    36
   ],
   "an-giang/bg-thi-xa-chau-doc": [
    358,
-   192,
+   190,
    68,
    36
   ],
   "an-giang/nha-bac-ton": [
    428,
-   192,
+   190,
    76,
    34
   ],
   "an-giang/ga-dot-la-chuc": [
    0,
-   234,
+   232,
    62,
    32
   ],
   "an-giang/bg-bay-nui": [
    64,
-   234,
+   232,
    116,
    32
   ],
   "an-giang/det-tho-cam-cham": [
    182,
-   234,
+   232,
    40,
    28
   ],
   "an-giang/ca-linh": [
    224,
-   234,
+   232,
    44,
    28
   ],
   "an-giang/mam-chau-doc": [
    270,
-   234,
+   232,
    40,
    28
   ],
   "an-giang/bg-dong-lua-thot-not": [
    312,
-   234,
+   232,
    58,
    28
   ],
   "an-giang/duong-thot-not": [
    372,
-   234,
+   232,
    34,
    24
   ],
   "an-giang/ca-tra": [
    408,
-   234,
+   232,
    50,
    24
   ],
   "an-giang/bg-song-hau-chau-doc": [
    0,
-   268,
+   266,
    86,
    24
   ],
   "an-giang/bun-ca": [
    88,
-   268,
+   266,
    46,
    22
   ]
@@ -247,7 +247,7 @@
    "key": "an-giang/ca-linh",
    "name": "Lưới cá linh mùa nước nổi",
    "row": "front",
-   "pos": 2
+   "pos": 0
   },
   {
    "key": "an-giang/cay-thot-not",
@@ -331,11 +331,11 @@
    "key": "an-giang/be-ca",
    "name": "Nhà bè nuôi cá",
    "row": "front",
-   "pos": 0
+   "pos": 2
   },
   {
-   "key": "an-giang/nha-tho-long-xuyen",
-   "name": "Nhà thờ chính tòa Long Xuyên",
+   "key": "an-giang/nha-trung-bay-oc-eo",
+   "name": "Nhà trưng bày Văn hóa Óc Eo",
    "row": "back",
    "pos": 0
   },

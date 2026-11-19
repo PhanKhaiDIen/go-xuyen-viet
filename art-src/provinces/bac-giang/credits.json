@@ -41,12 +41,6 @@
   "author": "vov.vn",
   "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
  },
- "lang-dinh-huong": {
-  "file": "http://vietlandmarks.com/upload/50663d8733bef.jpg",
-  "page": "http://vietlandmarks.com/module/groups/action/view/id/191",
-  "author": "vietlandmarks.com",
-  "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
- },
  "cay-da-huong": {
   "file": "https://afamilycdn.com/150157425591193600/2022/12/16/caydahuongnghinnamtuoi12-1671177336254-16711773363512027784851.jpg",
   "page": "https://afamily.vn/can-canh-cay-da-huong-nghin-nam-tuoi-hut-khach-du-lich-o-bac-giang-20221216150234508.chn",
@@ -75,6 +69,12 @@
   "file": "https://cdn.baophapluat.vn/w1280/uploaded/images/2026/02/28/e17b61c6-ce16-43d7-848a-d9cdbdd10ba4.jpg",
   "page": "https://baophapluat.vn/theo-dau-chan-cu-de-tham-tai-bac-ninh.html",
   "author": "baophapluat.vn",
+  "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
+ },
+ "cong-xuong-giang": {
+  "file": "https://mia.vn/media/uploads/blog-du-lich/di-tich-quoc-gia-thanh-xuong-giang-07-1703253515.jpg",
+  "page": "https://mia.vn/cam-nang-du-lich/di-tich-quoc-gia-thanh-xuong-giang-14101",
+  "author": "mia.vn",
   "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
  }
 }

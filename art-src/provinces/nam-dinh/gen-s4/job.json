@@ -1,0 +1,29 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go nam-dinh s4 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "b073b310d8eca603d3cd4e842974ce02e30979bd83beb3993531f251fd3bde4f",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "7d63858d41d05345c156fb2e56f7f9cbfc8a55f8697c2de5ba00ce292c9bbc67",
+      "bytes": 358783
+    }
+  ],
+  "startedAt": "2026-11-19T08:05:23.299811+00:00",
+  "wallMs": 79175,
+  "threadId": "01a1f2d6-c3c6-7792-b6c2-c3f2f8d7ba9f",
+  "source": "CODEX_HOME/generated_images/01a1f2d6-c3c6-7792-b6c2-c3f2f8d7ba9f/exec-1a3a78a5-50ee-4b98-8eb7-cb9f761141db.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "e4595a6fb6709e7d7dfdce01223d5797f5b6dbdf81a5e000e24d99ec0d5c28a5",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

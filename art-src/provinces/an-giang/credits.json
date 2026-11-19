@@ -1,16 +1,4 @@
 {
- "nha-tho-long-xuyen": {
-  "file": "File:Nhà thờ chính tòa Long Xuyên (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Long_Xuy%C3%AAn_(cropped).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Long_Xuy%C3%AAn_%28cropped%29.jpg/960px-Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_Long_Xuy%C3%AAn_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Bùi Thụy Đào Nguyên",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "query": "File:Nhà thờ chính tòa Long Xuyên (cropped).jpg",
-  "alternatives": [
-   "File:Nhà thờ chính tòa Long Xuyên (cropped).jpg"
-  ]
- },
  "tuong-ca-basa": {
   "file": "File:Tượng đài cá Basa.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_c%C3%A1_Basa.jpg",
@@ -128,6 +116,12 @@
  "bao-tang-an-giang": {
   "file": "https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunParadiseLandPhuQuoc/_default_upload_bucket/bao-tang-an-giang-3_1784534478.jpg",
   "page": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/tat-tan-tat-kinh-nghiem-di-chuyen-va-kham-pha-bao-tang-an-giang-22115",
+  "author": "sunparadiseland.com",
+  "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
+ },
+ "nha-trung-bay-oc-eo": {
+  "file": "https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunParadiseLandPhuQuoc/_default_upload_bucket/oc-eo-ba-the_1784627513.webp",
+  "page": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/bao-tang-van-hoa-oc-eo-noi-luu-giu-bao-vat-quoc-gia-22202",
   "author": "sunparadiseland.com",
   "license": "không rõ giấy phép — ảnh báo / trang du lịch, chỉ làm ảnh tham khảo cho Codex, không phát hành"
  }

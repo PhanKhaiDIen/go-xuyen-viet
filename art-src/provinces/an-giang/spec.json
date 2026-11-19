@@ -40,6 +40,10 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -109,7 +113,7 @@
    "sheet": "p1",
    "cell": 3,
    "row": "front",
-   "pos": 2,
+   "pos": 0,
    "h": 14,
    "w": 24
   },
@@ -249,19 +253,19 @@
    "sheet": "p1",
    "cell": 13,
    "row": "front",
-   "pos": 0,
+   "pos": 2,
    "h": 18,
    "w": 30
   },
   {
-   "id": "nha-tho-long-xuyen",
-   "name": "Nhà thờ chính tòa Long Xuyên",
-   "sheet": "r1",
+   "id": "nha-trung-bay-oc-eo",
+   "name": "Nhà trưng bày Văn hóa Óc Eo",
+   "sheet": "s2",
    "cell": 0,
    "row": "back",
    "pos": 0,
-   "h": 46,
-   "w": 26
+   "h": 30,
+   "w": 30
   },
   {
    "id": "bao-tang-an-giang",
