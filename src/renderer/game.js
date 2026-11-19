@@ -27,7 +27,7 @@
   const CHEST_CHANCE = 0.3;  // 30% ra rương
   const DAILY_GOAL = 200;    // gõ đủ 200 phím/ngày để giữ chuỗi
   const DUPE_BONUS = 60;
-  const MAX_CARRY = 1500;     // tiến độ tối đa mang sang tỉnh mới / giữ khi chờ tàu
+  const MAX_CARRY = 1200;     // tiến độ tối đa mang sang tỉnh mới / giữ khi chờ tàu (= giá nâng cấp sau khi xong 63 tỉnh)
 
   const RARITY = [
     { name: 'Thường', color: '#b8c4b0' },
@@ -207,7 +207,8 @@
   }
 
   // ---------------- CÔNG TRÌNH ----------------
-  const cost = () => (S.buildings.length < SLOTS ? 300 + 25 * S.buildings.length : Math.min(1500, 250 + 60 * S.completed));
+  // keyup + lọc phím giả (11/2026) đếm ít hơn keydown ~30 % với người gõ tiếng Việt → hạ giá tương ứng (≈ 11.500 / tỉnh)
+  const cost = () => (S.buildings.length < SLOTS ? 230 + 20 * S.buildings.length : 1200);
 
   function provincePlan(id) {
     const A = ART.provinceArt(id);
@@ -283,7 +284,8 @@
 
   function finishProvince() {
     const J = S.journey;
-    if (!J.cur || J.stamps[J.cur]) return;
+    if (!J.cur) return;
+    if (J.stamps[J.cur]) { if (!J.done) J.pending = true; dirty = true; updateHud(); return; } // đã đóng dấu từ trước (save cũ)
     J.stamps[J.cur] = { day: today(), keys: J.keysHere };
     bumpDay('p');
     celebrate(8);
@@ -320,7 +322,7 @@
     dirty = true;
     save();
     updateHud();
-    if (rt.vill[0]) say(rt.vill[0], `Quê mình ở ${provName(id)}!`, 4000);
+    if (rt.vill[0]) say(rt.vill[0], `Quê mình ở ${provName(id)}! Gõ phím ở Word, Zalo... là làng tự xây nhé!`, 7000);
   }
 
   const TRAIN_MS = 7000;
@@ -879,7 +881,7 @@
     $('btnBack').hidden = !(rt.visit && !rt.train);
     if (J.cur) $('btnBackName').textContent = provName(J.cur);
     $('provCount').textContent = `${Object.keys(J.stamps).length}/${PV.LIST.length}`;
-    $('provChip').title = J.cur ? `${provName(J.cur)} · ${PV.BY_ID[J.cur].mark} · đã đóng dấu ${Object.keys(J.stamps).length}/${PV.LIST.length} tỉnh` : '';
+    $('provChip').title = J.cur ? `${provName(J.cur)} · ${PV.BY_ID[J.cur].mark} · đã đóng dấu ${Object.keys(J.stamps).length}/${PV.LIST.length} tỉnh · bấm: Hành trình, Hộ chiếu, Tổng kết tuần` : 'Bấm để chọn quê';
     $('btnTrain').hidden = !(J.pending && !rt.train && !rt.visit);
     const site = currentSite();
     if (site.kind === 'station' || site.kind === 'train') {
@@ -896,7 +898,7 @@
     const left = Math.max(0, c - S.progress);
     let label, tag;
     if (site.kind === 'done') { label = 'Lễ hội làng'; tag = `${pct}%`; }
-    else if (site.kind === 'upgrade') { label = `${BUILDINGS[site.type].name} → cấp ${site.lvl}`; tag = `${pct}%`; }
+    else if (site.kind === 'upgrade') { label = `${BUILDINGS[site.type].name} lên cấp ${site.lvl}`; tag = `${pct}%`; }
     else { label = BUILDINGS[site.type].name; tag = `${pct}%`; }
     $('buildLabel').textContent = rt.visit ? `${provName(J.cur)}: ${label}` : label;
     $('buildPct').textContent = tag;
@@ -1410,7 +1412,7 @@
   const EV = { rainUntil: 0, rainbowUntil: 0, nextRain: 0, nextGuest: 0, guest: null, fwLeft: 0, fwWait: 0, rainAcc: 0 };
   const MIN = 60000;
   const RAIN_LINES = ['Mưa rồi, mát quá!', 'Ai phơi đồ thì cất nha!', 'Mưa thế này lúa tốt lắm.', 'Nghe mưa gõ phím cho vui tai.'];
-  const KEY_MILE = 10000; // cứ 10.000 phím bắn pháo hoa một lần
+  const KEY_MILE = 8000; // cứ 8.000 phím bắn pháo hoa một lần
   const raining = () => performance.now() < EV.rainUntil;
   function celebrate(n) { EV.fwLeft += n; }
   function startRain(now, secs) {
@@ -1519,7 +1521,7 @@
       .find((a) => a.length);
     return pool ? pick(pool) : null;
   }
-  const ORDER_NEED = [800, 1500, 2500, 4000]; // số phím phải gõ để hàng về, theo bậc
+  const ORDER_NEED = [600, 1200, 2000, 3200]; // số phím phải gõ để hàng về, theo bậc
   const orderNeed = (item) => ORDER_NEED[Math.min(item.r, 3)];
   function checkMarket() {
     if (!marketOpen()) return;
@@ -1608,7 +1610,7 @@
       body.appendChild(b);
     };
     const dup = dupeCount(), left = MARKET_TRADES - M.trades;
-    card('#3b6fd1', ['Đổi đồ cũ', `Món trùng đang có: ${dup}`, `${TRADE_COST} món trùng → 1 rương quý`,
+    card('#3b6fd1', ['Đổi đồ cũ', `Món trùng đang có: ${dup}`, `${TRADE_COST} món trùng đổi 1 rương quý`,
       left <= 0 ? 'Hết lượt đổi phiên này' : dup < TRADE_COST ? `Cần thêm ${TRADE_COST - dup} món trùng` : `Bấm để đổi · còn ${left} lượt`],
     left > 0 && dup >= TRADE_COST, tradeDupes);
     const chu = M.chu && CHU.find((c) => c[0] === M.chu);
@@ -1831,10 +1833,11 @@
 
   let last = performance.now();
   let acc = 0;
-  let frameErrAt = 0;
+  let frameErrAt = 0, lastWall = Date.now();
   function frame(now) {
     const gap = now - last;
-    if (gap > 30000) afterSleep(gap); // máy vừa ngủ / khoá: không dồn mưa + khách + lân vào một lúc
+    const wall = Date.now(), wallGap = wall - lastWall; lastWall = wall; // performance.now có thể đứng khi máy ngủ
+    if (wallGap > 30000 || gap > 30000) afterSleep(Math.max(gap, 0)); // máy vừa ngủ / khoá: không dồn mưa + khách + lân vào một lúc
     const dt = Math.min(0.1, gap / 1000);
     last = now;
     try {
@@ -1871,7 +1874,7 @@
       const c = S.chests[i];
       if (Math.abs(lx - c.x) <= 6 && ly >= GY - 11 && ly <= GY + 1) return { type: 'chest', i, x: c.x };
     }
-    if (EV.lion && Math.abs(lx - EV.lion.x) <= 8 && ly >= GY - 22 && ly <= GY) return { type: 'lion' };
+    if (EV.lion && !viewing() && Math.abs(lx - EV.lion.x) <= 8 && ly >= GY - 22 && ly <= GY) return { type: 'lion' };
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
     if (marketOpen()) for (const s of STALLS) if (!s.deco && Math.abs(lx - s.x) <= 11 && ly >= H - 17) return { type: 'stall', s };
     if (EV.guest && Math.abs(lx - EV.guest.x) <= EV.guest.w / 2 + 1 && ly >= GY - EV.guest.h - 8 && ly <= GY) return { type: 'npc', n: EV.guest };
@@ -1904,8 +1907,12 @@
     const overUi = !!(e.target.closest && e.target.closest('.hit'));
     if (rt.mini) { setInteractive(overUi); return; } // canvas đang ẩn, chỉ còn nút ngôi nhà
     const panelOpen = !$('panel').hidden || !$('confirm').hidden || !$('travel').hidden;
-    const hit = overUi ? null : hitTest(e.clientX, e.clientY);
-    setInteractive(panelOpen || overUi || !!hit);
+    let hit = overUi ? null : hitTest(e.clientX, e.clientY);
+    const slow = hit && (hit.type === 'building' || hit.type === 'npc' || hit.type === 'stall' || hit.type === 'site');
+    const nowH = performance.now();
+    if (slow) { if (!rt.hoverSince) rt.hoverSince = nowH; } else rt.hoverSince = 0;
+    const grab = !slow || nowH - rt.hoverSince >= 200;
+    setInteractive(panelOpen || overUi || (!!hit && grab));
     canvas.style.cursor = hit && (hit.type === 'chest' || hit.type === 'stall' || hit.type === 'lion' || hit.type === 'villager' || hit.type === 'npc' || searchQuery(hit)) ? 'pointer' : 'default';
     if (hit && hit.type === 'building') {
       const def = BUILDINGS[hit.b.type];
@@ -1988,7 +1995,7 @@
   const SOUND_NAME = ['Âm thanh: tắt', 'Âm thanh: nhỏ', 'Âm thanh: vừa'];
   function updateSoundBtn() {
     const b = $('btnSound');
-    b.title = SOUND_NAME[S.sound] + ' (bấm để đổi)';
+    b.title = SOUND_NAME[S.sound] + ' · bấm: bật / tắt · chuột phải: nhỏ / vừa';
     b.innerHTML = pxIcon(['mute', 'sound1', 'sound2'][S.sound]);
     b.classList.toggle('off', !S.sound);
   }
@@ -1997,8 +2004,9 @@
   $('btnSound').addEventListener('contextmenu', (e) => { e.preventDefault(); setSound(S.sound === 2 ? 1 : 2); SFX.play('chime'); });
   // khay / phím nhanh: tắt hết tiếng một lần, bấm lại là trả về như cũ
   function toggleMute() {
-    if (S.sound || (S.music && !MUSIC.info().paused)) { S.muteWas = [S.sound, S.music]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bấm lại trong khay để bật', color: '#b8c4b0' }); }
-    else { const [a, b] = S.muteWas || [1, 0]; setSound(a); setMusic(b); }
+    if (S.sound || (S.music && !MUSIC.info().paused)) { S.muteWas = [S.sound, S.music]; setSound(0); setMusic(0); toast({ title: 'Đã tắt tiếng', sub: 'Bấm lại biểu tượng ngôi nhà cạnh đồng hồ để bật', color: '#b8c4b0' }); }
+    else if (Array.isArray(S.muteWas)) { const [a, b] = S.muteWas; S.muteWas = null; setSound([1, 2].includes(a) ? a : 0); setMusic([1, 2].includes(b) ? b : 0); toast({ title: 'Đã bật lại tiếng', color: '#b8c4b0' }); }
+    else toast({ title: 'Làng đang im lặng sẵn', sub: 'Bật tiếng bằng nút loa / nốt nhạc trên làng', color: '#b8c4b0' });
     dirty = true;
   }
   // nhạc nền: 10 bài chạy luân phiên. Nút nốt nhạc mở / đóng máy hát (#radio); đang tắt thì bấm là bật luôn (Nhỏ).
@@ -2006,7 +2014,7 @@
   let radioHide = 0;
   function updateMusicBtn() {
     const m = MUSIC.info(), b = $('btnMusic'), on = m.level && !m.paused;
-    b.title = !m.level ? 'Nhạc nền: tắt (bấm để bật)' : `Nhạc nền: ${m.name}${m.paused ? ' (tạm dừng)' : ''} · bấm mở máy hát`;
+    b.title = !m.level ? 'Nhạc nền: tắt · bấm để bật · chuột phải: máy hát' : `Nhạc nền: ${m.name}${m.paused ? ' (tạm dừng)' : ''} · bấm: phát / dừng · chuột phải: máy hát`;
     b.classList.toggle('off', !on);
     b.classList.toggle('on', !!on);
     $('radio').classList.toggle('off', !on);
@@ -2018,7 +2026,7 @@
     $('radioVol').textContent = m.level === 2 ? 'Vừa' : 'Nhỏ';
     $('radioOff').hidden = !m.level;
     if (S.musicSong !== m.song) { S.musicSong = m.song; dirty = true; }
-    if (!!S.musicPaused !== !!m.paused && m.level) { S.musicPaused = !!m.paused; dirty = true; } // nhớ tạm dừng qua lần mở sau
+    if (!rt.mini && !!S.musicPaused !== !!m.paused && m.level) { S.musicPaused = !!m.paused; dirty = true; } // nhớ tạm dừng qua lần mở sau
   }
   MUSIC.onChange(updateMusicBtn);
   function setMusic(lv) { S.music = lv; if (lv) S.musicLv = lv; MUSIC.setLevel(lv); dirty = true; }
@@ -2054,7 +2062,8 @@
   // Thu nhỏ: main co cửa sổ còn 48×48 ở góc phải dưới và báo 'mini'; bấm nút ngôi nhà để mở lại.
   function setMini(on) {
     rt.mini = on;
-    MUSIC.setLevel(on ? 0 : S.music); // thu nhỏ = im lặng tạm, mở lại là phát tiếp
+    if (on) { rt.musicWasPaused = MUSIC.info().paused; MUSIC.pause(); } // thu nhỏ = im lặng tạm, mở lại phát tiếp đúng chỗ
+    else if (!rt.musicWasPaused) MUSIC.resume();
     SFX.setLevel(on ? 0 : S.sound);
     document.body.classList.toggle('mini', on);
     $('tooltip').hidden = true;
@@ -2094,7 +2103,7 @@
     setInteractive(true);
     return body;
   }
-  function closeTravel() { $('travel').hidden = true; }
+  function closeTravel() { $('travel').hidden = true; if (!S.journey.cur && !rt.preview) openHomePick(); }
 
   function openHomePick() {
     const body = travelPanel('Quê bạn ở đâu?', 'Làng đầu tiên sẽ dựng ở quê, rồi lên tàu đi khắp 63 tỉnh thành', false);
@@ -2440,7 +2449,7 @@
     const i = PV.LIST.findIndex((p) => p.id === rt.preview.id);
     startPreview(PV.LIST[(i + d + PV.LIST.length) % PV.LIST.length].id, rt.preview.auto);
   }
-  function stopPreview() { rt.preview = null; updateHud(); }
+  function stopPreview() { rt.preview = null; updateHud(); if (!S.journey.cur) openHomePick(); }
   // "xây từng bước": hiện thêm 1 công trình mỗi 0,35 giây theo đúng thứ tự xây
   function updatePreview(now) {
     const pv = rt.preview;
@@ -2462,7 +2471,7 @@
     updateHud();
   });
 
-  $('provChip').addEventListener('click', () => (rt.preview ? openPreviewList() : openJourney()));
+  $('provChip').addEventListener('click', () => (!S.journey.cur ? openHomePick() : rt.preview ? openPreviewList() : openJourney()));
   $('btnBack').addEventListener('click', () => { if (rt.visit) boardTrain(S.journey.cur, 'return'); });
   $('travelClose').addEventListener('click', closeTravel);
 
@@ -2470,7 +2479,7 @@
   function save() {
     if (!dirty) return;
     dirty = false;
-    api.saveState(S);
+    Promise.resolve(api.saveState(S)).then((ok) => { if (ok === false) dirty = true; }).catch(() => { dirty = true; });
   }
   setInterval(save, 10000);
   window.addEventListener('beforeunload', save);
@@ -2515,6 +2524,12 @@
     for (const [d, v] of Object.entries(S.days)) if (!/^\d{4}-\d{2}-\d{2}$/.test(d) || !v || typeof v !== 'object') delete S.days[d];
     S.weekSeen = str(S.weekSeen);
     S.market = obj(S.market); S.market.day = str(S.market.day);
+    S.market.trades = num(S.market.trades, 0, 99); S.market.maxDay = Number.isFinite(S.market.maxDay) ? S.market.maxDay : undefined;
+    S.market.chu = str(S.market.chu); S.market.offer = ITEM[S.market.offer] ? S.market.offer : null;
+    for (const v of Object.values(S.days)) for (const k of ['k', 'b', 'c', 'n', 'p']) if (k in v) v[k] = num(v[k], 0, BIG);
+    S.soundLv = [1, 2].includes(S.soundLv) ? S.soundLv : 1; S.musicLv = [1, 2].includes(S.musicLv) ? S.musicLv : 1;
+    S.musicPaused = !!S.musicPaused; S.muteWas = Array.isArray(S.muteWas) ? S.muteWas : null;
+    if (J.cur && !J.done && S.buildings.length >= SLOTS) J.pending = true; // không bao giờ kẹt ở 25 nhà
     S.order = S.order && ITEM[S.order.id] && !S.inventory[S.order.id] ? { id: S.order.id, need: num(S.order.need, 1, 1e6, 1000), got: num(S.order.got, 0, 1e6) } : null;
     S.sound = [0, 1, 2].includes(S.sound) ? S.sound : 0;
     S.music = [0, 1, 2].includes(S.music) ? S.music : 0;
@@ -2541,7 +2556,7 @@
       if (loaded && typeof loaded === 'object' && Number.isFinite(loaded.v) && loaded.v >= 1) {
         S = Object.assign(freshState(), loaded);
         S.journey = Object.assign(freshJourney(), loaded.journey || {});
-        if (loaded.v < 3) migrateRows();
+        if (loaded.v < 3 && Array.isArray(S.buildings)) migrateRows();
         sanitize(S);
         trimVillagers();
         S.v = Math.max(3, loaded.v); // save của bản mới hơn: giữ số phiên bản, không hạ cấp
@@ -2551,6 +2566,7 @@
       S = freshState();
       note = 'corrupt';
     }
+    if (note === 'corrupt' && loaded && api.quarantineSave) { try { await api.quarantineSave(); } catch {} } // giữ file cũ, không ghi đè
     SFX.setLevel(S.sound);
     updateSoundBtn();
     MUSIC.setSong(S.musicSong); // bật app thì phát tiếp bài đang nghe dở
