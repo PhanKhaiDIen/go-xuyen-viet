@@ -1,0 +1,41 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go hai-duong s2 (anh that)",
+  "requestedSize": "1536x1024",
+  "promptSha256": "6cc6a3ca536ccd36f5b3cc0b7a71512fdeb53e098c416ed185ea5989b50ad9a1",
+  "references": [
+    {
+      "sha256": "35700054a41104542fe9c9681e73171d1d74211fd0f23e0bb37f03776107f133",
+      "bytes": 1648953
+    },
+    {
+      "sha256": "a126468672972daccdea349287c0547b5ad5b883c374c10e01d7bf7020490279",
+      "bytes": 212383
+    },
+    {
+      "sha256": "7df4547f3fc3022271184ad5fbe49cda5ec7c9b5201717adcbe3225e8c04150e",
+      "bytes": 182751
+    },
+    {
+      "sha256": "4f0fcc8acc76a1e0e9d72f1f47227c044ed8694f0b96d8a6c973335f33b160dd",
+      "bytes": 366781
+    },
+    {
+      "sha256": "3e1cdb0f10593e0708f293b2c875fc4067aa2eb46c27601f666c37f132c3e298",
+      "bytes": 94868
+    }
+  ],
+  "startedAt": "2026-11-19T04:34:08.919975+00:00",
+  "wallMs": 126933,
+  "threadId": "01a1f215-6082-7861-84a6-f9ef9afda3c5",
+  "source": "CODEX_HOME/generated_images/01a1f215-6082-7861-84a6-f9ef9afda3c5/exec-9993eae2-2ffa-402a-bf4e-6baa043e259b.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "9d3d0531c7eb3d69eb0042899ebe38f45c8cf8b938f5c1f235fd73d705582b1e",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}

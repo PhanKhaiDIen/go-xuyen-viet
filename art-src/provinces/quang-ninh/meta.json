@@ -7,200 +7,200 @@
    76,
    88
   ],
-  "quang-ninh/nha-may-nhiet-dien": [
+  "quang-ninh/nha-tho-tra-co": [
    78,
+   0,
+   66,
+   64
+  ],
+  "quang-ninh/nha-may-nhiet-dien": [
+   146,
    0,
    66,
    54
   ],
-  "quang-ninh/hai-dang": [
-   146,
-   0,
-   40,
-   52
-  ],
-  "quang-ninh/tau-ngu-dem": [
-   188,
-   0,
-   80,
-   52
-  ],
   "quang-ninh/bg-dao-karst": [
-   270,
+   214,
    0,
    126,
    50
   ],
   "quang-ninh/bao-tang-qn": [
-   398,
+   342,
    0,
    80,
    46
   ],
   "quang-ninh/mo-than": [
+   424,
    0,
-   90,
    80,
    46
   ],
   "quang-ninh/hon-ga-choi": [
-   82,
+   0,
    90,
    70,
    44
   ],
   "quang-ninh/chua-dong-yen-tu": [
-   154,
+   72,
    90,
    66,
    44
   ],
   "quang-ninh/cua-van": [
-   222,
+   140,
    90,
    80,
    44
   ],
   "quang-ninh/bg-yen-tu-xa": [
-   304,
+   222,
    90,
    116,
    44
   ],
   "quang-ninh/yen-tu": [
-   422,
+   340,
    90,
    70,
    42
   ],
-  "quang-ninh/o-bien": [
-   0,
-   138,
+  "quang-ninh/tuong-dai-tho-mo": [
+   412,
+   90,
    50,
+   42
+  ],
+  "quang-ninh/chua-ba-vang": [
+   0,
+   136,
+   76,
+   42
+  ],
+  "quang-ninh/cot-dong-ho": [
+   78,
+   136,
+   40,
    40
   ],
   "quang-ninh/bai-chay": [
-   52,
-   138,
+   120,
+   136,
    80,
    38
   ],
-  "quang-ninh/trai-ngoc": [
-   134,
-   138,
-   80,
-   34
-  ],
   "quang-ninh/xe-dien": [
-   216,
-   138,
+   202,
+   136,
    66,
    32
   ],
   "quang-ninh/bg-cau-xa": [
-   284,
-   138,
+   270,
+   136,
    116,
    32
   ],
   "quang-ninh/bg-ha-long-city": [
-   402,
-   138,
+   388,
+   136,
    110,
    30
   ],
-  "quang-ninh/hai-san": [
+  "quang-ninh/cung-ca-heo": [
    0,
+   180,
+   76,
+   28
+  ],
+  "quang-ninh/hai-san": [
+   78,
    180,
    46,
    28
   ],
   "quang-ninh/cha-muc": [
-   48,
+   126,
    180,
    50,
    28
   ],
   "quang-ninh/bg-may-qn": [
-   100,
+   178,
    180,
    104,
    28
   ],
   "quang-ninh/bg-lang-chai-xa": [
-   206,
+   284,
    180,
    100,
    28
   ],
   "quang-ninh/bg-thuyen-buom": [
-   308,
+   386,
    180,
    76,
    26
   ],
-  "quang-ninh/cang-tau": [
-   386,
-   180,
-   80,
-   24
-  ],
   "quang-ninh/sa-sung": [
-   0,
-   210,
+   464,
+   180,
    48,
    24
   ],
   "quang-ninh/xe-goong": [
-   50,
+   0,
    210,
    42,
    24
   ],
   "quang-ninh/bg-doi-than": [
-   94,
+   44,
    210,
    110,
    24
   ],
   "quang-ninh/thuyen-thung": [
-   206,
+   156,
    210,
    34,
    20
   ],
   "quang-ninh/ngoc-trai": [
-   242,
+   192,
    210,
    32,
    20
   ],
   "quang-ninh/banh-gat-gu": [
-   276,
+   226,
    210,
    42,
    20
   ],
   "quang-ninh/mu-tho-mo": [
-   320,
+   270,
    210,
    40,
    20
   ],
   "quang-ninh/phao-bien": [
-   362,
+   312,
    210,
    42,
    20
   ],
   "quang-ninh/bg-bien-ha-long": [
-   0,
-   236,
+   356,
+   210,
    126,
    16
   ],
   "quang-ninh/kayak": [
-   128,
+   0,
    236,
    66,
    14
@@ -220,14 +220,14 @@
    "pos": 5
   },
   {
-   "key": "quang-ninh/o-bien",
-   "name": "Ô bãi biển",
+   "key": "quang-ninh/tuong-dai-tho-mo",
+   "name": "Tượng đài Vinh quang thợ mỏ Việt Nam",
    "row": "front",
    "pos": 11
   },
   {
-   "key": "quang-ninh/cang-tau",
-   "name": "Cảng tàu du lịch",
+   "key": "quang-ninh/cung-ca-heo",
+   "name": "Cung Quy hoạch - Hội chợ - Triển lãm (Cung Cá Heo)",
    "row": "back",
    "pos": 7
   },
@@ -247,11 +247,11 @@
    "key": "quang-ninh/hai-san",
    "name": "Sạp hải sản",
    "row": "front",
-   "pos": 7
+   "pos": 8
   },
   {
-   "key": "quang-ninh/hai-dang",
-   "name": "Ngọn hải đăng đảo",
+   "key": "quang-ninh/cot-dong-ho",
+   "name": "Cột đồng hồ Quảng Ninh",
    "row": "back",
    "pos": 8
   },
@@ -271,13 +271,13 @@
    "key": "quang-ninh/xe-dien",
    "name": "Xe điện du lịch",
    "row": "front",
-   "pos": 8
+   "pos": 9
   },
   {
-   "key": "quang-ninh/trai-ngoc",
-   "name": "Trại ngọc trai",
+   "key": "quang-ninh/chua-ba-vang",
+   "name": "Chùa Ba Vàng",
    "row": "back",
-   "pos": 9
+   "pos": 0
   },
   {
    "key": "quang-ninh/ngoc-trai",
@@ -295,11 +295,11 @@
    "key": "quang-ninh/banh-gat-gu",
    "name": "Bánh gật gù",
    "row": "front",
-   "pos": 9
+   "pos": 7
   },
   {
-   "key": "quang-ninh/tau-ngu-dem",
-   "name": "Tàu ngủ đêm",
+   "key": "quang-ninh/nha-tho-tra-co",
+   "name": "Nhà thờ Trà Cổ",
    "row": "back",
    "pos": 10
   },
@@ -337,7 +337,7 @@
    "key": "quang-ninh/mo-than",
    "name": "Mỏ than",
    "row": "back",
-   "pos": 0
+   "pos": 9
   },
   {
    "key": "quang-ninh/phao-bien",

@@ -37,74 +37,80 @@
    66,
    60
   ],
-  "ba-ria-vung-tau/choi-cuu-ho": [
+  "ba-ria-vung-tau/nha-lon-long-son": [
    408,
    0,
-   46,
-   58
-  ],
-  "ba-ria-vung-tau/nha-lon-long-son": [
-   0,
-   94,
    80,
    50
   ],
   "ba-ria-vung-tau/loc-hoa-dau": [
-   82,
+   0,
    94,
    76,
    50
   ],
   "ba-ria-vung-tau/bg-nui-lon": [
-   160,
+   78,
    94,
    100,
    48
   ],
   "ba-ria-vung-tau/bg-hoa-dau-xa": [
-   262,
+   180,
    94,
    96,
    48
   ],
   "ba-ria-vung-tau/bg-nui-nho": [
-   360,
+   278,
    94,
    110,
    46
   ],
-  "ba-ria-vung-tau/bg-cang-cai-mep": [
+  "ba-ria-vung-tau/dinh-chua-dao": [
+   390,
+   94,
+   76,
+   44
+  ],
+  "ba-ria-vung-tau/bao-tang-vu-khi-co": [
    0,
+   146,
+   66,
+   44
+  ],
+  "ba-ria-vung-tau/bg-cang-cai-mep": [
+   68,
    146,
    94,
    44
   ],
-  "ba-ria-vung-tau/nha-lang-chai": [
-   96,
-   146,
-   70,
-   42
-  ],
   "ba-ria-vung-tau/cap-treo": [
-   168,
+   164,
    146,
    60,
    38
   ],
+  "ba-ria-vung-tau/cau-tau-914": [
+   226,
+   146,
+   62,
+   36
+  ],
   "ba-ria-vung-tau/bg-mo-dau-xa": [
-   230,
+   290,
    146,
    74,
    36
   ],
   "ba-ria-vung-tau/hon-ba": [
-   306,
+   366,
    146,
    80,
    34
   ],
   "ba-ria-vung-tau/luot-van-dieu": [
-   388,
+   448,
    146,
    56,
    34
@@ -151,57 +157,51 @@
    30,
    28
   ],
-  "ba-ria-vung-tau/xe-dap-doi": [
+  "ba-ria-vung-tau/tran-dia-phao-nui-lon": [
    32,
    228,
-   60,
+   46,
    28
   ],
   "ba-ria-vung-tau/banh-khot": [
-   94,
+   80,
    228,
    54,
    28
   ],
   "ba-ria-vung-tau/phoi-muc": [
-   150,
+   136,
    228,
    60,
    26
   ],
   "ba-ria-vung-tau/suoi-nuoc-nong": [
-   212,
-   228,
-   42,
-   24
-  ],
-  "ba-ria-vung-tau/lau-ca-duoi": [
-   256,
+   198,
    228,
    42,
    24
   ],
   "ba-ria-vung-tau/bg-bai-sau-xa": [
-   300,
+   242,
    228,
    62,
    24
   ],
   "ba-ria-vung-tau/bg-may-bien": [
-   364,
+   306,
    228,
    62,
    24
   ],
   "ba-ria-vung-tau/banh-canh-ghe": [
-   428,
+   370,
    228,
    46,
    22
   ],
   "ba-ria-vung-tau/rua-bien": [
-   0,
-   258,
+   418,
+   228,
    50,
    16
   ]
@@ -211,7 +211,7 @@
    "key": "ba-ria-vung-tau/phoi-muc",
    "name": "Phơi mực khô",
    "row": "front",
-   "pos": 5
+   "pos": 11
   },
   {
    "key": "ba-ria-vung-tau/thich-ca-phat-dai",
@@ -283,7 +283,7 @@
    "key": "ba-ria-vung-tau/banh-canh-ghe",
    "name": "Bánh canh ghẹ",
    "row": "front",
-   "pos": 2
+   "pos": 10
   },
   {
    "key": "ba-ria-vung-tau/bach-dinh",
@@ -292,8 +292,8 @@
    "pos": 2
   },
   {
-   "key": "ba-ria-vung-tau/xe-dap-doi",
-   "name": "Xe đạp đôi",
+   "key": "ba-ria-vung-tau/tran-dia-phao-nui-lon",
+   "name": "Trận địa pháo Núi Lớn",
    "row": "front",
    "pos": 9
   },
@@ -304,8 +304,8 @@
    "pos": 10
   },
   {
-   "key": "ba-ria-vung-tau/lau-ca-duoi",
-   "name": "Lẩu cá đuối",
+   "key": "ba-ria-vung-tau/cau-tau-914",
+   "name": "Cầu tàu 914 Côn Đảo",
    "row": "front",
    "pos": 1
   },
@@ -319,11 +319,11 @@
    "key": "ba-ria-vung-tau/luot-van-dieu",
    "name": "Lướt ván diều",
    "row": "front",
-   "pos": 10
+   "pos": 2
   },
   {
-   "key": "ba-ria-vung-tau/nha-lang-chai",
-   "name": "Nhà làng chài",
+   "key": "ba-ria-vung-tau/dinh-chua-dao",
+   "name": "Dinh Chúa Đảo Côn Đảo",
    "row": "back",
    "pos": 11
   },
@@ -343,11 +343,11 @@
    "key": "ba-ria-vung-tau/xe-bon-xang",
    "name": "Xe bồn xăng dầu",
    "row": "front",
-   "pos": 11
+   "pos": 5
   },
   {
-   "key": "ba-ria-vung-tau/choi-cuu-ho",
-   "name": "Chòi cứu hộ",
+   "key": "ba-ria-vung-tau/bao-tang-vu-khi-co",
+   "name": "Bảo tàng Vũ khí cổ Robert Taylor",
    "row": "back",
    "pos": 12
   },

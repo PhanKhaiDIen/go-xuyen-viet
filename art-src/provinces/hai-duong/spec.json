@@ -36,6 +36,10 @@
   "s1": [
    2,
    2
+  ],
+  "s2": [
+   2,
+   2
   ]
  },
  "buildings": [
@@ -45,7 +49,7 @@
    "sheet": "c",
    "cell": 0,
    "row": "front",
-   "pos": 8,
+   "pos": 10,
    "h": 18,
    "w": 22
   },
@@ -190,13 +194,13 @@
    "w": 24
   },
   {
-   "id": "dao-co",
+   "id": "dao-co-an-duong",
    "name": "Đảo cò Chi Lăng Nam",
-   "sheet": "b",
-   "cell": 1,
+   "sheet": "s2",
+   "cell": 3,
    "row": "back",
    "pos": 10,
-   "h": 26,
+   "h": 24,
    "w": 30
   },
   {
@@ -210,14 +214,14 @@
    "w": 26
   },
   {
-   "id": "thap-nuoc",
-   "name": "Tháp nước Hải Dương",
-   "sheet": "a",
-   "cell": 1,
+   "id": "nha-tho-dai-lo",
+   "name": "Nhà thờ Đại Lộ (tháp chuông nghiêng)",
+   "sheet": "s2",
+   "cell": 0,
    "row": "back",
    "pos": 1,
-   "h": 34,
-   "w": 22
+   "h": 44,
+   "w": 30
   },
   {
    "id": "ban-co-tien",
@@ -240,14 +244,14 @@
    "w": 32
   },
   {
-   "id": "banh-dau-xanh",
-   "name": "Tiệm bánh đậu xanh",
-   "sheet": "b",
-   "cell": 4,
+   "id": "nha-thuan-an",
+   "name": "Nhà Pháp cổ 85 Phạm Hồng Thái",
+   "sheet": "s2",
+   "cell": 2,
    "row": "front",
-   "pos": 10,
-   "h": 20,
-   "w": 24
+   "pos": 8,
+   "h": 26,
+   "w": 20
   },
   {
    "id": "ga",
@@ -270,14 +274,14 @@
    "w": 22
   },
   {
-   "id": "xuong-banh",
-   "name": "Xưởng bánh đậu xanh",
-   "sheet": "b",
-   "cell": 3,
+   "id": "tuong-dai-tieng-sam",
+   "name": "Tượng đài Tiếng sấm đường 5",
+   "sheet": "s2",
+   "cell": 1,
    "row": "back",
    "pos": 12,
-   "h": 26,
-   "w": 30
+   "h": 44,
+   "w": 28
   },
   {
    "id": "kiep-bac",

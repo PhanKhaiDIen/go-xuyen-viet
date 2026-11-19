@@ -25,183 +25,183 @@
    86,
    62
   ],
-  "lam-dong/biet-thu-phap": [
-   298,
-   0,
-   70,
-   58
-  ],
   "lam-dong/nha-tho-con-ga": [
-   370,
+   298,
    0,
    66,
    54
   ],
   "lam-dong/truc-lam": [
+   366,
    0,
-   94,
    76,
    50
   ],
-  "lam-dong/hang-thong": [
-   78,
-   94,
+  "lam-dong/atiso-lam-vien": [
+   444,
+   0,
    60,
    48
   ],
   "lam-dong/dinh-bao-dai": [
-   140,
+   0,
    94,
    80,
    46
   ],
+  "lam-dong/dinh-toan-quyen": [
+   82,
+   94,
+   76,
+   46
+  ],
   "lam-dong/cap-treo": [
-   222,
+   160,
    94,
    66,
    46
   ],
+  "lam-dong/doi-che-cau-dat": [
+   228,
+   94,
+   76,
+   42
+  ],
   "lam-dong/bg-thanh-pho-da-lat": [
-   290,
+   306,
    94,
    100,
    42
   ],
   "lam-dong/quan-gac-go": [
-   392,
+   408,
    94,
    56,
    40
   ],
   "lam-dong/ga-da-lat": [
    0,
-   146,
+   142,
    86,
    40
   ],
   "lam-dong/xe-ngua": [
    88,
-   146,
+   142,
    62,
    36
   ],
-  "lam-dong/bg-doi-thong-xa": [
+  "lam-dong/cho-da-lat": [
    152,
-   146,
+   142,
+   76,
+   36
+  ],
+  "lam-dong/bg-doi-thong-xa": [
+   230,
+   142,
    110,
    36
   ],
   "lam-dong/bg-thac-datanla": [
-   264,
-   146,
+   342,
+   142,
    90,
    36
   ],
   "lam-dong/nha-kinh-hoa": [
-   356,
-   146,
+   0,
+   184,
    80,
    34
   ],
   "lam-dong/mai-anh-dao": [
-   438,
-   146,
+   82,
+   184,
    46,
    34
   ],
-  "lam-dong/doi-che-bao-loc": [
-   0,
-   188,
-   80,
-   34
-  ],
   "lam-dong/bg-langbiang": [
-   82,
-   188,
+   130,
+   184,
    116,
    34
   ],
   "lam-dong/bg-thung-lung": [
-   200,
-   188,
+   248,
+   184,
    92,
    32
   ],
   "lam-dong/xe-jeep": [
-   294,
-   188,
+   342,
+   184,
    50,
    28
   ],
   "lam-dong/bg-doi-che-xa": [
-   346,
-   188,
+   394,
+   184,
    92,
    28
   ],
   "lam-dong/atiso": [
-   440,
-   188,
+   0,
+   220,
    36,
    26
   ],
   "lam-dong/xe-hoa": [
-   0,
-   224,
+   38,
+   220,
    38,
    24
   ],
   "lam-dong/thuyen-thien-nga": [
-   40,
-   224,
+   78,
+   220,
    36,
    24
   ],
   "lam-dong/banh-trang-nuong": [
-   78,
-   224,
+   116,
+   220,
    36,
    24
   ],
   "lam-dong/dau-tay": [
-   116,
-   224,
+   154,
+   220,
    52,
    24
   ],
   "lam-dong/bg-ho-xuan-huong": [
-   170,
-   224,
+   208,
+   220,
    76,
    24
   ],
   "lam-dong/bg-nha-kinh-xa": [
-   248,
-   224,
+   286,
+   220,
    76,
    24
   ],
   "lam-dong/bg-may-ld": [
-   326,
-   224,
+   364,
+   220,
    66,
    24
   ],
   "lam-dong/dau-nanh": [
-   394,
-   224,
+   432,
+   220,
    28,
    20
   ],
-  "lam-dong/ca-tam": [
-   424,
-   224,
-   52,
-   20
-  ],
   "lam-dong/ken-tam": [
-   0,
-   250,
+   462,
+   220,
    36,
    20
   ]
@@ -244,10 +244,10 @@
    "pos": 4
   },
   {
-   "key": "lam-dong/ca-tam",
-   "name": "Cá tầm",
+   "key": "lam-dong/atiso-lam-vien",
+   "name": "Nụ Atiso kính quảng trường Lâm Viên",
    "row": "front",
-   "pos": 9
+   "pos": 4
   },
   {
    "key": "lam-dong/linh-phuoc",
@@ -271,7 +271,7 @@
    "key": "lam-dong/ken-tam",
    "name": "Kén tằm",
    "row": "front",
-   "pos": 8
+   "pos": 11
   },
   {
    "key": "lam-dong/truc-lam",
@@ -283,7 +283,7 @@
    "key": "lam-dong/xe-ngua",
    "name": "Xe ngựa",
    "row": "front",
-   "pos": 4
+   "pos": 1
   },
   {
    "key": "lam-dong/nha-tho-con-ga",
@@ -298,8 +298,8 @@
    "pos": 7
   },
   {
-   "key": "lam-dong/biet-thu-phap",
-   "name": "Biệt thự Pháp",
+   "key": "lam-dong/dinh-toan-quyen",
+   "name": "Dinh Toàn quyền (Dinh II)",
    "row": "back",
    "pos": 10
   },
@@ -307,7 +307,7 @@
    "key": "lam-dong/atiso",
    "name": "Atiso",
    "row": "front",
-   "pos": 1
+   "pos": 9
   },
   {
    "key": "lam-dong/hang-nga",
@@ -334,8 +334,8 @@
    "pos": 0
   },
   {
-   "key": "lam-dong/doi-che-bao-loc",
-   "name": "Đồi chè Bảo Lộc",
+   "key": "lam-dong/doi-che-cau-dat",
+   "name": "Đồi chè Cầu Đất",
    "row": "back",
    "pos": 0
   },
@@ -343,11 +343,11 @@
    "key": "lam-dong/xe-jeep",
    "name": "Xe jeep",
    "row": "front",
-   "pos": 11
+   "pos": 8
   },
   {
-   "key": "lam-dong/hang-thong",
-   "name": "Đồi thông",
+   "key": "lam-dong/cho-da-lat",
+   "name": "Chợ Đà Lạt",
    "row": "back",
    "pos": 12
   },
