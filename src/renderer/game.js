@@ -1480,6 +1480,7 @@
     { id: 'doi', x: Math.round(W * 0.3), name: 'Gian đổi đồ cũ', aw: ['#3b6fd1', '#f4ead2'], goods: ['#c0392b', '#f1c40f', '#27ae60', '#8e44ad'], shirt: '#2e86de' },
     { id: 'ongdo', x: Math.round(W * 0.5), name: 'Ông đồ cho chữ' },
     { id: 'dacsan', x: Math.round(W * 0.7), name: 'Gian đặc sản', aw: ['#c0392b', '#f4ead2'], goods: ['#e67e22', '#27ae60', '#f6d365', '#6d4c41'], shirt: '#e84393' },
+    { id: 'hoa', x: Math.round(W * 0.9), name: 'Hàng hoa', deco: true }, // chỉ trang trí, chỉ có khi đã có hình Codex
   ];
   const CHU = [['Phúc', 'may mắn, hạnh phúc'], ['Lộc', 'tài lộc dồi dào'], ['Thọ', 'sống lâu, khoẻ mạnh'], ['An', 'bình an'],
     ['Tâm', 'tấm lòng tốt'], ['Nhẫn', 'nhẫn một chút, mọi việc êm'], ['Chí', 'ý chí bền bỉ'], ['Đức', 'sống có đức'],
@@ -1597,10 +1598,23 @@
   // (đơn vị = 1 điểm ảnh thật, khung 40×30, đáy = mép dưới canvas). Rương được dời khỏi chỗ đặt gian (moveChests).
   const px = (x, y, w, h, c) => { ctx.fillStyle = c; ctx.fillRect(x / 2, y / 2, w / 2, h / 2); };
   const shade = (hex, k) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(hex.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
+  // hình Codex (cho.js / cho.png, SINH bởi art-src/build_cho.py); chưa có thì vẽ bằng code bên dưới
+  const CHO = window.CHO_ART || null;
+  let choImg = null;
+  if (CHO && CHO.img) { choImg = new Image(); choImg.src = CHO.img; }
+  function stallSprite(s) {
+    const f = CHO && choImg && choImg.complete && choImg.naturalWidth && CHO.frames['cho_' + s.id];
+    if (!f) return false;
+    const [fx, fy, fw, fh] = f;
+    ctx.drawImage(choImg, fx, fy, fw, fh, Math.round(s.x - fw / 4), H - fh / 2, fw / 2, fh / 2);
+    return true;
+  }
   function drawStalls(t) {
     if (!marketOpen()) return;
     const T = H * 2 - 30;
     for (const s of STALLS) {
+      if (stallSprite(s)) continue;
+      if (s.deco) continue;
       const X = s.x * 2 - 20;
       if (s.id === 'ongdo') { drawOngDo(X, T, t); continue; }
       const [a, b] = s.aw, aD = shade(a, 0.72), bD = shade(b, 0.82), K = '#2b2118';
@@ -1661,7 +1675,7 @@
     px(ox - 11 - k, T + 17, 1, 4, '#6b4426'); px(ox - 11 - k, T + 21, 1, 1, K);
   }
   // rương đang nằm chỗ đặt gian thì dời đi (gian che mất)
-  const nearStall = (x) => STALLS.some((s) => Math.abs(s.x - x) < 14);
+  const nearStall = (x) => STALLS.some((s) => Math.abs(s.x - x) < 15);
   function moveChests() {
     for (const c of S.chests) {
       if (!nearStall(c.x)) continue;
@@ -1818,7 +1832,7 @@
     }
     if (EV.lion && Math.abs(lx - EV.lion.x) <= 8 && ly >= GY - 22 && ly <= GY) return { type: 'lion' };
     for (const v of rt.vill) if (Math.abs(lx - v.x) <= 5 && ly >= GY - 15 && ly <= GY) return { type: 'villager', v };
-    if (marketOpen()) for (const s of STALLS) if (Math.abs(lx - s.x) <= 10 && ly >= H - 15) return { type: 'stall', s };
+    if (marketOpen()) for (const s of STALLS) if (!s.deco && Math.abs(lx - s.x) <= 11 && ly >= H - 17) return { type: 'stall', s };
     if (EV.guest && Math.abs(lx - EV.guest.x) <= EV.guest.w / 2 + 1 && ly >= GY - EV.guest.h - 8 && ly <= GY) return { type: 'npc', n: EV.guest };
     for (const n of rt.npcs) if (Math.abs(lx - n.x) <= n.w / 2 && ly >= GY - n.h - 1 && ly <= GY) return { type: 'npc', n };
     const site = currentSite();
