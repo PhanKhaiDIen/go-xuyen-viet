@@ -124,15 +124,38 @@ full release.
 4. Khoá máy (Win + L), mở lại, gõ tiếp: số phím vẫn tăng.
 5. Thoát bằng menu khay rồi mở lại: làng vẫn còn, đúng chỗ.
 
-## Giao diện trang (Edit theme)
+## Giao diện trang (Edit theme) — kiểu pixel, sáng, chất Việt
 
-Mở trang game khi đang đăng nhập → bấm **Edit theme** ở góc trên:
+Xem trước cả trang: `trang/xem-thu.jpg`. Mọi ảnh vẽ từ sprite thật của game và phông Tiny5, dựng lại bằng
+`art-src/itch/banner_pixel.py` và `art-src/itch/trang_itch.py`.
 
-- **Banner:** `itch-banner.png` (960 × 400, logo LÀNG GÕ trên dải làng Hà Nội). Banner thay cho dòng tiêu đề chữ.
-- **Background:** `itch-background.png` (2560 × 1440). Repeat: **Don't repeat** · Position: **Top center**. Màu nền
-  (Background color) `#5b4632` để phần dưới ảnh nối liền màu đất.
-  Muốn nền họa tiết lặp kiểu ngói thì dùng `itch-tile-ngoi.png` với Repeat: **Repeat**.
-- **Màu:** Page background `#f4ead2` · Text `#3b2a1c` · Link `#c0392b` · Button `#e8b04a` · Button text `#2b2118` ·
-  Embed background `#2b2118`.
-- **Phông:** Header font và Body font chọn **Nunito** hoặc **Lato** (dễ đọc tiếng Việt có dấu).
-- Bấm **Save** ở thanh trên.
+Mở trang game khi đang đăng nhập → **Edit theme** ở góc trên:
+
+- **Banner:** `itch-banner-pixel.png` (960 × 400).
+- **Background image:** `trang/itch-nen-pixel.png` (2560 × 1440: trời xanh, núi đá vôi, ruộng bậc thang, lũy tre,
+  phố Hội An bên trái, Hà Giang ngày Tết bên phải). Repeat: **Don't repeat** · Position: **Top center**.
+- **Background color:** `#78b84a` (đúng màu ruộng dưới đáy ảnh nền, kéo dài liền mạch khi cuộn).
+- **Page background (BG2):** `#fff6de` (giấy kem như bảng trong game).
+- **Text:** `#2b2118` · **Link:** `#c0392b` (đỏ đèn lồng) · **Button:** `#c0392b`, chữ nút trắng ·
+  **Embed background:** `#2b2118`.
+- **Phông:** Header và Body chọn **Nunito** (hoặc **Lato**) — đọc tiếng Việt có dấu rõ. Tiêu đề mục đã là ảnh pixel nên
+  không cần phông pixel.
+- Bấm **Save**.
+
+### Mô tả có biển tiêu đề pixel
+
+Trong ô Description, thay mỗi dòng tiêu đề in đậm bằng ảnh biển gỗ tương ứng (nút **Insert image** trên thanh công cụ của
+ô mô tả, hoặc kéo thả ảnh vào): xoá dòng chữ đậm, đặt con trỏ ở đó, chèn ảnh.
+
+| Tiêu đề chữ trong mô tả | Ảnh trong `trang/` |
+|---|---|
+| Đi khắp Việt Nam bằng bàn phím | `muc-di-khap-viet-nam.png` |
+| Sưu tầm và khám phá | `muc-suu-tam.png` (gộp luôn ý chợ phiên / mùa lễ, hoặc tách đoạn đó dưới `muc-cho-phien.png`) |
+| Khoe với bạn bè | `muc-khoe.png` |
+| Quyền riêng tư | `muc-rieng-tu.png` |
+| Cài đặt | `muc-cai-dat.png` |
+| Đây là bản demo | `muc-ban-demo.png` |
+| English summary | `muc-english.png` |
+
+Giữa các nhóm lớn (sau "Khoe với bạn bè", sau "Đây là bản demo") chèn dải ngói `phan-cach-ngoi.png` thay cho đường kẻ
+`---`. Ảnh biển rộng 600 px, itch tự thu cho vừa cột mô tả.
