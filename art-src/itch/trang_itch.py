@@ -1,6 +1,7 @@
 """Giao diện trang itch kiểu pixel: nền 2560×1440 (vẽ 640×360 rồi ×4), biển tiêu đề mục bằng phông Tiny5,
 dải phân cách, và ảnh xem thử cả trang. Chạy: python -I art-src/itch/trang_itch.py <repo> docs/itch/trang"""
 import math
+import os
 import random
 import sys
 
@@ -250,6 +251,27 @@ ICON = {
 IPAL = {"#": "#2a1408", "o": "#f0c040", "r": "#d8382c", "y": "#ffe27a"}
 
 
+VTF = {n: ImageFont.truetype(f"{os.path.dirname(os.path.abspath(__file__))}/fonts/vt323-{n}.woff2", 54)
+       for n in ("latin", "latin-ext", "vietnamese")}
+VT_ASC = VTF["latin"].getmetrics()[0]
+
+
+def vt_mask(text, size):
+    """Mặt nạ chữ VT323 (ghép 3 tệp con theo dải mã), làm nét: ngưỡng alpha để mép vuông như pixel."""
+    W_ = sum(round(VTF["latin"].getlength("M")) + 2 for _ in text) + 8
+    m = Image.new("L", (W_, VT_ASC + VTF["latin"].getmetrics()[1] + 4), 0)
+    d = ImageDraw.Draw(m)
+    x = 0
+    for ch in text:
+        o = ord(ch)
+        f = VTF["latin"] if o < 0x100 else (VTF["vietnamese"] if o in VI else VTF["latin-ext"])
+        d.text((x, 0), ch, font=f, fill=255)
+        x += round(f.getlength(ch))
+    m = m.point(lambda v: 255 if v > 110 else 0)
+    bb = m.getbbox()
+    return m.crop((bb[0], 0, bb[2], m.height))
+
+
 def sign(label, icon, name, color="#4a3826"):
     Wl, Hl = 150, 22
     s = Canvas(Wl, Hl)
@@ -273,32 +295,31 @@ def sign(label, icon, name, color="#4a3826"):
     s.rect(10, 5, 14, 1, "#e8665d")
     rows = ICON[icon]
     s.bitmap(rows, 17 - len(rows[0]) // 2, 11 - len(rows) // 2, IPAL)
-    # chữ: bóng đen + màu giấy
-    m, _ = text_mask(label)
-    tx, ty = 30 + (Wl - 36 - m.width) // 2, 0
-    sh = Image.new("RGBA", m.size, hexc("#22180f"))
-    s.im.paste(sh, (tx + 1, ty + 1), m)
-    fg = Image.new("RGBA", m.size, hexc("#fff3c4"))
-    s.im.paste(fg, (tx, ty), m)
+    # chữ: VT323 (cùng phông với chữ trên trang itch) vẽ ở độ phân giải thật, viền nét rồi bóng đen
     big = s.im.resize((Wl * 4, Hl * 4), Image.NEAREST)
+    m = vt_mask(label, 54)
+    x0 = 30 * 4 + (Wl * 4 - 36 * 4 - m.width) // 2
+    y0 = 62 - VT_ASC  # đường chân chữ ở y = 62
+    for dx, dy, col in ((4, 4, "#22180f"), (0, 0, "#fff3c4")):
+        big.paste(Image.new("RGBA", m.size, hexc(col)), (x0 + dx, y0 + dy), m)
     big.save(f"{OUT}/muc-{name}.png", optimize=True)
     return big
 
 
 SIGNS = [
-    ("ĐI KHẮP VIỆT NAM", "tau", "di-khap-viet-nam"),
-    ("SƯU TẦM & KHÁM PHÁ", "ruong", "suu-tam"),
-    ("CHỢ PHIÊN & MÙA LỄ", "den", "cho-phien"),
-    ("KHOE VỚI BẠN BÈ", "but", "khoe"),
-    ("QUYỀN RIÊNG TƯ", "khien", "rieng-tu"),
-    ("CÀI ĐẶT", "non", "cai-dat"),
-    ("ĐÂY LÀ BẢN DEMO", "cho", "ban-demo"),
-    ("ENGLISH", "non", "english"),
-    ("TIẾNG VIỆT", "sao", "tieng-viet"),
-    ("FEATURES", "tau", "en-features"),
-    ("PRIVACY", "khien", "en-privacy"),
-    ("INSTALL", "cho", "en-install"),
-    ("FEEDBACK", "but", "en-feedback"),
+    ("Đi khắp Việt Nam", "tau", "di-khap-viet-nam"),
+    ("Sưu tầm & khám phá", "ruong", "suu-tam"),
+    ("Chợ phiên & mùa lễ", "den", "cho-phien"),
+    ("Khoe với bạn bè", "but", "khoe"),
+    ("Quyền riêng tư", "khien", "rieng-tu"),
+    ("Cài đặt", "non", "cai-dat"),
+    ("Đây là bản demo", "cho", "ban-demo"),
+    ("English", "non", "english"),
+    ("Tiếng Việt", "sao", "tieng-viet"),
+    ("Features", "tau", "en-features"),
+    ("Privacy", "khien", "en-privacy"),
+    ("Install", "cho", "en-install"),
+    ("Feedback", "but", "en-feedback"),
 ]
 signs = [sign(*a) for a in SIGNS]
 
