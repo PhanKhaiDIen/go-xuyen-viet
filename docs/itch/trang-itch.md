@@ -123,3 +123,16 @@ full release.
 3. Bấm biển tên tỉnh → Hộ chiếu → Lưu ảnh; chuột phải ngôi nhà cạnh đồng hồ → Giới thiệu. Hộp thoại phải hiện lên trước.
 4. Khoá máy (Win + L), mở lại, gõ tiếp: số phím vẫn tăng.
 5. Thoát bằng menu khay rồi mở lại: làng vẫn còn, đúng chỗ.
+
+## Giao diện trang (Edit theme)
+
+Mở trang game khi đang đăng nhập → bấm **Edit theme** ở góc trên:
+
+- **Banner:** `itch-banner.png` (960 × 400, logo LÀNG GÕ trên dải làng Hà Nội). Banner thay cho dòng tiêu đề chữ.
+- **Background:** `itch-background.png` (2560 × 1440). Repeat: **Don't repeat** · Position: **Top center**. Màu nền
+  (Background color) `#5b4632` để phần dưới ảnh nối liền màu đất.
+  Muốn nền họa tiết lặp kiểu ngói thì dùng `itch-tile-ngoi.png` với Repeat: **Repeat**.
+- **Màu:** Page background `#f4ead2` · Text `#3b2a1c` · Link `#c0392b` · Button `#e8b04a` · Button text `#2b2118` ·
+  Embed background `#2b2118`.
+- **Phông:** Header font và Body font chọn **Nunito** hoặc **Lato** (dễ đọc tiếng Việt có dấu).
+- Bấm **Save** ở thanh trên.
