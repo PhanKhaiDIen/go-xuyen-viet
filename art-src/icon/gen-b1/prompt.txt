@@ -1,0 +1,13 @@
+Create one image, 1536x1024 pixels, landscape.
+
+The image contains TWO separate wide banner illustrations stacked vertically: the top banner fills the top half (1536 x 500 px) and the bottom banner fills the bottom half (1536 x 500 px), separated by a thin 24 px flat pure magenta (#FF00FF) stripe across the middle. Each banner is a complete, finished, edge-to-edge illustration (no magenta inside the banners). No text, no letters, no words, no numbers, no logos, no watermark, no UI anywhere.
+
+Attached image 1 is the game LOGO ("LÀNG GÕ": golden 3D letters, conical nón lá hat, bamboo, keyboard keycaps). Match its art style for both banners: polished, cheerful cartoon game key art with bold clean shapes, saturated warm colors, soft cel shading, crisp dark outlines, like the title art of a cozy mobile / PC game. Do NOT draw the logo or any lettering; the logo will be placed on top later.
+
+Game: "LÀNG GÕ" (Typing Village), a cozy game where a tiny Vietnamese village grows on your computer taskbar as you type, and travels by train across all of Vietnam.
+
+COMPOSITION RULE for both banners: keep the upper-center area (the middle 45 % of the width, top 60 % of the height) calm and uncluttered (open sky, soft clouds) so the logo can sit there. Put the main details along the bottom third and on the left and right sides. Strong sense of depth: foreground, middle ground, distant background.
+
+Top banner (golden afternoon): a peaceful northern Vietnamese village at golden hour. Foreground left and right: tall lush green bamboo groves (lũy tre) framing the scene, a few big bamboo leaves overlapping the edges. Middle ground along the bottom: a row of charming village houses with red-orange curved clay-tile roofs, a small village gate (cổng làng), a pagoda roof, red lanterns, a woman in a nón lá carrying shoulder baskets (gánh hàng), a water buffalo. A narrow country road in front. Background: emerald rice paddies, distant blue limestone mountains, warm peach-and-gold sky with soft fluffy clouds, a small red-and-blue Vietnamese train crossing a little bridge far away on one side.
+
+Bottom banner (playful concept): a giant cream-colored vintage computer keyboard lies across the bottom of the scene like a landscape, and on top of its keys a tiny Vietnamese village is growing: little houses with red-orange tile roofs, bamboo clumps, a lantern-lit market stall, tiny villagers in nón lá hats building with hammers, a small train running along the keyboard's top edge. Behind: soft blue sky with fluffy clouds, distant green hills and rice terraces. Bamboo groves frame the left and right edges.

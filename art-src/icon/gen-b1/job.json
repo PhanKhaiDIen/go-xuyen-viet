@@ -1,0 +1,25 @@
+{
+  "route": "codex-cli",
+  "tool": "codex_image.py",
+  "purpose": "Lang Go key art",
+  "requestedSize": "1536x1024",
+  "promptSha256": "39cba4e10e9a6e428e618c451c27dd0822ae2f79b5333aab221333430cd399f1",
+  "references": [
+    {
+      "sha256": "7d3bfd26c54ad2085c93da7b117b895bcc3947e0a8cb491d96fc96a40b23754e",
+      "bytes": 426558
+    }
+  ],
+  "startedAt": "2026-11-21T10:11:48.652015+00:00",
+  "wallMs": 124443,
+  "threadId": "01a1fd97-4c8e-7463-ba21-301913377eba",
+  "source": "CODEX_HOME/generated_images/01a1fd97-4c8e-7463-ba21-301913377eba/exec-a225e81a-531a-4f6d-9975-485fc24ce51c.png",
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "6c90218b61fb086f71f0e82c564157da04ace7c39ee30616d7ec51a02d287a16",
+    "size": [
+      1536,
+      1024
+    ]
+  }
+}
