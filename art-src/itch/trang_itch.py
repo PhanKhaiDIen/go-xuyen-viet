@@ -312,6 +312,20 @@ for i in range(0, 150, 6):
 divider = dv.im.resize((600, 24), Image.NEAREST)
 divider.save(f"{OUT}/phan-cach-ngoi.png")
 
+# dải mái ngói vảy cá 175×10 → 700×40 (kiểu thanh phân cách trên trang Lancer Tactics)
+mv = Canvas(175, 10)
+mv.rect(0, 0, 175, 2, "#120c07")
+mv.rect(0, 0, 175, 1, "#f0c040")  # bờ nóc vàng
+for i in range(-4, 175, 8):
+    for row, off in ((2, 0), (5, 4)):
+        x = i + off
+        mv.rect(x, row, 8, 5, "#120c07")
+        mv.rect(x + 1, row, 6, 4, "#c8582c")
+        mv.rect(x + 1, row, 2, 3, "#e88a5a")
+        mv.rect(x + 6, row + 1, 1, 3, "#8e3a1c")
+mv.rect(0, 9, 175, 1, "#120c07")
+mv.im.resize((700, 40), Image.NEAREST).save(f"{OUT}/phan-cach-mai.png")
+
 # =====================================================================================
 # 3) XEM THỬ trang ở màn 1920×1080 (cuộn xuống ~1900 px)
 # =====================================================================================

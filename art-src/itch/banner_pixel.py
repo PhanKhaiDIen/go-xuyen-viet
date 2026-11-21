@@ -7,7 +7,10 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 D, OUT = sys.argv[1], sys.argv[2]
-W, H, S = 320, 134, 3
+TALL = len(sys.argv) > 3 and sys.argv[3] == "cao"  # bản 960×540 kiểu key art (có ruộng + tàu)
+W, H, S = (320, 180, 3) if TALL else (320, 134, 3)
+VB = 142 if TALL else H - 8  # đáy dải làng
+KD = 22 if TALL else 0  # núi lùi xuống theo
 random.seed(11)
 img = Image.new("RGBA", (W, H))
 px = img.load()
@@ -56,9 +59,9 @@ def karst(cx, top, w, base, col, lit):
 
 
 for cx, top, w in [(16, 48, 9), (40, 40, 8), (64, 54, 10), (150, 50, 8), (176, 44, 9), (236, 52, 9), (262, 42, 8), (300, 50, 10)]:
-    karst(cx, top, w, 90, "#9bbcc4", "#b6d2d8")
+    karst(cx, top + KD, w, 90 + KD, "#9bbcc4", "#b6d2d8")
 for cx, top, w in [(28, 60, 9), (92, 62, 11), (206, 60, 10), (284, 58, 10)]:
-    karst(cx, top, w, 92, "#79a596", "#94bbab")
+    karst(cx, top + KD, w, 92 + KD, "#79a596", "#94bbab")
 
 # ---------- làng thật của game: ảnh làng Hà Nội (4×) thu về 1× ----------
 v = Image.open(f"{D}/anh-1-ha-noi.png").convert("RGBA")
@@ -74,7 +77,50 @@ for yy in range(0, 45):
             if (nb > 0).sum() <= 3:
                 a[yy, xx, 3] = 0
 v = Image.fromarray(a).crop((48, 0, 48 + W, v.height))
-img.alpha_composite(v, (0, H - 8 - v.height))
+img.alpha_composite(v, (0, VB - v.height))
+
+if TALL:
+    # ruộng lúa trước làng + đường ray + tàu Thống Nhất
+    TER = ["#9fd65a", "#8bca4c", "#b6e06a", "#7fbf45", "#a8da5e"]
+    y0, k = VB, 0
+    while y0 < H - 8:
+        hgt = 5 + k
+        for x in range(W):
+            top = y0 + round(1.5 * __import__("math").sin(x / (23 + k * 9) + k))
+            rect(x, top, 1, hgt + 3, TER[k % len(TER)])
+            px[x, top] = (217, 242, 154, 255)
+            if top + 1 < H:
+                px[x, top + 1] = (94, 154, 53, 255)
+        y0 += hgt
+        k += 1
+    TY = VB + 19  # mặt ray
+    rect(0, TY, W, 2, "#6b5a4a"); rect(0, TY + 2, W, 1, "#3a2e24")
+    for x in range(0, W, 4):
+        rect(x, TY + 1, 2, 2, "#4a3a2c")
+    rect(0, TY - 1, W, 1, "#b8b8c0")
+    tx = 150
+
+    def car(x, loco=False):
+        L = 30 if not loco else 26
+        rect(x, TY - 12, L, 11, "#16243a")
+        rect(x + 1, TY - 11, L - 2, 9, "#2f5fa8" if not loco else "#c0392b")
+        rect(x + 1, TY - 11, L - 2, 1, "#6f9be0" if not loco else "#e8665d")
+        rect(x + 1, TY - 5, L - 2, 1, "#f0c040")
+        if loco:
+            rect(x + 18, TY - 10, 6, 4, "#bfe6f7"); rect(x + 2, TY - 15, 6, 3, "#16243a")
+        else:
+            for wx in range(x + 3, x + L - 4, 5):
+                rect(wx, TY - 9, 3, 3, "#bfe6f7")
+        for wx in (x + 4, x + L - 8):
+            rect(wx, TY - 2, 4, 2, "#16243a")
+
+    for i in range(3):
+        car(tx + i * 32)
+    car(tx + 96, True)
+    for i, (dx, dy) in enumerate(((100, -18), (96, -22), (91, -25), (85, -27))):
+        r = 2 + i
+        rect(tx + dx, TY + dy, r, r, (255, 255, 255, 200 - i * 35))
+
 
 # ---------- thanh taskbar Windows bên dưới: làng "ngồi trên taskbar" ----------
 rect(0, H - 8, W, 8, "#1b2430"); rect(0, H - 8, W, 1, "#2c3a4a")
@@ -239,6 +285,6 @@ for j, row in enumerate(HAT):
             rect(lx - 9 + i * 2, ly - 15 + j * 2, 2, 2, col)
 rect(lx - 9, ly - 1, 28, 1, "#7a3510")
 
-big = img.resize((W * S, H * S), Image.NEAREST).crop((0, 0, 960, 400))
-big.convert("RGB").save(f"{OUT}/itch-banner-pixel2.png")
+big = img.resize((W * S, H * S), Image.NEAREST).crop((0, 0, 960, 540 if TALL else 400))
+big.convert("RGB").save(f"{OUT}/itch-banner-pixel{'-cao' if TALL else ''}.png")
 print(big.size, tw)
