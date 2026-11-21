@@ -244,6 +244,7 @@ ICON = {
     "khien": ["##########", "#oooooooo#", "#oo####oo#", ".#oooooo#.", "..#oooo#..", "...####..."],
     "cho": ["##########", "#r#r#r#r#r", "#oooooooo#", "#o#....#o#", "#o#....#o#"],
     "den": ["...##...", "..#rr#..", ".#rrrr#.", ".#rrrr#.", "..#rr#..", "...yy..."],
+    "sao": ["...y...", "...y...", "yyyyyyy", ".yyyyy.", "..yyy..", ".yy.yy.", "y.....y"],
     "but": ["........##", "......##o#", "....##oo#.", "..##oo#...", ".#o##.....", "#y#......."],
 }
 IPAL = {"#": "#2a1408", "o": "#f0c040", "r": "#d8382c", "y": "#ffe27a"}
@@ -293,6 +294,7 @@ SIGNS = [
     ("CÀI ĐẶT", "non", "cai-dat"),
     ("ĐÂY LÀ BẢN DEMO", "cho", "ban-demo"),
     ("ENGLISH", "non", "english"),
+    ("TIẾNG VIỆT", "sao", "tieng-viet"),
 ]
 signs = [sign(*a) for a in SIGNS]
 
