@@ -1,5 +1,6 @@
 """Banner itch 960×400 kiểu pixel. Chạy: python -I art-src/itch/banner_pixel.py docs/itch <thư mục ra>
 Làng = sprite thật của game (ảnh làng Hà Nội 4× thu về 1×), chữ LÀNG GÕ kiểu logo pixel nổi khối có nón lá."""
+import os
 import random
 import sys
 
@@ -98,7 +99,8 @@ if TALL:
     for x in range(0, W, 4):
         rect(x, TY + 1, 2, 2, "#4a3a2c")
     rect(0, TY - 1, W, 1, "#b8b8c0")
-    tx = 150
+    tx = int(os.environ.get("BANNER_TX", 150))  # khung GIF đặt vị trí tàu
+    FR = int(os.environ.get("BANNER_F", 0))
 
     def car(x, loco=False):
         L = 30 if not loco else 26
@@ -113,13 +115,15 @@ if TALL:
                 rect(wx, TY - 9, 3, 3, "#bfe6f7")
         for wx in (x + 4, x + L - 8):
             rect(wx, TY - 2, 4, 2, "#16243a")
+            rect(wx + 1 + FR % 2 * 2, TY - 2, 1, 1, "#8a9ab0")  # bánh xe quay
 
     for i in range(3):
         car(tx + i * 32)
     car(tx + 96, True)
-    for i, (dx, dy) in enumerate(((100, -18), (96, -22), (91, -25), (85, -27))):
-        r = 2 + i
-        rect(tx + dx, TY + dy, r, r, (255, 255, 255, 200 - i * 35))
+    for i in range(4):  # khói bay lên, trôi về sau
+        age = i + (FR % 4) / 4
+        r = 2 + int(age)
+        rect(tx + 101 - round(age * 6), TY - 17 - round(age * 3.5), r, r, (255, 255, 255, 230 - int(age * 45)))
 
 
 # ---------- thanh taskbar Windows bên dưới: làng "ngồi trên taskbar" ----------
@@ -286,5 +290,8 @@ for j, row in enumerate(HAT):
 rect(lx - 9, ly - 1, 28, 1, "#7a3510")
 
 big = img.resize((W * S, H * S), Image.NEAREST).crop((0, 0, 960, 540 if TALL else 400))
-big.convert("RGB").save(f"{OUT}/itch-banner-pixel{'-cao' if TALL else ''}.png")
+if os.environ.get("BANNER_FRAME"):  # khung GIF: lưu ảnh logic, ghép sau
+    img.convert("RGB").save(os.environ["BANNER_FRAME"])
+else:
+    big.convert("RGB").save(f"{OUT}/itch-banner-pixel{'-cao' if TALL else ''}.png")
 print(big.size, tw)
