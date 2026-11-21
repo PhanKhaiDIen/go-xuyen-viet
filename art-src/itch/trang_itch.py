@@ -295,6 +295,10 @@ SIGNS = [
     ("ĐÂY LÀ BẢN DEMO", "cho", "ban-demo"),
     ("ENGLISH", "non", "english"),
     ("TIẾNG VIỆT", "sao", "tieng-viet"),
+    ("FEATURES", "tau", "en-features"),
+    ("PRIVACY", "khien", "en-privacy"),
+    ("INSTALL", "cho", "en-install"),
+    ("FEEDBACK", "but", "en-feedback"),
 ]
 signs = [sign(*a) for a in SIGNS]
 
