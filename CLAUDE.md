@@ -35,7 +35,8 @@ src/renderer/game.js     logic: hằng số cân bằng ở đầu file (W=425 H
 src/renderer/art.js      vẽ: ưu tiên sprite trong atlas (spr()), thiếu ảnh thì lùi về hình vẽ bằng code
 src/renderer/sprites.png atlas 2x (SINH TỪ art-src — đừng sửa tay)
 src/renderer/sprites.js  window.SPRITES {img, frames {key: [x,y,w,h,(neo x)]}, vil {stand, sleep, hats}}
-art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và build_atlas.py
+art-src/                 ảnh gốc Codex (gen-*/generated.png + prompt) và build_atlas.py; CHỈ CÓ TRÊN MÁY, không vào git
+                         (trừ CREDITS-ANH.md)
 ```
 
 - Canvas thật 850×132, `ctx.setTransform(2,…)` → mọi toạ độ vẫn là logic 425×66; sprite lưu ở 2x.

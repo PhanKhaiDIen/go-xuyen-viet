@@ -80,7 +80,7 @@ npm run dist:win    # đóng gói bản Windows: bộ cài NSIS + zip (nén tố
 - `src/main.js`: cửa sổ trong suốt luôn nằm trên cùng, bộ đếm phím toàn hệ thống (`uiohook-napi`), khay hệ thống, lưu dữ liệu.
 - `src/renderer/game.js`: logic game. Các thông số cân bằng (giá xây, tỉ lệ rơi rương, độ hiếm) nằm ở đầu file.
 - `src/renderer/art.js`: vẽ làng từ các atlas sprite; thiếu ảnh thì tự vẽ bằng code.
-- `art-src/`: ảnh gốc do Codex vẽ, prompt và các script dựng atlas.
+- Ảnh gốc do Codex vẽ. Prompt, ảnh gốc và script dựng atlas không nằm trong repo; nguồn ảnh tham khảo ghi ở `art-src/CREDITS-ANH.md`.
 - Mở `src/renderer/index.html?demo=200` trong trình duyệt để xem thử: trang giả lập 200 phím mỗi giây.
 - Ghi chú kỹ thuật chi tiết: `CLAUDE.md`. Báo cáo thử nghiệm trước phát hành: `docs/thu-nghiem-11-2026.md`.
 
